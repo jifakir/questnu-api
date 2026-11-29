@@ -3,6 +3,7 @@ import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
 import { AcademicDraftStatus } from './academic.constants';
 import {
+  formatLabDetails,
   hasSyllabusDetails,
   isSharedCoursePlaceholder,
   SHARED_COURSE_PLACEHOLDER_IDS,
@@ -33,16 +34,19 @@ export type CourseSource = {
   description?: string;
   introduction?: string;
   objectives?: string[];
-  outcomes?: Array<SubjectOutcome | { id: string; text: string; mappedPlos?: string[] }>;
+  outcomes?: Array<
+    SubjectOutcome | { id: string; text: string; mappedPlos?: string[] }
+  >;
   prescribedTexts?: string[];
   outline?: Array<
-    SubjectOutlineUnit | {
-      unit: string;
-      topic: string;
-      hours?: number | null;
-      teachingStrategies?: string[];
-      clos?: string[];
-    }
+    | SubjectOutlineUnit
+    | {
+        unit: string;
+        topic: string;
+        hours?: number | null;
+        teachingStrategies?: string[];
+        clos?: string[];
+      }
   >;
   labDetails?: string;
   books?: string[];
@@ -74,10 +78,17 @@ export class CoursesService {
         continue;
       }
       const stamped = row as { updatedAt?: Date };
-      await this.upsertFromSubject({
-        ...row,
-        updatedAt: stamped.updatedAt ? new Date(stamped.updatedAt) : undefined,
-      });
+      // Runs on every startup, so it only fills gaps: courses edited in the
+      // admin (production is the source of truth) are never replaced.
+      await this.upsertFromSubject(
+        {
+          ...row,
+          updatedAt: stamped.updatedAt
+            ? new Date(stamped.updatedAt)
+            : undefined,
+        },
+        { insertOnly: true },
+      );
       linked += 1;
     }
     const [courses, links] = await Promise.all([
@@ -87,7 +98,11 @@ export class CoursesService {
     return { subjects: linked, courses, links };
   }
 
-  async upsertFromSubject(row: CourseSource) {
+  /** [insertOnly] adds a missing course and its department link, but never changes an existing course. */
+  async upsertFromSubject(
+    row: CourseSource,
+    opts: { insertOnly?: boolean } = {},
+  ) {
     const code = row.code.trim();
     if (!code) return;
     const incoming = this.contentOf(row);
@@ -98,6 +113,8 @@ export class CoursesService {
         ...incoming,
         status: row.status ?? AcademicDraftStatus.Draft,
       });
+    } else if (opts.insertOnly) {
+      // Keep the existing course exactly as it is.
     } else if (this.shouldReplace(incoming, existing, row.updatedAt)) {
       await this.courses.updateOne({ code }, { $set: incoming }).exec();
     } else if (
@@ -150,7 +167,8 @@ export class CoursesService {
   }
 
   /** Store the unique course by code. Does not attach a department. */
-  async upsertContent(row: CourseSource) {
+  /** [insertOnly] only adds a missing course and never changes an existing one. */
+  async upsertContent(row: CourseSource, opts: { insertOnly?: boolean } = {}) {
     const code = row.code.trim();
     if (!code) return;
     const incoming = this.contentOf(row);
@@ -163,6 +181,7 @@ export class CoursesService {
       });
       return;
     }
+    if (opts.insertOnly) return;
     if (this.shouldReplace(incoming, existing, row.updatedAt)) {
       await this.courses.updateOne({ code }, { $set: incoming }).exec();
     } else if (
@@ -293,7 +312,10 @@ export class CoursesService {
         row.status = AcademicDraftStatus.Ready;
       }
       if (hasSyllabusDetails(paper)) row.hasSyllabus = true;
-      if (!paper.departmentId || isSharedCoursePlaceholder(paper.departmentId)) {
+      if (
+        !paper.departmentId ||
+        isSharedCoursePlaceholder(paper.departmentId)
+      ) {
         continue;
       }
       row.departments.add(paper.departmentId);
@@ -441,9 +463,7 @@ export class CoursesService {
       marks: patch.marks ?? existing.marks,
       credits: patch.credits ?? existing.credits,
       classHours:
-        patch.classHours !== undefined
-          ? patch.classHours
-          : existing.classHours,
+        patch.classHours !== undefined ? patch.classHours : existing.classHours,
       examDuration: patch.examDuration ?? existing.examDuration,
       orientation: patch.orientation ?? existing.orientation,
       description: patch.description ?? existing.description,
@@ -479,6 +499,50 @@ export class CoursesService {
     return this.findByCode(trimmed);
   }
 
+  /**
+   * Older imports saved lab blocks as the text "[object Object]". Replaces that
+   * text with the lab instructions from [rows] (the bundled syllabus JSON), or
+   * clears it when the JSON has none. Any other text is left as it is.
+   */
+  async repairObjectText(rows: unknown[]) {
+    const BROKEN = '[object Object]';
+    const labByCode = new Map<string, string>();
+    for (const row of rows) {
+      if (!row || typeof row !== 'object') continue;
+      const item = row as { code?: unknown; labDetails?: unknown };
+      const code =
+        typeof item.code === 'string' || typeof item.code === 'number'
+          ? String(item.code).trim()
+          : '';
+      const lab = formatLabDetails(item.labDetails);
+      if (code && lab && !labByCode.has(code)) labByCode.set(code, lab);
+    }
+    const broken = await this.courses
+      .find({ $or: [{ labDetails: BROKEN }, { introduction: BROKEN }] })
+      .select({ code: 1, labDetails: 1, introduction: 1 })
+      .lean()
+      .exec();
+    let repaired = 0;
+    for (const course of broken) {
+      const lab = labByCode.get(course.code) ?? '';
+      const $set: Record<string, string> = {};
+      if (course.labDetails === BROKEN) $set.labDetails = lab;
+      if (course.introduction === BROKEN) $set.introduction = lab;
+      const res = await this.courses
+        .updateOne({ _id: course._id }, { $set })
+        .exec();
+      if (res.modifiedCount) repaired += 1;
+    }
+    return repaired;
+  }
+
+  /** Every stored course code. */
+  async allCodes(): Promise<string[]> {
+    return (await this.courses.distinct('code').exec()).map((code) =>
+      String(code),
+    );
+  }
+
   /** Drop syllabus bodies that were copied onto every department offering. */
   async stripSubjectSyllabusCopies() {
     const codes = await this.courses.distinct('code').exec();
@@ -493,16 +557,22 @@ export class CoursesService {
   }
 
   async summariesByCode(codes: string[]) {
-    const unique = [...new Set(codes.map((code) => code.trim()).filter(Boolean))];
-    if (!unique.length) return new Map<string, {
-      code: string;
-      title: string;
-      titleBn?: string;
-      marks?: number;
-      credits?: number;
-      classHours?: number | null;
-      status?: AcademicDraftStatus;
-    }>();
+    const unique = [
+      ...new Set(codes.map((code) => code.trim()).filter(Boolean)),
+    ];
+    if (!unique.length)
+      return new Map<
+        string,
+        {
+          code: string;
+          title: string;
+          titleBn?: string;
+          marks?: number;
+          credits?: number;
+          classHours?: number | null;
+          status?: AcademicDraftStatus;
+        }
+      >();
     const rows = await this.courses
       .find({ code: { $in: unique } })
       .select({

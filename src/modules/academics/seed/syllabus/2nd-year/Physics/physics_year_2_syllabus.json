@@ -1,0 +1,3031 @@
+[
+  {
+    "id": "physics-8222751",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8222751",
+    "title": "Electricity and Magnetism",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course develops the fundamental concepts of electricity and magnetism with emphasis on electrostatics, electric potential, capacitance, electric current, magnetic fields, electromagnetic induction, alternating current, and basic electrical circuits. Students will acquire theoretical knowledge and analytical skills to solve practical engineering and scientific problems involving electric and magnetic phenomena.",
+    "objectives": [
+      "Develop fundamental knowledge of electric and magnetic fields and their governing laws.",
+      "Analyze electrostatic and magneto static systems using mathematical and physical principles.",
+      "Apply network theorems and circuit laws to solve electrical circuit problems.",
+      "Explain electromagnetic induction and alternating current phenomena.",
+      "Develop analytical and problem-solving skills applicable to engineering and physical sciences."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts of electric charge, electric field, electric potential, Coulomb's law and Gauss's law.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO7",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Apply electrostatic principles to determine electric field, electric potential, capacitance and energy stored in electric fields.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO7",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze electric circuits using Ohm's law, Kirchhoff's laws, network theorems and RC circuits.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO7",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain magnetic fields produced by electric currents and apply Ampere's law and Biot–Savart law to solve magnetostatic problems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO7",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze electromagnetic induction, inductance, magnetic materials and Maxwell's equations.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO7",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Explain the principles of AC circuits, electromagnetic oscillations and thermoelectric effects and solve related engineering problems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO7",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1-3",
+        "topic": "Electric Charge and Field: Electric Charge, Conductors, Insulators, Coulomb's Law, Quantization and Conservation of Charge, Electric Field, Electric Field due to Point Charge, Charged Disc, Sheet, Long Wire, Electric Dipole, Quadrupole",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Interactive Discussion",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 4",
+        "topic": "Gauss' Law: Gauss's Law, Electric Flux, Applications of Gauss's Law",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Numerical Problem Solving"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 5-6",
+        "topic": "Electric Potential: Electric Potential, Potential Energy, Equipotential Surface, Potential due to Charge Distribution, Electric Field from Potential, Electrostatic Generator, Electrical Images",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Demonstration"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 7-9",
+        "topic": "Capacitor and Dielectrics: Capacitance, Capacitors in Series and Parallel, Parallel Plate, Cylindrical and Spherical Capacitors, Dielectrics, Electric Displacement Vector, Energy Stored in Electric Field",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 10-11",
+        "topic": "Current and Resistance: Electric Current, Current Density, Drift Velocity, Resistance, Resistivity, Conductivity, Ohm's Law, Electrical Energy, Power",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 12",
+        "topic": "Electric Circuits: Kirchhoff's Laws, EMF, Wheatstone Bridge, Potentiometer, RC Circuits",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Numerical Problems"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 13-14",
+        "topic": "Magnetic Field: Magnetic Field, Magnetic Force, Torque on Current Loop, Galvanometer, Ammeter, Voltmeter, Hall Effect, Motion of Charged Particle, Thomson Experiment",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Demonstration"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 15-16",
+        "topic": "Ampere's Law and Biot-Savart Law: Ampere's Law and Applications, Biot–Savart Law and Applications",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 17-18",
+        "topic": "Electromagnetic Induction: Faraday's Law, Lenz's Law, Electromagnetic Induction, Self and Mutual Inductance, LR Circuits, Magnetic Energy, Magnetization, B-H Curve",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Numerical Exercises"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 19",
+        "topic": "Magnetism of Matter: Magnetic Materials, Maxwell's Equations, Displacement Current",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 20-24",
+        "topic": "Alternating and Electromagnetic Oscillations: Alternating Current, AC through R, L and C, Series and Parallel LCR Circuit, LC Oscillation, RMS Values, Resonance, Quality Factor, Power Factor, AC Measuring Instruments, AC Bridge, AC Generator",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Week 25-28",
+        "topic": "Thermoelectricity: Thermoelectric Effects: Seebeck, Peltier, Thomson Effects, Thermocouple",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Brijlal, & Subramaniyam, (1978). Electricity and Magnetism (4th ed). S. Chand & Co.",
+      "Griffiths, D. J. (2017). Introduction to electrodynamics (4th ed.). Cambridge University Press.",
+      "Halliday, D., Resnick, R., & Walker, J. (2018). Fundamentals of physics (11th ed.). Wiley.",
+      "Jackson, J. D. (1999). Classical electrodynamics (3rd ed.). John Wiley & Sons.",
+      "Purcell, E. M., & Morin, D. J. (2013). Electricity and magnetism (3rd ed.). Cambridge University Press.",
+      "Reitz, J. R., Milford, F. J., & Christy, R. W. (2008). Foundations of electromagnetic theory (4th ed.). Pearson."
+    ]
+  },
+  {
+    "id": "physics-8222753",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8222753",
+    "title": "Geometrical and Physical Optics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the principles of geometrical and physical optics with emphasis on image formation, optical instruments, coherence, interference, diffraction, polarization, dispersion, and scattering of light. Students develop analytical skills to explain optical phenomena and understand the working principles of modern optical instruments used in science and engineering.",
+    "objectives": [
+      "Develop a sound understanding of geometrical and physical optics.",
+      "Explain the formation of images and the operation of optical instruments.",
+      "Apply wave optics principles to analyze interference, diffraction, and polarization phenomena.",
+      "Understand the physical principles underlying modern optical devices and experimental techniques.",
+      "Solve practical problems involving optical systems and real-life applications of optics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the principles of geometrical optics including reflection, refraction, image formation, optical aberrations, and ray matrix methods.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze image formation by mirrors, lenses, the human eye, microscope, and telescope.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the concepts of coherence, superposition, wave propagation, and interference of light.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply the principles of interference to analyze optical instruments such as Fresnel bi-prism, Michelson interferometer, Fabry–Perot interferometer, and Newton's rings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze diffraction phenomena and evaluate the resolving power of optical instruments including diffraction gratings and spectrometers.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Explain the principles of polarization, optical activity, birefringence, and the operation of polarization devices.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Explain dispersion, scattering of light, and their applications in solving real-world scientific and engineering problems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1-5",
+        "topic": "Geometrical Optics: Reflection, Refraction and Total Internal Reflection, Plane Mirrors, Spherical Mirrors, Spherical Refracting Surfaces, Image Formation, Thin Lenses, Lens Power, Microscope, Telescope, Human Eye and Vision Mechanism, Spherical Aberration, Chromatic Aberration, Astigmatism, Ray Matrix Method",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Numerical Problem Solving",
+          "Tutorial",
+          "Demonstration"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 6-8",
+        "topic": "Coherence: Spatial and Temporal Coherence, Higher Order Coherence",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 9-14",
+        "topic": "Interference of waves: Principle of Superposition of Wave, and Wave Interference, Phase Velocity, Group Velocity, Huygens' Principle, Division of Wavefront and Amplitude, Young's Double Slit Experiment, Fresnel Bi-prism, Fringe Formation, Newton's Rings and Applications, Multiple Beam Interference using Plane Parallel Plate, Michelson Interferometer, Fabry–Perot Interferometer",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Laboratory Demonstration",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 15-18",
+        "topic": "Diffraction: Fresnel and Fraunhofer Diffraction, Single Slit, Double Slit and Multiple Slit Diffraction, Diffraction Grating, Spectrometer, Resolving Power, Circular Aperture, Fresnel Half-Period Zones, Straight Edge Diffraction",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Numerical Exercises",
+          "Demonstration"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 19-24",
+        "topic": "Polarization of Light: Plane, Circular and Elliptical Polarization, Malus' Law, Brewster's Law, Double Refraction, Optical Activity, Optic Axis, Half-Wave Plate, Quarter-Wave Plate, Nicol Prism, Construction and Working Principle of Polarimeter, Applications of Polarizer and Analyzer, Polarimeter Experiment and Discussion",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Multimedia Presentation",
+          "Case Study",
+          "Demonstration",
+          "Practical Discussion"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Week 25-28",
+        "topic": "Dispersion and scattering: Dispersion of Light, Cauchy and Sellmeier Formula, Rayleigh Scattering, Thomson Scattering, Applications of Optics in Science, Engineering and Modern Technology",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Numerical Problems",
+          "Case Study",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ajoy, K., Ghatak. Optics (5th ed.). McGraw-Hill.",
+      "Halliday, D., Resnick, R., & Walker, J. (2018). Fundamentals of physics (11th ed.). Wiley.",
+      "Hecht, E. (2017). Optics (5th ed.). Pearson.",
+      "Jenkins, F. A., & White, H. E. (2001). Fundamentals of optics (4th ed.). McGraw-Hill.",
+      "Pedrotti, F. L., Pedrotti, L. M., & Pedrotti, L. S. (2017). Introduction to optics (3rd ed.). Cambridge University Press.",
+      "Smith, W. J. (2008). Modern optical engineering (4th ed.). McGraw-Hill."
+    ]
+  },
+  {
+    "id": "physics-8222755",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8222755",
+    "title": "Classical Mechanics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an advanced treatment of classical mechanics using Newtonian, Lagrangian, and Hamiltonian formulations. It introduces generalized coordinates, variational principles, central force motion, rigid body dynamics, canonical transformations, and small oscillations. The course develops analytical and mathematical skills necessary for solving complex physical problems and forms the foundation for advanced studies in theoretical physics.",
+    "objectives": [
+      "Develop a comprehensive understanding of advanced formulations of classical mechanics.",
+      "Apply variational principles and analytical mechanics to solve physical problems.",
+      "Analyze the dynamics of particle systems, rigid bodies, and central force motion.",
+      "Develop mathematical skills required for solving advanced mechanics problems.",
+      "Prepare students for higher studies and research in theoretical and applied physics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental principles of Newtonian mechanics, generalized coordinates, constraints, D'Alembert's principle, and conservation laws.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Apply Lagrangian and Hamiltonian formulations, variational principles, and the principle of least action to solve problems in analytical mechanics.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze two-body central force motion, Kepler's laws, scattering phenomena, and coordinate transformations.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze the dynamics of rigid bodies using Euler's angles, Euler's equations, and rotational motion.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply canonical transformations, Legendre transformations, Hamilton's equations, and Poisson brackets in solving mechanics problems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze systems undergoing small oscillations, determine normal modes, normal coordinates, and forced vibrations.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1-3",
+        "topic": "Review of Elementary Principles: Review of Newtonian Mechanics, Equations of Motion, Conservation Laws, Constraints, Generalized Coordinates and Generalized Forces, D'Alembert's Principle and Lagrange's Equations",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 4-6",
+        "topic": "Lagrangian Formulation: Variational Method and Euler-Lagrange Equations, Hamilton's Principle and Derivation of Lagrange's Equations, Applications of Lagrangian Mechanics",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Numerical Problems"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 7-10",
+        "topic": "Two-body Central Force Problem: Two-Body Central Force Problem and Equivalent One-Body System, Kepler's Laws, Center of Mass and Laboratory Coordinates, Transformation between Laboratory and Center of Mass Coordinates",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 11-13",
+        "topic": "Dynamics of Rigid Body Motion: Kinematics and Dynamics of Rigid Bodies, Orthogonal Transformations and Euler Angles, Euler's Equations and Motion of a Symmetric Top",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Numerical Problems"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 14-18",
+        "topic": "Hamiltonian Mechanics: Legendre Transformation and Hamiltonian Formulation, Hamilton's Equations of Motion, Variational Principle and Principle of Least Action, Applications of Hamiltonian Mechanics",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem",
+          "Numerical Exercises"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 19-22",
+        "topic": "Canonical Transformation: Canonical Transformations, Legendre Transformation and Integral Invariants of Poincaré Lagrangian, Poisson Brackets, Problem Solving Session on Hamiltonian Mechanics",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 23-28",
+        "topic": "Small Oscillations: Introduction to Small Oscillations, Generalized Coordinates, Normal Coordinates and Normal Modes, Forced Vibrations, Applications of Small Oscillations, Advanced Numerical Problems",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Case Study"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Goldstein, H., Poole, C. P., & Safko, J. L. (2002). Classical mechanics (3rd ed.). Addison-Wesley.",
+      "Halliday, D., Resnick, R., & Walker, J. (2018). Fundamentals of physics (11th ed.). Wiley.",
+      "Kleppner, D., & Kolenkow, R. J. (2014). An introduction to mechanics (2nd ed.). Cambridge Univ. Press.",
+      "Marion, J. B., & Thornton, S. T. (2003). Classical dynamics of particles and systems (5th ed.). Brooks/Cole.",
+      "Taylor, J. R. (2005). Classical mechanics. University Science Books."
+    ]
+  },
+  {
+    "id": "physics-8222758",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8222758",
+    "title": "Physics Practical-II (Electricity and Magnetism, Geometrical and Physical Optics)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 6,
+    "orientation": "Practical",
+    "description": "Physics Practical-II is a laboratory-based course designed to develop experimental skills in Electricity, Electronics, Magnetism, and Optics. The course emphasizes accurate measurement techniques, experimental design, data analysis, uncertainty estimation, scientific report writing, and interpretation of results. Students gain hands-on experience with modern laboratory instruments while relating experimental observations to theoretical principles.",
+    "objectives": [
+      "Develop practical skills in performing experiments related to electricity, magnetism, AC circuits, thermal physics, and optics.",
+      "Apply fundamental physical principles and mathematical techniques to analyze experimental observations and determine physical constants.",
+      "Develop competency in data acquisition, uncertainty analysis, graphical representation, and scientific interpretation of experimental results.",
+      "Use laboratory instruments and modern scientific tools safely, ethically, and efficiently while maintaining proper laboratory records.",
+      "Communicate scientific findings effectively through laboratory reports, oral presentations, and viva-voce examinations while working individually or collaboratively."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Perform standard laboratory experiments in electricity, magnetism, AC circuits, thermal physics, and optics following appropriate experimental procedures and laboratory safety protocols.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze experimental data using appropriate mathematical methods, graphical techniques, and uncertainty analysis to determine physical parameters accurately.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Operate and calibrate laboratory instruments such as ballistic galvanometer, spectrometer, polarimeter, diffraction grating, thermocouple, AC measuring instruments, and related apparatus.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO8",
+          "PLO9",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Interpret experimental results by comparing them with theoretical predictions and identifying possible sources of experimental error.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO8",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Prepare professional laboratory reports, maintain laboratory notebooks, communicate scientific findings effectively, and demonstrate ethical laboratory practices and teamwork.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1 (Week 1)",
+        "topic": "Group A (Electricity, Magnetism & Thermal Physics): Lab safety",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "2 (Week 2-3)",
+        "topic": "Group A (Electricity, Magnetism & Thermal Physics): Report writing and analysis of results",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "3 (Week 4)",
+        "topic": "Group A (Electricity, Magnetism & Thermal Physics): Determination of logarithmic decrement of a Ballistic Galvanometer and Current Distribution Ratio (CDR)",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "4 (Week 5)",
+        "topic": "Group A (Electricity, Magnetism & Thermal Physics): Determination of self-inductance of a coil by Rayleigh's method",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "5 (Week 6)",
+        "topic": "Group A (Electricity, Magnetism & Thermal Physics): Determination of mutual inductance for varying distances between two coils",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6 (Week 7)",
+        "topic": "Group A (Electricity, Magnetism & Thermal Physics): Determination of absolute capacitance of a condenser using a Ballistic Galvanometer",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "7 (Week 8)",
+        "topic": "Group A (Electricity, Magnetism & Thermal Physics): Determination of platinum resistance thermometer coefficients.",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8 (Week 9)",
+        "topic": "Group A (Electricity, Magnetism & Thermal Physics): Investigation of the voltage-current relationship for a simple inductive circuit and determination of inductance",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "9 (Week 10)",
+        "topic": "Group A (Electricity, Magnetism & Thermal Physics): Investigation of the voltage-current relationship for an AC capacitive circuit and determination of capacitance",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "10 (Week 11)",
+        "topic": "Group B (Optics): Study of variation of capacitive and inductive reactance with frequency",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "11 (Week 12-13)",
+        "topic": "Group B (Optics): Calibration curve of a thermocouple and determination of the melting point of wax",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "12 (Week 14-15)",
+        "topic": "Group B (Optics): Determination of wavelength of light using Newton's Rings.",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "13 (Week 16)",
+        "topic": "Group B (Optics): Determination of wavelength using Fresnel's Biprism",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "14 (Week 17-18)",
+        "topic": "Group B (Optics): Determination of specific rotation of plane polarized light in sugar solution using a Polarimeter.",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "15 (Week 19)",
+        "topic": "Group B (Optics): Determination of refractive index of prism material using a Spectrometer",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "16 (Week 20)",
+        "topic": "Group B (Optics): Determination of wavelength of spectral lines using a Diffraction Grating",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "17 (Week 21-22)",
+        "topic": "Group B (Optics): Calibration of a Spectrometer and determination of an unknown wavelength.",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "18 (Week 23)",
+        "topic": "Group B (Optics): Determination of Cauchy's constants",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "19 (Week 24-25)",
+        "topic": "Group B (Optics): Determination of refractive index of prism material and a given liquid using total internal reflection.",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "20 (Week 26)",
+        "topic": "Group B (Optics): Determination of thickness (or refractive index) of a thin transparent plate",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 27-28",
+        "topic": "Practice: Experiment and viva-voce",
+        "hours": null,
+        "teachingStrategies": [
+          "Instructor demonstration",
+          "Guided laboratory experiments",
+          "Individual laboratory practice",
+          "Collaborative laboratory activities",
+          "Experimental data analysis",
+          "Graph plotting and uncertainty analysis",
+          "Laboratory report preparation",
+          "Viva-voce discussion",
+          "Reflective learning and troubleshooting"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Examination duration: 6 hours.",
+        "Students shall perform two experiments, one from each group, each of three hours duration.",
+        "Follow laboratory safety regulations.",
+        "Handle fragile optical and electrical instruments carefully.",
+        "Maintain laboratory discipline.",
+        "Record observations honestly.",
+        "Report equipment malfunction immediately.",
+        "Dispose of laboratory materials properly."
+      ],
+      "exam": {
+        "format": "Experiment from Group A: 35 marks. Experiment from Group B: 35 marks. Laboratory Notebook: 10 marks. Class Attendance: 10 marks. Viva-Voce: 10 marks. Total: 100 marks. Marks distribution for each experiment: Theory 8, Data Collection & Tabulation 12, Calculations, Graphs & Results 10, Discussion and Interpretation 5 (Total 35).",
+        "experimentMarks": 70,
+        "vivaMarks": 10,
+        "total": 100
+      }
+    },
+    "books": [
+      "Ahmed, G. U., & Uddin, M. S. (1992). Practical physics for degree students (3rd ed.). Hafiz Book House.",
+      "Cerny, E. J. (1976). Introduction to experimental physics. McGraw-Hill.",
+      "Halliday, D., Resnick, R., & Walker, J. (2018). Fundamentals of physics (11th ed.). Wiley.",
+      "Nelkon, M., & Parker, P. (1978). Advanced level physics. Heinemann.",
+      "Singh, S. P. (2011). Advanced practical physics (18th ed.). Pragati Prakashan.",
+      "Squires, G. L. (2001). Practical physics (4th ed.). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "physics-8223757",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8223757",
+    "title": "Calculus II and Ordinary Differential Equations",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the fundamental concepts of multivariable calculus and ordinary differential equations. It develops students' analytical and problem-solving skills through the study of vector-valued functions, functions of several variables, multiple integrals, and ordinary differential equations. The course emphasizes the application of calculus and differential equations to mathematical modelling and problems arising in science, engineering, and related disciplines.",
+    "objectives": [
+      "Develop a sound understanding of multivariable calculus and ordinary differential equations.",
+      "Develop analytical and problem-solving skills for vector functions, partial differentiation, multiple integration, and differential equations.",
+      "Enable students to apply calculus and differential equation techniques to mathematical models and problems in science, engineering, and related disciplines."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain and analyze vector-valued functions of a single variable, including limits, derivatives, integrals, and geometric properties such as tangent lines and arc length.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Determine the curvature and radius of curvature, and identify properties of space curves using Cartesian and parametric equations.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Compute limits, partial derivatives, and differentials of functions of several variables, and apply optimization techniques including Lagrange multipliers.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate double and triple integrals over different regions and coordinate systems to compute areas, volumes, and other applications.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Classify ordinary differential equations and interpret their solutions using direction fields and basic existence and uniqueness concepts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply appropriate methods to solve first-order differential equations, including separable, linear, exact, homogeneous, Bernoulli, Riccati, and Clairaut's forms.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Solve higher-order linear differential equations, both homogeneous and non-homogeneous, using linear operators, reduction of order, and constant coefficient methods.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1–3 (3 weeks)",
+        "topic": "Vector-valued functions of a single variable: Limits. Derivatives and integrals. Tangent lines to graphs of such functions. Arc length from the vector viewpoint. Arc length parametrization.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Whiteboard Teaching",
+          "Worked Examples"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 4–6 (3 weeks)",
+        "topic": "Curvature of space curves: Definition. Curves of zero curvature. Curves of constant non-zero curvature. Cartesian equations and parametric equations. Radius of curvature. Centre of curvature.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Worked Examples",
+          "Tutorial"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 7–11 (5 weeks)",
+        "topic": "Functions of several variables: Limits and continuity. Partial derivatives. Differentiability, linearization, and differentials. The chain rule. Partial derivatives with constrained variables. Extreme values and saddle points of functions of several variables. Lagrange multipliers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Whiteboard Teaching",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 12–15 (4 weeks)",
+        "topic": "Multiple Integration: Double integrals and iterated integrals. Double integrals over nonrectangular regions. Double integrals in polar coordinates. Area by double integrals. Triple integrals and iterated integrals: Volume as a triple integral.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Worked Examples",
+          "Tutorial"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 16–18 (3 weeks)",
+        "topic": "Ordinary differential equations and their solutions: Classification of differential equations. Solutions. Implicit solutions. Singular solutions. Initial value problems. Boundary value problems. Basic existence and uniqueness theorems (statement and illustration only). Direction fields. Phase plane.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Whiteboard Teaching",
+          "Interactive Discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 19–23 (5 weeks)",
+        "topic": "Solution of first-order differential equations: Separable equations. Linear equations. Exact equations. Special integrating factors. Substitutions and transformations. Homogeneous equations. Bernoulli equation. Ricatti equation. First-order higher degree equation solvable for x, y, and p. Clairaut's equation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Worked Examples",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Week 24–28 (5 weeks)",
+        "topic": "Solution of higher-order linear equations: Linear differential operators. Basic theory of linear differential equations. Solution space of homogeneous linear equations. Fundamental solutions of homogeneous solutions. Reduction of orders, Homogeneous linear equations with constant coefficients. Non-homogeneous equation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Worked Examples",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anton, H. (1995). Calculus (5th ed.). Wiley.",
+      "Ayres, F., & Ayres, J. R. (1999). Theory and problems of differential equations (Schaum's Outline Series). McGraw-Hill.",
+      "Braun, M. (1983). An introduction to differential equations and their applications. Springer-Verlag.",
+      "Gill, D. (1986). Introduction to differential equations. McGraw-Hill.",
+      "Ross, S. L. (1984). Differential equations. John Wiley & Sons.",
+      "Zill, D. G. (2009). A first course in differential equations with applications. Brooks/Cole, Cengage Learning."
+    ]
+  },
+  {
+    "id": "physics-8223758",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8223758",
+    "title": "Math Lab (Mathematica)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 42,
+    "examDuration": 2,
+    "orientation": "Practical",
+    "description": "This course introduces students to the use of Mathematica, a powerful Computer Algebra System (CAS), for solving mathematical problems. Students will perform symbolic, numerical, and graphical computations. Emphasis is placed on applying these skills to topics from first-year mathematics courses.",
+    "objectives": [
+      "Familiarize students with Mathematica software.",
+      "Teach students how to use Mathematica for symbolic and numerical calculations, data analysis, visualization, and problem-solving in mathematics and scientific research.",
+      "Enhance students' proficiency in utilizing Mathematica to improve their understanding and problem-solving abilities in various mathematical domains."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate fundamental skills in operating the Mathematica software interface and executing basic commands.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Apply Mathematica for symbolic and numerical computation, including operations with expressions, equations, and matrices.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply Mathematica to compute and verify derivatives, integrals, limits, and series solutions for problems drawn from Calculus and related mathematical courses.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Create 2D and 3D graphical representations of mathematical functions and data using Mathematica's visualization tools.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Solve problems from first- and second-year allied math courses (e.g., Foundations of Mathematics, Calculus I, Calculus II, and Ordinary Differential Equations) using Mathematica's built-in functions and packages.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Utilize Mathematica to explore mathematical patterns, test conjectures, and support experimental mathematics.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Integrate Mathematica into scientific or mathematical reporting, presentations, and research-oriented tasks.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5",
+          "PLO10",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Problem-solving using Mathematica",
+        "topic": "Problem-solving using the Computer Algebra System (CAS) Mathematica: Running the package. Numerical computation. Algebraic computation. Mathematical functions. Derivatives and integrals. Limits and series. Lists and matrices. Graphics. Standard packages. Solving problems in Foundations of Mathematics, Calculus I, Calculus II, and Ordinary Differential Equations that students studied in the first and second years.",
+        "hours": 42,
+        "teachingStrategies": [
+          "Lab-based Class Lectures (21; each 2-hour lab class covers first- and second-year problems of allied Mathematics courses)",
+          "Class Test (1)",
+          "Lab Notebook (1; instructors will assign at least 15 lab tasks)"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5",
+          "CLO6",
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Instructors will assign at least 15 lab tasks.",
+        "Students must maintain a lab notebook."
+      ],
+      "exam": {
+        "format": "Final Exam: 2 hours, 30 marks (Three questions have to be answered out of the five questions). Continuous Assessment: Class Test (1 hour, 10 marks; internal assessment conducted during the academic year), Lab Performance & Notebook (5 marks; based on laboratory performance and completion of at least 15 laboratory exercises), Class attendance (5 marks; assessed according to the University's attendance policy). Total = 50 marks.",
+        "experimentMarks": 30,
+        "vivaMarks": null,
+        "total": 50
+      }
+    },
+    "books": [
+      "Don, E. (2009). Schaum's outline of Mathematica and the Wolfram language (2nd ed.). McGraw-Hill Education.",
+      "Mangano, S. (2009). Mathematica cookbook: Building blocks for science, engineering, finance, music, and more. O'Reilly Media.",
+      "Wolfram Research, Inc. (2024). Mathematica (Student Edition) [Software]. Wolfram Research, Inc."
+    ]
+  },
+  {
+    "id": "physics-8222859",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8222859",
+    "title": "General Chemistry-II",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides students with a comprehensive understanding of fundamental concepts and principles of general chemistry, including the chemistry of nonmetals and metals, thermodynamics, chemical kinetics, electrochemistry, catalysis, solid-state chemistry, coordination chemistry, aromatic and organic reactions, carbohydrates, amino acids, and polymers. The course emphasizes the understanding of chemical principles, structures, reactions, mechanisms, properties, and applications across inorganic, physical, organic, and coordination chemistry.",
+    "objectives": [
+      "Understand the fundamental properties and chemical behaviour of nonmetals, metals, transition metals, and inner transition metals.",
+      "Explain the principles of thermodynamics, energy changes, chemical kinetics, electrochemistry, and catalysis.",
+      "Describe the structures, properties, and characteristics of crystalline and amorphous solids and coordination compounds.",
+      "Explain aromaticity, heterocyclic compounds, major organic reactions, and their mechanisms and applications.",
+      "Understand the structures, classification, properties, and reactions of carbohydrates, amino acids, and polymers.",
+      "Apply fundamental chemical concepts to explain chemical properties, reactions, mechanisms, and related phenomena."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the general properties, structures, bonding, electronic characteristics, and chemical behaviour of nonmetals, metals, transition metals, and inner transition metals.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and apply fundamental principles of thermodynamics, energy changes in chemical reactions, chemical kinetics, electrochemistry, and catalysis.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Describe the properties and structures of solids and explain fundamental concepts of coordination chemistry, including coordination compounds, ligands, nomenclature, bonding, and stability.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain aromaticity, aromatic electrophilic substitution reactions, heterocyclic compounds, and major organic reactions with their mechanisms and applications.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Describe the definition, classification, structures, properties, and reactions of carbohydrates and amino acids, and explain the basic concepts and classifications of polymers.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze chemical concepts, reactions, structures, mechanisms, and properties across inorganic, physical, organic, and coordination chemistry.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Module 1",
+        "topic": "Nonmetals: General properties of nonmetals, ortho and para hydrogen molecules, allotropy of carbon, catenation, halogens and their basic properties, chemistry of noble gases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Interactive discussion",
+          "Concept explanation"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Module 2",
+        "topic": "Metals: Metallic bond, electron sea theory of metallic bond, characteristics of metals, band theory of conductivity, conductors, semiconductors and insulators, transition metals and inner transition metals colour and magnetism in transition metal chemistry.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Diagrams",
+          "Conceptual problem-solving"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 3",
+        "topic": "Energy changes in chemical Reactions: System and surroundings, open system and closed system, thermodynamics, state functions, the first law of thermodynamics, the concept of internal energy and enthalpy, measurement of enthalpy changes, enthalpy of formation, Hess's law, lattice enthalpy, Born-Haber cycle, second law of thermodynamics, entropy and free energy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Numerical problem-solving",
+          "Board work",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 4",
+        "topic": "Rates of chemical Reactions: Reaction rate, rate constant, rate law, order of reactions, first-order reaction, half-life, order and molecularity, effect of temperature on the rate of reaction, collision theory and reaction rates, activation energy, Arrhenius equation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Numerical exercises",
+          "Graphical explanation",
+          "Problem-solving"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 5",
+        "topic": "Electrochemistry: Redox reactions, electrolytic and galvanic cells, cell notation, standard reduction potentials, emf of cells, the effect of concentration on cell emf, batteries, corrosion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Cell-diagram demonstration",
+          "Problem-solving",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 6",
+        "topic": "Catalysis: Catalyst, homogeneous catalysis, enzyme catalysis, autocatalysis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Module 7",
+        "topic": "Solids: Properties of solids, crystalline and amorphous solids, distinction between crystalline and amorphous solids, isomorphism, polymorphism and allotropy, crystal lattice, unit cell, crystal systems, Bragg's law.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Diagrams",
+          "Model/visual demonstration",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 8",
+        "topic": "Coordination Chemistry: Coordination compounds, ligands, coordination number, nomenclature, structures of complex compounds, Werner's primary and secondary valency concept, Sidgwick's electronic concept, valence bond theory, stability of coordination compounds.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Structural representation",
+          "Nomenclature exercises",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 9",
+        "topic": "Aromatic Compounds: Aromaticity of benzene, Electrophilic aromatic substitution reactions with reference to nitration, halogenation, sulphonation and alkylation. Heterocyclic compounds: Pyrrole, furan, thiophene, pyridine.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Structural representation",
+          "Reaction mechanism discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Module 10",
+        "topic": "Organic reactions: Brief study of electrophilic addition, Nucleophilic addition, Elimination reaction, condensation reaction, oxidation, and reduction reactions and organic compounds. Mechanism and application of the following reactions: Friedel-Crafts reaction, Clemmensen reduction, Wolf-Kishner reduction, Perkin reaction, Claisen reaction, Cannizzaro reaction, and Aldol condensation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Reaction mechanism demonstration",
+          "Structural representation",
+          "Problem-solving"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 11",
+        "topic": "Carbohydrates: Definition, classification, structure and reactions of monosaccharides. Polysaccharides: cellulose and starch.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Structural representation",
+          "Reaction-based learning"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Module 12",
+        "topic": "Amino Acids: Structures, classification, synthesis, physical and chemical properties of amino acids.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Structural representation",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Module 13",
+        "topic": "Polymer Chemistry: Polymers: homopolymer, heteropolymer, low-density and high-density polymer, copolymers, studies of some polymers- polyvinyl chloride, nylon 66, silk and wool.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Classification charts",
+          "Discussion",
+          "Examples"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Cotton, F. A., Wilkinson, G., & Gaus, P. L. (1987). Basic inorganic chemistry. John Wiley & Sons.",
+      "Ebbing, D. D., & Wrighton, M. S. (1996). General chemistry. Houghton Mifflin.",
+      "Finar, I. L. (1973). Organic chemistry: Volume I: The fundamental principles. Longmans.",
+      "Haider, S. Z. (n.d.-a). Introduction to modern inorganic chemistry. Friends International.",
+      "Haider, S. Z. (n.d.-b). Selected topics on advanced inorganic chemistry. Students' Publication.",
+      "Huque, M. M., & Nawab, M. A. (n.d.). Principles of physical chemistry. Students' Publications.",
+      "Madan, R. D. (n.d.). Modern inorganic chemistry. S. Chand & Company Ltd.",
+      "Malik, W. U., Tuli, G. D., & Madan, R. D. (n.d.). Selected topics in inorganic chemistry. S. Chand & Company Ltd.",
+      "Morrison, R. T., & Boyd, R. N. (n.d.). Organic chemistry.",
+      "Silberberg, M. (2009). Chemistry: The molecular nature of matter and change. McGraw-Hill Higher Education."
+    ]
+  },
+  {
+    "id": "physics-8222861",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8222861",
+    "title": "Environmental Chemistry",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 42,
+    "examDuration": 2.5,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive introduction to the chemical principles governing the natural environment and the impact of anthropogenic activities on earth systems. It encompasses a detailed study of the structural segments of the environment—atmosphere, hydrosphere, lithosphere, and biosphere—and focuses on the chemical pathways, transport dynamics, and transformations of pollutants. Students will explore the mechanisms behind critical global phenomena, including acid rain, the greenhouse effect, ozone depletion, and bio-magnification. The curriculum emphasizes quantitative water quality metrics (pH, DO, BOD, COD), modern wastewater treatment processes, soil degradation vectors, and the biochemical toxicology of toxic persistent compounds like PCBs and heavy metals. Through theoretical frameworks, case studies, and numerical assessments, this course equips students with the essential analytical tools needed to evaluate environmental degradation and formulate sustainable mitigation strategies.",
+    "objectives": [
+      "Develop a fundamental understanding of the chemical composition, interactions, and structural layers defining environmental segments.",
+      "Analyze the chemical reactions, source identification methods, and transport pathways of hazardous air, water, and soil pollutants.",
+      "Evaluate industrial and municipal water contamination by measuring key water quality parameters and understanding standard purification technologies.",
+      "Explain the biochemical mechanisms of toxicity, bioaccumulation, and environmental hazards associated with heavy metals and persistent organic compounds.",
+      "Apply physical and chemical principles to design sustainable control mechanisms for industrial effluents, urban waste management, and soil remediation.",
+      "Cultivate scientific reasoning, problem-solving abilities, and an ethical foundation required to address domestic and global environmental challenges."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define and explain the fundamental segments of the environment and their systemic interactions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the sources, chemical behavior, and global consequences of air, water, and soil pollutants.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate wastewater and municipal water treatment parameters (pH, DO, BOD, COD).",
+        "mappedPlos": [
+          "PLO3",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess the biochemical toxicity and control methods for heavy metals and hazardous compounds like PCBs.",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1-3",
+        "topic": "1. Environment: Introduction components of environment, factors affecting environment, environmental management, environment and health, environmental chemistry, segments of environment – atmosphere, hydrosphere, lithosphere and biosphere, structure of atmosphere.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 4-7",
+        "topic": "2. Pollution and Pollutants: Pollution, environmental pollution, pollutant, classification of pollutants, types of pollution. PCBs and their sources and hazards, Detection & estimation of PCBs. Bio-magnification/Biomultification.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study Analysis",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 8-14",
+        "topic": "3. Air Pollution: Introduction, air quality, major sources of air pollution, gaseous pollutants. Acid rain-how acid rain is formed, adverse effects of acid rain. Greenhouse effect- how the greenhouse effect is produced, consequences of greenhouse effect and global warming. El Niño phenomenon and its effect. Ozone depletion, mechanism of ozone depletion, effects of ozone depletion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Multimedia Presentation",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 15-19",
+        "topic": "4. Water Pollution: Introduction, classification of water pollutants. Physical, chemical and biological characteristics of wastewater. Industrial wastewater treatment, municipal water treatment. Water quality parameters and standards, measurements of important parameters such as pH, DO, BOD, COD and temperature for water quality assessments.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Numerical Exercises",
+          "Laboratory Demonstration"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 20-24",
+        "topic": "5. Soil Pollution: Composition of soil, importance of soil to the biosphere, sources of soil pollution. Effects of soil pollution- synthetic fertilizer and pesticides, effects of industrial effluents, effects of urban wastes, control of soil pollution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study Analysis",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 25-28",
+        "topic": "6. Heavy metals in the Environment: Trace metals, light metals and heavy metals, deadly heavy metals, sources of heavy metals, biochemical effects, toxicity, toxicology, control and treatment of mercury, chromium, arsenic and lead.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem-Based Learning",
+          "Course Revision"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Dara, S. S. (2010). A textbook of environmental chemistry and pollution control. S. Chand & Company Ltd.",
+      "De, A. K. (2010). Environmental chemistry (7th ed.). New Age International Publishers.",
+      "Manahan, S. E. (2022). Environmental chemistry (11th ed.). CRC Press.",
+      "Sharma, B. K. (2014). Environmental chemistry. Goel Publishing House."
+    ]
+  },
+  {
+    "id": "physics-8223659",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8223659",
+    "title": "Methods of Statistics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a rigorous mathematical and applied introduction to the core pillars of statistical inference. Students will explore the theoretical foundations of sampling distributions (Normal, χ², t, and F), the logic of experimental design and ANOVA (CRD, RBD, LSD, and Factorials), probabilistic survey sampling techniques (SRS, Stratified, Systematic, Cluster, and Multistage), and the Neyman-Pearson paradigm of hypothesis testing. The curriculum culminates in the practical application of parametric and non-parametric tests for means, variances, proportions, correlation, regression, and goodness-of-fit, equipping students to design studies, analyze data critically, and communicate findings effectively.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define sampling distributions, mathematically derive the standard error of statistics, and differentiate the properties, assumptions, and appropriate applications of the Normal, χ², t, and F distributions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Apply the principles of Randomization, Replication, and Local Control to construct complete ANOVA tables, estimate parameters, and perform missing plot analysis for CRD, RBD, and LSD.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Design, analyze, and interpret main and interaction effects for 2² and 2³ factorial experiments, utilizing interaction plots to draw valid conclusions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Distinguish between censuses and sample surveys, identify sampling and non-sampling errors, and execute parameter estimation (means, totals, proportions) using SRS, Stratified, Systematic, Cluster, and Multistage sampling designs.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Critically evaluate the statistical and logistical trade-offs between probability sampling methods and non-probability quota sampling in real-world survey contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Explain the Neyman-Pearson logic of hypothesis testing, formulate null/alternative (simple/composite) hypotheses, and correctly compute Type I/II errors, power, significance levels, and p-values for one- and two-tailed tests.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Execute significance tests and construct confidence intervals for single/double means, variances, proportions, correlation coefficients, and regression coefficients (including paired t-tests).",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Apply χ² tests of homogeneity to compare several population means, variances, and proportions, and perform χ² goodness-of-fit tests for theoretical distributions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Synthesize sampling, experimental design, and hypothesis testing methods to design a complete statistical investigation, analyze data using appropriate tools, and communicate evidence-based conclusions effectively.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Module 1",
+        "topic": "Sampling Distributions: Concept of sampling distribution of a statistic. Derivation of Standard Error (SE) for sample means and proportions. χ² distribution: properties, degrees of freedom, and uses. t-distribution: properties, relationship to Normal, and uses. F-distribution: properties, ratio of variances, and uses.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Lectures: Interactive chalk-and-talk for derivations.",
+          "Collaborative Learning: Group problem solving sessions on deriving SE.",
+          "Inquiry-Based: Students compare shapes of t, χ², and F curves for different df using software."
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Module 2 (Part A)",
+        "topic": "Design of Experiments (Part A: Basic Designs): Principles: Randomization, Replication, Local Control. ANOVA logic and construction of analysis tables. Completely Randomized Design (CRD): Analysis & parameter estimation. Randomized Block Design (RBD): Analysis & parameter estimation. Latin Square Design (LSD): Analysis & parameter estimation. Missing plot estimation techniques and adjusted analysis.",
+        "hours": 12,
+        "teachingStrategies": [
+          "Lectures: Step-by-step construction of ANOVA tables.",
+          "Flipped Classroom: Students watch video on missing plot estimation before class; practice in class.",
+          "Hands-on Lab: Use R/Minitab to analyze RBD and validate manual calculations."
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Module 2 (Part B)",
+        "topic": "Design of Experiments (Part B: Factorial Designs): Introduction to factorial experiments. 2² Factorial design: Main effects, interaction effects, and analysis. 2³ Factorial design: Main effects, two-way and three-way interactions. Interpretation of results and interaction plots. Choosing the appropriate design based on experimental constraints.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Lectures: Demonstrate effect calculation using contrast coefficients.",
+          "Visual Learning: Construct interaction plots using data from case studies.",
+          "Case-Based Learning: Real-world factorial experiments (e.g., agriculture, manufacturing)."
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Module 3",
+        "topic": "Survey Methods & Sampling Techniques: Population, sample, census vs. surveys; Sampling frame. Sampling vs. Non-sampling errors. Simple Random Sampling (SRS): Estimation of mean, total, proportion, and SE. Stratified Random Sampling: Proportional & Optimal (Neyman) allocation. Systematic Sampling: Selection methods and variance estimation. Cluster Sampling (equal & unequal clusters). Quota Sampling and Multistage Sampling: Concepts and practical trade-offs.",
+        "hours": 12,
+        "teachingStrategies": [
+          "Lectures: Derive estimators for each sampling method.",
+          "Problem-Based Learning: Real-world survey data (e.g., national census, health surveys).",
+          "Comparative Analysis: Compare variance reduction across SRS, Stratified, and Cluster using simulated data."
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Module 4",
+        "topic": "Test of Hypothesis (Theory & Logic): Concept and logic of hypothesis testing. Neyman-Pearson approach to testing. Null (H₀) and Alternative (H₁) hypotheses; Simple vs. Composite. Test of significance procedures. Type I error, Type II error, and Statistical Power. Level of significance (2-level concept). One-tailed vs. Two-tailed tests. P-value interpretation and decision-making. Overview of test statistics: Normal, χ², t, and F.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Lectures: Build the Neyman-Pearson framework step-by-step.",
+          "Interactive Discussion: Real-world analogies (e.g., medical trials, court trials) to explain Type I/II errors.",
+          "Peer Instruction: Students formulate H₀ and H₁ for given scenarios and share with peers."
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 5",
+        "topic": "Statistical Tests (Parametric & Non-Parametric): Single mean, single variance, single proportion (tests & CIs). Difference of two means (independent) and two proportions. Ratio of two variances (F-test) and confidence intervals. Confidence intervals for simple correlation coefficient (ρ). Confidence intervals for regression coefficients (single & double sample). Paired t-test (dependent samples). χ² test of Homogeneity for several population means, variances, and proportions. χ² Test of Goodness of Fit.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Lectures: Derive test statistics for each test type.",
+          "Demonstration: Use software to run tests and compare with manual calculations.",
+          "Capstone Project: Students design a mini-study, collect data, and apply appropriate tests.",
+          "Case Studies: Real datasets from public health, economics, and education."
+        ],
+        "clos": [
+          "CLO7",
+          "CLO8",
+          "CLO9"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Casella, G., & Berger, R. L. (2024). Statistical Inference (2nd Edition, Cengage Learning).",
+      "Montgomery, D. C. (2023). Design and Analysis of Experiments (10th Edition, Wiley).",
+      "Cochran, W. G. (1977; Re-printed 2022). Sampling Techniques (3rd Edition, Wiley Classics Library).",
+      "Peck, R., Olsen, C., & Devore, J. L. (2020). Introduction to Statistics and Data Analysis (6th Edition, Cengage).",
+      "Agresti, A. (2018). Statistical Methods for the Social Sciences (5th Edition, Pearson)."
+    ]
+  },
+  {
+    "id": "physics-8223660",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8223660",
+    "title": "Statistics Practical-II",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 42,
+    "examDuration": 5,
+    "orientation": "Practical",
+    "description": "This practical-oriented course is designed to provide hands-on experience in advanced statistical methods, including design of experiments, sampling techniques, and hypothesis testing. Students will learn to analyze basic and factorial designs, handle missing plot estimation, and compute measures of relative efficiency. The course covers various sampling methods such as Simple Random Sampling (SRS), Stratified, Cluster, and Systematic sampling, along with estimation of population parameters. Additionally, students will gain proficiency in conducting common tests of significance for means, variances, proportions, correlation, and regression coefficients, fitting theoretical distributions, testing goodness-of-fit, and constructing confidence intervals. The course emphasizes practical problem-solving, data analysis using statistical software, report writing, and teamwork through a mini-project, preparing students for careers in research, data management, and academia.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Remember the fundamental concepts and formulas related to design of experiments (basic and factorial designs), missing plot estimation, and relative efficiency.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Understand and explain the principles and assumptions underlying various sampling techniques (SRS, Stratified, Cluster, Systematic) and hypothesis testing procedures.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply appropriate statistical methods to analyze basic and factorial designs, estimate missing plot values, compute relative efficiency, draw various types of samples, and estimate population parameters with standard errors.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze and interpret statistical outputs from hypothesis tests (means, variances, proportions, correlation, regression), goodness-of-fit tests, and tests of homogeneity to draw valid conclusions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate the appropriateness of different statistical techniques for given research problems and justify the selection of specific sampling designs or hypothesis tests based on data characteristics.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Create comprehensive statistical reports and deliver effective presentations based on practical projects, demonstrating the ability to synthesize statistical findings and communicate them clearly to diverse audiences.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO9",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Module 1",
+        "topic": "Design of Experiments: Introduction to basic experimental designs: CRD, RCBD, and LSD. Analysis of variance (ANOVA) for CRD, RCBD, and LSD. Missing plot estimation techniques for RCBD and LSD. Measures of relative efficiency of designs. Introduction to factorial designs (2² and 2³). Analysis of factorial designs: main effects and interactions.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Lectures: Conceptual explanation and derivation of formulas.",
+          "Demonstrations: Step-by-step problem-solving on board.",
+          "Practical Sessions: Hands-on lab work using manual calculations."
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Module 2",
+        "topic": "Sampling Techniques: Simple Random Sampling (SRS) with and without replacement. Estimation of population mean, total, and proportion with standard errors in SRS. Stratified Random Sampling: proportional and Neyman allocation. Estimation of population mean and variance from stratified samples. Cluster Sampling: introduction and estimation procedures. Systematic Sampling: introduction and estimation procedures. Determination and interpretation of Relative Efficiency of different sampling designs. Practical exercises comparing sampling methods using simulated data.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Lectures: Conceptual framework and formulas for each sampling method.",
+          "Demonstrations: Selecting samples using random number tables and software.",
+          "Practical Sessions: Simulating different sampling designs and comparing estimates.",
+          "Case Studies: Real-world applications."
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Module 3",
+        "topic": "Hypothesis Testing and Confidence Intervals: Tests of significance for a single mean (z-test, t-test). Tests for difference of two means (independent and paired samples). Tests for variance (Chi-square test). Tests for proportion (z-test). Tests for correlation coefficient (t-test). Tests for regression coefficient (t-test). Construction of confidence intervals for means, proportions, and variances. Fitting of theoretical distributions (Binomial, Poisson, Normal). Testing goodness-of-fit using Chi-square test. Large sample tests (z-tests). Tests of homogeneity (Chi-square test for contingency tables). Practical exercises using real-world datasets.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Lectures: Step-by-step guide to hypothesis testing procedures and assumptions.",
+          "Practical Sessions: Performing tests on real-world datasets using software and manual calculations.",
+          "Case Studies: Applying tests to problems in public health, business, and social sciences.",
+          "Peer Teaching: Students explain concepts to each other."
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Module 4",
+        "topic": "Project Work and Communication Skills: Identification of a real-world research problem. Data collection and management. Application of appropriate statistical techniques (designs, sampling, hypothesis tests). Analysis using statistical software. Interpretation of results and drawing logical conclusions. Report writing: structure, content, and formatting. Presentation of findings using tables, graphs, and oral communication. Peer review and feedback.",
+        "hours": 4,
+        "teachingStrategies": [
+          "Project-Based Learning: Students work in teams on a mini-project."
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [],
+      "exam": {
+        "format": "Exam Duration: 5 hours. Module assessments: practical assignments, quizzes, viva voce, practical reports, problem-solving exercises, group activity, mini-project report, oral presentation, peer evaluation and project viva.",
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": 50
+      }
+    },
+    "books": [
+      "Montgomery, D. C. (2017). Design and Analysis of Experiments (9th ed.). Wiley.",
+      "Cochran, W. G. (2015). Sampling Techniques (3rd ed.). Wiley-India.",
+      "Casella, G., & Berger, R. L. (2024). Statistical Inference (3rd ed.). Cengage Learning.",
+      "Walpole, R. E., Myers, R. H., Myers, S. L., & Ye, K. (2021). Probability & Statistics for Engineers & Scientists (9th ed.). Pearson.",
+      "Field, A. (2018). Discovering Statistics Using IBM SPSS Statistics (5th ed.). SAGE Publications.",
+      "Devore, J. L., & Berk, K. N. (2021). Modern Mathematical Statistics with Applications (3rd ed.). Springer."
+    ]
+  },
+  {
+    "id": "physics-8222760",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8222760",
+    "title": "Viva-voce (Physics)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva Voce is designed to comprehensively assess students' conceptual understanding, analytical ability, communication skills, ethical reasoning, professional values, and practical competence acquired throughout the second year of the Bachelor of Science (Honors) program in Physics. The examination covers all major courses of the second year along with contemporary national and global issues related to physical science, including energy, technology, social protection, mental health, digital transformation, artificial intelligence, sustainable development goals (SDGs), and evidence-based STEM education practice. The viva also evaluates students' critical thinking, problem-solving ability, leadership potential, and professional readiness.",
+    "objectives": [
+      "Assess the depth of students' understanding of second-year courses on Physics.",
+      "Evaluate students' analytical and critical thinking abilities regarding social issues.",
+      "Measure professional communication and presentation skills.",
+      "Assess students' ethical reasoning and professional values.",
+      "Examine the application of theories Physics, methods, and intervention strategies.",
+      "Evaluate students' awareness of development of science and technology related issues.",
+      "Prepare students for higher education, professional practice, and lifelong learning."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate the level of knowledge of concepts, theories, principles and professional terminology.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze social problems and explain them using social work theories.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO9",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze cases using appropriate intervention strategies and professional judgment.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply social work knowledge to contemporary national and global issues.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate ethical reasoning, communication, leadership and reflective practice.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Design innovative and sustainable social work interventions for emerging social issues.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "physics-8221171",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "physics-8226601",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "physics-8226602",
+    "departmentId": "physics",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

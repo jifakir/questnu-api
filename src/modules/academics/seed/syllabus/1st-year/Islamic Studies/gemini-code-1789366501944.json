@@ -1,0 +1,1203 @@
+[
+  {
+    "id": "islamic-studies-211801",
+    "departmentId": "islamic-studies",
+    "yearId": "1",
+    "code": "211801",
+    "title": "Quranic Studies",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "Prove that the Quran is Allah's final revelation and authoritative source of Islamic knowledge;",
+      "Inform the learners about identification, subject matter, objectives, and different names of the Quran;",
+      "Describe the identification, methods of revelation, and importance of wahi;",
+      "Explain the history and method of the compilation of the Quran;",
+      "Classify Makki and Madani surahs and identify their characteristics;",
+      "Introduce I'jazul Quran, Amthalul Quran, Aqsamul Quran, Jadlul Quran, Qasasul Quran and Fadailul Quran;",
+      "Analyze the Quranic verses of daily life and evaluate the impact of the Quran on human life;",
+      "Discuss Quranic literature in Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Prove that the Quran is Allah's final revelation",
+        "mappedPlos": ["PLO1", "PLO2", "PLO8", "PLO13"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Describe that the Quran is a code of the entire life",
+        "mappedPlos": ["PLO1", "PLO2", "PLO15"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Prove the Quran as an authoritative source of Islamic knowledge",
+        "mappedPlos": ["PLO1", "PLO2"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Distinguish between al-Quran and al-Hadith",
+        "mappedPlos": ["PLO2", "PLO3", "PLO6"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Examine the aims and objectives of the Quran",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3", "PLO4", "PLO5", "PLO6", "PLO7", "PLO9"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze the importance of wahi in our daily life",
+        "mappedPlos": ["PLO1", "PLO2", "PLO15"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Definition of the Quran: The Quran is Allah's final revelation and authoritative source of Islamic knowledge. Literary and terminological meaning of the Quran, subject matter, objectives, and various names of the Quran;",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Assignment"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Description of the Quran: Methods of revelation of wahi; Preservation and compilation of the Quran; History and methods: History and methods of the compilation of the Quran; Makki and Madani surah.",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "4",
+        "topic": "",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, Assignment"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "5",
+        "topic": "I'jazul Quran and First Revealed: I'jazul Quran, Amthalul Quran, Aqsamul Quran, Jadlul Quran, Qasasul Quran, and Fadailul Quran;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, Workshop, and Assignment"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "6",
+        "topic": "First and last revealed verses and surahs, sequences of verses, surahs, and classification of verses; Concept of rejection of the Quran and its consequences;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, and Assignment"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "7",
+        "topic": "Importance and necessity of the Quran in human life; Classification of the verses of the Quran in accordance with the scientific, mystic, historical, social, political, and religious aspects; Quranic literature in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, Workshop, and Assignment"],
+        "clos": ["CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Aj-jarkani, A. A. (1986). Manahilul Irfan fi Ulumil Quran. Darul Kutubil Ilmiyyah.",
+      "Aj-Jarkashi, B. U. (1988). Al-Burhan fi Ulumil Qur'an. Darul Fikr.",
+      "Al-Qattan, M. K. (1983). Mabahis fi ulumil Quran. Muassasatur Risalah.",
+      "As-Salih, S. (1985). Mabahis fi Ulumil Quran. Darul Ilm Lilmallain.",
+      "As-Suyuti, J. (2005). Al-Itqan fi Ulumil Quran. King Fahad Quran Printing Press.",
+      "Daud, A. M. (1984). Ulumul Quran wal-Hadith. Darul Basharia.",
+      "Sabuni, M. A. (1985). At-Tibyan fi Ulumil Quran. Dar Ihsan.",
+      "Usmani, M. T. (1993). Ulumul Quran. Kutubkhana Naimiah.",
+      "বুকাইলি, মরিস. (২০২২). বাইবেল, কোরান ও বিজ্ঞান, জ্ঞানকোষ প্রকাশনী, ঢাকা"
+    ]
+  },
+  {
+    "id": "islamic-studies-211807",
+    "departmentId": "islamic-studies",
+    "yearId": "1",
+    "code": "211807",
+    "title": "Principles and History of Tafsir Literature",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "Understand the meaning of Tafsir;",
+      "Explain the origin and development of Tafsir Literature;",
+      "Express the position of Tafsir during the period of the Prophet (sm), the Sahabah, the Tabi un and Tabi' Tabi'een;",
+      "Clarify the literal and technical meaning of Wahy;",
+      "Describe the ultimate objectives of the Quran and Nuzul al-Quran;",
+      "Identify the Asbab al-Nuzul and describe the importance of knowing Asbab;",
+      "Identify meaning, significance, and categories of Nask;",
+      "Determine Asalib al-Quran (Quranic style);",
+      "Acquire knowledge about translation and Tafsir of the Quran;",
+      "Describe Ijaz and Jadal of Quran;",
+      "Distinguish among Tafsir bi al-Mathur, Tafsir bi al-Ray, Tafsir al-Balaghi (kalami) and Tafsir al-Fiqhhi."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the definition of tafsir",
+        "mappedPlos": ["PLO1", "PLO2", "PLO4", "PLO7", "PLO9", "PLO11"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the importance of wahi in our daily life",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the origin and development of Tafsir Literature.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Describe the ultimate objectives of the Quran and Nuzul al-Quran.",
+        "mappedPlos": ["PLO1", "PLO2"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Acquire knowledge about translation and Tafsir of the Quran;",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Distinguish among Tafsir bi al-Mathur, Tafsir bi al-Ray, Tafsir al-Balaghi (kalami), and Tafsir al-Fiqhhi.",
+        "mappedPlos": ["PLO1", "PLO2"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Literal and technical meaning of Wahy; necessity of Wahy; classifications of Wahy; modality of Wahy; The Contents of the Quran and ultimate objectives of the Quran;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2-3",
+        "topic": "Asbab al-Nujul, importance of the knowing Asbab; Meaning, significance and categories of Naskh; Qualities or competency in doing Tafsir;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "4-5",
+        "topic": "Origin and development of Tafsir Literature and the study of Tafsir literature in Bangladesh; Nature of Tafsir Literature during the period of the Prophet Muhammad (SW), the Sahabah, the Tabiun, and Tabi Tabiin;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, Assignment"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Methodology and characteristics of Tafsir: Tafsir bi al-Mathur and evaluation of Tafsir al-Tabari and Ibn Kathir as a Tafsir bi al-Mathur;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, Workshop"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "7",
+        "topic": "Tafsir bi al-Ray and evaluation of Tafsir al-Kabir as a Tafsir bi al-Ray; Tafsir al-Balaghi (kalami) and evaluation of Tafsir al- kashshaf and Baidawi as a Tafsir al-Balaghi;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, and Assignment"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "8",
+        "topic": "Tafsir al-Fiqhhi and evaluation of Tafsir al-Qurtubi as a Tafsir al-Fiqhi.",
+        "hours": null,
+        "teachingStrategies": ["Lecture, and Assignment"],
+        "clos": ["CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Al-Dhabi, A. H. (1980). Al-Tafsir wal-Mufassirun. Maktaba Wahaba.",
+      "Al-Qasi, A. Q. (1995). Tarikh al-Tafsir. Darul Fikr.",
+      "Jarkashi, A. B. (1988). Al-Burhan fi Ulumil Quran. Darul Yahyail Kutubil Ilmiya.",
+      "Sarkani, S. M. Α. Α. (1980). Manahilul Irfan fi Ulumil Quran. Darul Yahyail Kutubil Arabia.",
+      "Sarim, A. S. (2001). Tarikh al-Tafsir.",
+      "উসমানী, মুহাম্মদ তাকি (১৯৯৮) কুরআনে জ্ঞান-বিজ্ঞান, ইসলামিক ফাউন্ডেশন, ঢাকা",
+      "আনওয়ারী, আব্দুর রহমান (২০০৩) তাফসীরুল কুরআন: উৎপত্তি ও ক্রমবিকাশ, ইসলামিক ফাউন্ডেশন, ঢাকা",
+      "হোসাইন, মো. বেলাল, (২০০১) মুফাসসির পরিচিতি ও তাফসীর পর্যালোচনা, সেন্টার ফর ইসলামিক রিসার্চ, রাজশাহী"
+    ]
+  },
+  {
+    "id": "islamic-studies-211803",
+    "departmentId": "islamic-studies",
+    "yearId": "1",
+    "code": "211803",
+    "title": "Introduction to Islam",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "Describe five pillars and major doctrines of Islam;",
+      "Evaluate the dignity of man;",
+      "Explain the position of man in the Qur'an;",
+      "Evaluate the importance of akhlaq in Islam;",
+      "Explain the Islamic solution to contemporary social crises.",
+      "Compare the ideologies of socialism, capitalism and Islam;",
+      "Evaluate the role of Islam in human society;",
+      "Compare Islamic civilization and Western civilization;",
+      "Clarify Islam and peace in human society.",
+      "Describe and analyze the Islamic rules regarding drugs, gambling, bribery, violence, etc., and focus on their impact on social life."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Describe the basic five pillars along with the major doctrines of Islam",
+        "mappedPlos": ["PLO1", "PLO2"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Identify Islam as a complete code of life",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the concepts of adl, amanah, jihad, and taqdir",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate the moral values, Akhlaq, and ethics in Islam",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Explain the position of Husnul Khuluq according to the Quran and Sunnah",
+        "mappedPlos": ["PLO1", "PLO2"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Identify the responsibilities of a human being to the creatures of Allah",
+        "mappedPlos": ["PLO2", "PLO3", "PLO12"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Definition of Islam: Concept of Islam: Its fundamentals, doctrines, Islam as a complete code of life; Objective of human life in Islam:",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2-3",
+        "topic": "Dignity of man, position of man in the Quran: spiritual and material; the position of Ubudiyyah; Adl, Amanah, Jihad, and Taqdir in the Quran and the Sunnah, Moral values in Islam;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "4",
+        "topic": "Islamic Ethics: Importance of akhlaq in Islam and the position of husn al-khulq in the Quran and the Sunnah;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, Assignment"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "5-6",
+        "topic": "Responsibilities of human beings to the creatures of Allah; Role of Islam in human society: Islamic approach towards society; Islamic solution of the contemporary social crisis; Islam and peace in human society.",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, Workshop and Assignment"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "7-8",
+        "topic": "Position of Amal wa Ibadah in Islam; Islamic civilization and Western civilization. universal brotherhood in Islam; misunderstanding about Islam;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, and Assignment"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "9-10",
+        "topic": "Islam and other ideologies: A comparative study of socialism, capitalism and Islam; social, political, economic and religious aspects of Islam; Islam and contemporary crisis: A study of the reasons behind the prohibition of crimes and vices like adultery, drug addiction, gambling, bribery, violence, etc., in the light of the social values",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, Workshop, and Assignment"],
+        "clos": ["CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ali, S. A. (1980). The spirit of Islam. Christophers.",
+      "Al-Mawardi, A. H. (1978). Adabud dunya wad din. Darul Kutub Al-Ilmia.",
+      "An-Nadwi, A. H. A. (1945). Maza khairal alam biinhetatil Muslimin. Maktabatul Iman.",
+      "Dehlwi, S. W. (1977). Hujjatullah al-baligah. Dar Al-Marif.",
+      "Hamidullah, M. (1985). Introduction to Islam. Dar Rushd.",
+      "Sattar, M. A. (2002). Introduction to Islam.",
+      "আল-গাযালি. (১৯৮৭), এহইয়াউল উলুমুদ্দীন, মদীনা পাবলিকেশন্স, ঢাকা",
+      "নদবি, আবুল হাসান আলী, (২০০৩), মুসলমানদের পতনে বিশ্ব কী হারালো?, মুহাম্মদ ব্রাদার্স, ঢাকা",
+      "আল-বাদাবী, জামাল, (২০০৯), ইসলামী শিক্ষা সিরিজ, বিআইআটি, ঢাকা",
+      "খলীল, মোহাম্মদ ইব্রাহীম, (২০২৩), ইসলাম পরিচিতি, মেরিট ফেয়ার, ঢাকা"
+    ]
+  },
+  {
+    "id": "islamic-studies-211805",
+    "departmentId": "islamic-studies",
+    "yearId": "1",
+    "code": "211805",
+    "title": "Introduction to Islamic Da'wah",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "Comprehend the nature, scope, objectives, importance, and necessity of Islamic Da'wah and the verses of al-Quran and Sayings of Prophet (sm) on Islamic Da'wah;",
+      "Acquire knowledge about the requirements and virtues of an Islamic Dayee as well as the significance and classifications of Madwu;",
+      "Comprehend the subject matter, presentation techniques, methods, and media of Islamic Da'wah;",
+      "Achieve knowledge about Da'wah in the life of Muhammad (sm) and his companions;",
+      "Acquire knowledge about modern perspectives and obstacles in the field of Da'wah and the way to overcome the obstacles;",
+      "acquire knowledge about activities of non-Muslim missionaries in the Muslim countries and to direct an action plan for Islamic Da'wah according to the scenario;",
+      "Know about the nature of Da'wah in Bangladesh as well as the famous individuals, institutions, and organizations of Islamic Da'wah in Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Describe the basic five pillars along with the major doctrines of Islam",
+        "mappedPlos": ["PLO1", "PLO2"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Identify Islam as a complete code of life",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the concepts of adl, amanah, jihad, and taqdir",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate the moral values, Akhlaq, and ethics in Islam",
+        "mappedPlos": ["PLO1", "PLO2", "PLO5", "PLO7"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Explain the nature, scopes, aims, and objectives of Islamic Da'wah",
+        "mappedPlos": ["PLO2"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Explain the classification, activities, and basic principles of Islamic Da'wah",
+        "mappedPlos": ["PLO1", "PLO2", "PLO12"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-2",
+        "topic": "Islamic Da'wah: Introduction, nature, scope, objectives, importance, and necessity of Islamic Da'wah; the verses of al-Quran and Sayings of Prophet (sm) on Islamic Da'wah; Introduction, the requirements and virtues of an Islamic Dayee, and introduction, significance, and classifications of Madwu;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "3-4",
+        "topic": "Comprehend the subject matter, presentation techniques, method, and media of Islamic Da'wah; Da'wah in the life of Muhammad (sm) and his companions; Modern perspectives and obstacles in the field of Da'wah and the ways to overcome them;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Importance of the consideration of the contemporary situation of Da'wah; ways of implementing the methods of Da'wah at present, which are narrated in the Qur'an and Hadith at present; The similarities and dissimilarities between the Prophet (sm), his companions era, and the present era;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "6-7",
+        "topic": "Importance of the consideration of the contemporary situation of Da'wah; ways of implementing the methods of Da'wah at present, which are narrated in the Qur'an and Hadith at present; The similarities and dissimilarities between the Prophet (sm), his companions era, and the present era;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, Workshop, and Assignment"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "8-9",
+        "topic": "present obstacles of Da'wah and the ways to overcome them; Use of modern technology and media in Da'wah activities;",
+        "hours": null,
+        "teachingStrategies": ["Lecture, and Assignment"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "10",
+        "topic": "Activities of Non-Muslim missionaries in the Muslim countries and an action plan for Islamic Da'wah according to the scenario; Islamic Da'wah in Bangladesh: nature, famousindividuals, organizations, institutions.",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, Workshop and Assignment"],
+        "clos": ["CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Abu Zahra, S. M. (1992). Al-Dawah ilal Islam. Cairo, Egypt.",
+      "Al-Alori, A. A. (1979). Tarikh al-Da'wah ila Allah bainal amsi wal-yaom. Cairo.",
+      "Al-Alusi, M. D. (1985). Minhaj al-Du'wah. Jeddah: Maktaba Ukaj.",
+      "Al-Assal, D. K. H. (1988). Maalimu al-Da'wah al-Islamiah fi ahdih al-Makki. Cairo.",
+      "Al-Biyanuni, A. F. (1991). Al-Madkhal ila al-ilm al-da'wah. Beirut.",
+      "Al-Khawli, S. B. (1408 H). Tajkirat al-du'wat. Maktaba al-Turas.",
+      "Arnold, T. W. (1956). The preaching of Islam. London.",
+      "Dehlawi, S. W. U. (1980). Hujjatullah al-balegah. Dar al-Ma'rifa.",
+      "Gulush, A. (1978). Al-Da'wah al-Islamiyya. Daru al-Kitab al-Misri.",
+      "Nadwi, S. A. H. A. (1989). Hikmat al-dawah wa sifat al-duwat. Lakhnu, India.",
+      "Zaidan, A.-K. (1976). Usul al-da'wah. Iskandaria: Daru Umar Ibnil Khattab.",
+      "নদবি, আবুল হাসান আলী, (১৯৮৭), ইসলামী রেঁনেসার অগ্রপথিক, ইসলামিক ফাউন্ডেশন, ঢাকা",
+      "খলীল, মোঃ ইব্রাহীম. (২০১৭), আল কুরআন ও সুন্নায় দাওয়াহ, মেরিট ফেয়ার, ঢাকা",
+      "কাদের, মোঃ আব্দুল, (২০১৯), ইসলাম দাওয়াহ ও আধুনিক মিডিয়া, নাহদাহ পাবলিকেশন্স, ঢাকা",
+      "আনওয়ারী, আব্দুর রহমান, (২০২৪), ইসলামী দাওয়াতের পদ্ধতি ও আধুনিক প্রেক্ষাপট, বিআইআটি, ঢাকা"
+    ]
+  },
+  {
+    "id": "islamic-studies-212009",
+    "departmentId": "islamic-studies",
+    "yearId": "1",
+    "code": "212009",
+    "title": "Introducing Sociology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed to provide foundational knowledge of sociology as a social science. It will explain key concepts, principles, and perspectives in sociology. It will highlight various structural issues like major social institutions, social classes, inequality, population and urbanization. Besides this, the course helps the students to develop sociological thinking to understand society and human behavior."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will be demonstrating knowledge about preliminary ideas of sociology.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "They will be informed about the contributions of sociologists.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "They will apply several procedures of scientific social research.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "They will explain various terms of culture and cultural diversity in society.",
+        "mappedPlos": ["PLO10"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Students will get knowledge about different types and the evolution of society.",
+        "mappedPlos": ["PLO1", "PLO2"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will know both about social institutions and various factors that contribute to social stratification and mobility within society.",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO7",
+        "text": "They will recognize different social problems of Bangladesh.",
+        "mappedPlos": ["PLO4", "PLO9"]
+      },
+      {
+        "id": "CLO8",
+        "text": "They will be able to analyse the influences of social forces on individual behaviour and social change that happens globally.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO7"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Definition, Scope and Development of Sociology: Definition of Sociology, Nature and scope of Sociology, Emergence of Sociology, Importance of Sociology as a science, Value freedom of sociology, relation with other scientific subjects.",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Assignment"],
+        "clos": ["CLO-1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Founding thinkers and major theoretical perspectives: Auguste Comte, Karl Marx, Herbert Spencer, Emile Durkheim, Max Weber, Functionalist, conflict, and Interactionist perspectives.",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment, and Group discussion"],
+        "clos": ["CLO-2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Major Methods and Techniques of Sociology: Social research, Qualitative and Quantitative techniques, Survey method, Comparative Method, historical method, Scientific method, Case study, FGD, Interviews, Observation, and Experiments. Ethics in social research.",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Fieldwork and Group presentation"],
+        "clos": ["CLO-3"]
+      },
+      {
+        "unit": "4",
+        "topic": "Culture, Society and Civilization: Meaning and characteristics of culture, elements of culture and cultural change, Cultural lag, civilization, culture and civilization, community, organization, and group.",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment, and Group Discussion"],
+        "clos": ["CLO-4"]
+      },
+      {
+        "unit": "5",
+        "topic": "Evolution and different types of society: Hunting and food gathering society, Horticultural society, Agricultural Society, Industrial society, Primitive communism, Slavery, Feudal, Capital, Socialism, Different types of capitalism, Socialism and modern communism.",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Assignment"],
+        "clos": ["CLO-5"]
+      },
+      {
+        "unit": "6",
+        "topic": "Social Institutions: Marriage and family, education, religion, economy, and state. Characteristics and functions of each institution. Changing nature of institutions in modern society.",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Assignment"],
+        "clos": ["CLO-6"]
+      },
+      {
+        "unit": "7",
+        "topic": "Social problems and Inequality: Nature of social problems, Population problem, poverty, unemployment, crime and deviance, corruption, drug addiction, and over-urbanization. Social inequality and forms of stratification: caste, class, race, and gender. Theories of inequality and Social mobility.",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Assignment"],
+        "clos": ["CLO-7"]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Interaction and Social Change: Social interaction and exchange, socialization, Causes of Social Change, theories of Social Change, technology and Social Change, globalization and its impact. Postmodern and postindustrial society.",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Assignment, and Group Discussion"],
+        "clos": ["CLO-8"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Giddens, A. (2009). Sociology (6th ed.). The Polity Press.",
+      "Goldthorpe, J. E. (1985). An introduction to sociology. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. I. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. University Press Limited.",
+      "Haralambos, M., & Holborn, M. (2013). Sociology: Themes and perspectives. HarperCollins Publications.",
+      "Ritzer, G., & Murphy, W. W. (2019). Introduction to sociology. SAGE Publications.",
+      "Schaefer, R. T. (2012). Sociology: A brief introduction (10th ed.). McGraw-Hill.",
+      "Stolley, K. S. (2005). The basics of sociology (1st ed.). Greenwood Press.",
+      "Turner, B. S. (1999). Classical sociology (91st ed.). SAGE Publications.",
+      "সেন, র. (১৯৯৭) বাংলাদেশের সামাজিক স্তরবিন্যাস, (২য় সংস্করণ), নিউ এজ পাবলিকেশনস, ঢাকা।"
+    ]
+  },
+  {
+    "id": "islamic-studies-212109",
+    "departmentId": "islamic-studies",
+    "yearId": "1",
+    "code": "212109",
+    "title": "Introduction to Social Work (Allied Course)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Introductory social work is an allied course for the registered students of respective disciplines. The focal objective of this course is to spread basic knowledge of social work education along with the concept, methods, relationship of social work with other disciplines, practice in different settings and social work as a profession. The course also covers industrial revolution, the philosophical foundations of social work, the development of professional education and its relationship with various religious creeds. Ethical principles and values are also discussed in this course.",
+    "objectives": [
+      "To familiarize students about historical development and associated disciplines of social work;",
+      "To help students able to understand the social work profession and industrial revolution;",
+      "To attain knowledge about major social problems and intervention of social work;",
+      "To introduce students about social work methods, types and practice in different settings;",
+      "To introduce students to research and social research in social work arenas;",
+      "Introduce students to religious and philosophical foundations of social work."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Know about the related concepts and associated disciplines of social work;",
+        "mappedPlos": ["PLO1", "PLO12"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Elucidate the international growth and development of social work profession;",
+        "mappedPlos": ["PLO2", "PLO3", "PLO5", "PLO6", "PLO9"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate major social problems and social services in Bangladesh;",
+        "mappedPlos": ["PLO12"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Understand the Industrial revolution and its challenges;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Know about social work types, methods of social work and social research;",
+        "mappedPlos": ["PLO5", "PLO6", "PLO8", "PLO11"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Understanding of social philosophy, religions and social work.",
+        "mappedPlos": ["PLO1", "PLO2", "PLO5", "PLO8", "PLO9", "PLO10", "PLO11"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Concepts Relevant to Social Work Practice: Social Work, Social Welfare, Social Value, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Climate Justice, Field Work.",
+        "hours": null,
+        "teachingStrategies": ["Class Lectures", "PP Presentations", "Content Analysis"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Associated Disciplines and Their Relations with Social Work: Sociology, Psychology, Economics, Political Science, Law, Journalism, Medical and Public Health, Anthropology.",
+        "hours": null,
+        "teachingStrategies": ["Lesson Plans", "Lectures", "Handouts", "Paraphrasing"],
+        "clos": ["CLOL"]
+      },
+      {
+        "unit": "3",
+        "topic": "a. International Growth and Development of Social Work: UK and USA. b. Social Welfare Practices and Movements in Undivided India and Bangladesh: Traditional Welfare Activities and Charity, Social Reformers and their Movements. c. Evolution of Social Work Education in the Sub-continent and Bangladesh.",
+        "hours": null,
+        "teachingStrategies": ["Handouts", "Lectures", "Exhibition of Audio-Visual Recordings", "PP Presentations."],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "4",
+        "topic": "Social Work Profession: Profession, Occupation, Social Work as a Profession, Values and Professional Code of Ethics of Social Work, NASW.",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Seminar Presentation", "Group Discussion."],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Social Problems and Social Services in Bangladesh: Major Social Problems and Intervention of Social Work, Social Work Practice in Govt. Organizations (USS, RSS) and NGOs, Probation and Parole.",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Content Analysis", "Visit And Demonstration"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Industrial Revolution (IR): Renaissance, Globalization, Industrialization, Urbanization, Impacts of IR on Society, Facing 4th IR challenges with Communication skill, Analytical Ability, Problem Solving Ability, Digital Literacy and Adaptability; Skills of Social Work, 5th Industrial Revolution and Social Work.",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Handouts", "Audio-Visual Recordings", "symposium", "Visit And Demonstration."],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "7",
+        "topic": "Types and Methods of Social Work: Types, Green Social Work, Basic and Auxiliary Methods; Concept, Elements, Principles, Significance of Social Work Methods in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Content Analysis", "Seminar presentation", "Group Discussion"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Research: Research, Research as a Scientific Method, Social Research, Methods, Techniques and Tools of Social Research, Sampling and Its Types, Research Proposal, Importance of Social Research.",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Handouts", "Reading", "Assignments", "Content Analysis"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "9",
+        "topic": "Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Welfare State, Contribution of Major Religions on Social Work and Humanity, Philosophical, Religions and Humanitarian Basis of Social Work.",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "PP presentations", "Workshop etc. according to pedagogy."],
+        "clos": ["CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: NASW Press.",
+      "Friedlander, W.A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Houssian, M.N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka: Bangladesh, Anwari publication.",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: USA, Allyn and Bacon.",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey: USA, Prentice Hall.",
+      "ইসলাম, ড. মো. নুরুল (২০১৪)। সমাজকর্ম পরিচিতি, ঢাকা: বাংলাদেশ, তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, মো. শহিদুল (২০০৮)। সমাজকর্ম, ঢাকা: বাংলাদেশ, গ্রন্থ কুটির।",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি প্লেটো থেকে মার্ক (২য় সংস্করণ), ঢাকা: বাংলাদেশ, আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন, ঢাকা: বাংলাদেশ, জ্ঞানকোষ প্রকাশনী।",
+      "রহমান, হাবিবুর, দাস, তুলসী, ইসলাম, মো. ফখরুল ও ইসলাম, মো. রেজাউল (অনূদিত) (১৯৯৭)। সমাজকর্ম অনুশীলন, ঢাকা: বাংলাদেশ, গতিধারা।"
+    ]
+  },
+  {
+    "id": "islamic-studies-211909",
+    "departmentId": "islamic-studies",
+    "yearId": "1",
+    "code": "211909",
+    "title": "Introduction to Political Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To absorb the basic concepts of political organization and their composition, functions, and institutional structures;",
+      "To identify various forms of government and organs of the state;",
+      "To identify and explain the central principles, institutions, procedures, and decision-making processes of the political system;",
+      "To evaluate the basic strengths and weaknesses of the political systems of the Western World;",
+      "To give knowledge about the theoretical and practical role of the state, its governmental organs, and the relationship among legislatures, executives, and judiciaries."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "understand the basic concept of political organizations, relations, and functions of institutional structure;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "think critically about why countries choose different mechanisms and institutions for governing and why these choices are important;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "develop a sound knowledge of the major concepts and tools of political science and the relationships among organs of the government and their application in different countries.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introducing Political Science, Definition, Scope, Nature, State and Society, State and Government, Theories of the Origin of State. Fundamental Concepts: Sovereignty, Law, Liberty, Rights, Nation, Nationalism, and Internationalism.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Constitution: Definition, Necessity, Methods of Establishing Constitution, Characteristics of a Good Constitution, supremacy of the Constitution, amendment process.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 1"]
+      },
+      {
+        "unit": "3",
+        "topic": "Forms of Government: Democracy and Dictatorship, Parliamentary and Presidential, and Unitary and Federal.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 1", "CLO 2"]
+      },
+      {
+        "unit": "4",
+        "topic": "Organs of State: Legislature-Its Importance and Functions, Unicameral and Bi-cameral Legislature, Decline of the Power of the Legislature; Executive Its Importance and Functions, Growing Power of the Executive, Cabinet Dictatorship; Judiciary Its Importance and Functions, Independence of Judiciary, Judicial Review.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Separation of Powers, Representation: Proportional and Majoritarian Representation, and Consociationalism.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Political party: Origin and development of Political parties, Coalition Politics, Functions of Pressure Groups, Difference between Political Parties and Pressure Groups, Bureaucracy and Pressure Groups.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 1", "CLO 2"]
+      },
+      {
+        "unit": "7",
+        "topic": "Public Opinion: Its Meaning, and Significance, State and Civil Society, Governance, Good Governance.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 3"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ball, A. R., & Peters, B.G. (2000). Modern politics & government. Seven Bridges Press.",
+      "Islam, M. (2005). Constitutional law of Bangladesh. BILIA.",
+      "Laski, H. J. (1967). A grammar of politics (5th ed.). HarperCollins Publishers.",
+      "Lijphart, A. (1977). Democracy in plural societies: A comparative exploration. Yale University Press.",
+      "Lijphart, A. (2008). Thinking about democracy: Power sharing and majority rule in theory and practice. Routledge.",
+      "March, J. G., & Olsen, J.P. (1989). Rediscovering institutions: The organizational basis of politics. Free Press.",
+      "Wilson, J. Q. (1995). Political organizations. Princeton University Press."
+    ]
+  },
+  {
+    "id": "islamic-studies-219901",
+    "departmentId": "islamic-studies",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture, and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity. By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation. The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities. Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures"],
+        "clos": ["CLO 1", "CLO 2"]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "reading", "assignments"],
+        "clos": ["CLO 1", "CLO 2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions"],
+        "clos": ["CLO 2", "CLO 3"]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussion"],
+        "clos": ["CLO 2", "CLO 3"]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "thematic assignments"],
+        "clos": ["CLO 2", "CLO 3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions", "thematic assignments"],
+        "clos": ["CLO 1", "CLO 3", "CLO 4"]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions"],
+        "clos": ["CLO 4"]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "documentary screening", "thematic assignments"],
+        "clos": ["CLO 1", "CLO 2", "CLO 3", "CLO 4"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & H. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge: The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning: Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier, 1204-1760. University of California Press.",
+      "Gilmour, D. (2019). The British in India: Three centuries of ambition and experience. Penguin.",
+      "Habib, L. (1982). The Cambridge economic history of India. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. I. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. University Press Limited.",
+      "Hashmi, T. (2021). Fifty years of Bangladesh, 1971-2021: Crises of culture, development, governance and identity. Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Bangladesh Asiatic Society.",
+      "Husain, I. (2014). Karl Marx on India. Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). University Press Limited. (Original work published 1980)",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. Hodder & Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The emergency of Bangladesh: A history of East Pakistan. Bangla Gobeshona"
+    ]
+  },
+  {
+    "id": "islamic-studies-219903",
+    "departmentId": "islamic-studies",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work. Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education Information Processing Cycle. Classification of Computers The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software storage devices and Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": ["Classroom lectures", "Lab"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction and Hands-on Practice of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border Layout: Page setup, print",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook) Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition. animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDoS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam-Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML. Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab and Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Practical Demos", "Assignments", "Discussions"],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "islamic-studies-219904",
+    "departmentId": "islamic-studies",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO 2"]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO 2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic.; Formatting the slides & using different tools.; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO 3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.; Use of email; Access information from the internet, use a search engine.; Use of virtual drive for collaboration; Google Meet",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "7",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.; Use of email; Access information from the internet, use a search engine.; Use of virtual drive for collaboration; Google Meet",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO6"]
+      },
+      {
+        "unit": "9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": ["Lab", "Hands-on", "Group Work", "Discussion"],
+        "clos": ["CLO7"]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "1. Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "2. Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "3. Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

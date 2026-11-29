@@ -1,0 +1,1975 @@
+[
+  {
+    "id": "chemistry-212801",
+    "departmentId": "chemistry",
+    "yearId": "1",
+    "code": "212801",
+    "title": "Physical Chemistry-I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course will cover and as a support to understand the fundamental physical chemistry-I topics.",
+      "To develop and extend student's knowledge on state of matter, properties of molecules, Liquid and Solution, chemical equilibrium, pH, chemical energetics and thermodynamics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "explain the fundamental knowledge about the characteristics of matter at different states.",
+        "mappedPlos": [
+          "A1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "explain and apply laws that describe the behavior of gases.",
+        "mappedPlos": [
+          "B2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "analyze and manipulate different parameters of gas.",
+        "mappedPlos": [
+          "A2",
+          "C2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "compare different intermolecular forces and different states and chemical changes. pH and buffer solution",
+        "mappedPlos": [
+          "A2",
+          "B2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "explain the vapor pressure of liquids and their variation with temperature",
+        "mappedPlos": [
+          "A1"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "analyze different real-life phenomena connected to liquids and gases, thermochemistry,",
+        "mappedPlos": [
+          "B2",
+          "C1",
+          "D2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "State of Matter in Chemistry: Nature and classification of matter. Classical states of solid, liquid, gas and Liquid crystals, state of aggregation of matter. Changes of state of matter, boiling and melting points. Intramolecular and intermolecular force and their role for the determination of state of matter. Modern state as plasma. Avogadro's number with applications, Concept of mole: calculation and importance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Properties of Molecules: Microscopic and macroscopic system. physical properties and their classifications, molar refractivity and dipole moment, measurement, molar volume, magnetic rotation, optical exaltation, optical activity and molecular structure, potential and kinetic energy of molecules, degrees of freedom of motion; transnational rotational and vibrational energy of systems, principle of equipartition of energy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Gaseous State: Vapour and gas, measurable properties of gases, determination of gas pressure, the gas laws: derivation, molecular explanation and practical applications, effusion, diffusion, ideal and real gases, ideal gas equation with applications, kinetic theory and its application to ideal gases, pressure of ideal gases, Boltzmann distribution of molecular energies, deviation from ideal behavior and Boyle's temperature, Van der Walls equation, critical constants; continuity of state, principle of corresponding states; Liquefaction of gases, collision number, mean free path, Dalton's law of partial pressure. Heat capacities of gas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Liquids and Solutions: Liquids and their characteristics, Surface tension, measurement of surface tension, cohesion and adhesion force, capillary action, viscosity, Poiseuille's equation, measurement viscosity, evaporation, measurement vapour pressure, dependence of vapour pressure on temperature variation, heat of vaporization and Trouton's law, boiling, distillation, Types of solution, solubility and solubility curve, units of concentration for solution, Raoult's law, ideal and non-ideal solutions. Henry's law. a brief treatment of colligative properties, osmosis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Chemical Equilibrium: Equilibrium in chemical reactions. Stoichiometry, extant of reaction, law of mass action, equilibrium law and equilibrium constants: Kp, Kc, and Kx, effects of temperature, pressure and concentration changes of equilibrium, principle and applications of Le Chatelier and Braun, reaction quotient, extent of reaction, thermodynamic equilibrium constant, concentration-time curves.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "3",
+          "4",
+          "6"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "pH and Buffer: Ostwald dilution law, degrees of ionization and ionization constant, Ka, K, solubility product (K_sp) with principle and applications, common ion effect, ionic product of water (K_W), pH with applications, buffer solution, buffer mechanism, Henderson-Hasselbach equation, acid-base titration curves.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "5"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Chemical Energetics: Importance and limitation of chemical thermodynamics, system, surrounding and boundary, heat and work, thermodynamic properties, state function and exact differentials, internal energy, enthalpy, thermodynamic process, work of expansions, reversible, irreversible and adiabatic expansions, heat capacities at constant pressure and constant volume, Joule-Thompson's effect, inversion temperature, enthalpy changes in various processes. First law of thermodynamics: Justification, mathematical expression & applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "3",
+          "6"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Thermochemistry: Thermochemical equation, Heat of reaction, various type of reaction enthalpy, Hess's law and its application, heat of solution, bond enthalpy, atomization enthalpy, born-haber cycle.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "3",
+          "5",
+          "6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Atkins, P. (2024). Physical chemistry. W. H. Freeman and Company New York. USA",
+      "Castellan, G. W. (2024). Physical Chemistry. Addison-Wesley Publishing Company.",
+      "Chang, R. (2008). General Chemistry: The Essential Concepts. McGraw-Hill.",
+      "Ebbing, D. (2009). General Chemistry. Publisher Brooks/Cole Cengage Learning.",
+      "Glasstone, S. (2023). A text Book of Physical Chemistry. D. Van Nostrand Company.",
+      "Haque & Nawab (Revised by Haque & Mollah). (2009). Principles of Physical Chemistry. Published by Brothers' Publication 3/5, Rafine Plaza Mirpur Road, Dhaka-1205. Bangladesh."
+    ]
+  },
+  {
+    "id": "chemistry-212803",
+    "departmentId": "chemistry",
+    "yearId": "1",
+    "code": "212803",
+    "title": "Fundamentals of Organic Chemistry",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed for the student to impart and improve fundamental knowledge and aspects related to organic chemistry.",
+      "To develop and extend student's knowledge on fundamental principles of organic chemistry bothe aliphatic and aromatic hydrocarbons, synthesis and reactivity of important functional groups, prepare for further studies of advanced organic courses, synthesize simple organic compounds and understand basics of reaction mechanism."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "explain the historical background, fundamental concept, and scope and aim of organic chemistry.",
+        "mappedPlos": [
+          "A1",
+          "B1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "clarify the bonding, functionalization, and isomerism involves in organic compounds.",
+        "mappedPlos": [
+          "A2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "about the properties and nature of organic compounds and their interpretation.",
+        "mappedPlos": [
+          "A1",
+          "B1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "narrate different methods of preparation and reaction of organic compounds.",
+        "mappedPlos": [
+          "A1",
+          "A3",
+          "B1"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "conceptualize the mechanisms of major reaction involves in organic chemistry.",
+        "mappedPlos": [
+          "A2",
+          "A3"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Basic Organic Chemistry: Organic compounds, homologous series, the causes of diversity of organic compounds, Classification of organic compounds based on their functional groups, IUPAC nomenclature of organic compounds. Formation of carbocations, carbanion, free radicals and their stabilities. Applications of organic compounds.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Aliphatic Hydrocarbons: i. Alkanes: Structure; nomenclature, sources; preparation and reaction of alkanes, conformation of n-butane, Wurtz reaction, free radical mechanism of halogenation. CFC (chloro-fluro carbon). ii. Cycloalkanes: Structure, nomenclature, sources preparation and reactions of cycloalkanes, small and normal size rings, Baeyer's strain theory. iii. Alkenes: Structure and orbital picture and sources, nomenclature, preparation and reaction of alkenes, geometrical isomerism of alkenes, cis-trans isomer, mechanism of electrophilic addition, Markowski's and Anti Markovnikov's rule. iv. Dienes: Structure and orbital picture, nomenclature; preparation and reactions of dienes, Diels-Alder reaction; polymerization, conjugated dines. v. Alkynes: Structure and orbital picture; nomenclature, preparation, reactions of alkynes, electrophilic addition reaction, acidity of alkynes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Aromatic Hydrocarbons: Source; structure, preparation and bonding in benzene; aromaticity; Huckell's rule, orientation in benzene ring and its derivatives, activation and deactivation in aromatic di-substitution, mechanism of electrophilic substitution in aromatic rings: halogenation, nitration, sulfonation, Friedel-Crafts alkylation and acylation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Alkyl and Aryl Halides: Structure, nomenclature; preparation and properties of alkyl, aryl, allyl and vinyl halides; mechanism of nucleophilic substitution reaction and elimination reactions, Grignard reagent, its synthesis and application.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Alcohols and Phenols: Structure, nomenclature, classification of alcohols, preparation, reactions of monohydric, dihydric and trihydric alcohols, reactions of alcohols, dehydration, substitution, oxidation and reduction, acidity and basicity of alcohols. Structure, synthesis and reactions of phenol, Acidity and reactivity of phenol and its derivatives.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Ethers and Epoxides: Nomenclature, preparation, reactions of aliphatic and aromatic ethers; ethers as protecting groups; crown ethers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "2",
+          "3",
+          "4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bahl, B. S., & Bahl, A. (2024). Text- Book of Organic Chemistry. S. Chand & Company Ltd Ram Nagar, New Delhi-11005S. India.",
+      "English, J., & H.G Cassidy and Baird, R. I. (1949). Principles of Organic Chemistry: An Introductory Text in Organic Chemistry. MeGraw Hill.",
+      "Finar, I. L. (1973). Organic Chemistry, Vol. I. Pearson Education India.",
+      "Griffin, R. W. (2024). Modern Organic Chemistry. McGraw Hill.",
+      "Morrison, R.T. and Boyd, R. N. (1992). Organic Chemistry. Benjamin-Cummings Pub Co",
+      "Muny, J. Mc. (2010). Organic Chemistry. Thomson Broks-Coole.",
+      "Robert, J. D., & Caserio, M. C. (1977). Basic Principles of Organic Chemistry. W. A. Benjamin, Inc., Menlo Park, CA.",
+      "Solomons, T. W. G. (2008). Fundamental of Organic Chemistry. Wiley."
+    ]
+  },
+  {
+    "id": "chemistry-212805",
+    "departmentId": "chemistry",
+    "yearId": "1",
+    "code": "212805",
+    "title": "Fundamentals of Inorganic Chemistry",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed for the student to impart and improve fundamental knowledge and aspects related to inorganic chemistry.",
+      "To develop and extend student's knowledge on atomic structure, concept of periodic table, chemical bonding, acid and base, type of inorganic reaction, inorganic nomenclature and promote knowledge on the basic concepts of the inorganic chemistry to enter into the field of advanced inorganic chemistry."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "discuss about the nature and composition of matter and various atomic theory.",
+        "mappedPlos": [
+          "A1",
+          "C3"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "explain electronic configuration of atoms with necessary principles and rules.",
+        "mappedPlos": [
+          "B1",
+          "C1"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "illustrate the classifications of the elements and their properties in the periodic table, acid and base",
+        "mappedPlos": [
+          "A4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "classify bonds in common compounds along with covalent, ionic, and metallic bond",
+        "mappedPlos": [
+          "C3"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "explain the various theory about the structure of the molecules, nomenclature.",
+        "mappedPlos": [
+          "A4"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Structure of atoms: Fundamental particles, isotopes, atomic mass, mass cathode rays, mass and charge of an electron, a-particle scattering, Thompson atom model, Rutherford atom model, Planck's quantum theory, Bohr's theory for hydrogen atom, electromagnetic spectrum, absorption and emission spectra, emission spectrum of atomic hydrogen, quantum numbers, atomic orbitals, shapes and orientation of s, p and d orbitals, Aufbau principle, Pauli exclusion principle.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Periodic Classification: Periodic law, IUPAC periodic table, history of periodic table, prediction of elements, naming of all elements, elements in groups, periods and blocks, electronic configuration of groups and periods, metals, nonmetals and metalloids, diagonal relationship, periodicity of atomic and molecular properties e.g. ionization energy, electron affinity, electronegativity, effective nuclear charge, atomic/ionic radii, etc., usefulness and limitation of periodic table.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Chemical Bonds: Chemical bonds, types of chemical bonds, ionic bond: energetic of ionic bond formation, properties of ionic compounds, factors influencing the formation of ionic bond, Fajan's rule, radius ratio and crystal structure, covalent bond: single, double, triple, sigma and pi bonds, polar and non-polar covalent bonds, properties associated with covalent compounds, Lewis's formulation, formal charge, valence shell electron pair repulsion (VSEPR) theory and molecular geometry.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "1",
+          "5"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Acids, Bases and Salts: Theories of acids and bases, conjugate acids and bases, neutralization reactions, acid-base strength, leveling effect, hard and soft acids and bases, hard and soft acids and bases in qualitative analysis. Salts: Classification and their applications. Hydrolysis of salts: causes, degrees of hydrolysis, hydrolysis constant.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Chemical Reactions and their Classification: Physical change and Chemical change, Methods of bringing about chemical reaction, Oxidation-reduction reactions, oxidizing and reducing agents, assigning oxidation states to bonded atoms, redox half reactions, rules for balancing redox reactions, standard reduction potential, the electrochemical series, disproportionation reactions, comproportionating reaction, addition reaction, elimination reactions, double decomposition reactions, substitution reactions, acid base reactions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "4.5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Inorganic Nomenclature: Prefixes and affixes used in inorganic nomenclature, use of enclosing marks, numbers, letters and italic letters, names for cations, anions, radicals and heteropoly anions, names of acids, salts and salt like compounds.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "2",
+          "4",
+          "5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Cotton, F. A., Wilkinson, G., & Gaus, P. L. (1995). Basic Inorganic Chemistry. John Willey & Sons.",
+      "Ebbing, D. D. (2021). General Chemistry. Houghton Mifflin Co.",
+      "Madan, R. D. (2024). Modern Inorganic Chemistry. S. Chand & Company Ltd. New- Delhi. India.",
+      "Russel, J. B. (2024). General Chemistry. McGraw-Hill Inc.",
+      "Silberberg, M., & Amateis, P. (2017). Chemistry - The Molecular Nature of Matter and Change. McGraw-Hill Education.",
+      "Wulfsberg, G. (1991). Principles of Descriptive Inorganic Chemistry. University Science Books, Mill Valley."
+    ]
+  },
+  {
+    "id": "chemistry-212806-part-a",
+    "departmentId": "chemistry",
+    "yearId": "1",
+    "code": "212806",
+    "title": "Part- A: Chemistry Practical-I: Qualitative inorganic analysis",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": "1 day (6 hours)",
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "To gain a fundamental knowledge on laboratory safety policy, some inorganic salts and radical analysis and some solution density measurement."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "discuss about the general laboratory safety policy, rules and regulations and chemical management process.",
+        "mappedPlos": [
+          "A1",
+          "B1",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "explain the applications of apparatus and reagents in various experiments, different laboratory glassware and chemicals.",
+        "mappedPlos": [
+          "B1",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "prepare the primary and secondary standard substances and solution.",
+        "mappedPlos": [
+          "A4",
+          "B1",
+          "C3",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "know Qualitative analysis of mixtures of inorganic salts consisting of up to five different radicals.",
+        "mappedPlos": [
+          "A4",
+          "B1",
+          "C3",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "explain the nature and properties of inorganic insoluble substances, density mesurments.",
+        "mappedPlos": [
+          "A4",
+          "D1",
+          "D2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Safety: Introduction of chemical, equipment's and safety in the laboratory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Introduction unit operations of chemistry laboratory: Classifying chemicals, rules for handling reagents and solutions, cleaning and marking laboratory wares, analytical balance, sources of error in weighing, general rules of weighing, weighing types, weighing bottles, desiccators & desiccants, manipulating weighing bottles, weighing of solids & liquids, filtration and ignition of solids. Simple and filtering crucibles, filter paper, heating equipment's, rules for manipulating heated objects, maintenance & format of laboratory note book, laboratory materials & reagents, safety in laboratory, volumetric glass wares, calibration of volumetric glass wares, techniques, tolerance & precision of glass wares, centrifuge and filters, laboratory techniques for drying and dissolving, good laboratory practice, validation of analytical method, hierarchy of methodology quality assurance of analytical measurements handling of hazardous chemicals.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Systematic Semimicro Qualitative Analysis of Inorganic Salts: Identification of inorganic basic and acid (including interfering group) radicals, 5 radicals in a mixture taking at least two from both ion types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "4"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Density measurement: Liquid, irregular solid by liquid.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "5"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": 50
+      }
+    },
+    "books": [
+      "Alexeyev, V. (2024). Qualitative Analysis. Mir Publishers.",
+      "Braun, D. R. (2024). Introduction to Chemical Analysis. McGraw Hill International,",
+      "Christian, G. D. (2023). Analytical chemistry. John Wiley & Sons.",
+      "Fifield, F. W., & Kealey, D. (2000). Principles & practice of analytical chemistry. Wiley, ISBN: 0632053844, 9780632053841",
+      "Skoog, D. A., & West, M. D. (2022). Fundamental of analytical chemistry. Publisher, Cengage Learning; ISBN, 1285607198, 9781285607191.",
+      "Vogel, A. I. (2017). A Text-Book of Macro and Semimicro Qualitative Inorganic Analysis. Longmans, Green and Co. Ltd.",
+      "Welcher, F. J., & Hahn, R. B. (2024). Semimicro Qualitative Analysis. D. Van Nostrand Co. Inc",
+      "Wulfsberg, G. (1987). Principles of Descriptive Inorganic Chemistry. University Science Books, Mill Valley."
+    ]
+  },
+  {
+    "id": "chemistry-212806-part-b",
+    "departmentId": "chemistry",
+    "yearId": "1",
+    "code": "212806",
+    "title": "Part- B: Chemistry Practical-II: Inorganic purification & preparations salts Elementary crystal chemistry",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": "1 day (6 hours)",
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "To gain a fundamental knowledge preparation and purification of some inorganic salts and model making for simple crystal systems."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "discuss about the general laboratory safety policy, rules and regulations and chemical management process.",
+        "mappedPlos": [
+          "A1",
+          "B1",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "explain the applications of apparatus and reagents in various experiments, different laboratory glassware and chemicals.",
+        "mappedPlos": [
+          "B1",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "prepare stander solution.",
+        "mappedPlos": [
+          "A4",
+          "B1",
+          "C3",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "know synthesize some inorganic salts.",
+        "mappedPlos": [
+          "A4",
+          "B1",
+          "C3",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "explain to test purity of different salts by using simple and standard methods and crystalise with model making.",
+        "mappedPlos": [
+          "A4",
+          "D1",
+          "D2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Purification Inorganic Salts: Purification of commercial NaCl by recrystallization and salting out processes",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Preparation of Inorganic Compounds: Preparation of ferrous sulphate 7H2O, Mohr's salt [FeSO4. (NH4)2SO4 6H2O], potash alum [K2SO4. Al2(SO4)3. 24H2O], chrome alum [K2SO4 Cr2(SO4)3. 24H2O], sodium carbonate Na2CO3.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "4"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Model Making: Seven crystal systems model. Simple Molecular models.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "5"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": 50
+      }
+    },
+    "books": [
+      "Alexeyev, V. (2024). Qualitative Analysis. Mir Publishers.",
+      "Braun, D. R. (2024). Introduction to Chemical Analysis. McGraw Hill International,",
+      "Christian, G. D. (2023). Analytical chemistry. John Wiley & Sons.",
+      "Fifield, F. W., & Kealey, D. (2000). Principles & practice of analytical chemistry. Wiley, ISBN: 0632053844, 9780632053841",
+      "Skoog, D. A., & West, M. D. (2022). Fundamental of analytical chemistry. Publisher, Cengage Learning; ISBN, 1285607198, 9781285607191.",
+      "Vogel, A. I. (2017). A Text-Book of Macro and Semimicro Qualitative Inorganic Analysis. Longmans, Green and Co. Ltd.",
+      "Welcher, F. J., & Hahn, R. B. (2024). Semimicro Qualitative Analysis. D. Van Nostrand Co. Inc",
+      "Wulfsberg, G. (1987). Principles of Descriptive Inorganic Chemistry. University Science Books, Mill Valley."
+    ]
+  },
+  {
+    "id": "chemistry-213709",
+    "departmentId": "chemistry",
+    "yearId": "1",
+    "code": "213709",
+    "title": "Foundations of Mathematics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Foundations of Mathematics provides the basic tools required for higher studies in mathematics and related fields. The course covers relations and functions, real and complex number systems, polynomial equations, algebraic and geometric series, two- and three-dimensional geometry, and vectors.",
+    "objectives": [
+      "To give students a clear understanding of essential mathematical concepts and techniques, preparing them for advanced courses in mathematics and allied disciplines."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define and explain basic concepts of relations, functions, and their graphs.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Demonstrate understanding of real and complex numbers and apply their properties in problem-solving.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Solve polynomial and related equations using appropriate methods.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply formulas of algebraic and geometric series to compute sums and related results.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Use the principles of two and three-dimensional geometry to solve basic geometrical problems.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Explain the basic concepts of vector space and apply them to simple problems.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Represent and manipulate vectors in two and three dimensions to solve problems in mathematics and other fields.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Relations and functions: Relations; Order relation; Equivalence relations; Functions; Images and inverse images of sets; Injective, surjective, and bijective functions; Inverse functions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment",
+          "Short presentations by students"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Real Number System: Field and order properties; Prime numbers; Natural numbers; Integers and rational numbers; Absolute value and its properties; Basic inequalities (including inequalities of means and powers); Inequalities of Cauchy, Chebyshev, Weierstrass.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Complex Number System: Field of Complex numbers; De Moivre's theorem and its applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Matrices and Determinants: Notion of matrix; Algebra of matrices; Different types of matrices; Invertible matrices; Determinant function; Properties of determinants; Minors, Cofactors, expansion, and evaluation of determinants. Elementary row and column operations and row-reduced echelon matrices, Invertible matrices, Diagonal, triangular, and Symmetric matrices.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "System of Linear Equations: Linear equations; System of linear equations (homogeneous and non-homogeneous) and their solutions using different methods. Gaussian elimination, Application of matrices and determinants for solving systems of linear equations, Applications of systems of equations in real-life problems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Summation of finite series: Arithmetic and geometric series; Method of difference; Successive differences; Summation of trigonometric series.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Theory of Equations: Relations between roots and coefficients; Symmetric functions of roots; Sum of the powers of roots; Synthetic division; Descartes' rule of signs; Multiplicity of roots; Transformation of equation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Two-dimensional Geometry: Transformation of coordinates, Pair of straight lines (homogeneous second-degree equations, General second-degree equations representing pair of straight lines, angle between pair of straight lines, Bisectors of angle between pair of straight lines), General equations of second degree (reduction to standard forms, Identifications, Properties and tracing of conics).",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Three-dimensional Geometry: Three-dimensional coordinates, Distance, Direction cosines and direction ratios, Planes and straight lines.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Vector Geometry: Vectors in plane and space; Algebra of vectors; Rectangular components; Scalar and Vector products; Coplanar vectors; Scalar triple product and vector triple product; Applications of vectors to geometry (vector equations of straight lines and planes, areas and volumes).",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Vector Spaces: Euclidean n-space, Real vector spaces, Subspaces, Linear combination of vectors, Linear dependence of vectors, Basis and dimension, Linear transformations, Matrix representation of linear transformation, Kernel and image, Eigenvalues and Eigenvectors.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6",
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anton, H., & Rorres, C. (2013). Elementary linear algebra with applications (11th ed.). Wiley.",
+      "Barnard, S., & Child, J. M. (1997). Higher algebra (6th ed.). Cambridge University Press.",
+      "Hall, H. S., & Knight, S. R. (1992). Higher algebra (7th ed.). Macmillan.",
+      "Hummel, J. A. (1994). Vector geometry. Prentice Hall.",
+      "Khosh Mohammad. (2010). Analytic geometry and vector analysis. Dhaka: Ideal Library. Bangladesh.",
+      "Lipschutz, S. (1997). Schaum's outline of set theory and related topics (Schaum's Outline Series). McGraw-Hill.",
+      "Rahman, M. A. (2015). Basic algebra. Dhaka: Nahar Book Depot and Publications. Bangladesh.",
+      "Rahman, M. A. (2016). Linear algebra. Dhaka: Nahar Book Depot and Publications. Bangladesh.",
+      "Spiegel, M. R. (1974). Vector analysis (Schaum's Outline Series). McGraw-Hill."
+    ]
+  },
+  {
+    "id": "chemistry-213711",
+    "departmentId": "chemistry",
+    "yearId": "1",
+    "code": "213711",
+    "title": "Calculus-I",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Calculus is one of the most fundamental courses in Mathematics, which consists of two parts (Differential and Integral). The course is designed to develop the topics of Differential and Integral calculus. Understanding this course will enable everyone to learn other mathematical courses that require the fundamentals of differentiation and integration.",
+    "objectives": [
+      "To develop the basic ideas of functions and their graphs.",
+      "Learning the basic properties of limit and continuity and analyzing them both mathematically and graphically.",
+      "To understand the ideas and applications in solving real-life-oriented problems of differentiation and integration."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Identify and graph various types of functions, including polynomial, rational, exponential, logarithmic, trigonometric, and hyperbolic functions, and describe their key properties.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the concepts of limits and continuity, and apply relevant theorems to compute limits.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply techniques of differentiation, including rules and theorems (e.g., Leibniz's rule), to solve problems related to rates of change and approximations in mathematical and real-life contexts.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze functions using derivative-based tools, such as the Mean Value Theorem, to determine maximum and minimum values, and concavity, to solve optimization and curve analysis problems.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply techniques of integration (definite and indefinite) and related theorems to solve problems involving area, volume, arc length, and surface area.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply approximation techniques using Taylor polynomials and series to estimate function values and analyze convergence.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Evaluate series expansions and perform differentiation and integration of series to solve complex calculus problems.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Functions and Their Graphs: Polynomial and rational functions; logarithmic and exponential functions; trigonometric functions and their inverses; hyperbolic functions and their inverses; combinations of such functions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Limit and Continuity: Definitions and basic theorems on limit and continuity; Limit at infinity and infinite limits; Computation of limits.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Differentiation: Tangent lines and rates of change; Definition of derivative; One-sided derivatives; Rules of differentiation; Successive differentiation; Leibnitz's theorem; Related rates; Linear approximations and differentials.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment",
+          "Tutorial"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Applications of Differentiation: Mean value theorem; Maximum and minimum values of functions; Concavity and points of inflection; Optimization problems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Integration: Antiderivatives and indefinite integrals; Techniques of integration; Definite integration using antiderivatives; Fundamental theorems of calculus; Basic properties of integration; Integration by reduction.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Applications of Integration: Arc length; Plane areas; Surfaces of revolution; Volumes of solids of revolution; Volumes by cylindrical shells; Volumes by cross sections.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Approximation and Series: Taylor polynomials and series; Convergence of series; Taylor's series; Taylor's theorem and remainders; Differentiation and integration of series.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6",
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anton, H., Bivens, I. C., & Davis, S. (2016). Calculus: Early transcendentals (11th ed.). Wiley.",
+      "Das, B. C., & Mukherjee, B. N. (1938). Integral calculus. Kolkata: U. N. Dhur & Sons Pvt. Ltd.",
+      "Das, B. C., & Mukherjee, B. N. (1949). Differential calculus. Kolkata: U. N. Dhur & Sons Pvt. Ltd.",
+      "Matin, M. A., & Chakraboty, B. (1994). Differential calculus. Dhaka: Standard Publications.",
+      "Mohammad, K., Bhattacharjee, P. K., & Latif, M. A. (1968). Differential calculus (1st ed.). Chittagong: S. Tripaty.",
+      "Mohammad, K., & Bhattacharjee, P. K. (1987). Integral calculus (6th ed.). Chittagong: H. Bhattacharjee.",
+      "Stewart, J. (2015). Calculus: Early transcendentals (8th ed.). Cengage Learning.",
+      "Swokowski, E. W. (1988). Calculus with analytic geometry (6th ed.). Brooks/Cole.",
+      "Thomas, G. B., & Finney, R. L. (1996). Calculus and analytic geometry (9th ed.). Addison-Wesley."
+    ]
+  },
+  {
+    "id": "chemistry-212707",
+    "departmentId": "chemistry",
+    "yearId": "1",
+    "code": "212707",
+    "title": "Physics-I (Mechanics, Properties of Matter, Waves and Optics)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course reviews the concepts of mechanics learnt at colleges from a more advanced perspective and goes on to build new concepts.",
+      "It begins with Newton's Laws of Motion and ends with the Gravitation and Optics.",
+      "Students will be taught the concept of Work, Energy, Power, Elasticity, Rotational Motion and Surface Tension.",
+      "The students will be able to apply the concepts learnt to several real-world problems."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understand concept of Vector quantities and units",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Calculate work, energy and power",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Understand rotational motion",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Understand analyze gravitation",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Understand the laws of fluid dynamics",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Grasp the knowledge of physical properties of matter",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Understand the concept of waves and optics",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Vector Analysis: Vectors and scalars, Addition and multiplication of vectors, Triple scalar & vector products, Derivatives of vectors, Gradient, divergence and curl-their physical significance, Theorems of Gauss, Green & Stoke's.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Work Energy and Power: Work energy theorem, Conservation of energy and linear momentum, Conservative and non-conservative forces and systems, Conservation of energy and momentum, Centre of mass, Collision problems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Rotational Motions: Rotational variables, Rotation with constant angular acceleration, Relation between linear and angular kinematics, Torque on a particle, Angular momentum of a particle, kinetic energy of rotation and moment of inertia. Combined translational and rotational motion of a rigid body, Conservation of angular momentum.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Gravitation: Centre of gravity of extended bodies, Gravitational field and potential their calculations, Determination of gravitation constant and gravity, Compound and Kater's pendulums, Motion of planets and satellites, Escape velocity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Fluid Dynamics: Viscosity and coefficient of viscosity, Poiseulle's equation, Determination of the coefficient of viscosity of liquid by Stoke's method, Bernoulli's theorem and its applications, Toricelli 's theorem, Venturimete.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Elasticity: Moduli of elasticity, Poission's ratio, Relations between elastic constants and their determination, Cantilever.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Surface Tension: Surface tension as a molecular phenomenon, Surface tension and surface energy, Capillary rise or fall of liquids, Pressure on a curved membrane due to surface tension, Determination of surface tension of water, mercury and soap solution, Effect of temperature.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Waves: Mechanical waves, types of waves, travelling waves. The superposition principle. Wave speed, Power and intensity in wave motion. Interference of waves, Standing Waves and resonance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Oscillatory Motions: Simple harmonic motion, Combination of harmonic motions, damped harmonic motion, Forced oscillations and resonance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Optics: Fresnel's and Fraunhofer types, Diffraction through single slit and double slit, diffraction grating, Dispersive and resolving powers of gratings. Plane, Elliptical and circular Polarizations, Optical, Rotatory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Khan A. H., Ishaq. M. (2017). B.Sc. Hons. Physics 1st Part (Bengali Version). Ideal Books. Bangladesh.",
+      "Halliday, D., Resnick, R., & Walker, J. (2001). Fundamentals of Physics. 6th Edition John Willey and Sons, Inc.",
+      "Sears & Zemansky's. (2015). University Physics: Vol-1, Mechanics, 12th Edition, Pearson.",
+      "Spiegel, M.R. (1959). Vector Analysis. McGraw-Hill."
+    ]
+  },
+  {
+    "id": "chemistry-212709",
+    "departmentId": "chemistry",
+    "yearId": "1",
+    "code": "212709",
+    "title": "Physics-II (Heat, Thermodynamics and Radiation)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objectives of the course are to teach the students the concepts of thermal energy, laws of thermodynamics and radiation."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understand basic concept of heat, temperature, and thermal equilibrium",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Calculate thermal energy by applying knowledge of calorimetry",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Comprehend the basic concepts of thermodynamics, the first and the second law of thermodynamics and 2^nd law of thermodynamics.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "the concept of entropy and the associated theorems, the thermodynamic potentials and their physical interpretations",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Understand the basic aspects of kinetic theory of gases, Maxwell-Boltzman distribution law.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Describe the concept of black body radiation, Emissive and absorptive powers, Rayleigh-Jean's law and applications of radiations laws.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Thermometry: Temperature, concepts of thermal equilibrium, measurement of low and high temperature: Gas thermometers, Resistance thermometer, Thermocouple, Pyrometry, International temperature scale.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Calorimetry: Specific heats of solids, liquids and gases by method of mixture with radiation corrections: Newton's Law of cooling, Variations of specific heats, Atomic and molecular heats.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Thermodynamic Systems: Concept of internal energy: The first law of thermodynamics, Work and specific heats, Isothermal and adiabatic processes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "The second law of Thermodynamics: Reversible and irreversible processes: Carnot cycle, Efficiency of reversible engines, Absolute thermodynamic temperature scale, Change of phase: Clausius and Clapeyron equation, Porous plug experiment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Entropy: Entropy of an ideal gas, Temperature-entropy diagram, Increase of entropy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Thermodynamic Functions: The Maxwell's relations, Specific heat equations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Radiation: Concept of black body radiation, Kirchhoff's law, Stefan-Boltzmann law, Wien's displacement Law, Rayleigh-Jean's law, Planck's Radiation law, Temperature of the sun.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Halliday, D., Resnick, R., & Walker, J. (2001). Fundamentals of Physics. 6th Edition John Willey and Sons, Inc.",
+      "Hossain, T. (1975) Text Book of Heat. Variety Books.",
+      "Khan, A.H. Ishaq, Mohammad. (2017). B.Sc. Hons Physics 3rd Part. (Bengali Version). Ideal Books. Bangladesh.",
+      "Saha, M.N. and Srivastava, B.N. A (1958) Treatise on Heat. The Indian Press Private Ltd. India.",
+      "Sears, F.W. (1950). An Introduction to Thermodynamics. Addison-Wesley Press.",
+      "Zemansky, M.W. (1997). Heat and Thermodynamics. 7th Edition. The McGRAW-HILL Co. Inc."
+    ]
+  },
+  {
+    "id": "chemistry-219901",
+    "departmentId": "chemistry",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh; Language, Culture and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity.",
+      "By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation.",
+      "The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities.",
+      "Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "reading",
+          "assignments"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All-India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion; From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture; From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1-4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy, Dhaka: University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. New York, NY: Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "chemistry-219903",
+    "departmentId": "chemistry",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work.",
+      "Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education Information Processing Cycle. Classification of Computers The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open-Source Software",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures and Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation. Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Subscript, Superscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border. Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border. Layout: Page setup, print.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab, and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook). Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg: Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes. Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDoS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk. Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software, Ethics in the digital world.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam- Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages. Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application. Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn,etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML. Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Practical Demos",
+          "Assignments",
+          "Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "chemistry-219904",
+    "departmentId": "chemistry",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work.",
+      "It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic.; Formatting the slides & using different tools.; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Use of email; Access information from the internet, use a search engine.; Use of virtual drive for collaboration; Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab, Hands-on, Group Work, Discussion"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "1. Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "2. Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "3. Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving.",
+        "1. The lab exam is individual. Students must answer two out of seven questions.",
+        "2. Marks distribution: Experiment (20 marks, 10 for each) for practical tasks, Viva-Voce (5 marks) for oral assessment. Total: 25 marks."
+      ],
+      "exam": {
+        "format": "Individual lab exam: Practical tasks (answer two out of seven questions) and Viva-Voce",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

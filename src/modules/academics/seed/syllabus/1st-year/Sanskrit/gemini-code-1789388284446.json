@@ -1,0 +1,1840 @@
+[
+  {
+    "id": "sanskrit-211301",
+    "departmentId": "sanskrit",
+    "yearId": "1",
+    "code": "211301",
+    "title": "History of Sanskrit Literature",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Sanskrit literature includes the Ramayana, the Mahabharata, Puranas, Epics, fictions, Story literature, Drama, Prose, Poetry etc. The Classical Sanskrit writers and their exceptional creations are focused in this course.",
+    "objectives": [
+      "To acquint with the Ramayana and the Mahabharata;",
+      "To get idea about the sanskrit epics;",
+      "To know the brief history of purana;",
+      "To know and learn about classical Sanskrit literature;",
+      "To know about Bhasa, Ashvaghosha, Kalidasa, Sriharsha and their works;",
+      "To know about fictions and story literature;",
+      "To know about the ancient Indian civilization;",
+      "To provide knowledge to the student about Socio-political condition of ancient India."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "learn about the human history of ancient India",
+        "mappedPlos": ["PLO1", "PLO2"]
+      },
+      {
+        "id": "CLO-2",
+        "text": "evaluate the impact of the Ramayana and the Mahabharata on ancient Indian religion, social life, politics and civilization.",
+        "mappedPlos": ["PLO1", "PLO2"]
+      },
+      {
+        "id": "CLO-3",
+        "text": "gain knowledge about the sanskrit epics.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO-4",
+        "text": "gain knowledge of the Purana and its historical values as well as literary values",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO-5",
+        "text": "analyze and compare the literary works of Ashvaghosha, Bhasa Kalidasa",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO-6",
+        "text": "gather knowledge about other classical Sanskrit literature",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO-7",
+        "text": "to apply the knowledge to develop the socio- political situation of the nation.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "01",
+        "topic": "Valmiki and his life; the importance of the Rāmāyaņa; The Origin of poetry, Introduction of the Ramayana",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and Brainstorming"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "02",
+        "topic": "The impact of the Ramayana on ancient Indian religion, Social life, politics and Civilization",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Minute paper and Group discussion"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "03",
+        "topic": "The Mahabharata and Vyasa's life; The impact of the Mahabharata on ancient Indian religion, Social life, politics and Civlization",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "04",
+        "topic": "Purana and its historical values, literary values",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation",
+          "Peer review",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "05",
+        "topic": "Ashvaghosha and his works",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "06",
+        "topic": "Bhasa and his Drama",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion and Q & A"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "07",
+        "topic": "Kalidasa and his kavya",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Peer review",
+          "Q & A"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "08",
+        "topic": "The Drama of Kalidasa",
+        "hours": null,
+        "teachingStrategies": [
+          "Idea Lineup Group discussion",
+          "and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "09",
+        "topic": "History of historical kavya",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion and Brainstorming"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Discussion about Sanskrit poet and poetry",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion and Minute paper"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Discussion about Sanskrit prose",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussion Q& A and feedback"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "12",
+        "topic": "Sanskrit Story literature",
+        "hours": null,
+        "teachingStrategies": [
+          "Minute paper",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "বেগম, ফয়েজুন্নেছা (১৯৮৪)। সংস্কৃত সাহিত্যের ইতিহাস। ঢাকা: বাংলা একাডেমি",
+      "ভৌমিক, দুলাল (১৯৯৪)। সংস্কৃত নাটকের ইতিহাস। ঢাকা: বাংলা একাডেমি",
+      "বন্দ্যোপাধ্যায়, সুরেশচন্দ্র (১৯৯১)। সংস্কৃত সাহিত্যের ভূমিকা। কলকাতা: এ মুখার্জি",
+      "চক্রবর্তী, জাহ্নবীকুমার (১৯৩০)। প্রাচীন ভারতীয় সাহিত্য ও বাঙালীর উত্তরাধিকার (২য় খণ্ড)। কলকাতা: ডি এম লাইব্রেরি",
+      "শ', রামেশ্বর (১৯৮৩)। সংস্কৃত ও প্রাকৃত সাহিত্য-সমাজচেতনা ও মূল্যায়ন। কলকাতা: পুস্তক বিপণি",
+      "ভট্টাচার্য, বিমানচন্দ্র (২০১৮)। সংস্কৃত সাহিত্যের রূপরেখা। কলকাতা: জি. এস পাবলিকেশন",
+      "বড়ুয়া, ড. জগন্নাথ (২০০৯)। মহাকাব্য ও মহাকবি অশ্বঘোষের কাব্যাদর্শ। ঢাকা: শোভা প্রকাশ",
+      "Macdonell, A.A (1997). A History of Sanskrit Literature. New Delhi: Motilal Banarsidass",
+      "Winternitz, M. (1991). A History of Indian Literature. New Delhi: Motilal Banarsidass",
+      "Keith, A.B (1993). A History of Sanskrit Literature. New Delhi: Motilal Banarsidass",
+      "De, S.K & Dasgupta, S.N (1974). History of Sanskrit Literature. New Delhi: Motilal Banarsidass"
+    ]
+  },
+  {
+    "id": "sanskrit-211305",
+    "departmentId": "sanskrit",
+    "yearId": "1",
+    "code": "211305",
+    "title": "History of Vedic Literature",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "The Vedic literature includes Samhita, Brahmana, Aranyaka, Upanisad, Vedanga, Sutra literature etc. The vedic mantras (verse) are related vedic language, literature social life and Philosophy. So the course has a special importance to the students for understanding an ancient society.",
+    "objectives": [
+      "To gain knowledge about the vedic literature;",
+      "To know about the definition of veda, period and classification of the vedic literature;",
+      "To know about Samhita, Brahmana, Aranyaka, Upanisad, Sutra literature and Vedangas;",
+      "To know about the vedic gods and goddesses; Religious view of vedic age;",
+      "To lern about the philosophy of the Upanisad;",
+      "To know about the society of the vedic age."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "acquaint with Indo-European languages",
+        "mappedPlos": ["PLO4", "PLO6"]
+      },
+      {
+        "id": "CLO-2",
+        "text": "gain knowledge about the literary value of the Vedas.",
+        "mappedPlos": ["PLO4", "PLO5"]
+      },
+      {
+        "id": "CLO-3",
+        "text": "gain knowledge about the position of men and women in the vedic period.",
+        "mappedPlos": ["PLO4", "PLO5"]
+      },
+      {
+        "id": "CLO-4",
+        "text": "enrich by the philosophical doctrine of the Upanisads.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO-5",
+        "text": "gain knowledge about Vedic Gods and Goddesses.",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO-6",
+        "text": "understand the necessity of the study of vyakarana as avedanga.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO-7",
+        "text": "do research on ancient Indian society by learning Vedic literature.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "01",
+        "topic": "Introduction to Vedic literature, root of the word Veda, definition and classification of Veda, period and classification of vedic literature",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and Brainstorming"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "02",
+        "topic": "Definition, subject- matter and literaty value of Rigveda",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion and Minute paper"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "03",
+        "topic": "Definition, subject- matter and importance of Samveda and Yajurveda samhita; definition, subject- matter and importance of Aranyaka literature",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "04",
+        "topic": "Definition, subject- matter and importance of Atharvaveda; definition, classification and introductory discussion of vedic Upanisads",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation",
+          "Peer review, Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "05",
+        "topic": "Society of Vedic age; subject matter of two Vedic Upanisads (Isha and Katha)",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions, Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "06",
+        "topic": "Discussion about Vedic gods and goddesses and its religious view; subject-matter of two Vedic Upanisads (Kena and Prashna)",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "07",
+        "topic": "Definition, classification and importance of Vedanga, subject-matter of two Vedic Upanisads (Munduka and Mandukya)",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions",
+          "Peer review and Q & A"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "08",
+        "topic": "Subject-matter of two Vedangas (Shiksha and Kalpa) and two Vedic Upanisads (Kousheetaki and Aitareya)",
+        "hours": null,
+        "teachingStrategies": [
+          "Idea Lineup Group discussions",
+          "and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "09",
+        "topic": "Subject-matter of two Vedangas (Vyakarana and Nirukta) and two Vedic Upanisads (Toittireya and Shvetashvatara) Subject-matter of two Vedangas (Chhanda and Jyotish) and two Vedic Upanisads (Chhandogya and Vrihadaranyaka)",
+        "hours": null,
+        "teachingStrategies": [
+          "Minute paper",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Definition, classification, importance and subject- matter of Sutra literature; philosophy of Upanisad and influence of Upanisad on Indian social life",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Revision class about Vedic literature",
+        "hours": null,
+        "teachingStrategies": [
+          "Minute paper",
+          "and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "বসু, যোগীরাজ (২০২২)। বেদের পরিচয়। কলকাতা: সংস্কৃত বুক ডিপো",
+      "বন্দ্যোপাধ্যায়, শান্তি (১৯৯৩)। বৈদিক সাহিত্যের রূপরেখা। কলকাতা: সংস্কৃত পুস্তাক ভান্ডার",
+      "মুখোপাধ্যায়, গোপেন্দু (১৯৮৮) বৈদিক সাহিত্য ও সংস্কৃতির রূপরেখা। কলকাতা: বিশ্বজ্যোতির্বিদ সঙ্গ",
+      "ভট্টাচার্য, বিশ্ববন্ধু (১৯৯৫)। বেদাঙ্গ পরিচয়। কলকাতা: সংস্কৃত পুস্তাক ভান্ডার",
+      "পাল, পূরবী (১৯৮০)। বেদ পরিক্রমা। পশ্চিমবঙ্গ: চুঁচুড়া",
+      "সেন, অতুলচন্দ্র ও অন্যান্য (২০১৫)। উপনিষদ। কলকাতা: হরফ প্রকাশনী",
+      "চক্রবর্তী, জাহ্নবীকুমার (১৯৩০) প্রাচীন ভারতীয় সাহিত্য ও বাঙালীর উত্তরাধিকার (১ম খণ্ড)। কলকাতা: ডি.এম. লাইব্রেরী",
+      "ভট্টচার্য, বিমান (২০১৮)। সংস্কৃত সাহিত্যের রূপরেখা। কলকাতা: জিএস পাবলিকেশন",
+      "হালদার, ড. আকুল চন্দ্র (২০২৫)। বৈদিক সমাজ ও সংস্কৃতি। ঢাকা: রাদ্ধ প্রকাশ",
+      "Sastri, Gaurinats (1982). A History of Vedic Literature. Kolkata: Sanskrit Pustak Bhander",
+      "Winternitz, M (1991). A History of Indian Literature. New Delhi: Motilal Banarsidass",
+      "Macdonell, A. A (1997), A History of Sanskrit Literature. New Delhi: Motilal Banarsidass"
+    ]
+  },
+  {
+    "id": "sanskrit-211303",
+    "departmentId": "sanskrit",
+    "yearId": "1",
+    "code": "211303",
+    "title": "Sanskrit Language and Grammar-1",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Grammar is necessary for learning Sanskrit language. Some components of preliminary Sanskrit grammar are included in this course. These are some technical terms of Sanskrit grammar, history and importance of Sanskrit Grammar, Introduction to Devanagari Script. Definition and technical phraseology with rules (Samjya, paribhasha), Declension, conjugation, Gender (feminine, masculine and neuter), Speaking, Writing and Translation in Sanskrit (rules of Sanskrit syntax, translation by using above mentioned topics) etc.",
+    "objectives": [
+      "To know the brief history and importance of Sanskrit grammar;",
+      "To read and write the Devanagari letters fluently;",
+      "To know the technical terms of Sanskrit grammar;",
+      "To know the use of declensions;",
+      "To know about the use of Conjugations;",
+      "To know the use of gender properly;",
+      "To be able to speak and write in Sanskrit language."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Describe the history and importance of Sanskrit Grammar.",
+        "mappedPlos": ["PLO6"]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Know about the Devanagri Seript.",
+        "mappedPlos": ["PLO6"]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Know the definition, technical phraseology with rules.",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Learn the use of Sanskrit declension & conjugation.",
+        "mappedPlos": ["PLO1", "PLO4", "PLO6"]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Identify the Sanskrit gender.",
+        "mappedPlos": ["PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Know the rules of translation..",
+        "mappedPlos": ["PLO2"]
+      },
+      {
+        "id": "CLO-7",
+        "text": "Develop the reading and writing skills in Sanskrit.",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO-8",
+        "text": "Know about the rules of sentence making in Sanskrit.",
+        "mappedPlos": ["PLO2", "PLO3"]
+      }
+    ],
+    "prescribedTexts": [
+      {
+        "author": "সংস্কৃত ব্যাকরণ",
+        "works": [
+          "ব্যাকরণ বিষয়ক সাধারণ জ্ঞান: ধ্বনি, বর্ণ ও বর্ণমালা; সংজ্ঞা; বাক্যের উপাদান- শব্দ ও পদ, শব্দ ও পদ গঠন, প্রকৃতি, প্রত্যয়, বিভক্তি, ণত্ব ও ষত্ব বিধান; শব্দরূপ ও ধাতুরূপ; সন্ধি; কারক ও বিভক্তি; লিঙ্গানুশাসন।"
+        ],
+        "marks": 60
+      },
+      {
+        "author": "অনুবাদ",
+        "works": [
+          "বাংলা অথবা ইংরেজি থেকে সংস্কৃতে অনুবাদ।"
+        ],
+        "marks": 15
+      },
+      {
+        "author": "লিপ্যন্তর",
+        "works": [
+          "বাংলা হরফে লিখিত সংস্কৃত শ্লোক অথবা অনুচ্ছেদের দেবনাগরী হরফে রূপান্তর।"
+        ],
+        "marks": 5
+      }
+    ],
+    "outline": [
+      {
+        "unit": "01",
+        "topic": "History of Sanskrit language and Importance of Sanskrit Grammar",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and Brainstorming"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "02",
+        "topic": "Phonetic sounds, Introduction to Devanagari Script; Vowels, syllable, Consonants",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion and Minute paper"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "03",
+        "topic": "Introduction to Devanagari Script: Number/Numerical figures",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation",
+          "Peer review",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "04",
+        "topic": "Seats of utterance of devanagari letters/Articulate position of devanagari alphbets",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions",
+          "Q& A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "05",
+        "topic": "Definition and technical terms with rules: Samjñā and Paribhasha",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions and Q & A"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "06",
+        "topic": "Declension: Declensional terminations, Declension of words - Nara, Muni, Sadhī, Sadhu, Datr, Go, Lata. Mati, Nadī, Badhû",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions",
+          "Peer review",
+          "Q& A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "07",
+        "topic": "Declension: Declension of words - phal, Bari, Madhu, Bhubhṛt, Dhāvat, Guņin, Rājan, Ātman, Yad, Tad, Kim, Idam, Yusmad, Asmad",
+        "hours": null,
+        "teachingStrategies": [
+          "Idea Lineup Group discussion",
+          "and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "08",
+        "topic": "Conjugation: Conjugational terminations, Conjugation of Words - Sprs, Iş, Pracch, Mr Bhū, Vad, Sev, Dhāv, Ji, Gam, Dṛś, Sthā, Dā, Pā",
+        "hours": null,
+        "teachingStrategies": [
+          "Minute paper",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "09",
+        "topic": "Conjugation: Conjugation of Words - Nrt, Jan, Āp, Śru, Kr, Grah, Jnā, Bhuj, Ās Yā, Śī, As, han",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussion",
+          "Q& A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Gender: Feminine, Masculine and Neuter gender",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-6",
+          "CLO-7",
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Speaking, Writing and Translation in Sanskrit",
+        "hours": null,
+        "teachingStrategies": [
+          "Minute paper",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-4",
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "12",
+        "topic": "na-tva, sha-tva vidhana, parasmaipada and atmanepada vidhana, case and suffix, prefix",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-6",
+          "CLO-7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "বিদ্যাসাগর, ঈশ্বরচন্দ্র (১৯৯৬)। সমগ্র ব্যাকরণ কৌমুদী। কলকাতা: দেবসাহিত্য কুটীর প্রা. লি.",
+      "চাকী, জ্যোতিভূষণ (২০০৩)। সংস্কৃত ভাষা পরিচয়। পশ্চিমবঙ্গ: পশ্চিমবঙ্গ রাজ্য পুস্তক পর্ষৎ",
+      "রায়, হরলাল (১৯৭৯)। সমগ্র ব্যাকরণ কৌমুদী। ঢাকা",
+      "অমলানন্দ, স্বামী (২০০৭)। ব্যাকরণ কণিকা। কলকাতা: উদ্বোধন কার্যালয়",
+      "দাস, করুণাসিন্ধু (২০০৫)। সংস্কৃত ব্যাকরণ ও ভাষা প্রসঙ্গ। কলকাতা: সদেশ প্রকাশনী",
+      "গোস্বামী, কৃষ্ণগোপাল (১৯৮৬)। নবরূপে সংস্কৃত ব্যাকরণ কৌমুদী। কলকাতা",
+      "চক্রবর্তী, সত্যনারায়ণ (২০০৭)। পাণিনীয় শব্দশাস্ত্র। কলকাতা: সংস্কৃত পুস্তক ভাণ্ডার",
+      "বিশ্বাস, ড. বিপুল কুমার (২০২৩)। সংস্কৃত ব্যাকরণশাস্ত্র ও সিদ্ধান্তকৌমুদী-কারক প্রকরণ। বগুড়া: নিউজ কর্নার পাবলিশিং",
+      "বিশ্বাস, ড. নিখিল রঞ্জন (২০১৮)। সংস্কৃত মঞ্জুষা (ব্যাকরণ)। গোপালগঞ্জ: দেববাণী প্রকাশনী",
+      "Macdonell, Arthur A (2003). A Sanskrit Grammar For Students. New Delhi: Motilal Banarsidass",
+      "Bhadarkar, R.G (2001). First Book of Sanskrit Grammar. Bombay: Keshav Bhikaji Dhawale",
+      "Shastri, Janakinath (1997). Helps to the study of Sanskrit. Calcutta",
+      "Shastri, Nagendranath (1985). Modern Sanskrit Grammar and Composition. Calcutta"
+    ]
+  },
+  {
+    "id": "sanskrit-211307",
+    "departmentId": "sanskrit",
+    "yearId": "1",
+    "code": "211307",
+    "title": "Sanskrit Story Literature",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "The course is comprised of introduction to Sanskrit story literature and its moral instruction. This course has two text books. One is Panchatantram written by Vishnusharman and another is Hitopadesham written by Narayana. Panchatantram has five tantras. Out of five tantras 'Mitraprapti' and 'Aparikshitakaraka' and Hitopadesham are included into this course.",
+    "objectives": [
+      "To learn the basic ideas of moral education;",
+      "To learn the history of Sanskrit story literature;",
+      "To know the importance of Sanskrit story literature;",
+      "To know the technical terms of Sanskrit story literature;",
+      "To know about the Panchatantram;",
+      "To know about the Hitopadesham;",
+      "To identify the purpose of writing the history of Panchatantram and Hitopadesham;",
+      "To be able to speak and write in Sanskrit language."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Student will avil the basic ideas of moral education.",
+        "mappedPlos": ["PLO1", "PLO6"]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Student will learn the history of Sanskrit story literature;",
+        "mappedPlos": ["PLO3", "PLO4"]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Student will know the importance of Sanskrit story literature;",
+        "mappedPlos": ["PLO4"]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Student will know the technical terms of Sanskrit story literature;",
+        "mappedPlos": ["PLO6"]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Student will learn the history of Panchatantram;",
+        "mappedPlos": ["PLO3"]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Student will learn the history of the Hitopadesham;",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO-7",
+        "text": "Student will identify the purpose of writing the history of Panchatantram and Hitopadesham;",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO-8",
+        "text": "Student will develop the reading and writing skills in Sanskrit language.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4"]
+      }
+    ],
+    "prescribedTexts": [
+      {
+        "author": "Vishnusharman",
+        "works": [
+          "Panchatantram (Mitraprapti and Aparikshitakaraka)"
+        ],
+        "marks": null
+      },
+      {
+        "author": "Narayana",
+        "works": [
+          "Hitopadesham"
+        ],
+        "marks": null
+      }
+    ],
+    "outline": [
+      {
+        "unit": "01",
+        "topic": "The basic ideas of moral education",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "02",
+        "topic": "Introductory discussion of History and Importance of Sanskrit Story Literature",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion and Minute paper"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "03",
+        "topic": "Learn about the history of Sanskrit story literature",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and teacher feedback"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "04",
+        "topic": "Introductory discussion of Panchatantram-1",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "05",
+        "topic": "Introductory discussion of Panchatantram-2",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions and Q & A"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "06",
+        "topic": "Introductory discussion of Panchatantram-3",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "07",
+        "topic": "Introductory discussion of Hitopadesham-1",
+        "hours": null,
+        "teachingStrategies": [
+          "Idea Lineup Group discussion",
+          "and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "08",
+        "topic": "Introductory discussion of Hitopadesham-2",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "09",
+        "topic": "Introductory discussion of Hitopadesham-3",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Identify the purpose of writing the history of Panchatantram and Hitopadesham;",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-6",
+          "CLO-7",
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Develop the reading and writing skills in Sanskrit language.",
+        "hours": null,
+        "teachingStrategies": [
+          "Minute paper",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-4",
+          "CLO-7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "ভৌমিক, দুলাল [অনূদিত] (২০১০)। বিষ্ণুশর্মা, পঞ্চতন্ত্রম্। ঢাকা: সাহিত্য বিলাস",
+      "চক্রবর্তী, সত্যনারায়ণ [সম্পা.] (২০১০)। হিতোপদেশ। কলকাতা: পুস্তক বিপণি",
+      "বসু, প্রসূন [সম্পা.] (১৯৭০)। সংস্কৃত সাহিত্য সম্ভার (খণ্ড-১৫)। কলকাতা: নবপত্র প্রকাশনী",
+      "ভট্টাচার্য, বিমানচন্দ্র (২০১৮)। সংস্কৃত সাহিত্যের রূপরেখা। কলকাতা: জি.এস পাবলিকেশন",
+      "চক্রবর্তী, জাহ্নবীকুমার (১৯৩০)। প্রাচীন ভারতীয় সাহিত্য ও বাঙালীর উত্তরাধিকার (২য় খণ্ড)। কলকাতা: ডি.এম লাইব্রেরী",
+      "বন্দ্যোপাধ্যায়, সুরেশচন্দ্র (১৮৯৬)। সংস্কৃত সাহিত্যের ভূমিকা। কলকাতা: পুস্তক বিপণি",
+      "Macdonell, A.A (1997). A History of Sanskrit Literature. New Delhi: Motilal Banarsidass",
+      "Winternitz, M. (1991). A History of Indian Literature. New Delhi: Motilal Banarsidass",
+      "Keith, A.B (1993). A History of Sanskrit Literature. New Delhi: Motilal Banarsidass",
+      "De, S.K & Dasgupta, S.N (1974). History of Sanskrit Literature. New Delhi: Motilal Banarsidass"
+    ]
+  },
+  {
+    "id": "sanskrit-211011",
+    "departmentId": "sanskrit",
+    "yearId": "1",
+    "code": "211011",
+    "title": "History of Bangla Language and Practical Bangla",
+    "titleBn": "বাংলা ভাষার ইতিহাস ও ব্যবহারিক বাংলা",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "কোর্সের যৌক্তিকতা: বাংলা ভাষার ইতিহাস সম্পর্কে জ্ঞাত হওয়া এই ভাষার সাহিত্যের শিক্ষার্থীদের জন্য খুবই গুরুত্বপূর্ণ। এই ভাষার জন্য উদ্ভব ও বিবর্তন ইতিহাস এবং প্রায়োগিক জ্ঞান লাভের মাধ্যমে শিক্ষার্থীদের একদিকে যেমন প্রজ্ঞা সম্ভব অপরদিকে একই ব্যবহারিক প্রয়োগে ভাষাগত উৎকর্ষের সঙ্গে ভবিষ্যত কর্মসংস্থানের জন্য প্রস্তুতি গ্রহণ সম্ভব।",
+    "objectives": [
+      "শিক্ষার্থীদেরকে বাংলা ভাষার ইতিহাস সম্পর্কে জ্ঞাতকরণ এবং ব্যবহারিক পর্যায়ে এই ভাষার গুরুত্বপূর্ণ বেশ কিছু দিকের পাঠদান এবং দক্ষতা বৃদ্ধিকরণ।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "শিক্ষার্থীরা বাংলা ভাষার ইতিহাস সম্পর্কে পরিচ্ছন্ন ধারণা লাভ করবে।",
+        "mappedPlos": ["PLO1", "PLO2"]
+      },
+      {
+        "id": "CLO2",
+        "text": "বাংলা ভাষার ব্যবহারিক বিভিন্ন দিক সম্পর্কে সুস্পষ্ট ধারণা লাভ করবে।",
+        "mappedPlos": ["PLO2"]
+      },
+      {
+        "id": "CLO3",
+        "text": "বাংলা ভাষা ও ব্যাকরণ অধ্যয়নের বিভিন্ন মাত্রা সম্পর্কে কুশলতা অর্জন করবে।",
+        "mappedPlos": ["PLO1", "PLO2"]
+      },
+      {
+        "id": "CLO4",
+        "text": "মানসম্মত গদ্য লিখতে ও সম্পাদনা করতে পারবে।",
+        "mappedPlos": ["PLO1", "PLO2", "PLO6"]
+      },
+      {
+        "id": "CLO5",
+        "text": "বাংলা ভাষা বিশ্লেষণ ও চর্চার মাধ্যমে জাতীয় ও আন্তর্জাতিক বাস্তবতা গভীরভাবে উপলদ্ধি করার ক্ষমতা লাভ করতে সমর্থ হবে।",
+        "mappedPlos": ["PLO2"]
+      },
+      {
+        "id": "CLO6",
+        "text": "ব্যবহারিক বাংলা ভাষার দক্ষতামূলক প্রয়োগে সরকারি/বেসরকারি মিডিয়ায় কর্মসংস্থান সন্ধানের যোগ্যতা অর্জন করতে পারবে।",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [
+      {
+        "author": "বাংলা ভাষার ইতিহাস",
+        "works": [
+          "ইন্দো-ইউরোপীয় মূল ভাষা থেকে বাংলা ভাষা পর্যন্ত ক্রমধারা। বাংলা ভাষার উৎপত্তিবিষয়ক বিভিন্ন মত। নব্য ভারতীয় আর্যভাষাসমূহের প্রাচ্য শাখা। প্রাচীন বাংলা থেকে আধুনিক বাংলা পর্যন্ত বিভিন্ন স্তর। বাংলা ভাষায় আর্য ও বৈদেশিক প্রভাব। বাংলা উপভাষা।"
+        ],
+        "marks": 50
+      },
+      {
+        "author": "ব্যবহারিক বাংলা",
+        "works": [
+          "যুক্তাক্ষর গঠন ও বর্গের পরিবর্তিত রূপ, বাংলা বানান সংস্কারের নানা উদ্যোগ, প্রমিত বাংলা বানানের নিয়ম, বাংলা বর্ণমালা ও বানানের কিছু সমস্যা ই ( ), ঈ  )-র ব্যবহার ণ-ত্ব বিধান, ষ-ত্ব বিধান, সন্ধি, স্বরসন্ধি, ব্যঞ্জন সন্ধি, বিসর্গ সন্ধি, সমাস, কারক, বিরাম চিহ্নের ব্যবহার, বাংলা ভাষার প্রয়োগ ও অপপ্রয়োগ, বাংলা পরিভাষা, সাধু ও চলিত রীতি। প্রতিবর্ণীকরণ, পত্রলিখন, প্রতিবেদন রচনা, জীবনবৃত্তান্ত লিখন, সার-সংক্ষেপণ, প্রবন্ধ লিখন ও কার্যবিবরণী লিখন।"
+        ],
+        "marks": 50
+      }
+    ],
+    "outline": [
+      {
+        "unit": "CLO1",
+        "topic": "শ্রেণি পাঠদান (Class Lecture)",
+        "hours": null,
+        "teachingStrategies": [
+          "শ্রেণি পাঠদান (Class Lecture)"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "CLO2",
+        "topic": "শ্রেণি পাঠদান (Class Lecture)",
+        "hours": null,
+        "teachingStrategies": [
+          "শ্রেণি পাঠদান (Class Lecture)"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "CLO3",
+        "topic": "পারস্পরিক আলোচনা",
+        "hours": null,
+        "teachingStrategies": [
+          "পারস্পরিক আলোচনা"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "CLO4",
+        "topic": "অর্পিত কাজ (অ্যাসাইনমেন্ট)",
+        "hours": null,
+        "teachingStrategies": [
+          "অর্পিত কাজ (অ্যাসাইনমেন্ট)"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "CLO5",
+        "topic": "দলগত পর্যালোচনা",
+        "hours": null,
+        "teachingStrategies": [
+          "দলগত পর্যালোচনা"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "আজাদ, হুমায়ুন (১৯৯২)। কতো নদী সরোবর বা বাঙলা ভাষার জীবনী। ঢাকা: আগামী প্রকাশনী",
+      "চক্রবর্তী, নীরেন্দ্রনাথ (২০১৪)। বাংলা কী লিখবেন কেন লিখবেন। কলকাতা: আনন্দ পাবলিশার্স",
+      "ঠাকুর, রবীন্দ্রনাথ ()। বাংলা ভাষা-পরিচয়: শব্দতত্ত্ব।",
+      "বাংলা একাডেমি প্রকাশিত: প্রমিত বাংলা বানানের নিয়ম (সর্বশেষ সংস্করণ)",
+      "ভট্টাচার্য, সুভাষ (২০১৫)। তিষ্ঠ ক্ষণকাল। কলকাতা: আনন্দ পাবলিশার্স",
+      "মজুমদার, পরেশচন্দ্র (২০১৫)। বাংলা ভাষা পরিক্রমা (১-২ খণ্ড)। কলকাতা: দে'জ পাবলিশিং",
+      "মামুদ, হায়াৎ (২০১৮)। বাংলা লেখার নিয়মকানুন। ঢাকা: প্রতীক প্রকাশনা সংস্থা",
+      "শরীফ, আহমদ, আনিসুজ্জামান ও অন্যান্য (২০১৬)। বাংলা ভাষার প্রয়োগ ও অপপ্রয়োগ। ঢাকা: বিভা",
+      "শহীদুল্লাহ, মুহম্মদ (২০২৩)। বাঙ্গালা ভাষার ইতিবৃত্ত। ঢাকা: মাওলা ব্রাদার্স",
+      "সেন, সুকুমার (২০২৩)। ভাষার ইতিবৃত্ত। কলকাতা: আনন্দ পাবলিশার্স",
+      "হক, মাহবুবুল (২০২৩)। বাংলা বানানের নিয়ম। ঢাকা: সাহিত্য প্রকাশ"
+    ]
+  },
+  {
+    "id": "sanskrit-212009",
+    "departmentId": "sanskrit",
+    "yearId": "1",
+    "code": "212009",
+    "title": "Introducing Sociology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed to provide foundational knowledge of sociology as a social science.",
+      "It will explain key concept, principles and perspectives in sociology.",
+      "It will highlight various structural issues like major social institutions, social classes, inequality,, population and urbanization.",
+      "Besides this, the course helps the students to develop sociological thinking to understand society and human behavior."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will be demonstrating knowledge about preliminary ideas of sociology.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "They will be informed about the contributions of sociologists.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "They will apply several procedures of scientific social research.",
+        "mappedPlos": ["PLO5"]
+      },
+      {
+        "id": "CLO4",
+        "text": "They will explain various terms of culture and cultural diversity in society.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Students will get knowledge about different types and evolution of society.",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will know both about social institutions and various factors which contribute to social stratification and mobility within society.",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO7",
+        "text": "They will recognize different social problems of Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO8",
+        "text": "They will be able to analyse the influences of social forces on individual behaviour and social change which happens globally.",
+        "mappedPlos": ["PLO1"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Definition, Scope and Development of Sociology: Definition of Sociology, Nature and scope of Sociology, Emergence of Sociology, Importance of Sociology as a science, Value freeness of sociology, relation with other scientific subjects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Founding thinkers and major theoretical perspectives: Auguste Comte, Karl Marx, Herbert Spencer, Emile Durkheim, Max Weber, Functionalist, conflict and Interactionist perspectives.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment and Group discussion"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Major Methods and Techniques of Sociology: Social research, Qualitative and Quantitative techniques, Survey method, Comparative Method, historical method, Scientific method, Case study, FGD, Interviews, Observation, and Experiments. Ethics in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Fieldwork and Group presentation"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Culture, Society and Civilization: Meaning and characteristics of culture, elements of culture and cultural change, Cultural lag, civilization, culture and civilization, community, organization and group.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Evolution and different types of society: Hunting and food gathering society, Horticultural society, Agricultural Society, Industrial society, Primitive communism, Slavery, Feudal, Capital, Socialism, Different types of capitalism, Socialism and modern communism,",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Social Institutions: Marriage and family, education, religion, economy and state. Characteristics and functions of each institution. Changing nature of institutions in modern society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Social problems and Inequality: Nature of social problems, Population problem, poverty, unemployment, crime and deviance, corruption, drug addiction, over-urbanization.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social inequality and forms of stratification: caste, class race and gender. Theories of and Social mobility. Social Interaction and Social Change: Social interaction and exchange, socialization, Causes of Social Change, theories of Social Change, technology and inequality Social Change, globalization and its impact. Postmodern and postindustrial society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Giddens, A. (2009). Sociology (6th ed.). The Polity Press. Actual",
+      "Goldthorpe, J. E., & Goldthorpe, J. E. (1985). An introduction to sociology. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Haralambos, M., &Holborn, M. (2013) Sociology: Themes and Perspectives, Harper Collins publications.",
+      "Ritzer, G., & Murphy, W. W. (2019). Introduction to sociology. SAGE publications.",
+      "Schaefer, R., T. (2012). Sociology: A Brief Introduction (10th ed.). McGraw-Hill.",
+      "Stolley, K. S. (2005). The basics of sociology. (1st ed.) Greenwood Press.",
+      "Turner, B. S. (1999). Classical Sociology. (91st ed). Sage Publicatio[n.",
+      "সেন, রঙ্গলাল, (১৯৯৭) বাংলাদেশের সামাজিক স্তরবিন্যাস, (২য় সংস্করণ), নিউ এজ পাবলিকেশনস, ঢাকা।"
+    ]
+  },
+  {
+    "id": "sanskrit-211909",
+    "departmentId": "sanskrit",
+    "yearId": "1",
+    "code": "211909",
+    "title": "Introduction to Political Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To absorb the basic concepts of political organization and their composition, functions and institutional structures;",
+      "To identify various forms of government and organs of the state;",
+      "To identify and explain the central principles, institutions, procedures, and decision-making processes of the political system;",
+      "To evaluate the basic strengths and weaknesses of the political systems of the Western World;",
+      "To give knowledge about the theoretical and practical role of state, their governmental organs and the relationship among legislatures, executives and judiciaries."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "understand the basic concept of political organizations, relations and functions of institutional structure;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "think critically why countries choose different mechanisms and institutions for governing and why these choices are important;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "develop a sound knowledge about the major concepts, and tools of political science and the relationships among organs of the government and their application in different countries.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introducing Political Science, Definition, Scope, Nature, State and Society, State and Government, Theories of the Origin of State. Fundamental Concepts: Sovereignty, Law, Liberty, Rights, Nation, Nationalism, and Internationalism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Constitution: Definition, Necessity, Methods of Establishing Constitution, Characteristics of a Good Constitution, supremacy of the Constitution, amendment process.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Democracy and Forms of Government: Dictatorship, Parliamentary and Presidential, and Unitary and Federal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Organs of State: Legislature-Its Importance and Functions, Unicameral and Bi-cameral Legislature, Decline of the Power of the Legislature; Executive Its Importance and Functions, Growing Power of the Executive, Cabinet Dictatorship; Judiciary Its Importance and Functions, Independence of Judiciary, Judicial Review.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Separation of Powers, Representation: Proportional and Majoritarian Representation, and Consociationalism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Political party: Origin and development of Political parties, Coalition Politics, Functions of Pressure Groups, Difference between Political Parties and Pressure Groups, Bureaucracy and Pressure Groups.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Public Opinion: Its Meaning, and Significance State and Civil Society, Governance, Good Governance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ball, A. R. & Peters B. G. (2000). Modern Politics & Government, New York, Seven Bridges Press.",
+      "Islam, M. (2005). Constitutional law of Bangladesh, BILIA, Dhaka.",
+      "James Q. Wilson. (1995). Political Organizations, Princeton, Princeton University Press.",
+      "Josep M. C. (2003). Political Institutions, Oxford, Oxford University Press.",
+      "Laski H. J. (1967). A Grammar of Politics. (5th ed.). New York, Harper Collins Publishers Ltd.",
+      "Lijphart A. (1977). Democracy in Plural Societies: A Comparative Exploration, New Haven, Yale University Press.",
+      "Lijphart A. (2008). Thinking about Democracy: Power Sharing and Majority Rule in Theory and Practice, Abingdon, Routledge.",
+      "March, J.G. & Olsen, J.P. (1989), Rediscovering Institutions: The Organizational Basis of Politics, New York, Free Press.",
+      "Wilson, J. Q. (1995). Political organizations. Princeton University Press."
+    ]
+  },
+  {
+    "id": "sanskrit-219901",
+    "departmentId": "sanskrit",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh; Language, Culture, and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity.",
+      "By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation.",
+      "The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities.",
+      "Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal, Bengal Under Muslim Rulers: Society, Culture, and Religion, Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society, Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism, Bengal Renaissance, Reforms in Hindu Society, New Forms in Bengali Literature and Culture, The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures, reading, and assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905), Hindu-Muslim Disagreements, Formation of the All India Muslim League (AIML), Muslim Shahitya Samaj, Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society, Growth of Religion-based Identity, Politics of Hindutva and the Two-Nation Theory, Spread of Communalism in Society, The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement, Political, Economic, and Cultural Aspects, Growth of Vernacular Nationalism, Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion, From Ancient Times to the Present, The Role of the Bengali Language in Shaping Identity, The Language Movement of 1952 and Its Long-term Impact on National Consciousness, The Influence of Religion on Bengali Identity, The Impact of Socio-political Movements on Identity Formation, The Liberation War of 1971, Contemporary Debates on Bengali Identity, The Role of Youth in Redefining Identity, The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and thematic assignments"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan, Six (6) Points Movement, Uprising of 1969, The 1970 General Elections, The Non-cooperation Movement and the Declaration of Independence, The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman, The Liberation War of 1971, Genocide and Resistance, The Role of the Mukti Bahini, Post-independence Challenges, Nation-building, Political Instability, Mass Uprisings and Democratic Movements, The Anti-autocracy Movement of the 1980s, The 1990s Movement for Democracy and Afterwards, The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures, group discussions, and thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh, Historical Presence, Cultural Practices, Land Rights and Cultural Assimilation, Contributions and Sacrifices, Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture, From Ancient Traditions to Modern Expressions, The Role of Literature, Music, and Art in Shaping Bengali Identity, Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons, The Impact of Globalization on Bengali Culture, The Revival of Traditional Arts, The Role of Youth in Cultural Innovation, Urbanization, Environmental Changes, The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures, documentary screening, and thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. Dhaka: University Press Limited.",
+      "Ahmed, R. (1981). The Bengal muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengali frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. New York, NY: Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath. (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "sanskrit-219903",
+    "departmentId": "sanskrit",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work. Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education Information Processing Cycle. Classification of Computers The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures and Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border Layout: Page setup, print",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab, and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook) Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Applications Presentation Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes Prepare a Presentation: Slide creating, editing, theme, background, inserting pictures, Run slide show, elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDOS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Model, TCP/IP Reference protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam- Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, basic AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn,etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Practical Demos, Assignments, Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "sanskrit-219904",
+    "departmentId": "sanskrit",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "Assemble different hardware Install different software Operate the computer - Drive, folder and file management Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic.; Formatting the slides & using different tools.; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Use of email; Access information from the internet, use a search engine.; Use of virtual drive for collaboration; Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab, Hands-on, Group Work, Discussion"
+        ],
+        "clos": [
+          "CLO 7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

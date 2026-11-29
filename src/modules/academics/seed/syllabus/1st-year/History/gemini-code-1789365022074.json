@@ -1,0 +1,1734 @@
+[
+  {
+    "id": "history-211503",
+    "departmentId": "history",
+    "yearId": "1",
+    "code": "211503",
+    "title": "Introduction to History and Historiography",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course includes history fundamental theories and concepts, main principles in historical writing such as objectivity, facts and evidences, the different branches in school of thoughts in history study as well as historical methods and causation in history. It also covers the development of historiography and a discussion on great works of selected world historians since the ancient period.",
+    "objectives": [
+      "teach the students about the significance of history as an academic subject.",
+      "To develop students' ability to define major historical concepts and principles and to practice history methodology in historical research and writings.",
+      "Fundamental knowledge in historiography for furthering studies in history related disciplines.",
+      "To demonstrate the growth and development of human civilization, socio-economic and political changes throughout the ages as described by different historians."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "define the concept and philosophy of history;",
+        "mappedPlos": [
+          "PLO 3"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "recognize the difference branches in schools of thoughts of history;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "explain the key concepts in history methodological research and writing; and",
+        "mappedPlos": [
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "use history research method to develop historical facts.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Meaning and definition of History. (a) Origin of the term 'History' (b) Problems of universal definition, main characteristics, a working definition of history as 'Res Gestae' or the record of the past actions of mankind with special reference to the interaction between man and his environment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Periodization and chronology in History. (a) Pre-history, Proto- history and Historical periods; (b) A. D. and B. C.; decade, century and millennium.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "3",
+        "topic": "Different branches of history: political, social, economic and cultural (including art).",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "4",
+        "topic": "Nature of history: different views on the nature of history, history perceived as art, science and social science, specific characteristics of history as a branch of knowledge.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "History and other social sciences: Elementary Approach (a) History and Economics; (b) History and Political Science; (c) History and Sociology; (d) History and Geography; (e) History and Psychology; (f) History and Statistics; (g) History and Ethics.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "6",
+        "topic": "Historical methods: methods of historical investigation based on available source materials, classification of historical sources, steps of historical research, search for sources, inference from sources and synthesis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Historian and his facts: facts and their interpretation, two major components of history and different views on their relative importance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "8",
+        "topic": "Causation in history: causation in history as a reflection of the cause-effect relationship of events in reality, determinism and historical inevitability, chance factors or accidents in history, role of the individual in history; role of people in history.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "9",
+        "topic": "Some great historians: Greek Historigraphy: Herodotus, Thucydides; Roman Historigraphy: Levi, Tesitus; Muslim Historigraphy: Origin and development of Muslim Historigraphy. Ibn Khaldun, Minhaj-us-Siraj, Ziauddin Barani, AbulFazle, Momtaj Uddin Tarafdar.; Indian Historigraphy: Kalhana, Sandhyakar Nandi, William Hunter, Ramaes Chandra Majumder. Sir JadunathSarker, Prof Abdul Karim, A.F.MSalauddin Ahmed.; European Historigraphy: Reni Decarte, G. Vico, Auguste, Leopold Von Ranke, Karl Marx, Arnold Toynbee.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Carr, E. H. (1961). What is history? Macmillan, London.",
+      "Collingwood, R. G. (1946). The idea of history. Oxford University Press, UK.",
+      "Marwick, A. (1970). The nature of history. Macmillan, London.",
+      "Sreedharan, E. (2000). A textbook of historiography: 500 B.C. to A.D. 2000. Orient Blackswan, Hyderabad.",
+      "Walsh, W. H. (1951). An introduction to the philosophy of history. Hutchinson University Library, London.",
+      "হোসেন, এম দেলওয়ার (১৯৯৩)। ইতিহাসতত্ত্ব। ঢাকা। বাংলা একাডেমী।",
+      "কার, ই. এইচ. (মূল)। (অনুবাদ: দত্ত, স. ও পলিত, স.) (১৯৯১)। কাকে বলে ইতিহাস। কালকতা। কে পিবাগচীঅ্যান্ড কোম্পানী।",
+      "তরফদার, মমতাজুর রহমান (১৯৮১)। ইতিহাস ও ঐতিহাসিক। ঢাকা। বাংলা একাডেমী।"
+    ]
+  },
+  {
+    "id": "history-211505",
+    "departmentId": "history",
+    "yearId": "1",
+    "code": "211505",
+    "title": "History of Bengal (from earliest time to 1204)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course examines historical development of Bengal before 1204. It includes the political and social changes of the communities since the prehistory period to 11 Centuries under various rulers and political regimes. The geographical features of the region will be analyzed to find elements which influenced the historical development of the region up to Gupta period.",
+    "objectives": [
+      "The purpose of this course is to demonstrate how condition of Bengal continued to change despite internal conflict. Despite the odds the socio-economic conditions of Bengal underwent a significant improvement during the ancient period."
+    ],
+    "outcomes": [
+      {
+        "id": "1",
+        "text": "describe the historical background of the region;",
+        "mappedPlos": [
+          "PLO 3"
+        ]
+      },
+      {
+        "id": "2",
+        "text": "familiarize themselves with the sources of ancient history of Bengal;",
+        "mappedPlos": [
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "3",
+        "text": "assess the significance development of administrative, social, political, economic and cultural conditions of Bengal during this period;",
+        "mappedPlos": []
+      },
+      {
+        "id": "4",
+        "text": "interpret historical facts on the rise and fall of the dynasty and regimes;",
+        "mappedPlos": []
+      },
+      {
+        "id": "5",
+        "text": "explain the elements that contributed to the rise and fall of the kingdoms & a good grasp of the history of ancient Bengal would enable them to interpret events of medieval and modern Bengal.",
+        "mappedPlos": [
+          "PLO 3"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Geographical features of Bengal: their influence and location- identification of ancient Janapadas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Sources: dearth of literary sources leads to our reliance on epigraphic sources, copper-plates, and coins.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "3",
+        "topic": "Outline of Bengal history up to the Gupta period: pre-history, evidence from PanduRajar Dhibi, Bengal in classical literature, MahasthanaBrahmiinscription and the evidence of Maurya rule in Bengal.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "4",
+        "topic": "Gupta rule in Bengal: evidence, the process of Gupta occupation, original home of the Guptas, Gupta administration in Bengal; importance of Gupta rule.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Sasanka: rise to power, expansion of empire, involvement in northern Indian politics, estimate.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "6",
+        "topic": "The rise of the Palas: the period of Matsyanyam, Gopala's accession to the throne, nature of his occupation.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "7",
+        "topic": "Pala rule in Bengal: A. Period of ascendancy: the reigns of Dharmapala and Devapala, tripartite struggle for the supremacy over northern India, achievements of Dharmapala and Devapala. B. Decline and revival: the empire at the accession of Mahipala I, Mahipala I's achievements and the extent of his empire, the implication of his Sarnath inscription. C. The final phase: Mahipala II and the Samanta rebellion of northern Bengal, causes and nature of the rebellion in the light of the Ramacharitam, Rampala, northern Bengal retrieved. D. The Glories of the Pala period.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "South-East Bengal's separate political entity: the Devas and the Chandras, the coming of theChandras to power; achievements of Srichandra.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "9",
+        "topic": "Sena rule in Bengal: rise under Vijaysena in the light of the Deopara Prasasti, Vallalasena and Laksmanasena",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Administration in the ancient period: administrative divisions, important officials and theirfunctions; land administration.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Society, economy and cultural conditions of the ancient Bengal.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chakrabarti, D. K. (1992). Ancient Bangladesh. Oxford University Press.",
+      "Chowdhury, A. M. (1967). Dynastic history of Bengal. Asiatic Society of Pakistan, Dacca.",
+      "Majumdar, R.C. (1948). History of Bengal (Vol. 1 & 2). University of Dhaka, Dhaka.",
+      "Majumdar, R.C. (1980). History of ancient Bengal. Bharadwaj. Iii, Calcutta.",
+      "Paul, P. L. (1939). The early history of Bengal. Indian Research Institute, Calcutta.",
+      "Monahan, F. J. (1925). The early history of Bengal. Oxford University Press, London.",
+      "Ray, N. (1994). History of the Bengali people (Ancient period). Orient BlackSwan.",
+      "ইসলাম, সিরাজুল (সম্পা.), (২০০৩)। Banglapedia (Vols. 1-10)। ঢাকা। এশিয়াটিক সোসাইটি।",
+      "মজুমদার, রমেশচন্দ্র (১৯৯৮)। বাংলাদেশের ইতিহাস (প্রথমখন্ড)। শ্রীসুরজিৎচন্দ্র দাস।",
+      "রায়, নীহাররঞ্জন (১৯৪৯)। বাংলার ইতিহাস: আদিপর্ব। দি বুক এম্পোরিঅম।",
+      "সেন, দিলীপচন্দ্র (১৯৩১)। পাল-পর্ব যুগের বঙ্গদেশ। কলকাতা। কলকাতা বিশ্ববিদ্যালয়।",
+      "সেন, দীনেশচন্দ্র (১৯০৯)। পাল-সেনযুগের বঙ্গদেশ। কলকাতা। কলকাতা বিশ্ববিদ্যালয়।"
+    ]
+  },
+  {
+    "id": "history-211507",
+    "departmentId": "history",
+    "yearId": "1",
+    "code": "211507",
+    "title": "History of South Asia upto 1526 (Selected Topics)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course surveys the civilizations of Indian ancient kingdoms. It begins with the civilizations at Indus Valley. The discussion continues with the rise of Buddhism and Jainism, the emergence of Mauryan and Gupta Empires and ended until the era of Delhi Sultanate.",
+    "objectives": [
+      "This course aims at projecting socio-political and economic conditions of the Indian people under different rulers. It tries to demonstrate that despite a number of unsettles phases, created by internal strife and foreign invasions, Indian society continued to develop."
+    ],
+    "outcomes": [
+      {
+        "id": "1",
+        "text": "familiarize themselves with the sources of ancient history of South Asia;",
+        "mappedPlos": []
+      },
+      {
+        "id": "2",
+        "text": "discuss the uniqueness of multi-cultural and religious practices in the region;",
+        "mappedPlos": []
+      },
+      {
+        "id": "3",
+        "text": "analyse the various causes which contributed to the rise and fall of the kingdoms in south Asia; and",
+        "mappedPlos": [
+          "PLO 3",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "4",
+        "text": "use historical facts and lessons to formulate a conflict resolutions path on current misunderstanding in inter-ethnic communications.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Geographical divisions of South Asia, influence of geography and environment on South Asian History",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Sources of ancient & medieval Indian history",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "3",
+        "topic": "Indus Valley and Vedic civilizations",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "4",
+        "topic": "Orgin of Religious in Indian Subcontinent: Buddhism and Jainism",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "5",
+        "topic": "Sixteen Mahajanapadas, political, social religious andeconomic conditions during the pre-Buddha Age, the rise of Magadha",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "The Macedonian invasions of north India and their results",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "7",
+        "topic": "The Mauryan Empire: sources of Mauryan history, Chandragupta Maurya, Emperor Ashoka, administrative system",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "8",
+        "topic": "Post-Mauryan South Asia: Sakas and Kushanas",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "9",
+        "topic": "The Gupta Empire: rise of the Guptas, Chandraguptal, Samudragupta, Chandragupta II (Vikramaditya of the Legend), the account of Fa-hien, Gupta administration, Gupta civilization, Golden Age of ancient India, downfall of the Guptas",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Northern India after the Guptas: Pushpahuti of Thanewar- Prabhakaravardhana, Harshavardhana",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "11",
+        "topic": "Arab conquest of Sind",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "12",
+        "topic": "Turkish invasion of north India: conquest of Sultan Mahmud, Muhammad Ghuri and the beginning of Muslim rule",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "13",
+        "topic": "The Delhi Sultanate: the early Turks, the Khaljis, Tughlaqs, the Sayyids and the Lodis",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "14",
+        "topic": "The administrative system during the Sultanate period: economic condition and culture",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "15",
+        "topic": "Downfall of the Delhi Sultanate",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Jaffar, S. M. (1940). Medieval India. S Muhammad Sadiq, Peshawar city.",
+      "Maiti, Provatanu. (1998). Studies in ancient India. Shreedhar Prakashani, Kolkata.",
+      "Majumdar, R. C. (1977). Ancient India. University of Calcutta",
+      "Ray Chowdhury, H. C. (2006). Political history of ancient India. Cosmo Publications, New Delhi.",
+      "Wheeler, R. E. M. (1968). The Indus Civilization. Eustor Road, Cambridge University Press, London.",
+      "করিম, আবুল (২০১৯)। ভারতীয় উপমহাদেশের ইতিহাস: মুসলমান আমল। ঢাকা। জাতীয় সাহিত্য প্রকাশ।",
+      "প্রসাদ, ঈশ্বরী (২০০৫)। মধ্যযুগের ভারতের ইতিহাস সুলতানী আমল, (প্রথমপর্ব)। ঢাকা। দিব্য প্রকাশ।",
+      "মাইতি, প্রভাতাংশু (২০১০)। ভারতের ইতিহাস পরিক্রমা। কালকাতা। শ্রীধরপ্রকাশনী।",
+      "হাবিবুললাহ, এ. বি. এম (২০০৪)। ভারতে মুসলিম শাসনের বুনিয়াদ। ঢাকা। বাংলা একাডেমী।"
+    ]
+  },
+  {
+    "id": "history-211509",
+    "departmentId": "history",
+    "yearId": "1",
+    "code": "211509",
+    "title": "Political and Cultural History of Islam upto 1258",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course surveys the emergence of Islam in West Asia. It started with the discussion on Arabia before Islam and the coming of Islam in the 7th Century. It will discuss the social, economic, religious and political development under the leadership of the Prophet Muhammad at Madinah. Subsequently, the discussion will be extended to the era of Khulafa' ArRashideen, the Umayyad Dynasty and the Abbasid period. This course ends in the era of the Crusades with a focus on political and diplomatic changes over the period.",
+    "objectives": [
+      "This course aims to develop students' wider knowledge on religious history especially Islam as a part of their life. Students are expected to show an understanding of their own history from a historical perspective and analysis."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "discuss the origins of Islam from a historical perspective;",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "compare the life conditions and structure before and after Islam in Arabia;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "analyze the changes brought by Islam into the Arab civilization and the muslin world including in Bangladesh; and",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "evaluate impact of Islam on humankind whilst conclude the rise and falls of the Islamic kingdoms.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Per-Islamic Dark Age in Arabia: social, political, economic and religious conditions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Life and activities of the Prophet Mohammad (Sm): foundation of Islam in Arabia, new society and administration in Madina.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "3",
+        "topic": "The Khilafat: Hazarat Abu Bakar, Hazrat Umar Faruque, HazratUthman and Hazrat Ali; territorial expansion, politics and society during the Khilafat.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "The Umayyads a. Foundation of Umayyad Dynasty b. Administration of Muawiyah and Abdul Malik c. Muslim expansion: Walid I and Hajaj-Bin-Yusuf d. Umar-Bin-Abdul Aziz and the later Umayyad e. Umayyad administration and Society. f. Development of science, art and culture g. Downfall of the Umayyad dynasty",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "The Abbasids a. Foundation of Abbasid Dynasty b. Administration of Al-Mansur c. KhalifaHarun-Al-Rashid and the Golden Age of Bagdad d. Civil War: Amin and Mamun. e. The later Abbasids f. Abbasid administration g. Social and economic life during the Abbasids h. Education system, science, art and architecture i. Downfall of Bagdad",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A Session"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ali, S. A. (1902). The Spirit of Islam; or, The life and teachings of Mohammed. Calcutta, S. K. Lahiri & Co., India.",
+      "Ali, S. A. (1921). A Short History of the Saracens. Macmillan, London, England.",
+      "Hell, J. (1925). The Arab Civilization (S. Khuda Bukhsh, Trans.). Heffer & Sons, Cambridge, England.",
+      "Imamuddin, S. M. (1955). A Political History of Muslims (Vol. 1: Prophet and pious caliphs). Najmah Sons, Dacca, East Pakistan.",
+      "Imamuddīn, S. M. (1961). A Political History of Muslim Spain. Najmah Sons, Dacca, Dacca, East Pakistan.",
+      "Kabir, M. (1967). Outlines of Islamic History: From the Rise of Islam to the Fall of Baghdad. Puthighar, Dhaka, Bangladesh.",
+      "Lewis, B. (1950). The Arabs in History. Hutchinson's University Library, London, England.",
+      "আমীর আলী, সৈয়দ (১৯৮৬)। আরব জাতির ইতিহাস (অনুবাদ: আবদুলস্নাহ আল মামুন)। ঢাকা। ইসলামিক ফাউন্ডেশন বাংলাদেশ।",
+      "কবীর, মফিজুল্লাহ (১৯৭৪)। ইসলাম ও খিলাফত। ঢাকা। নওরোজ কিতাবিহস্থান।",
+      "কবীর, মফিজুল্লাহ (২০০৯)। মুসলিম সভ্যতার স্পযুগ। ঢাকা। জাতীয় গন্থ পকাশন।",
+      "রহমান, শেখ মোহাম্মদ লুৎফর (২০০৫)। আরব জাতির ইতিহাস। ঢাকা। ইসলামিক ফাউন্ডেশন বাংলাদেশ।",
+      "হিট্টি, পি. কে. (২০০০)। আরব জাতির ইতিহাস (অনুবাদ: মুহাম্মদ ইসহাক)। ঢাকা। মুক্তধারা।",
+      "হ্যাল, জে. (১৯৯৮)। আরব সভ্যতা (অনুবাদ: ড. মাহবুবুর রহমান)। ঢাকা। বাংলা একাডেমি।"
+    ]
+  },
+  {
+    "id": "history-212009",
+    "departmentId": "history",
+    "yearId": "1",
+    "code": "212009",
+    "title": "Introducing Sociology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed to provide foundational knowledge of sociology as a social science.",
+      "It will explain key concept, principles and perspectives in sociology.",
+      "It will highlight various structural issues like major social institutions, inequality, social classes, population and urbanization.",
+      "Besides this, the course helps the students to develop sociological thinking to understand society and human behavior."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will be demonstrating knowledge about preliminary ideas of sociology.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "They will be informed about the contributions of sociologists.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "They will apply several procedures of scientific social research.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "They will explain various terms of culture and cultural diversity in society.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Students will get knowledge about different types and evolution of society.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will know both about social institutions and various factors which contribute to social stratification and mobility within society.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "They will recognize different social problems of Bangladesh.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "They will be able to analyse the influences of social forces on individual behavior and social change which happens globally.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Definition, Scope and Development of Sociology: Definition of Sociology, Nature and scope of Sociology, Emergence of Sociology, Importance of Sociology as a science, Value freeness of sociology, relation with other scientific subjects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Founding thinkers and major theoretical perspectives: Auguste Comte, Karl Marx, Herbert Spencer, Emile Durkheim, Max Weber, Functionalist, conflict and Interactionist perspectives.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment and Group discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Major Methods and Techniques of Sociology: Social research, Qualitative and Quantitative techniques, Survey method, Comparative Method, historical method, Scientific method, Case study, FGD, Interviews, Observation, and Experiments. Ethics in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Fieldwork and Group presentation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Culture, Society and Civilization: Meaning and characteristics of culture, elements of culture and cultural change, Cultural lag, civilization, culture and civilization, community, organization and group.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Evolution and different types of society: Hunting and food gathering society, Horticultural society, Agricultural Society, Industrial society, Primitive communism, Slavery, Feudal, Capital, Socialism, Different types of capitalism, Socialism and modern communism,",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Social Institutions: Marriage and family, education, religion, economy and state. Characteristics and functions of each institution. Changing nature of institutions in modern society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Social problems and Inequality: Nature of social problems, Population problem, poverty, unemployment, crime and deviance, corruption, drug addiction, over-urbanization. Social inequality and forms of stratification: caste, class race and gender. Theories of inequality and social mobility.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Interaction and Social Change: Social interaction and exchange, socialization, Causes of Social Change, theories of Social Change, technology and Social Change, globalization and its impact. Postmodern and postindustrial society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Giddens, A. (2009). Sociology (6th ed.). The Polity Press.",
+      "Goldthorpe, J. E. (1985). An introduction to sociology. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Haralambos, M., & Holborn, M. (2013). Sociology: Themes and Perspectives. Harper Collins publications.",
+      "Ritzer, G., & Murphy, W. W. (2019). Introduction to sociology. SAGE publications.",
+      "Schaefer, R. T. (2012). Sociology: A Brief Introduction (10th ed.). McGraw-Hill.",
+      "Stolley, K. S. (2005). The basics of sociology (1st ed.). Greenwood Press.",
+      "Turner, B. S. (1999). Classical Sociology (1st ed). Sage Publications.",
+      "সেন, রঙ্গলাল (১৯৯৭)। বাংলাদেশেরসামাজিক স্তরবিন্যাস, (২য়সংস্করণ)। ঢাকা। নিউ এজ পাবলিকেশন্স"
+    ]
+  },
+  {
+    "id": "history-211909",
+    "departmentId": "history",
+    "yearId": "1",
+    "code": "211909",
+    "title": "Introduction to Political Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To absorb the basic concepts of political organization and their composition, functions and institutional structures.",
+      "To identify various forms of government and organs of the state.",
+      "To identify and explain the central principles, institutions, procedures, and decision-making processes of the political system",
+      "To evaluate the basic strengths and weaknesses of the political systems of the Western World;",
+      "To give knowledge about the theoretical and practical role of state, their governmental organs and the relationship among legislatures, executives and judiciaries."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understands the basic concept of political organizations, relations and functions of institutional structure",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Think critically why countries choose different mechanisms and institutions for governing and why these choices are important;",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Develop a sound knowledge about the major concepts, and tools of political science and the relationships among organs of the government and their application in different countries.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introducing Political Science: Definition, Scope, Nature, State and Society, State and Government, Theories of the Origin of State. Fundamental Concepts: Sovereignty, Law, Liberty, Rights, Nation, Nationalism, and Internationalism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Constitution: Definition, Necessity, Methods of Establishing Constitution, Characteristics of a good Constitution, supremacy of the Constitution, amendment process",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Forms of Government: Democracy and Dictatorship, Parliamentary and Presidential, and Unitary and Federal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Organs of State: Legislature-Its Importance and Functions, Unicameral and Bi-cameral Legislature, Decline of the Power of the Legislature; Executive Its Importance and Functions, Growing Power of the Executive, Cabinet Dictatorship; Judiciary Its Importance and Functions, Independence of Judiciary, Judicial Review",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Separation of Powers, Representation: Proportional and Majoritarian Representation, and Consociationalism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Political party: Origin and development of Political parties, Coalition Politics, Functions of Pressure Groups, Difference between Political Parties and Pressure Groups, Bureaucracy and Pressure Groups",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Public Opinion: Its Meaning, and SignificanceState and Civil Society, Governance, Good Governance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ball, A.R., & Peters, B.G. (2000). Modern politics & government.",
+      "Colomer, J. M. (2003). Political institutions. Oxford University Press, Oxford.",
+      "Islam, M. (2005). Constitutional law of Bangladesh. BILIA, Dhaka.",
+      "Laski, H. J. (1967). A grammar of politics (5th ed.). Harper Collins Publishers Ltd, New York.",
+      "Lijphart, A. (1977). Democracy in plural societies: A comparative exploration,",
+      "Lijphart, A. (2008). Thinking about democracy: Power sharing and majority rule in theory and practice. Routledge, Abingdon.",
+      "March, J. G., & Olsen, J. P. (1989). Rediscovering institutions: The organizational basis of politics. Free Press, New York.",
+      "Wilson, J. Q. (1995). Political organizations. Princeton University Press, Princeton.",
+      "Yale University Press, New Haven."
+    ]
+  },
+  {
+    "id": "history-212209",
+    "departmentId": "history",
+    "yearId": "1",
+    "code": "212209",
+    "title": "Principles of Economics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course provides students with fundamental economic principles covering microeconomic and macroeconomic concepts, including supply and demand analysis, consumer behavior, production theory, market structures (perfect competition and monopoly), national income accounting, international trade, money and inflation, and government finance.",
+      "Students will develop analytical skills to understand economic decision-making at individual, firm, and national levels, while examining contemporary economic issues and Bangladesh's economic context."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain core economic concepts including scarcity, opportunity cost, and production possibilities",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze market forces using supply-demand models and elasticity concepts",
+        "mappedPlos": [
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply utility theory to explain consumer choice and calculate consumer surplus",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Differentiate between short-run and long-run production costs and analyze production functions",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Compare market structures (perfect competition vs monopoly) and their equilibrium outcomes",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Calculate key macroeconomic indicators (GDP, GNP) and explain national income accounting",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Evaluate arguments for free trade vs protectionism using comparative advantage theory",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Distinguish between economic growth and development, identifying measurement challenges",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Explain monetary concepts (money supply measures, inflation) and their economic impacts",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO10",
+        "text": "Analyze government budgets, tax systems, and fiscal policy implications",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Fundamentals of Economics: Definition, Nature and Scope of Economics, Scarcity of Resources, Various forms of Economic Organization, Three Fundamental Problems of Economics, Production Possibility Frontier, Opportunity Cost, Efficiency and Equity, Informal Economics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Supply and Demand: Demand and Quantity Demanded, Determinants of Quantity Demanded, Demand Schedule, Demand Curve, Supply and stock, Quantity Supplied, Determinants of Supply, Supply Schedule, Supply Curve, Equilibrium of Supply and Demand, Movement along the Supply and Demand Curve and Shift of Supply and Demand Curve and Its Effects on Equilibrium Price and Quantity. Elasticity of Supply and Demand; Determinants of Elasticity of Demand, Cross Elasticity of Demand.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Problem Solving and Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "The Theory of Consumer Behavior: Cardinal and Ordinal Utility Analyses, Total and Marginal Utility; Law of Diminishing Marginal Utility, Equi-Marginal Utility; Consumer Surplus.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Tutorial and Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Production and Cost: Production Function and Technology; Production with One Variable Input; Production with Two Variable Inputs; Returns to Scale; Costs in the Short-run; Costs in the Long-run, LAC, SAC, LMC, SMC.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion and Tutorial"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Market Analysis: i) Perfect Competition: Definition of Market, Characteristics of Perfect Competition; Average and Marginal Revenue; Short-run equilibrium of a competitive firm Long run Equilibrium under Perfectly Competitive Market, Causes of Disequilibrium Condition. ii) Monopoly: Characteristics of Monopoly Market, Average and Marginal Revenue; Supply Curve of the Monopolist; Equilibrium Position of a Monopolist. Compare between Perfect Competitive Market and Monopoly Market.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Group Discussion and Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Overview of Macro Economics: Objective and Instruments of Macroeconomics, Methods of National Income Accounting, Gross Domestic Product (GDP), Problem of Double Counting, Net Domestic Product, Gross National Product (GNP), From GDP to Disposable Income.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Practical Example and Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "International Trade: Domestic Vs. International Trade- Balance of Trade Vs. Balance of Payment-Trend of Changes in International Trade of Bangladesh. Free Trade Vs. Protection, Absolute Advantage Theory, Comparative Advantage Theory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion and Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Growth and Development: Economic Development and Economic Growth, Measurement of Economic Development, Obstacles to Economic Development, Contemporary Concept of Development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion, and Assignment"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Money: Definition and Functions of Money-Importance of Money in Modern Economy-Different Concepts of Money (M1, M2, M3)-Value of Money. Concept, Causes and Effects of Inflation and Deflation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion, and Assignment"
+        ],
+        "clos": [
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Government Revenue and Expenditure: Difference between Public Sector and Private Sector finance, Different Sources of Govt. Revenues, Taxation and Different Kinds of Taxes, Direct and Indirect Taxation, Definition of Revenue Budget, Development Budget, Revenue Budget Vs. Development Budget, Surplus, Deficit and Balanced Budget.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Practical Example and Assignment"
+        ],
+        "clos": [
+          "CLO10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Case, K. E., & Fair, R. C. (2020). Principles of economics (13th ed.). Pearson.",
+      "Mankiw, N. G. (2021). Principles of economics (9th ed.). Cengage Learning.",
+      "Parkin, M. (2022). Economics (13th ed.). Pearson.",
+      "Samuelson, P. A., & Nordhaus, W. D. (2021). Economics (20th ed.). McGraw-Hill."
+    ]
+  },
+  {
+    "id": "history-219901",
+    "departmentId": "history",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh; Language, Culture and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity.",
+      "By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation.",
+      "The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities.",
+      "Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "reading, and assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All-India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir MuktiAndolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion; From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and thematic assignments"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions, and thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture; From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening, and thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy, Dhaka: University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. New York, NY: Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "history-219903",
+    "departmentId": "history",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work.",
+      "Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Introduction to Information and Communications Technology (ICT) and Computer System",
+        "topic": "Definition of ICT, basic concepts and terminologies. Data, Information Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education Information Processing Cycle. Classification of Computers The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2: Computer Hardware and Software",
+        "topic": "Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures and Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3: Introduction to Word Processing Application",
+        "topic": "Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text Text, Orientation Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border Layout: Page setup, print",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab, and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4: Spreadsheet Application",
+        "topic": "Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook) Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5: Presentation Application",
+        "topic": "Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6: Privacy and Security",
+        "topic": "Introduction to Information Security, cybercrime, DoS and DDOS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7: Using The Internet to Communicate and Accessing Information",
+        "topic": "Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam-Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) Access to Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8: Emerging Technologies: Data analytics, Artificial intelligence, Machine learning",
+        "topic": "Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics ( Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, ΑΙ capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); Al Tools: OpenAl GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), Al in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9: Introduction to Freelancing",
+        "topic": "Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Practical Demos, Assignments, Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "history-219904",
+    "departmentId": "history",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work.",
+      "It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic; Formatting the slides & using different tools; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "1. Use of email; 2. Access information from the internet, use a search engine; 3. Use of virtual drive for collaboration; 4. Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab, Hands-on, Group Work, Discussion"
+        ],
+        "clos": [
+          "CLO 7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "1. Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "2. Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "3. Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving.",
+        "Instructions for the Lab exam: 1. The lab exam is individual. Students must answer two out of seven questions. 2. Marks distribution: Experiment (20 marks, 10 for each) for practical tasks, Viva-Voce (5 marks) for oral assessment. Total: 25 marks."
+      ],
+      "exam": {
+        "format": "Students must answer two out of seven questions (10 marks each practical task) + Viva-Voce (5 marks)",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

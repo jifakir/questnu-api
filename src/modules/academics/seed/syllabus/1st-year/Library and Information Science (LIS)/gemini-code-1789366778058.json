@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "library-and-information-science-213801",
+    "departmentId": "library-and-information-science",
+    "yearId": "1",
+    "code": "213801",
+    "title": "Introduction to Library and Information Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "1. Understand the concept, scope, and history of LIS.[cite: 2]",
+      "2. Recognize the role of information in society.[cite: 2]",
+      "3. Learn about the evolution of writing and printing.[cite: 2]",
+      "4. Identify types of libraries and their services.[cite: 2]",
+      "5. Understand the role and ethics of LIS professionals.[cite: 2]",
+      "6. Explore global trends and future of libraries.[cite: 2]",
+      "7. Know basic LIS terms and tools.[cite: 2]"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understand the basic concepts and scope of LIS.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Describe the historical development of libraries.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the role of information in society.[cite: 2]",
+        "mappedPlos": ["PLO1", "PLO3"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Identify types of libraries and their services.[cite: 2]",
+        "mappedPlos": ["PLO1", "PLO4", "PLO5", "PLO6", "PLO8"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Understand the evolution of writing and printing.[cite: 2]",
+        "mappedPlos": ["PLO6", "PLO7"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Recognize the role and ethics of LIS professionals.[cite: 2]",
+        "mappedPlos": ["PLO5"]
+      },
+      {
+        "id": "CLO7",
+        "text": "Discuss future trends and global issues in LIS.[cite: 2]",
+        "mappedPlos": ["PLO5", "PLO7"]
+      },
+      {
+        "id": "CLO8",
+        "text": "Use basic LIS terms and tools effectively.[cite: 2]",
+        "mappedPlos": ["PLO3", "PLO4"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit-1",
+        "topic": "Concepts of Library and Information Science (LIS): Definition of Library and Information Science (LIS), Scope and Nature of LIS; Multidisciplinary features of LIS; Growth and progress of Libraries from ancient to modern times; Major historical libraries (e.g., Babylonian and Assyrian Libraries; Egyptian, Alexandria, Greek Roman and Nalanda Libraries; Historic early libraries in Bengal;[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Problem-solving Exercise and Group discussion[cite: 2]"],
+        "clos": ["CLO-1", "CLO-2"]
+      },
+      {
+        "unit": "Unit-2",
+        "topic": "Information and Society: Data; Information; Knowledge; Types and its importance in society; characteristics of information and knowledge, parameters of information, Source of information, and human information needs; basic concepts of information theory; Role of Libraries in Society; Ethics of Information Professionals; Ranganathan's Five Laws of Library Science[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Quiz[cite: 2]"],
+        "clos": ["CLO-3", "CLO 6"]
+      },
+      {
+        "unit": "Unit-3",
+        "topic": "History of Writing Materials: Invention of library materials, Evolution of Books and Writing materials; Early printing and Print Technology with Emphasis on Bengali Printing Heritage[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Multimedia presentation, Assignment and Workshop[cite: 2]"],
+        "clos": ["CLO-2", "CLO-5"]
+      },
+      {
+        "unit": "Unit-4",
+        "topic": "Library and Library Services: Categories of Libraries (Academic, Public, Special, and National Libraries); Types of services provided by Libraries and Information Centres; effective use of Library and/or Information institutions; Distinction between information and reference service, referral service and document delivery service, Tools for exploring information resources and their uses: catalogue, bibliography, index, abstract, reference materials, computer databases, etc.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Group discussions, Question Answer, Assignment and Presentation[cite: 2]"],
+        "clos": ["CLO-4", "CLO-8"]
+      },
+      {
+        "unit": "Unit-5",
+        "topic": "The LIS Profession and the Future of Libraries: Librarianship, The Changing Role of the Librarian; Professional Organizations: ALA, SLA, IFLA, ASIS&T, LAB, Promoters of Library and Information Services: RRRLF, UNESCO Libraries in Times of Crisis (e.g., COVID-19, Natural Disasters), Innovation, Entrepreneurship, and Social Impact in LIS, Global Perspectives and the Future of Access.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Multimedia presentation, Assignment and Workshop[cite: 2]"],
+        "clos": ["CLO-6", "CLO-7"]
+      },
+      {
+        "unit": "Unit-6",
+        "topic": "LIS Terminology: The Language of Libraries, Terminology of Library Operations, Information Organization, Digital Resources and Services, Professional Communication.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Quiz, Assignment and Question-answer[cite: 2]"],
+        "clos": ["CLO-8"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bawden, D., & Robinson, L. (2022). Introduction to information science. Facet Publishing.[cite: 2]",
+      "Bemis, M. F. (2014). Library and information science: A guide to key literature and sources. American Library Association.[cite: 2]",
+      "Chowdhury, G. G., & Chowdhury, S. (2003). Introduction to digital libraries. London: Facet Publishing.[cite: 2]",
+      "Harris, M.H. (1999). History of libraries in the Western world. Scarecrow Press.[cite: 2]",
+      "Kawtra, P. S. (2000). Textbook of information science. New Delhi: AHP Publishing Company.[cite: 2]",
+      "Miller, J. B. (2014). Internet technologies and information services. Santa Barbara: Calif.[cite: 2]",
+      "Rubin, R. E. (2016). Foundations of Library and Information Science (4th. ed.). ALA Neal-Schuman.[cite: 2]",
+      "Rowley, J. E., & Farrow, J. (2018). Organizing knowledge: Introduction to access to information: Introduction to access to information (1st ed.). London: Routledge.[cite: 2]",
+      "Sharma, R. N. (2012). Libraries in the early 21st century: An international perspective. Berlin: De Gruyter Saur.[cite: 2]",
+      "হক, কাজী মোস্তাক গাউসুল (২০০৮). একুশ শতকের প্রেক্ষাপটে সমাজ তথ্য ও গ্রন্থাগার (১ম সংস্করণ)। ঢাকা: গণ উন্নয়ন গ্রন্থাগার।[cite: 2]"
+    ]
+  },
+  {
+    "id": "library-and-information-science-213803",
+    "departmentId": "library-and-information-science",
+    "yearId": "1",
+    "code": "213803",
+    "title": "Organization of Knowledge (Classification and Cataloguing theory)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "A. Classification Theory: 1. Understand the purpose and process of classifying library resources.[cite: 2]",
+      "A. Classification Theory: 2. Learn basic principles and theories of classification.[cite: 2]",
+      "A. Classification Theory: 3. Identify tools like notation, index, and generalia class.[cite: 2]",
+      "A. Classification Theory: 4. Evaluate and design classification schemes.[cite: 2]",
+      "B. Cataloguing Theory: 1. Understand the concepts and types of library catalogues.[cite: 2]",
+      "B. Cataloguing Theory: 2. Identify elements of catalogue entries.[cite: 2]",
+      "B. Cataloguing Theory: 3. Apply subject headings and cataloguing rules.[cite: 2]",
+      "B. Cataloguing Theory: 4. Explore modern cataloguing trends.[cite: 2]"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate knowledge of classification and cataloguing principles and theories.[cite: 2]",
+        "mappedPlos": ["PLO2"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Apply tools and techniques for organizing library resources effectively.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze and evaluate classification schemes and cataloguing practices.[cite: 2]",
+        "mappedPlos": ["PLO2"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Utilize subject headings and cataloguing rules accurately.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Adapt to modern trends and innovations in classification and cataloguing.[cite: 2]",
+        "mappedPlos": ["PLO2", "PLO7"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Communicate professional knowledge using standard LIS terminology.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Uphold ethical standards and professional responsibility in LIS practices.[cite: 2]",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "(A) Unit-1",
+        "topic": "Introduction to Classification and Knowledge Organization: Basics of Classification and Organization of knowledge, meanings of classification, Scope, Importance; Purpose of arrangement of library resources, steps of subject determination, factors to determine the arrangement, helpful order, necessary terms used in classification.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Workshop[cite: 2]"],
+        "clos": ["CLO-1", "CLO-6"]
+      },
+      {
+        "unit": "(A) Unit-2",
+        "topic": "Principles and Theoretical Foundations: Principles of classification: tree of porphyry, principles of division, predicable, canons and criteria of book classification.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Workshop[cite: 2]"],
+        "clos": ["CLO-1", "CLO-3"]
+      },
+      {
+        "unit": "(A) Unit-3",
+        "topic": "Components and Tools of Book Classification: Special features of book classification: Generalia class, standard subdivision, form class, notation (definition, purpose, kinds of notation) qualities of good notation mnemonic value of notation. Index: definition, function and kinds of index.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Workshop[cite: 2]"],
+        "clos": ["CLO 2", "CLO 3"]
+      },
+      {
+        "unit": "(A) Unit-4",
+        "topic": "Design and Evaluation of Classification Schemes: Criteria of a good classification and construction of a classification scheme.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, and Assignment[cite: 2]"],
+        "clos": ["CLO-2", "CLO-3"]
+      },
+      {
+        "unit": "(B) Unit-1",
+        "topic": "Basics of Library Cataloguing: Preliminary concepts of catalogue and cataloguing: Concepts, significance, objectives, functions, importance, characteristics of catalogue, kinds of catalogue and their comparative analysis, catalogue VS bibliography.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group discussion, Assignment and Workshop[cite: 2]"],
+        "clos": ["CLO-1", "CLO-6"]
+      },
+      {
+        "unit": "(B) Unit-2",
+        "topic": "Catalogue Entry: Bibliographical / Technical reading of printed media and elements of catalogue entry.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Workshop[cite: 2]"],
+        "clos": ["CLO-2", "CLO-4"]
+      },
+      {
+        "unit": "(B) Unit-3",
+        "topic": "Subject Headings & Rules: Subject headings, general rules & procedures of cataloguing.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Workshop[cite: 2]"],
+        "clos": ["CLO-4", "CLO-6"]
+      },
+      {
+        "unit": "(B) Unit-4",
+        "topic": "Modern Trends: Modern system of cataloguing.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Workshop[cite: 2]"],
+        "clos": ["CLO-6", "CLO-7"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Akers, S. G. (1944). Simple library cataloguing. Chicago: A.L.A.[cite: 2]",
+      "Broughton, V. (2015). Essential classification. Facet Publishing.[cite: 2]",
+      "Brown, J. D., & Stewart, D. (1986). Subject classification for the arrangement of libraries and the organization of information: With tables, indexes, etc., for the subdivision of subjects. Grafton.[cite: 2]",
+      "Chan, L. M., & Salaba, A. (2015). Cataloging and classification: an introduction. Rowman & Littlefield.[cite: 2]",
+      "Islam, K. M. S. (2008). Essentials of cataloguing and classification. New Progoti Prokashoni.[cite: 2]",
+      "Islam, K. M. S. (1991). Number building in Dewey decimal classification: 19th and 16th editions: A practical manual. Khan and Sons Pub.[cite: 2]",
+      "Rowley, J., & Hartley, R. (2017). Organizing knowledge: an introduction to managing access to information. Routledge.[cite: 2]",
+      "Mills, J. (1973). A modern outline of library classification. Chapman & Hall.[cite: 2]",
+      "Sayers, W. C. B., & Arthur, (1970). A manual of classification for librarians. Andre Deutsch.[cite: 2]",
+      "Welsh, A. & Batley, S. (2012). Practical cataloguing: AACR, RDA and MARC 21. Facet Publishing.[cite: 2]",
+      "মুন্সী, এম. নাসিরউদ্দিন (২০১৪), মৌৗলিক শ্রেণীকরণ (১ম সংস্করণ)। ঢাকা: জাহিন-সামিন প্রকাশনী।[cite: 2]"
+    ]
+  },
+  {
+    "id": "library-and-information-science-213805",
+    "departmentId": "library-and-information-science",
+    "yearId": "1",
+    "code": "213805",
+    "title": "New Technologies and Current Trends in Information Systems",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "1. Provide a foundational understanding of modern information systems and emerging technologies.[cite: 2]",
+      "2. Familiarize students with current trends in digital libraries, databases, and web-based services.[cite: 2]",
+      "3. Enable students to assess the impact of technological innovations on information access and dissemination.[cite: 2]",
+      "4. Introduce relevant hardware, software, and networking concepts applicable to library environments.[cite: 2]"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Identify and describe emerging technologies used in information systems.[cite: 2]",
+        "mappedPlos": ["PLO1", "PLO3"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain how technologies such as cloud computing, mobile apps, and IoT are impacting library services.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate basic knowledge of computer systems, networks, and software used in libraries.[cite: 2]",
+        "mappedPlos": ["PLO3", "PLO6", "PLO7"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze current trends such as digital preservation, open access, and big data in the context of information science.[cite: 2]",
+        "mappedPlos": ["PLO8"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply digital tools for accessing, retrieving, and managing information effectively.[cite: 2]",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit-1",
+        "topic": "Information and Communication Technologies (ICT) in Library and Information Services: Concept of information and communication technologies (ICTs), Evolution and development, Use and applications of ICTs in different fields of library and information institutions in Bangladesh, Impact of ICT in library and information systems, Current trends and existing situation, problems and prospects of using ICT in Bangladesh.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Workshop[cite: 2]"],
+        "clos": ["CLO-1", "CLO-2"]
+      },
+      {
+        "unit": "Unit-2",
+        "topic": "Fundamentals of Computer Systems and Components: Concepts, types of computers based on processing/signaling, purpose and capacity or size, comparisons of mainframe, mini and microcomputers, generation of computers, input devices, CPU-Control units, Arithmetic-logic unit, primary memory, output devices.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Group Discussion, and Assignment[cite: 2]"],
+        "clos": ["CLO-1"]
+      },
+      {
+        "unit": "Unit-3",
+        "topic": "Computer Hardware for Libraries: Overview of computer hardware, basic components of a computer system, input and output components of a computer system, factors to be considered for the purchase of hardware of microcomputers in library and information institutions, distinction between color monitor and monochrome monitor.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Workshop[cite: 2]"],
+        "clos": ["CLO-2"]
+      },
+      {
+        "unit": "Unit-4",
+        "topic": "Computer Software Concepts and Applications: Concepts, classification of software and introduction of some application software used for the library and information center in Bangladesh; IoT, cloud computing applications in LIS.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Workshop[cite: 2]"],
+        "clos": ["CLO-2"]
+      },
+      {
+        "unit": "Unit-5",
+        "topic": "Operating Systems and Process Management: Concepts, types of operating system based on processing and user interface, functions of operating system, introduction to some popular operating systems, process, process management, Big Data analytics, open access trends, e-learning integration.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment, Group Discussion, and Workshop[cite: 2]"],
+        "clos": ["CLO-3"]
+      },
+      {
+        "unit": "Unit-6",
+        "topic": "Computer Memory Devices and Data Storage Systems: Memory devices and memory capacity of computer systems, comparison of primary and secondary memory, introduction of ROM, PROM, EPROM, EEPROM, distinction between RAM and ROM, SRAM and DRAM, Optical disk, DVD, Punched card and data storage system and CD-ROM, data privacy, digital preservation, resource sharing.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment, Practical and Workshop[cite: 2]"],
+        "clos": ["CLO-4"]
+      },
+      {
+        "unit": "Unit-7",
+        "topic": "Digital Librarianship: Concepts, necessity, functions, characteristics, major activities and skills of digital librarianship, institutional repositories, web-based services, digital library scenario in Bangladesh; Problems for digitization of library in Bangladesh, and recommendations.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment, Group Discussion and Workshop[cite: 2]"],
+        "clos": ["CLO-4", "CLO-5"]
+      },
+      {
+        "unit": "Unit-8",
+        "topic": "Computer Networks: Concepts, types of computer networks and their configurations, layers and protocol of computer networks; Network topology, types of LAN based on control structure and services, advantages and disadvantages of Peer-to-Peer (P2P) network and client server network; Necessary accessories for Computer networks.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment, and Group Discussion[cite: 2]"],
+        "clos": ["CLO-5"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Andrew, J. (2013). A+ Guide to Managing and Maintaining Your PC (8th ed.). USA: Cengage Learning.[cite: 2]",
+      "Bilal, D & Breeding, M. (2014). Library Automation: Core Concepts and Practical Systems Analysis (3rd ed.). UK: Libraries Unlimited.[cite: 2]",
+      "Clements, A. (2006). The Principles of Computer Hardware (4th ed.). UK: Oxford University Press.[cite: 2]",
+      "Dowd, R. (2018). The Librarian's Guide to Homelessness: An Empathy-Driven Approach to Solving Problems, Preventing Conflict, and Serving Everyone (1st ed.). New York: ALA Editions.[cite: 2]",
+      "Islam, M. S. (2015). Information and Communication Technology: Theory and Practical (1st ed.). Dhaka: Tahmid-Fariha publications.[cite: 2]",
+      "Minasi M. (2005). The Computer PC Upgrade and Maintenance Guide (16th ed.). New Delhi: BPB.[cite: 2]",
+      "Peter, N. (2006). Introduction to Computer (6th ed). New York: McGraw-Hill.[cite: 2]",
+      "Rahman, M.L. & Hossain, M.A. (2017). Computer Fundamentals (1st ed.). Dhaka: Systech Publications.[cite: 2]",
+      "Silberschatz, A & Galvin, P.B. (2009). Operating System concepts 8th ed.). USA: John Wiley & Sons.[cite: 2]",
+      "Tedd, L.A. (1993). An Introduction to Computer-based Library Systems (3rd ed.). USA: Wiley.[cite: 2]"
+    ]
+  },
+  {
+    "id": "library-and-information-science-213807",
+    "departmentId": "library-and-information-science",
+    "yearId": "1",
+    "code": "213807",
+    "title": "Management of Library and Information Centre",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "1. Introduce basic principles and practices of managing library and information centers.[cite: 2]",
+      "2. Provide knowledge on organizational structure, planning, budgeting, and leadership in library settings.[cite: 2]",
+      "3. Equip students with skills to manage human and material resources in libraries.[cite: 2]",
+      "4. Discuss modern managerial approaches and their applicability in libraries.[cite: 2]"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define the principles and functions of library management.[cite: 2]",
+        "mappedPlos": ["PLO1", "PLO4", "PLO8"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain organizational structure, planning processes, and budgeting in library settings.[cite: 2]",
+        "mappedPlos": ["PLO2", "PLO7"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply human resource management principles in library staffing and training.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate service quality, performance, and user satisfaction in library operations.[cite: 2]",
+        "mappedPlos": ["PLO1", "PLO3"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Illustrate the use of modern management tools and techniques in information centers.[cite: 2]",
+        "mappedPlos": ["PLO3", "PLO6", "PLO8"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit-1",
+        "topic": "Information Centre Management and Library Administration: Definition of Library administration and Management; difference between Library administration and Management; principles of library and Information centre management; Administrative theories by Henri Fayol, Max Weber Urwick, Luther Gulick; Management principles in different types of libraries and Information centre.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Assignment[cite: 2]"],
+        "clos": ["CLO-1"]
+      },
+      {
+        "unit": "Unit-2",
+        "topic": "Planning and Management Function of Library and Information Centre: Definition of planning in management; types of planning; ideas and steps; Benefits and steps of Management by objectives (MBO); Principals of Total Quality Management (TQM); functions of Management POSDCORB.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Group Discussion[cite: 2]"],
+        "clos": ["CLO-1"]
+      },
+      {
+        "unit": "Unit-3",
+        "topic": "Library Committee and Operations: Functions and responsibilities; library committee in different types of libraries; role of the librarian in the committee; Acquisition of knowledge resources; processing; utilization; circulation and reference functions; reader service.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Assignment[cite: 2]"],
+        "clos": ["CLO-2"]
+      },
+      {
+        "unit": "Unit-4",
+        "topic": "Human Resource Management and Personnel Management: Definition of Human Resources Management (HRM) and Personnel Management (PM); Difference between personnel Management and Human Resources Management; principles and standards for selection and appointment; staff management and job description, staff supervision, communication skill, training and development.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment, Group Discussion, and Workshop[cite: 2]"],
+        "clos": ["CLO-2"]
+      },
+      {
+        "unit": "Unit-5",
+        "topic": "Library Resources Management: Library building planning, prerequisites of library planning and architectural view; location of the building; interior decoration; furniture, fittings, lighting, ventilation, etc.; knowledge resources management, acquisition utilization and technical process.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment, and Workshop[cite: 2]"],
+        "clos": ["CLO-2", "CLO-3"]
+      },
+      {
+        "unit": "Unit-6",
+        "topic": "Financing and Budgeting of Library and Information Centre Management: Definition of budget; process of budgeting, objectives and types of library budget, sources of income and heads of expenditure, budget planning for the different types of libraries, principles of budgeting, processing and preparing annual report.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Workshop[cite: 2]"],
+        "clos": ["CLO-4"]
+      },
+      {
+        "unit": "Unit-7",
+        "topic": "Library records and Statistics: What is the role of statistics in libraries; why do libraries collect statistics; clarifying the library records and statistics circulation records cataloguing records, usage statistics, collection statistics, circulation statistics, downloads statistics etc.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Group Discussion[cite: 2]"],
+        "clos": ["CLO-4"]
+      },
+      {
+        "unit": "Unit-8",
+        "topic": "Performance Appraisal vs. Performance Management: Definition of Performance appraisal and performance management; Make comparison performance appraisal and performance management; importance of user service; assessing of Library Service Quality (SERVQUAL) and Library Quality (LibQUAL).[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Practical[cite: 2]"],
+        "clos": ["CLO-4", "CLO-5"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bryson, J.O. (1990). Effective library and information center management (1st ed.). Aldershot: Gower.[cite: 2]",
+      "Cowley, J. (1982). Personnel management in libraries (1st ed.). London: Bingley.[cite: 2]",
+      "Debowski, S. (2007). Knowledge Management (1st ed.). New Delhi: Wiley India.[cite: 2]",
+      "Hussey L.K. & Velasquez, D.L. (2019). Library Management 101: A Practical Guide (2nd ed.). USA: ALA Editions.[cite: 2]",
+      "Kumar, K. (1987). Library administration and management (3rd ed.). New Delhi: Vikash Publishing.[cite: 2]",
+      "Mookherjee, S.K. & Sengupta, B. (1977). Library organization and library administration (1st ed.). Calcutta: World Press.[cite: 2]",
+      "Noragh J. and Peter, J. (1982). Staff management in library and information work (1st ed.). Aldershot: Gower.[cite: 2]",
+      "Robek, M. F., Brown, G. F., & Maedke, W. O. (1987). Information and records management (4th cd.). USA: Glencoe Publishing Company.[cite: 2]",
+      "Robert D.S., Barbara B.M. (2017). Library and Information Centre Management (9th ed.). UK: Libraries Unlimited.[cite: 2]",
+      "Srikantaiah, T.K. & Koenig, M.E.D. (Eds.) (2001). Knowledge management for the information professional (ASIS Monograph Series), New Jersey: American Society for Information Science.[cite: 2]"
+    ]
+  },
+  {
+    "id": "library-and-information-science-212009",
+    "departmentId": "library-and-information-science",
+    "yearId": "1",
+    "code": "212009",
+    "title": "Introducing Sociology (Allied Course)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed to provide foundational knowledge of sociology as a social science. It will explain key concept, principles and perspectives in sociology. It will highlight various structural issues like major social institutions, social classes, inequality, population and urbanization. Besides this, the course helps the students to develop sociological thinking to understand society and human behavior.[cite: 2]"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will be demonstrating knowledge about preliminary ideas of sociology.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "They will be informed about the contributions of sociologists[cite: 2]",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO3",
+        "text": "They will apply several procedures of scientific social research[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "They will explain various terms of culture and cultural diversity in society[cite: 2]",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Students will get knowledge about different types and evolution of society[cite: 2]",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will know both about social institutions and various factors which contribute to social stratification and mobility within society[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "They will recognize different social problems of Bangladesh[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO8",
+        "text": "They will be able to analyse the influences of social forces on individual behaviour and social change which happens globally[cite: 2]",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Definition, Scope and Development of Sociology: Definition of Sociology, Nature and scope of Sociology, Emergence of Sociology, Importance of Sociology as a science, Value freeness of sociology, relation with other scientific subjects.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Assignment[cite: 2]"],
+        "clos": ["CLO-1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Founding thinkers and major theoretical perspectives: Auguste Comte, Karl Marx, Herbert Spencer, Emile Durkheim, Max Weber, Functionalist, conflict and Interactionist perspectives.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Group discussion[cite: 2]"],
+        "clos": ["CLO-2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Major Methods and Techniques of Sociology: Social research, Qualitative and Quantitative techniques, Survey method, Comparative Method, historical method, Scientific method, Case study, FGD, Interviews, Observation, and Experiments. Ethics in social research.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Fieldwork and Group presentation[cite: 2]"],
+        "clos": ["CLO-3"]
+      },
+      {
+        "unit": "4",
+        "topic": "Culture, Society and Civilization: Meaning and characteristics of culture, elements of culture and cultural change, Cultural lag, civilization, culture and civilization, community, organization and group.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture, Assignment and Group Discussion[cite: 2]"],
+        "clos": ["CLO-4"]
+      },
+      {
+        "unit": "5",
+        "topic": "Evolution and different types of society: Hunting and food gathering society, Horticultural society, Agricultural Society, Industrial society, Primitive communism, Slavery, Feudal, Capital, Socialism, Different types of capitalism, Socialism and modern communism,[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Assignment[cite: 2]"],
+        "clos": ["CLO-5"]
+      },
+      {
+        "unit": "6",
+        "topic": "Social Institutions: Marriage and family, education, religion, economy and state. Characteristics and functions of each institution. Changing nature of institutions in modern society.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Assignment[cite: 2]"],
+        "clos": ["CLO-6"]
+      },
+      {
+        "unit": "7",
+        "topic": "Social problems and Inequality: Nature of social problems, Population problem, poverty, unemployment, crime and deviance, corruption, drug addiction, over-urbanization. Social inequality and forms of stratification: caste, class race and gender. Theories of inequality and Social mobility.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Assignment[cite: 2]"],
+        "clos": ["CLO-7"]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Interaction and Social Change: Social interaction and exchange, socialization, Causes of Social Change, theories of Social Change, technology and Social Change, globalization and its impact. Postmodern and postindustrial society.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Assignment and Group Discussion[cite: 2]"],
+        "clos": ["CLO-8"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Giddens, A. (2009). Sociology (6th ed.). Cambridge, UK: The Polity Press.[cite: 2]",
+      "Goldthorpe, J. E., & Goldthorpe, J. E. (1985). An introduction to sociology. Cambridge, UK. Cambridge, University Press.[cite: 2]",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.[cite: 2]",
+      "Haralambos, M., & Holborn, M. (2013) Sociology: Themes and Perspectives.London, UK: Harper Collins publications.[cite: 2]",
+      "Ritzer, G., & Murphy, W. W. (2019). Introduction to sociology. London, UK: SAGE publications[cite: 2]",
+      "Schaefer, R., T. (2012). Sociology: A Brief Introduction (10th ed.). New York, USA: McGraw-Hill.[cite: 2]",
+      "Stolley, K. S. (2005). The Basics of Sociology. (1st ed.). Boston, USA: Greenwood Press.[cite: 2]",
+      "Turner, B. S. (1999). Classical Sociology. (1st ed). London, UK: Sage Publication.[cite: 2]",
+      "সেন, রঙ্গলাল (১৯৯৭). বাংলাদেশের সামাজিক স্তরবিন্যাস, (২য় সংস্করণ), ঢাকা, বাংলাদেশ: নিউ এজ পাবলিকেশন্স[cite: 2]"
+    ]
+  },
+  {
+    "id": "library-and-information-science-212109",
+    "departmentId": "library-and-information-science",
+    "yearId": "1",
+    "code": "212109",
+    "title": "Introduction to Social Work (Allied Course)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Introductory social work is an allied course for the registered students of respective disciplines. The focal objective of this course is to spread basic knowledge of social work education along with the concept, methods, relationship of social work with other disciplines, practice in different settings and social work as a profession. The course also covers industrial revolution, the philosophical foundations of social work, the development of professional education and its relationship with various religious creeds. Ethical principles and values are also discussed in this course.[cite: 2]",
+    "objectives": [
+      "To familiarize students about historical development and associated disciplines of social work;[cite: 2]",
+      "To help students able to understand the social work profession and industrial revolution;[cite: 2]",
+      "To attain knowledge about major social problems and intervention of social work;[cite: 2]",
+      "To introduce students about social work methods, types and practice in different settings;[cite: 2]",
+      "To introduce students to research and social research in social work arenas;[cite: 2]",
+      "Introduce students to religious and philosophical foundations of social work.[cite: 2]"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Know about the related concepts and associated disciplines of social work;[cite: 2]",
+        "mappedPlos": ["PLO1", "PLO4", "PLO8", "PLO9", "PLO12"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Elucidate the international growth and development of social work profession;[cite: 2]",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3", "PLO5", "PLO6", "PLO8", "PLO10", "PLO11"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate major social problems and social services in Bangladesh;[cite: 2]",
+        "mappedPlos": ["PLO1", "PLO7", "PLO12"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Understand the Industrial revolution and its challenges;[cite: 2]",
+        "mappedPlos": ["PLO2", "PLO3", "PLO4", "PLO8", "PLO9", "PLO10", "PLO11"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Know about social work types, methods of social work and social research;[cite: 2]",
+        "mappedPlos": ["PLO5", "PLO6", "PLO8"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Understanding of social philosophy, religions and social work.[cite: 2]",
+        "mappedPlos": ["PLO2", "PLO5", "PLO8", "PLO9", "PLO11"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Concepts Relevant to Social Work Practice: Social Work, Social Welfare, Social Value, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Climate Justice, Field Work.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Class Lectures", "PP Presentations", "Content Analysis[cite: 2]"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Associated Disciplines and Their Relations with Social Work: Sociology, Psychology, Economics, Political Science, Law, Journalism, Medical and Public Health, Anthropology.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lesson Plans", "Lectures", "Handouts", "Paraphrasing[cite: 2]"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "3",
+        "topic": "a. International Growth and Development of Social Work: UK and USA. b. Social Welfare Practices and Movements in Undivided India and Bangladesh: Traditional Welfare Activities and Charity, Social Reformers and their Movements. c. Evolution of Social Work Education in the Sub-continent and Bangladesh.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Handouts", "Exhibition of Audio-Visual Recordings", "PP Presentations.[cite: 2]"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "4",
+        "topic": "Social Work Profession: Profession, Occupation, Social Work as a Profession, Values and Professional Code of Ethics of Social Work, NASW.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Seminar Presentation", "Group Discussion.[cite: 2]"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Social Problems and Social Services in Bangladesh: Major Social Problems and Intervention of Social Work, Social Work Practice in Govt. Organizations (USS, RSS) and NGOs, Probation and Parole.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Content Analysis", "Visit And Demonstration[cite: 2]"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Industrial Revolution (IR): Renaissance, Globalization, Industrialization, Urbanization, Impacts of IR on Society, Facing 4th IR challenges with Communication skill, Analytical Ability, Problem Solving Ability, Digital Literacy and Adaptability; Skills of Social Work, 5th Industrial Revolution and Social Work.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Handouts", "Audio-Visual Recordings", "symposium", "Visit And Demonstration.[cite: 2]"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "7",
+        "topic": "Types and Methods of Social Work: Types, Green Social Work, Basic and Auxiliary Methods; Concept, Elements, Principles, Significance of Social Work Methods in Bangladesh.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Content Analysis", "Seminar presentation", "Group Discussion[cite: 2]"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Research: Research, Research as a Scientific Method, Social Research, Methods, Techniques and Tools of Social Research, Sampling and Its Types, Research Proposal, Importance of Social Research.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Handouts", "Reading", "Assignments", "Content Analysis[cite: 2]"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "9",
+        "topic": "Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Welfare State, Contribution of Major Religions on Social Work and Humanity, Philosophical, Religions and Humanitarian Basis of Social Work.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "PP presentations", "Workshop etc. according to pedagogy.[cite: 2]"],
+        "clos": ["CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: NASW Press.[cite: 2]",
+      "Friedlander, W.A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.[cite: 2]",
+      "Houssian, M.N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka: Bangladesh, Anwari publication.[cite: 2]",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: USA, Allyn and Bacon.[cite: 2]",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey: USA, Prentice Hall.[cite: 2]",
+      "ইসলাম, ড. মো. নুরুল (২০১৪)। সমাজকর্ম পরিচিতি, ঢাকা: বাংলাদেশ, তাসমিয়া পাবলিকেশন্স।[cite: 2]",
+      "ইসলাম, মো. শহিদুল (২০০৮)। সমাজকর্ম, ঢাকা: বাংলাদেশ, গ্রন্থ কুটির।[cite: 2]",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি প্লেটো থেকে মার্ক (২য় সংস্করণ), ঢাকা: বাংলাদেশ, আইডিয়াল লাইব্রেরী।[cite: 2]",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন, ঢাকা: বাংলাদেশ, জ্ঞানকোষ প্রকাশনী।[cite: 2]",
+      "রহমান, হাবিবুর, দাস, তুলসী, ইসলাম, মো. ফখরুল ও ইসলাম, মো. রেজাউল (অনূদিত) (১৯৯৭)। সমাজকর্ম অনুশীলন, ঢাকা: বাংলাদেশ, গতিধারা।[cite: 2]"
+    ]
+  },
+  {
+    "id": "library-and-information-science-219901",
+    "departmentId": "library-and-information-science",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture, and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity. By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation. The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities. Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh.[cite: 2]"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.[cite: 2]",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism in the Bengali Society; Bengali Society and Culture in the Writings of Foreigners[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures[cite: 2]"],
+        "clos": ["CLO 1-2"]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures, reading, and assignments[cite: 2]"],
+        "clos": ["CLO 1-2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures and group discussions[cite: 2]"],
+        "clos": ["CLO 2-3"]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures and group discussion[cite: 2]"],
+        "clos": ["CLO 2-3"]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures and thematic assignments[cite: 2]"],
+        "clos": ["CLO 2-3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-Cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-Autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures, group discussions, and thematic assignments[cite: 2]"],
+        "clos": ["CLO 1", "CLO 3-4"]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures and group discussions[cite: 2]"],
+        "clos": ["CLO 4"]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation Urbanization; Environmental Changes; The Commodification of Culture[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures, documentary screening, and thematic assignments[cite: 2]"],
+        "clos": ["CLO 1-4"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. The University Press Limited.[cite: 2]",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.[cite: 2]",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.[cite: 2]",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.[cite: 2]",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.[cite: 2]",
+      "Bosc, S. (2011). Dead reckoning Memories of the 1971 Bangladesh war. Hurst & Company.[cite: 2]",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier. 1204-1760. Berkeley: University of California Press.[cite: 2]",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.[cite: 2]",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.[cite: 2]",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.[cite: 2]",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.[cite: 2]",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society[cite: 2]",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.[cite: 2]",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. Columbia University Press.[cite: 2]",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). Dhaka: University Press Limited. (Original work published 19801[cite: 2]",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.[cite: 2]",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.[cite: 2]",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.[cite: 2]",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.[cite: 2]",
+      "Umar, B. (2022). The Emergence of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona.[cite: 2]"
+    ]
+  },
+  {
+    "id": "library-and-information-science-219903",
+    "departmentId": "library-and-information-science",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work. Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications.[cite: 2]"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing[cite: 2]",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education Information Processing Cycle. Classification of Computers The Vital Components of the Systems Unit.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures[cite: 2]"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open Source Software[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Classroom lectures and Lab[cite: 2]"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border Layout: Page setup, print[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Lab, and Hands-on Practice[cite: 2]"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook) Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Lab and Hands-on Practice[cite: 2]"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Applications Presentation Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Lab and Hands-on Practice[cite: 2]"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDoS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software Ethics in the digital world[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Lab and Hands-on Practice[cite: 2]"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam-Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Lab and Hands-on Practice[cite: 2]"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics ( Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn,etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Lab and Hands-on Practice[cite: 2]"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Practical Demos, Assignments, Discussions[cite: 2]"],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.[cite: 2]",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.[cite: 2]",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.[cite: 2]",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.[cite: 2]",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.[cite: 2]",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.[cite: 2]",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press.[cite: 2]"
+    ]
+  },
+  {
+    "id": "library-and-information-science-219904",
+    "departmentId": "library-and-information-science",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents.[cite: 2]"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification[cite: 2]",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies[cite: 2]",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice[cite: 2]"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice[cite: 2]"],
+        "clos": ["CLO 2"]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice[cite: 2]"],
+        "clos": ["CLO 2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic.; Formatting the slides & using different tools.; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice[cite: 2]"],
+        "clos": ["CLO 3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice[cite: 2]"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "7",
+        "topic": "Use of email; Access information from the internet, use a search engine.; Use of virtual drive for collaboration; Google Meet[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice[cite: 2]"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice[cite: 2]"],
+        "clos": ["CLO6"]
+      },
+      {
+        "unit": "9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation[cite: 2]",
+        "hours": null,
+        "teachingStrategies": ["Lab, Hands-on, Group Work, Discussion[cite: 2]"],
+        "clos": ["CLO7"]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "1. Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.[cite: 2]",
+        "2. Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.[cite: 2]",
+        "3. Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving.[cite: 2]"
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.[cite: 2]",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.[cite: 2]",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press[cite: 2]"
+    ]
+  }
+]

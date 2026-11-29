@@ -1,0 +1,2157 @@
+[
+  {
+    "id": "finance-and-banking-8222451",
+    "departmentId": "finance-and-banking",
+    "yearId": "2",
+    "code": "8222451",
+    "title": "Fundamentals of Banking",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive introduction to the fundamentals and practical operations of the banking system, with a specific focus on Bangladesh. Students will explore the structure of commercial banks, the banker-customer relationship, account management, loan principles, and the use of negotiable instruments. Additionally, the course strongly emphasizes modern digital banking technologies—including electronic fund transfers (RTGS, NEFT, SWIFT), mobile banking, and Core Banking Systems—equipping students with the practical and analytical skills necessary to navigate today's technology-driven financial landscape.",
+    "objectives": [
+      "Introduce students to the origin, meaning, functions, structure, and role of banks and the banking system in Bangladesh.",
+      "Develop understanding of the banker–customer relationship, including their respective rights, obligations, and responsibilities.",
+      "Explain the various functions performed by commercial banks.",
+      "Familiarize students with procedures and regulatory requirements for different types of deposits.",
+      "Develop knowledge of different methods of electronic fund transfer such as RTGS, NEFT, and SWIFT.",
+      "Explain the principles of bank lending, credit creation, risk diversification, and the relationship between liquidity and profitability.",
+      "Develop understanding of negotiable instruments, including promissory notes, bills of exchange, cheques, and different types of crossing and endorsement.",
+      "Introduce students to the role and application of digital banking, including ATM, debit and credit cards, mobile banking, internet banking, SWIFT, and core banking systems.",
+      "Develop students' analytical and practical skills to understand banking operations and apply banking concepts in real-world financial situations.",
+      "Create awareness of the importance of efficient, secure, customer-oriented, and technology-driven banking services in the modern financial system."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the origin, meaning, functions, and structure of the banking system, with particular reference to Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Describe and differentiate the banker–customer relationship and explain the rights, duties, and obligations of both bankers and customers.",
+        "mappedPlos": [
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Classify and explain functions of commercial banks and relate them to banking operations.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Demonstrate the procedures and requirements for opening, operating, transferring, and closing different types of deposit accounts in accordance with KYC requirements.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Explain and distinguish different methods of bank remittance, including demand drafts, bankers’ cheques, mail transfer, telegraphic transfer, RTGS, NEFT, and SWIFT.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply the principles of bank lending and analyze credit creation, risk diversification, liquidity, profitability, and the balance sheet of a commercial bank.",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Identify, classify, and distinguish different negotiable instruments, types of cheques, crossing, and endorsement, and apply relevant banking principles to practical situations.",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Explain and evaluate the role, importance, benefits, and applications of technology in modern banking, including ATM, debit and credit cards, mobile banking, internet banking, SWIFT, and Core Banking Systems.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Analyze practical banking situations and recommend appropriate banking procedures, services, and solutions based on established banking principles.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO10",
+        "text": "Demonstrate professional awareness of secure, efficient, customer-oriented, and technology-enabled banking practices.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-3",
+        "topic": "Evolution of Banking: Origin, Meaning and Definition of Bank, Structure of Bangladeshi Banking System, Meaning of Banking and Banker, Meaning of Customer, Relationship between Banker & Customer, Obligation of a Banker & Customer, Rights of a Banker–Right of Set off, Right of Appropriation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Quiz",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "4-7",
+        "topic": "Functions of Bank: (i) Primary Functions: Accepting Deposits: Demand Deposits, Current and Savings, No Frills Account, Time Deposits-Recurring & Fixed Deposits, Flexi Deposit (Auto Sweep), Granting Loans & Advance-Term Loan, Short Term Credit, Overdraft, Cash Credit, Purchasing, Discounting of Bills, (ii) Secondary Functions: Agency Functions–Payment & Collection of Cheques, Bills & Promissory notes, Execution of Standing Instructions, Acting as a Trustee, Executor, General Utility Functions: Safe Custody, Safe Deposit Vaults, Remittances of Funds, Pension Payments, Acting as a Dealer in Foreign Exchange.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "8-11",
+        "topic": "Procedure for Opening & Operating of Deposit Account: Procedure for Opening of Deposit Account: Know Your Customer-Needs and Norms (KYC Norms), Application form, Introduction, Proof of Residence, Specimen, Signature & Nomination: Their Importance, Procedure for Operating Deposit Account: Pay-in-Slips, Withdrawal Slips, Issue of Pass, Issue of Cheque book, Issue of Fixed Deposit Receipt, Premature Encashment of Fixed Deposits & Loan against Fixed Deposit, Recurring Deposits: Premature Encashment & Loan against Recurring Deposit, Closure of Accounts, Transfer of Accounts to another branches/banks, Types of Account Holders: i) Individual Account Holders–Single or Joint, Illiterate, Minor, Married Woman, Non Resident accounts, ii) Institutional account holders-Sole Proprietorship, Partnership firm, Joint Stock Company, Clubs, Associations & Trusts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "12-14",
+        "topic": "Methods of Remittances: Demand Drafts, Bankers’ Cheques & Truncated Cheques, Mail Transfer & Telegraphic Transfer. 4.3 Electronic Funds Transfer- RTGS, NEFT & SWIFT.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "15-18",
+        "topic": "Lending Principles, Credit Creation & Balance Sheet of a Bank: Classification of loan, Safety, Liquidity, Profitability, Diversification of Risks Conflict between liquidity and profitability, Multiple Credit Creation: Process & Limitations. 5.3 Balance Sheet of a commercial bank.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "19-21",
+        "topic": "Negotiable Instruments: Definition, Meaning & Characteristics of Promissory Note, Bill of Exchange & Cheque, Types of Cheques-Bearer, Order & Crossed, Types of Crossing-General & Special.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "22-24",
+        "topic": "Endorsement: Definition & Meaning of Endorsement, Types of Endorsement–Full or Special, Restrictive, Partial, Conditional, Sans Recourse, Facultative.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "25-28",
+        "topic": "Technology in Banking: Need & Importance of Technology in Banking, E-Banking: ATM, Credit Card, Debit Card, Tele Banking, Mobile Banking, Net Banking, SWIFT, Concept & Benefits of Core Banking System.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO8",
+          "CLO10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chowdhury, L. R. (2017). A Text Book on General Banking (3rd ed.). Brother’s Publication.",
+      "Sangle, B., Salve, T. N., & Mulani, M. U. (2013). Fundamentals of Banking (1st ed.). Success Publications."
+    ]
+  },
+  {
+    "id": "finance-and-banking-8222453",
+    "departmentId": "finance-and-banking",
+    "yearId": "2",
+    "code": "8222453",
+    "title": "Financial Management",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course offers a comprehensive overview of financial management principles and the strategic role of financial managers in modern business organizations. Students will develop essential analytical skills to make informed investment and financing decisions through the in-depth study of capital budgeting techniques, capital structure theories, and the cost of capital. The curriculum also covers critical corporate finance topics, including dividend policy, capital market and lease financing, working capital management, and mergers and acquisitions (M&A). By blending theoretical frameworks with practical applications, this course equips students with the tools needed to optimize financial resources, manage risk, and maximize organizational value.",
+    "objectives": [
+      "Develop a comprehensive understanding of the concepts, principles, objectives, and functions of financial management and the role of financial managers in business organizations.",
+      "Develop students’ ability to make investment decisions by understanding capital budgeting cash flows and applying techniques such as Payback Period, Discounted Payback Period, ARR, NPV, IRR, and Profitability Index.",
+      "Develop students' ability to incorporate taxation, inflation, depreciation, and various measures of risk and uncertainty into capital investment decisions.",
+      "Explain the major theories and determinants of capital structure and enable students to understand financing decisions and the determination of an appropriate capital structure.",
+      "Provide students with an understanding of the concept, components, significance, and determination of the cost of various sources of capital.",
+      "Provide an understanding of dividend decisions and major dividend policy theories, including the MM, Walter, Gordon, and signaling approaches.",
+      "Familiarize students with capital market financing and the mechanisms of issuing equity and debt securities, including public offerings, rights issues, underwriting, IPOs, and bond financing.",
+      "Develop knowledge of lease financing and enable students to distinguish among different types of leases and evaluate their advantages and limitations.",
+      "Develop skills in working capital management, including operating and cash conversion cycles, financing policies, and estimation of working capital requirements.",
+      "Familiarize students with the concepts, types, methods, benefits, and strategic considerations of mergers and acquisitions."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, objectives, principles, and functions of financial management and the role of financial managers in achieving organizational financial goals.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Identify and analyze relevant cash flows associated with capital investment projects, including initial investment, operating cash flows, and terminal cash flows.",
+        "mappedPlos": [
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply capital budgeting techniques such as Payback Period, Discounted Payback Period, ARR, NPV, IRR, and Profitability Index to evaluate investment proposals and make investment decisions.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain and evaluate major theories of capital structure, including the NOI approach, Traditional approach, MM theory, Trade-off theory, and Pecking Order theory, and their implications for financing decisions.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Calculate and interpret the cost of capital, WACC, and marginal cost of capital.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze the factors affecting dividend policy and apply relevant dividend theories, including Walter, Gordon, MM irrelevance, and signaling theories, to dividend decisions.",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Describe and analyze major methods of capital market financing, including public offerings, rights issues, IPOs, underwriting, equity securities, preferred stock, and long-term debt instruments.",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Explain and distinguish different forms of lease financing and evaluate their characteristics, advantages, limitations, and applications in business financing.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Analyze working capital requirements using operating cycle and cash conversion cycle concepts and evaluate alternative policies for financing current assets.",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO10",
+        "text": "Analyze mergers and acquisitions, synergy, acquisition methods, and takeover defenses.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-3",
+        "topic": "Introduction: Meaning of Financial Management; Financial Goal: Profit Maximization vs. Wealth Maximization, Meaning of Financial Manager, Funstions of Financial Manager, Importance of Financial Management, Factors influencing financial decisions, Agency Problems, Dealing with Agency Problems; Principles of Financial Management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Quiz",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "4-6",
+        "topic": "Capital Budgeting: Capital expenditure, conventional and non-conventional cash flow, The relevant cash flows, Finding the initial investment, operating cash inflows and terminal cash flows, Techniques of Capital Budgeting: Payback Period Method, Discounted Payback Period Method, Average Rate of Return, NPV, IRR, Profitability Index Method and Capital Rationing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "7-9",
+        "topic": "Capital Budgeting Under Risk and Uncertainty: Inflation, Tax, Investment tax credit, Depreciation, Cash inflow forecasting, Measures, and incorporation of risk in capital budgeting; Sensitivity, Scenario, Simulation, Certainty equivalent method (CEM), Decision theory, and Decision tree analysis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "10-12",
+        "topic": "Theory of Capital Structure: Introduction to the Theory; Assumptions and Definitions; Net Operating Income Approach, NOI Approach and Traditional Approach; Modigliani-Miller (MM) Position; Arbitrage Pricing Theory (APT); Taxes and Capital Structure; Corporate plus Personal Taxes; Merton-Miller’s Equilibrium; Effects of Bankruptcy Costs, Tradeoff Model, Pecking Order Theory, Determining Optimum Capital Structure, Capital Structure Decisions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "13-14",
+        "topic": "Cost of Capital: Definition, Significance, Components, Factors of cost of capital, Weighted average cost of capital, Marginal cost of capital.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "15-17",
+        "topic": "Dividend Policy: Meanings of Dividend, Types of dividend, Types of Dividend Policies, Factors Affecting Dividend Policy, Theories of dividend policy- MM Irrelevance Theory, Walter Model, Gordon Model, MM Hypothesis, Relevance of dividend policy, Signaling theory of dividend.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "18-20",
+        "topic": "Capital Market Financing: Public Offering of Securities; Traditional Underwriting, Best Efforts Offering, Making a Market, Shelf Registrations, Flotation Costs, Government Regulations for Issuing Securities, SEC Review, SEC Regulations in the Secondary Market, Selling Common Stock Through a Rights Issue, Value of Rights, Success of the Offering, Standby Underwriting, Oversubscriptions, Rights Issue vs. Public Offering, Green Shoe Provision, Financing a Fledgling, Initial Public Offerings, Information Effects of Announcing a Security Issue; Types of Long-term Debt Instruments; Retirement of Bonds; Preferred Stock and its Features; Common Stock and its Features; Bond Refunding.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "21-23",
+        "topic": "Lease Finance: Concept of Leasing, Essential elements of leasing, Classification of lease –Finance Lease and Operating Lease, Sale and Lease Back and direct Lease, Bipartite Lease and Tripartite Lease, Single Investor Lease and Leveraged Lease, Domestic and International Lease – Import Lease, Cross Border Lease, Advantages of Leasing and Limitations of Leasing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO8",
+          "CLO10"
+        ]
+      },
+      {
+        "unit": "24-25",
+        "topic": "Working Capital Management: Importance, Determinants of Working capital, Policies for Financing Current Assets, Operating Cycle and Cash Conversion Cycle, Estimating Working Capital Requirement.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "26-28",
+        "topic": "Merger and Acquisition: Overview of merger and acquisition, Types of mergers and acquisition, Benefits of merger and acquisition, Synergy, Methods of merger and acquisition, Defensive techniques against unfriendly takeover.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ross, S. A., Westerfield, R. W., & Jordan, B. D. (2025). Fundamentals of corporate finance (14th ed.). McGraw Hill.",
+      "Van Horne, J. C. (2001). Financial management and policy (12th ed.). Prentice Hall.",
+      "Van Horne, J. C., & Wachowicz, J. M. (2010). Fundamentals of financial management (13th ed.). FT Prentice Hall."
+    ]
+  },
+  {
+    "id": "finance-and-banking-8222455",
+    "departmentId": "finance-and-banking",
+    "yearId": "2",
+    "code": "8222455",
+    "title": "Macroeconomics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive introduction to the fundamental concepts and analytical frameworks of macroeconomics. Students will explore key topics such as national income accounting, economic fluctuations, and the Classical and Keynesian theories of income and employment. The curriculum delves into consumption and investment behaviors, money demand and supply, and simultaneous equilibrium in goods and money markets using the IS-LM framework. Furthermore, the course examines open-economy macroeconomics, inflation, and unemployment—with specific relevance to the macroeconomic context of Bangladesh—equipping students with the analytical tools needed to interpret real-world economic issues and evaluate effective policy responses.",
+    "objectives": [
+      "Develop an understanding of the fundamental concepts, scope, and analytical approaches of macroeconomics.",
+      "Explain and apply national income accounting concepts and methods, including GDP, GNP, NNP, national income, personal income, and disposable income.",
+      "Develop students’ ability to analyze economic fluctuations, business cycles, output gaps, and the relationship between economic growth and human welfare.",
+      "Explain Classical and Keynesian theories of income and employment and the determination of aggregate demand and output.",
+      "Develop an understanding of consumption and investment behavior and the major theories and determinants underlying consumption and investment decisions.",
+      "Explain the theories of money demand and money supply and analyze the role and effectiveness of monetary policy in influencing economic activity.",
+      "Develop students’ ability to analyze equilibrium in goods and money markets using the IS-LM framework and evaluate monetary and fiscal policy interactions.",
+      "Introduce open-economy macroeconomics and develop an understanding of international trade, capital flows, balance of payments, exchange rates, and purchasing power parity.",
+      "Analyze the causes, consequences, and policy responses to inflation and unemployment, with particular attention to the macroeconomic context of Bangladesh.",
+      "Apply macroeconomic theories and analytical tools to interpret contemporary economic issues and formulate appropriate policy responses."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, scope, subject matter, and major analytical approaches of macroeconomics and distinguish macroeconomic analysis from microeconomic analysis.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Calculate and interpret major national income and price-level measures, including GDP, GNP, NNP, NI, PI, DI, GDP deflator, CPI, and PPI.",
+        "mappedPlos": [
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze circular flow of income, saving, investment, government activity, foreign trade, multiplier effects, business cycles, potential and actual GDP, and output gaps.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Compare and evaluate the Classical and Keynesian theories of income and employment and explain the determination of effective demand, aggregate demand, and aggregate supply.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze and apply consumption and saving functions and explain major theories of consumption, including the Absolute Income, Life-Cycle, Relative Income, and Permanent Income hypotheses.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze the determinants of investment, marginal efficiency of investment, accelerator principle, multiplier-accelerator interaction, and their relationship with business cycles.",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Explain and evaluate major theories of money demand and supply and analyze the instruments and mechanisms of monetary policy and monetary expansion.",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Derive and interpret the IS and LM curves and analyze simultaneous equilibrium in goods and money markets, including the effects of fiscal and monetary policies and the liquidity trap.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Analyze open-economy macroeconomic issues, including international flows of goods and capital, balance of payments, exchange rates, and purchasing power parity.",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO10",
+        "text": "Explain and evaluate the causes, types, effects, and major theories of inflation and unemployment and assess alternative stabilization and policy measures, particularly in the context of Bangladesh.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO11",
+        "text": "Apply macroeconomic theories and quantitative tools to analyze real-world economic problems and formulate evidence-based macroeconomic policy recommendations.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-3",
+        "topic": "Introduction: Concept of Macroeconomics, Microeconomics VS Macroeconomics, Partial VS General Equilibrium Analysis, Static-Comparative State and Dynamic Analysis, Scope, and Subject Matter of Macroeconomics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "4-6",
+        "topic": "National Income Accounting: Measurement and Methods-Concepts of National Income-GDP, GNP, NNP, NI, PI, DI, PPR, Problem of GDP Measurement,- Real vs. Nominal GDP, GDP Deflator, Consumer Price Index (CPI), Producer Price Index (PPI), Sectoral composition of national income in Bangladesh, GDP and Human Welfare- Potential vs. actual GDP- The Business Cycle- Output gap- The model of the Circular Flow of Income: Goods and Money Flows between Households and Firms-Saving-Investment-Foreign Trade-Government Activity-Multiplier.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Tutorial",
+          "Quiz",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "7-9",
+        "topic": "Theories of Income and Employment: Classical Theory of Income and Employment-Keynesian Theory of Income and Employment-Effective Demand-Aggregate Demand and Aggregate Supply-Saving and Investment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "10-12",
+        "topic": "Consumption and Consumer Expenditure: Consumption Function-Short-run and Long-run-APC and MPC-Saving function-APS and MPS-Overview of the Theories of Consumption-Absolute Income-Life Cycle-Relative Income-Permanent Income Hypothesis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "13-15",
+        "topic": "Investment Demand: Meaning of Investment-Determinant of Investment-Marginal Efficiency of Investment-Accelerator Principle-Interaction between Multiplier and Accelerator of Investment-Theory of Business Cycle.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "16-18",
+        "topic": "Demand and Supply of Money: Demand for Money-The Quantity Theory of Money-Fisher’s Vs. Cambridge version-Keynesian Theory of Money-The Modern Quantity Theory of Money-Supply of Money-The Instruments of Monetary Policy-The Mechanism of Monetary Expansion-The Determinants of Money Supply.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Tutorial",
+          "Quiz",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "19-21",
+        "topic": "Goods and Money Market: Good Market Equilibrium-The Derivation of the IS Curve-Money Market Equilibrium-The Derivation of LM Curve-Simultaneous Equilibrium of the Goods and Money Market-Demand curve derivation-Monetary and Fiscal Policies for Stabilization Purpose-Policy mix-Liquidity trap.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "22-24",
+        "topic": "The Open Economy Macroeconomics: The International Flows of Capital and Goods-Balance of payments-Exchange Rates-The Purchasing Power Parity (PPP).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "25-26",
+        "topic": "Inflation: Meaning of inflation, Types of inflation, Cause and Effects, Theories of Inflation, Inflation measurement, Government policies for controlling inflation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "27-28",
+        "topic": "Unemployment: Meaning and Measurement-Cost and Causes-Alternative Policy Measures-Unemployment in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Abel, A. B., Bernanke, B. S., & Croushore, D. (2024). Macroeconomics (11th ed.). Pearson.",
+      "Ahuja, H. L. (2006). Macroeconomics: Theory and Policy (11th ed.). S. Chand & Co. (India).",
+      "Dornbusch, R., Fisher, S., & Startz, R. (2001). Macroeconomics (8th ed.). McGraw-Hill/Irwin."
+    ]
+  },
+  {
+    "id": "finance-and-banking-8222457",
+    "departmentId": "finance-and-banking",
+    "yearId": "2",
+    "code": "8222457",
+    "title": "Business Law",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive examination of the legal frameworks and regulatory environments governing business operations, with a specific focus on Bangladesh. Students will explore fundamental areas of commercial and industrial law, including the principles of contracts, partnerships, company formation and management, and labor regulations under the Bangladesh Labor Act. The curriculum further delves into practical legal applications involving negotiable instruments, the sale and carriage of goods, banking compliance, and the Money Laundering Prevention Act. By integrating legal theory with real-world business cases and ethical dilemmas, the course equips students with the analytical and decision-making skills necessary to navigate complex legal situations, ensure compliance, and uphold principles of corporate social responsibility and governance.",
+    "objectives": [
+      "Develop students’ understanding of fundamental legal concepts and the legal environment of business.",
+      "Explain the major principles and applications of commercial and business law in Bangladesh.",
+      "Develop students’ ability to apply contractual, partnership, company, labor, and commercial law principles to business situations.",
+      "Familiarize students with relevant aspects of company law, labor law, negotiable instruments, sale of goods, carriage of goods, and money laundering prevention.",
+      "Develop awareness of emerging business ethics, ethical dilemmas, social responsibility, stakeholder orientation, and corporate governance.",
+      "Develop students’ analytical, problem-solving, communication, and decision-making skills through practical business cases under legal environment.",
+      "Promote legally responsible, socially responsible, and professionally competent business graduates."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts of law, Business Law, legal environment, legal systems, and the rule of law.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and apply the essential principles of contract law, including offer, acceptance, consideration, consent, void and voidable agreements, bailment, pledge, agency, and discharge of contracts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze the rights, liabilities, and responsibilities of partners and explain the formation, management, administration, and winding-up of companies.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain major provisions of the Bangladesh Labor Act, 2006 and analyze issues related to worker safety, welfare, trade unions, collective bargaining, and industrial disputes.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply principles relating to negotiable instruments and the sale of goods to practical business transactions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Explain the Money Laundering Prevention Act 2012 and analyze its implications for businesses through relevant cases.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Explain the legal principles governing the carriage of goods by sea, road, rail, and air.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Analyze ethical issues, social responsibility, stakeholder interests, and corporate governance in contemporary business organizations.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-3",
+        "topic": "Introduction to Legal Environment: Defining and understanding law, Business Law and legal environment, why study business law, nature of law and legal theory, components of legal system, types of legal system task of legal system, classification of law, Society/Community and Rule of law – Commercial or Mercantile law. Limitations and Challenges of Commercial Law.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "4-6",
+        "topic": "Law of Contract: Concept of contract, objective and scope. Essential elements of Contract Classification of Contract, Offer and Acceptance Revocation, Void and Voidable Agreements – Free Consent – Bailment & Pledge- Law of Agency, Termination or Discharge of Contracts, Case Studies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "7-9",
+        "topic": "Law of Partnership: Nature of partnership, Rights and liabilities of partners, Duties and responsibilities of partners, Dissolution of firms, Practical partnership-related cases",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "10-12",
+        "topic": "Company Law: i) Introduction: Company Act 1994, Essential elements of company, Types of Company, Convertion of Private limited company to Public Limited Company. ii) Formation: Company Formation, Memorandum of Association, Articles of Association, Prospectus etc. iii) Management and Administration: Directors, Managing Directors or Company Secretary–Meeting and Resolutions–Accounts and Audit. iv) Winding up: Winding up of companies–compulsory winding up by the court–voluntary winding up by the members themselves and Voluntary winding up by the Creditors–voluntary winding up under the supervision of the court.",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "13-15",
+        "topic": "Industrial Law: Labor Law: i) A brief overview of labor law & Bangladesh labor code-2006 ii) Health and Hygiene Worker safety – welfare – leaves & holidays. iii) Law relating to Workmen’s compensation act 2006. iv) Trade union–CBA –ILS-Resolving industrial unrest–Settlement of industrial disputes",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "16-18",
+        "topic": "Negotiable Instruments Act: Definitions of Bill of Exchange (B/E), Promissory Note (P/N) and cheques–Acceptance and Negotiations, Rights and Liabilities of parties–Dishonor of Negotiable Instruments. Business applications and practical examples",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "19-21",
+        "topic": "Sale of Goods Act: Definition & types of goods-Goods sale & Agreement to sell–Essential elements–Condition & warranty–Doctrine of Caveat Emptor-Transfer of ownership–Performance of contract of sale, Practical business applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "22-24",
+        "topic": "Money Laundering Prevention Act 2012. Concept of money laundering, Money laundering prevention framework, Business implications, Responsibilities of business organizations, Compliance considerations, Case study",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "25-26",
+        "topic": "Carriage of Goods: Carriage of goods by sea, carriage of goods by road, carriage of goods by rail, carriage of goods by air, Responsibilities and liabilities in the transportation of goods",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "27-28",
+        "topic": "Bank Company Act: Title, Definition, Business of banking companies, Minimum paid capital and reserves, Election of new directors, Subsidiary companies, Power of Bangladesh Bank, Licensing of banking companies, Maintenance of liquid assets, Directors tenure, Family board members, Wilful Defaulters, forced mergers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bangladesh Companies Act. (n.d.).",
+      "Bangladesh Labor Law (Code), 2006. (2006).",
+      "Cheeseman, H. R. (n.d.). Business law: Legal, ethical, and international environment. Prentice Hall.",
+      "Jahir, M. (n.d.). Companies & securities law.",
+      "Khan, A. A. (n.d.). Bangladesh labor and industrial law. Pravati Prakashani.",
+      "Sheth, T. (n.d.). Business law. Pearson.",
+      "Sen, A. K., & Mitra, I. (n.d.). Commercial law and industrial law. World Press Ltd.",
+      "Workers’ Compensation Act, 1923. (1923)."
+    ]
+  },
+  {
+    "id": "finance-and-banking-8222459",
+    "departmentId": "finance-and-banking",
+    "yearId": "2",
+    "code": "8222459",
+    "title": "Principles of Management",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course offers a comprehensive introduction to the fundamental principles, theories, and practices of modern management. Students will explore the historical evolution of management thought before delving into the core managerial functions: planning, organizing, staffing, leading, motivating, and controlling. By examining major leadership styles, motivation theories, organizational structures, and change management strategies, the curriculum bridges theoretical concepts with practical application. Ultimately, the course equips students with the essential analytical, interpersonal, and conceptual skills necessary to navigate complex organizational challenges and lead effectively in contemporary global business environments.",
+    "objectives": [
+      "Introduce students to the fundamental concepts, nature, scope, importance, principles, and functions of management.",
+      "Explain the historical development and major schools of management thought, including classical, behavioral, quantitative, systems, and contingency approaches.",
+      "Develop understanding of the major managerial functions of planning, organizing, staffing, leading, motivating, and controlling.",
+      "Examine major management theories and principles and their application in contemporary organizations.",
+      "Develop analytical skills for understanding organizational structures, delegation, decentralization, leadership styles, and managerial practices.",
+      "Explain major theories of motivation and leadership and their relevance to employee performance and organizational effectiveness.",
+      "Develop students' ability to apply management concepts and techniques to organizational and managerial problems.",
+      "Provide a foundation for understanding management as a discipline, profession, career, and global organizational practice."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the meaning, nature, scope, importance, principles, functions, and contemporary concepts of management.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Describe and compare major schools and approaches of management thought, including Scientific Management, Fayol’s principles, Human Relations, Behavioral, Quantitative, Systems, and Contingency approaches.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply the principles and techniques of planning to organizational situations, including identifying objectives, planning steps, types of plans, and planning constraints.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze organizational structures, span of management, departmentation, authority and responsibility, delegation, and decentralization.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Explain and apply the major processes of staffing, including recruitment, selection, training, promotion, and managerial development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Evaluate different leadership styles and theories and determine their relevance to different organizational situations.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Apply and analyze major theories of motivation, including Maslow, Herzberg, McGregor, Vroom, and McClelland, in organizational contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Explain and apply the controlling process and appropriate control techniques to improve organizational performance.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Analyze managerial problems by integrating the functions of planning, organizing, staffing, leading, motivating, and controlling.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO10",
+        "text": "Demonstrate an understanding of management practices in contemporary and global organizational environments.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-3",
+        "topic": "Introduction: Meaning; Scope, Importance, Principles, Functions, Rules of managers, Is Management Science or Art? Is Management a Profession? Management as a Career, Global management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "4-6",
+        "topic": "Schools of Management: History of management, Early contribution to Management, Various Approaches to Management, Taylor's Scientific Management, Functional or Process Approach, Fayol’s Principles of management, Human Relations, Behavioral Science Approach, Quantitative Approach, Systems Approach, Contingency Approach, Other Contemporary Approaches to Management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "7-9",
+        "topic": "Planning: Meaning; Importance; Nature; Types; Steps; Factors Affecting Planning; Planning Techniques; Limits of Planning; Making Planning Effective.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "10-12",
+        "topic": "Organizing: Meaning; Nature; Importance; Span of Management; Departmentation Authority and Responsibility; Types of Organization at Structure; Delegation of Authority; Decentralization of Authority; Problems in Organizing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "13-15",
+        "topic": "Staffing: Meaning; Purpose; Importance; Recruitment; Selection; Training; Promotion; Developing Managers; Using Manager Inventory Chart.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "16-17",
+        "topic": "Leading: Meaning; Importance; Ingredients of Leadership; Styles of Leadership: Autocratic, Democratic and Free-reign-Likerts System; Managerial Grid Approach; Theories of Leadership.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "18-20",
+        "topic": "Motivating: Meaning; Motivation and Motivator, Importance, The Need-Want-Satisfaction- Chain, Theory of Motivation, Mc-Gregor’s Theory X and Theory Y’, Maslow’s Need Hierarchy Theory, Herzberg’s Two Factor Theory, Vroom’s Expectancy Theory, McClelland’s Achievement, Various Motivation Techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "21-23",
+        "topic": "Controlling: Meaning, Nature; Importance; Controlling Process, Requirements of an Effective Control System, Controlling Techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "24-25",
+        "topic": "Managerial Roles: Levels of management, Interpersonal, informational, and decisional roles, Mintzberg’s managerial roles, Key managerial skills-conceptual, human, technical.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "26-28",
+        "topic": "Managing Change: Preparation and assessment, vision and strategy, stakeholder engagement, communication plan, Training and enablement, Reinforcement, and review.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Griffin, R. W. (2021). Management (13th ed.). Cengage Learning.",
+      "Islam, M. M., & Khan, A. A. (2018). Fundamentals of management (5th ed.). Abir Publications.",
+      "Koontz, H., & Weihrich, H. (2005). Management: A global perspective (11th ed.). Tata McGraw-Hill.",
+      "Robbins, S. P., & Coulter, M. (2005). Management (8th ed.). Pearson Education."
+    ]
+  },
+  {
+    "id": "finance-and-banking-8222461",
+    "departmentId": "finance-and-banking",
+    "yearId": "2",
+    "code": "8222461",
+    "title": "Principles of Marketing",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive overview of fundamental marketing principles and their critical role in creating, communicating, and delivering customer value in a dynamic business environment. Students will explore core marketing concepts, including strategic planning, environmental analysis, market research, and consumer buying behavior. The curriculum delves deeply into the application of segmentation, targeting, and positioning (STP) strategies alongside the integrated marketing mix (product, branding, promotion, and distribution). Furthermore, the course places a strong emphasis on contemporary marketing trends—such as digital and social media marketing, artificial intelligence, e-commerce, and sustainable, ethical marketing practices—equipping students with the analytical and practical skills needed to solve real-world marketing challenges.",
+    "objectives": [
+      "Develop a comprehensive understanding of marketing concepts, principles, functions, and practices and their role in creating, communicating, delivering, and capturing customer value.",
+      "Explain the evolution, nature, scope, importance, and contemporary practices of marketing in both domestic and global business environments.",
+      "Develop students’ ability to analyze the marketing environment and identify opportunities, threats, trends, and challenges affecting marketing decisions.",
+      "Develop knowledge and skills in strategic marketing planning, including mission and objectives, business portfolio analysis, SWOT analysis, marketing strategy, implementation, and control.",
+      "Develop an understanding of consumer and organizational buying behavior and the psychological, social, cultural, economic, and technological factors influencing purchasing decisions.",
+      "Enable students to apply segmentation, targeting, and positioning (STP) principles in developing effective marketing strategies for different markets and customer groups.",
+      "Develop knowledge of product, service, branding, pricing, communication, personal selling, and distribution-related marketing decisions and their integration within the marketing mix.",
+      "Equip students with knowledge and practical skills in marketing research and marketing information systems, including data collection, analysis, interpretation, and application in marketing decision-making.",
+      "Develop competence in digital and social media marketing, including SEO, SEM, content marketing, social media, e-commerce, digital advertising, analytics, marketing automation, AI, and personalization.",
+      "Develop students’ ability to evaluate ethical, social, legal, and environmental issues in marketing and formulate responsible and sustainable marketing strategies.",
+      "Enhance students’ analytical, problem-solving, communication, and decision-making skills through marketing cases, practical exercises, and application of marketing concepts to real-world business situations."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, principles, nature, scope, evolution, functions, and importance of marketing and marketing management.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the microenvironment and macroenvironment of an organization and identify relevant marketing opportunities, threats, trends, and challenges.",
+        "mappedPlos": [
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply strategic planning tools, including mission and objectives, SWOT analysis, business portfolio analysis, and the BCG growth-share matrix, in marketing decision-making.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain and apply the marketing research process, including problem identification, research design, data collection, sampling, questionnaire development, data analysis, and interpretation.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze consumer buying behavior and explain the psychological, personal, social, cultural, technological, and situational factors affecting consumer decisions.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply segmentation, targeting, and positioning (STP) concepts to identify appropriate target markets and develop effective value propositions and positioning strategies.",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Evaluate and develop product, service, branding, packaging, labeling, and brand management strategies to create customer and brand value.",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Design and evaluate integrated marketing communication and promotional strategies using advertising, sales promotion, public relations, events, sponsorship, and experiential marketing.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Demonstrate knowledge and practical skills in personal selling, relationship selling, direct marketing, customer relationship management, negotiation, and customer lifetime value.",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO10",
+        "text": "Apply digital and social media marketing tools and techniques, including SEO, SEM, content marketing, social media, email, mobile marketing, e-commerce, digital advertising, analytics, and marketing automation.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO11",
+        "text": "Analyze the applications and implications of artificial intelligence, personalization, recommendation systems, privacy, and data protection in contemporary marketing.",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO12",
+        "text": "Evaluate ethical, social, legal, environmental, and sustainability issues in marketing and develop responsible and sustainable marketing strategies.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO13",
+        "text": "Analyze marketing cases and real-world business problems and formulate evidence-based marketing strategies and solutions.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO14",
+        "text": "Communicate marketing plans, analyses, recommendations, and campaign proposals effectively using appropriate professional and analytical tools.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-2",
+        "topic": "Introduction to Marketing: Meaning, Definition, Nature and Scope of Marketing, Evolution of Marketing, Thought and Practice, Core Marketing Concepts-Needs, wants and demands, Products, services and experiences, Value and satisfaction, Exchange and transactions, Markets and relationships, Characteristics of Marketing, Importance and Functions of Marketing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3-5",
+        "topic": "Strategic Planning and the Marketing Process: Meaning and Importance of Strategic Planning, Corporate and Business-Level Strategy, Mission, Vision, Goals and Objectives, Strategic Planning Process, Business Portfolio Analysis-Strategic Business Units and BCG growth-share matrix, Marketing Strategy and Marketing Planning, Components of a Marketing Plan, The Marketing Process, and SWOT Analysis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "6-7",
+        "topic": "The Marketing Environment: Meaning and Importance of the Marketing Environment, Microenvironment and Macroenvironment, Demographic and Social Trends, Technological Change and Marketing, Global and Economic Forces, Environmental Sustainability and Marketing, Political and Legal Influences, Cultural Influences on Marketing, Environmental Scanning and Monitoring, Opportunities and Threats in the Marketing Environment and Analysis of the Marketing Environment: Practical Cases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "8-9",
+        "topic": "Marketing Information Systems and Marketing Research: Meaning and Importance of Marketing Information, Marketing Information Systems (MIS), Components of a Marketing Information System, Big Data and Marketing Analytics, Meaning and Importance of Marketing Research, Marketing Research Process, Defining the Research Problem and Objectives, and Developing a Research Plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "10-12",
+        "topic": "Consumer Behavior: Meaning and Importance of Consumer Behavior, Consumer Buying Behavior, Types of Consumer Buying Decisions, Consumer Buying Decision Process, Factors Influencing Consumer Behavior, Motivation and Perception, Learning and Memory, Attitudes and Beliefs, Lifestyle and Personality, Social Class and Reference Groups, Family and Household Buying Behavior, Digital Consumer Behavior, Online Consumer Decision-Making, and Customer Experience and Satisfaction.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "13-15",
+        "topic": "Market Segmentation, Targeting and Positioning: Meaning and Importance of Market Segmentation, Bases of Consumer Market Segmentation, Business Market Segmentation, Requirements for Effective Segmentation, Evaluating Market Segments, Market Targeting Strategies, Selecting Target Markets, Meaning and Importance of Market Positioning, Developing a Positioning Strategy, Points of Difference and Points of Parity, Perceptual Mapping, Competitive Positioning, Repositioning Strategies, Developing a Value Proposition and STP Analysis of Selected Brands.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "16-18",
+        "topic": "Product, Service and Branding Strategy: Meaning and Importance of Products and Services, Levels of Product, Product Classifications, Product Attributes, Product Lines and Product Mixes, Services and Their Characteristics, Service Marketing Strategies, Service Quality and Customer Experience, Branding: Meaning and Importance, Brand Identity and Brand Image, Brand Equity, Brand Positioning, Brand Names, Logos and Other Brand Elements, and Branding Strategies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "19-21",
+        "topic": "Marketing Communication and Promotion: Meaning and Role of Marketing Communication, The Communication Process, Integrated Marketing Communications (IMC), Elements of the Promotion Mix, Advertising, Sales Promotion, Public Relations and Publicity, Event and Experiential Marketing, Sponsorship Marketing, Communication Strategies, Designing an Integrated Marketing Communication Programme, Measuring Communication Effectiveness, Ethical Issues in Marketing Communication, Development and Evaluation of Promotional Campaigns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "22-23",
+        "topic": "Personal Selling and Direct Marketing: Meaning and Importance of Personal Selling, Role of Personal Selling in the Marketing Mix, Personal Selling Process, Sales Force Structure and Organization, Recruitment, Selection and Training of Salespeople, Sales Force Motivation and Compensation, Sales Performance Evaluation, Relationship Selling, Consultative Selling, Negotiation and Conflict Management, Meaning and Importance of Direct Marketing, Direct Marketing Methods, Database Marketing, Customer Relationship Management, Customer Lifetime Value, Ethical and Legal Issues in Direct Marketing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "24-26",
+        "topic": "Digital and Social Media Marketing: Meaning and Scope of Digital Marketing, Traditional Marketing versus Digital Marketing, Digital Marketing Environment, Digital Consumer Behavior, Website and Online Marketing, Search Engine Optimization (SEO), Search Engine Marketing (SEM), Content Marketing, Social Media Marketing, Major Social Media Platforms and Their Marketing Applications, Influencer Marketing, Email Marketing, Mobile Marketing, E-Commerce and Online Customer Experience, Digital Advertising, Marketing Automation, Web and Social Media Analytics, Key Performance Indicators for Digital Marketing, Artificial Intelligence in Marketing, Personalization and Recommendation Systems, Privacy, Data Protection and Digital Marketing Ethics and Designing and Evaluating a Digital Marketing Campaign.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "27-28",
+        "topic": "Marketing Ethics and Social Responsibility: Meaning and Importance of Marketing Ethics, Ethics and Social Responsibility in Marketing, Ethical Decision-Making in Marketing, Consumer Rights and Consumer Protection, Ethical Issues in Product Decisions, Ethical Issues in Pricing, Ethical Issues in Distribution, Ethical Issues in Advertising and Promotion, Digital Marketing Ethics, Privacy and Consumer Data Protection, Deceptive and Misleading Marketing Practices, Green Marketing and Environmental Responsibility, Sustainable Marketing, Social Marketing, Corporate Social Responsibility and Marketing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Kotler, P., Armstrong, G., & Balasubramanian, S. (2026). Principles of Marketing (20th ed.). Pearson."
+    ]
+  },
+  {
+    "id": "finance-and-banking-8222462",
+    "departmentId": "finance-and-banking",
+    "yearId": "2",
+    "code": "8222462",
+    "title": "Viva-voce (Finance and Banking)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-voce is a comprehensive oral examination designed to evaluate students’ overall academic achievement, subject knowledge in finance and banking, communication skills, critical thinking ability, and professional competence acquired during the program. Conducted after the completion of written examinations, this course provides students with an opportunity to demonstrate their understanding of core areas including financial management, banking operations, financial statement analysis, accounting principles, monetary economics, and contemporary financial issues. The examination also assesses students’ ability to explain financial and banking concepts clearly, apply financial theories in practical contexts, analyze academic and market questions critically, and demonstrate ethical values, confidence, and readiness for professional life in the corporate or banking sector.",
+    "objectives": [
+      "Evaluate students’ knowledge of major areas of finance and banking through oral examination.",
+      "Assess students’ understanding of financial management, commercial banking, accounting standards, investment principles, and economic frameworks.",
+      "Develop students’ communication skills, confidence, and ability to present financial concepts effectively.",
+      "Evaluate students’ analytical thinking and ability to relate financial teachings and theories to contemporary market and economic issues.",
+      "Assess students’ professional attitude, ethical values, and problem-solving ability in financial decision-making.",
+      "Prepare students for higher education, research, professional interviews, and career development related to Finance and Banking."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate comprehensive knowledge of fundamental concepts, principles, and practices of Finance and Banking.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and analyze major themes related to financial management, banking operations, financial statements, and investment analysis.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Communicate financial and business ideas clearly and confidently through effective oral presentation.",
+        "mappedPlos": [
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze contemporary financial and economic issues using quantitative tools, financial principles, and ethical values.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate critical thinking, professional ethics, leadership qualities, and sound financial decision-making skills.",
+        "mappedPlos": [
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Show readiness for higher studies, research, professional development, and lifelong learning in the financial sector.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO7",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "finance-and-banking-8221171",
+    "departmentId": "finance-and-banking",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "finance-and-banking-8226601",
+    "departmentId": "finance-and-banking",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "finance-and-banking-8226602",
+    "departmentId": "finance-and-banking",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

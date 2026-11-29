@@ -1,0 +1,1207 @@
+[
+  {
+    "id": "bangla-211001",
+    "departmentId": "bangla",
+    "yearId": "1",
+    "code": "211001",
+    "title": "History and Culture of Bangladesh and Bengalies (From Ancients to 2000 AD)",
+    "titleBn": "বাংলাদেশ এবং বাঙালির ইতিহাস ও সংস্কৃতি প্রাচীনকাল থেকে ২০০০ খ্রিস্টাব্দ পর্যন্ত",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": "4 Hours",
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "এই কোর্সটি পঠনের মাধ্যমে শিক্ষার্থীরা বাংলা ও বাঙালির প্রাচীন, মধ্য ও আধুনিক যুগের ইতিহাস ও সংস্কৃতি সম্পর্কে অবহিত হবে।",
+      "এই কোর্স অধ্যয়নের মাধ্যমে তাদের বাংলাদেশের স্বাধীনতা সংগ্রাম ও সাংস্কৃতিক পরিচয় সম্পর্কে বিস্তৃতভাবে জানার সুযোগ রয়েছে।",
+      "একই সঙ্গে তারা সাহিত্যের বিভিন্ন উপকরণের ঐতিহাসিক প্রেক্ষাপট এবং সাহিত্যে ব্যবহৃত ইতিহাসের উপকরণ শনাক্তকরণ ও বিশ্লেষণে সক্ষম হবে।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "বাংলাদেশ অধ্যয়নের বিভিন্ন মাত্রা সম্পর্কে কুশলতা অর্জন।",
+        "mappedPlos": ["PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO2",
+        "text": "বিশ্লেষণ ও উদ্ভাবনী কুশলতার চর্চার মধ্য দিয়ে জাতীয় ও আন্তর্জাতিক বাস্তবতা গভীরভাবে উপলদ্ধি করার ক্ষমতা অর্জন।",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3", "PLO4"]
+      },
+      {
+        "id": "CLO3",
+        "text": "",
+        "mappedPlos": ["PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO4",
+        "text": "",
+        "mappedPlos": ["PLO2", "PLO7"]
+      },
+      {
+        "id": "CLO5",
+        "text": "",
+        "mappedPlos": ["PLO2", "PLO3"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "বাংলাদেশের ইতিহাস: প্রাচীন, মধ্য ও আধুনিক যুগের প্রাথমিক পরিচয়",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "বিভিন্ন জনপদের পরিচিতি ও সীমারেখা",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "3",
+        "topic": "বাংলা নামের উদ্ভব ও বিবর্তন, রাষ্ট্রীয় ইতিহাস",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "4",
+        "topic": "ইতিহাস ও সংস্কৃতির স্বরূপ: ইতিহাস ও সংস্কৃতি সম্পর্কিত ধারণার বিবর্তন, বাঙালির প্রাগৈতিহাসিক পটভূমি, বাঙালির নৃতাত্ত্বিক পরিচয় ও জাতিগঠন প্রক্রিয়া",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "কর্মশালা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "5",
+        "topic": "সমাজ ও রাজনীতি; বাঙালির সংস্কৃতি উৎস; প্রাগৈতিহাসিক অনুষ্ঠান;",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "6",
+        "topic": "বাঙালির সংস্কৃতরি ইতিহাস: ধর্ম, দর্শন, শিল্পকলা",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "কর্মশালা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "ঘোষ, বিনয় (২০২০)। বাংলার সামাজিক ইতিহাসের ধারা (১৮০০-১৯০০)। কলকাতা। দীপ প্রকাশন।",
+      "বন্দ্যোপাধ্যায়, রাখালদাস (২০২৩)। বাঙ্গালার ইতিহাস (অখণ্ড সংস্করণ)। কলকাতা। দে'জ পাবলিশিং।",
+      "মজুমদার, রমেশচন্দ্র (২০১৯)। বাংলাদেশের ইতিহাস (১ম-৪র্থ খণ্ড)। দিব্যপ্রকাশ। ঢাকা। দিব্যপ্রকাশ।",
+      "মুরশিদ, গোলাম (২০২৩)। হাজার বছরের বাঙালি সংস্কৃতি। ঢাকা। অবসর প্রকাশনা সংস্থা।",
+      "মুসা, মনসুর (২০১৩)। বাঙলাদেশ। আগামী প্রকাশনী। ঢাকা। আগামী প্রকাশনী।",
+      "রহমান, সাঈদ-উর (২০০১)। পূর্ব বাংলার সাংস্কৃতিক আন্দোলন। ঢাকা। ওয়াটার ফ্লাওয়ার।",
+      "রহিম, মুহম্মদ আবদুর ও অন্যান্য (২০১৮)। বাংলাদেশের ইতিহাস। ঢাকা। নওরোজ কিতাবিস্তান।",
+      "রায়, নীহাররঞ্জন (১৯৯২)। বাঙ্গালীর ইতিহাস (আদি পর্ব)। কলকাতা। দে'জ পাবলিশিং।",
+      "শরীফ, আহমদ (২০০০)। বাঙলা, বাঙালী ও বাঙালীত্ব। ঢাকা। অনন্যা।",
+      "সুর, অতুল (২০১৭)। বাঙালীর নৃতাত্ত্বিক পরিচয়। ঢাকা। হাওলাদার প্রকাশনী।",
+      "হালদার, গোপাল (১৯৮৪)। বাঙ্গালী সংস্কৃতির রূপ। ঢাকা। মুক্তধারা।"
+    ]
+  },
+  {
+    "id": "bangla-211003",
+    "departmentId": "bangla",
+    "yearId": "1",
+    "code": "211003",
+    "title": "History of Bangla Language and Functional Bangla",
+    "titleBn": "বাংলা ভাষার ইতিহাস ও ব্যবহারিক বাংলা",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": "4 Hours",
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "শিক্ষার্থীদেরকে বাংলা ভাষার ইতিহাস সম্পর্কে জ্ঞাতকরণ এবং ব্যবহারিক পর্যায়ে এই ভাষার গুরুত্বপূর্ণ বেশ কিছু দিকের পাঠদান এবং দক্ষতা বৃদ্ধিকরণ।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "শিক্ষার্থীরা বাংলা ভাষার ইতিহাস সম্পর্কে পরিচ্ছন্ন ধারণা লাভ করবে।",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO2",
+        "text": "বাংলা ভাষার ব্যবহারিক বিভিন্ন দিক সম্পর্কে সুস্পষ্ট ধারণা লাভ করবে।",
+        "mappedPlos": ["PLO1", "PLO2"]
+      },
+      {
+        "id": "CLO3",
+        "text": "বাংলা ভাষা ও ব্যাকরণ অধ্যয়নের বিভিন্ন মাত্রা সম্পর্কে কুশলতা অর্জন করবে।",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO4",
+        "text": "মানসম্মত গদ্য লিখতে ও সম্পাদনা করতে পারবে।",
+        "mappedPlos": ["PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO5",
+        "text": "বাংলা ভাষা বিশ্লেষণ ও চর্চার মাধ্যমে জাতীয় ও আন্তর্জাতিক বাস্তবতা গভীরভাবে উপলদ্ধি করার ক্ষমতা লাভ করতে সমর্থ হবে।",
+        "mappedPlos": ["PLO3"]
+      },
+      {
+        "id": "CLO6",
+        "text": "ব্যবহারিক বাংলা ভাষার দক্ষতামূলক প্রয়োগে সরকারি/বেসরকারি মিডিয়ায় কর্মসংস্থান সন্ধানের যোগ্যতা অর্জন করতে পারবে।",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "বাংলা ভাষার ইতিহাস: ইন্দো-ইউরোপীয় মূল ভাষা থেকে বাংলা ভাষা পর্যন্ত ক্রমধারা। বাংলা ভাষার উৎপত্তিবিষয়ক বিভিন্ন মতবাদ",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "বাংলা ভাষার উৎপত্তিবিষয়ক বিভিন্ন মতবাদ নব্য ভারতীয় আর্যভাষাসমূহের প্রাচ্য শাখা প্রাচীন বাংলা থেকে আধুনিক বাংলা পর্যন্ত বিভিন্ন স্তর।",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "3",
+        "topic": "প্রাচীন বাংলা থেকে আধুনিক বাংলা পর্যন্ত বিভিন্ন স্তর। বাংলা ভাষায় আর্য ও বৈদেশিক প্রভাব বাংলা উপভাষা।",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "গ্রুপ আলোচনা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "4",
+        "topic": "ব্যবহারিক বাংলা: যুক্তাক্ষর গঠন ও বর্ণের পরিবর্তিত রূপ, বাংলা বানান সংস্কারের নানা উদ্যোগ, প্রমিত বাংলা বানানের নিয়ম, বাংলা বর্ণমালা ও বানানের কিছু সমস্যা ই,ি ঙ্গী-র ব্যবহার",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "কর্মশালা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "5",
+        "topic": "বাংলা ভাষার প্রয়োগ ও অপপ্রয়োগ, বাংলা পরিভাষা, সাধু ও চলিত রীতি",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "6",
+        "topic": "প্রতিবর্ণীকরণ, পত্রলিখন, প্রতিবেদন রচনা, জীবনবৃত্তান্ত লিখন, সার-সংক্ষেপণ, প্রবন্ধ লিখন ও কার্যবিবরণী লিখন",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "কর্মশালা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "আজাদ, হুমায়ুন (১৯৯২)। বাংলা কী লিখবেন কেন লিখবেন। কলকাতা। আনন্দ পাবলিশার্স।",
+      "ঠাকুর, রবীন্দ্রনাথ (১৯৩৮)। বাংলা ভাষা-পরিচয়; শব্দতত্ত্ব। কলকাতা। বিশ্বভারতী।",
+      "বাংলা একাডেমি প্রকাশিত (২০২০)। প্রমিত বাংলা বানানের নিয়ম (সর্বশেষ সংস্করণ)।",
+      "ভট্টাচার্য, সুভাষ (২০১৫)। তিষ্ঠ ক্ষণকাল। কলকাতা। আনন্দ পাবলিশার্স।",
+      "মজুমদার, পরেশচন্দ্র (২০১৫)। বাংলা ভাষা পরিক্রমা (১-২ খণ্ড)। কলকাতা। দে'জ পাবলিশিং।",
+      "মামুদ, হায়াৎ (২০১৮)। বাংলা লেখার নিয়মকানুন। ঢাকা। প্রতীক প্রকাশনা সংস্থা।",
+      "শরীফ, আহমদ, আনিসুজ্জামান ও অন্যান্য (২০১৬)। বাংলা ভাষার প্রয়োগ ও অপপ্রয়োগ। ঢাকা। বিভা।",
+      "শহীদুল্লাহ, মুহম্মদ (২০২০)। বাঙ্গালা ভাষার ইতিবৃত্ত। ঢাকা। মাওলা ব্রাদার্স।",
+      "সেন, সুকুমার (২০২৩)। ভাষার ইতিবৃত্ত। কলকাতা। আনন্দ পাবলিশার্স।",
+      "সৈকত, ফজলুল হক (২০২৩)। ব্যবহারিক বাংলা। গাজীপুর। জাতীয় বিশ্ববিদ্যালয়।",
+      "হক, মাহবুবুল (২০২৩)। বাংলা বানানের নিয়ম। ঢাকা। সাহিত্য প্রকাশ।"
+    ]
+  },
+  {
+    "id": "bangla-211005",
+    "departmentId": "bangla",
+    "yearId": "1",
+    "code": "211005",
+    "title": "Bangla Poetry - 1",
+    "titleBn": "বাংলা কবিতা -১",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": "4 Hours",
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "বাংলা সাহিত্যের তিনজন গরুত্বপূর্ণ কবির প্রতিনিধিত্বস্থানীয় চারটি কাব্যগ্রন্থ এই কোর্সের পাঠ্য বিষয়। এসব কাব্যগ্রন্থের কবিতাসমূহ বাংলা সাহিত্যের শিক্ষার্থীদের পাঠ করা জরুরি।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "কাজী নজরুল ইসলাম, জীবনানন্দ দাশ ও জসীমউদ্দীনের পাঠ্য কাব্য চতুষ্টয়ের কবিতাপাঠের মাধ্যমে বাংলা কবিতার বৈচিত্র্য অনুধাবন।",
+        "mappedPlos": ["PLO3", "PLO4"]
+      },
+      {
+        "id": "CLO2",
+        "text": "ভিন্ন আস্বাদী এই কাব্যগ্রন্থসমূহের বিষয় ও প্রকরণ সম্পর্কে স্পষ্ট ধারণা লাভ।",
+        "mappedPlos": ["PLO1", "PLO3", "PLO6"]
+      },
+      {
+        "id": "CLO3",
+        "text": "",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO4",
+        "text": "",
+        "mappedPlos": ["PLO2"]
+      },
+      {
+        "id": "CLO5",
+        "text": "",
+        "mappedPlos": ["PLO3"]
+      }
+    ],
+    "prescribedTexts": [
+      {
+        "author": "কাজী নজরুল ইসলাম",
+        "works": ["অগ্নি-বীণা", "চক্রবাক"],
+        "marks": 40
+      },
+      {
+        "author": "জীবনানন্দ দাশ",
+        "works": ["বনলতা সেন"],
+        "marks": 30
+      },
+      {
+        "author": "জসীমউদ্দীন",
+        "works": ["সোজন বাদিয়ার ঘাট"],
+        "marks": 30
+      }
+    ],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "কাজী নজরুল ইসলামের কাব্য বৈশিষ্ট্যের সাধারণ আলোচনা, অগ্নি-বীণা ও চক্রবাক কাব্য রচনার পরিপ্রেক্ষিত",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "অগ্নি-বীণা কাব্যের বিষয়বস্তু, নজরুলের বিদ্রোহের ধরন, অগ্নি-বীণা কাব্যে ঐতিহ্য ও পুরাণ প্রসঙ্গ, কাব্যের প্রাকরণিক বৈশিষ্ট্য",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "3",
+        "topic": "চক্রবাক কাব্যের বিষয়বস্তু, চক্রবাক কাব্যে প্রেম ও প্রকৃতি, কাব্যের প্রাকরণিক বৈশিষ্ট্য",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "4",
+        "topic": "জীবনানন্দ দাশের কাব্যবৈশিষ্ট্যের সাধারণ আলোচনা, বাংলা ত্রিশোত্তর কাব্যধারার সাধারণ আলোচনা, বনলতা সেন কাব্যের পরিপ্রেক্ষিত, বিষয়বস্তু",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "অ্যাসাইনমেন্ট", "কর্মশালা"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "5",
+        "topic": "বনলতা সেন কাব্যের প্রাকরণিক বৈশিষ্ট্য, জসীমউদ্দীন এর কাব্য বৈশিষ্ট্যের সাধারণ আলোচনা, সোজন বাদিয়ার ঘাট কাব্যের বিষয়বস্তু",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "6",
+        "topic": "কাহিনিকাব্যের আলোকে সোজন বাদিয়ার ঘাট কাব্যের বিশ্লেষণ, কাব্যের অন্যান্য প্রাকরণিক বৈশিষ্ট্য",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "অ্যাসাইনমেন্ট", "কর্মশালা"],
+        "clos": ["CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "ইসলাম, রফিকুল (২০১৮)। কাজী নজরুল ইসলাম: জীবন ও স্থাপন। ঢাকা। নজরুল ইনস্টিটিউট।",
+      "গুপ্ত, সুশীলকুমার (২০১৫)। নজরুল চরিত-মানস। কলকাতা। দে'জ পাবলিশিং।",
+      "ঘোষ, বিশ্বজিৎ (১৯৯৩)। নজরুল মানস ও অন্যান্য প্রসঙ্গ। ঢাকা। বাংলা একাডেমী।",
+      "দাশগুপ্ত, অলোকরঞ্জন ও বন্দ্যেপাধ্যায়, দেবীপ্রসাদ (২০১৬)। আধুনিক বাংলা কবিতার ইতিহাস। কলকাতা। দে'জ পাবলিশিং।",
+      "বসু, অমলেন্দু (২০০৬)। জীবনানন্দ। কলকাতা। বাণীশিল্প।",
+      "মনিরুজ্জামান (সম্পাদিত) (১৯৭২)। নজরুল সমীক্ষণ,। ঢাকা। আনন্দ।",
+      "মুখোপাধ্যায়, তারাপদ (২০১৪)। আধুনিক বাংলা কাব্য। কলকাতা। মিত্র ও ঘোষ পাবলিশার্স।",
+      "মুখোপাধ্যায়, সুনীলকুমার (২০১৪)। জসীমউদ্দীন: কবিমানস ও কাব্যসাধনা। ঢাকা। নওরোজ সাহিত্য সম্ভার।",
+      "সৈয়দ, আবদুল মান্নান (২০২৪)। নজরুল ইসলাম: কালজ কালোত্তর। ঢাকা। অবসর প্রকাশনা সংস্থা।",
+      "সৈয়দ, আবদুল মান্নান (২০১১)। শুদ্ধতম কবি। ঢাকা। পাঠক সমাবেশ।",
+      "হুদা, মুহম্মদ কুদরত-ই (২০১৮)। জসীমউদ্‌দীন। ঢাকা। প্রথমা প্রকাশন।"
+    ]
+  },
+  {
+    "id": "bangla-211007",
+    "departmentId": "bangla",
+    "yearId": "1",
+    "code": "211007",
+    "title": "Bangla Novel - 1",
+    "titleBn": "বাংলা উপন্যাস-১",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": "4 Hours",
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "বাংলা উপন্যাস ধারার প্রথিতযশা চারজন ঔপন্যাসিকের আটটি উপন্যাস পাঠের মাধ্যমে ভিন্ন ভিন্ন শিল্পবৈশিষ্ট্যের উপন্যাসভাবনা বিষয়ে ধারণা লাভ করবে। বাংলা উপন্যাসের প্রেক্ষাপটে ইতিহাস ও জন-ইতিহাসের সম্পর্কসূত্র ব্যাখ্যা করতে পারবে। পাঠক্রমের এই অংশ অধ্যয়নের মাধ্যমে বাংলার সামাজিক এবং রাজনৈতিক ইতিহাসের বিবর্তন বিষয়ে বিশ্লেষণধর্মী ও অনুসন্ধানী দৃষ্টিভঙ্গি অর্জন করবে। প্রকৃতি ও মানবসম্পর্কের যোগসূত্রের স্বরূপ অনুধাবনের জন্য পাঠক্রমের এই অংশটি সহায়ক ভূমিকা পালন করবে। নানা সাহিত্য মতবাদের আলোকে বাংলা উপন্যাসের অবস্থান সম্পর্কে একজন শিক্ষার্থীর পূর্বাপর জ্ঞানার্জনের জন্য এই কোর্স পাঠ জরুরি।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "উপন্যাসের বিষয়ভাবনা, গঠনশৈলী সম্বন্ধে বিশ্লেষণযোগ্য ধারণা অর্জন করবে।",
+        "mappedPlos": ["PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO2",
+        "text": "বাংলার চিরকালীন জনজীবনের সাথে আধুনিক জীবনবোধের দ্বন্দ্ব এবং মিলনের স্বরূপ সন্ধানে সক্ষম হবে।",
+        "mappedPlos": ["PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO3",
+        "text": "বিভিন্ন সাহিত্যতত্ত্বের আলোকে বাংলা উপন্যাসের বিশেষত্ব বিচারে সক্ষম হবে।",
+        "mappedPlos": ["PLO2", "PLO3", "PLO5"]
+      },
+      {
+        "id": "CLO4",
+        "text": "বাংলা উপন্যাসের ভাষারীতির বিবর্তন বিষয়ক ধারাক্রম সম্পর্কে পরিচয় লাভ করবে।",
+        "mappedPlos": ["PLO3", "PLO4"]
+      },
+      {
+        "id": "CLO5",
+        "text": "লেখকের জীবনদর্শনের সঙ্গে সমকালীন সমাজবাস্তবতার মিথষ্ক্রিয়া চিহ্নিত করতে পারবে।",
+        "mappedPlos": ["PLO3"]
+      }
+    ],
+    "prescribedTexts": [
+      {
+        "author": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "works": ["কৃষ্ণকান্তের উইল"],
+        "marks": null
+      },
+      {
+        "author": "মীর মশাররফ হোসেন",
+        "works": ["বিষাদ-সিন্ধু"],
+        "marks": null
+      },
+      {
+        "author": "রবীন্দ্রনাথ ঠাকুর",
+        "works": ["চতুরঙ্গ"],
+        "marks": null
+      },
+      {
+        "author": "আবু ইসহাক",
+        "works": ["সূর্য-দীঘল বাড়ী"],
+        "marks": null
+      }
+    ],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "বাংলা উপন্যাস ও বঙ্কিমচন্দ্র চট্টোপাধ্যায় সম্পর্কিত সাধারণ আলোচনা, কৃষ্ণকান্তের উইল উপন্যাসের বিষয়বস্তু, সামাজিক উপন্যাস হিসেবে কৃষ্ণকান্তের উইল উপন্যাস বিবেচনা, রোহিণী চরিত্র বিশ্লেষণ, গোবিন্দলাল চরিত্র বিশ্লেষণ",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "কৃষ্ণকান্তের উইল উপন্যাসের গঠন ও প্রাকরণিক দিক সম্পর্কিত আলোচনা, মুসলিম রচিত সাহিত্য ও মীর মশাররফ হোসেন সম্পর্কিত সাধারণ আলোচনা",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "3",
+        "topic": "বিষাদ সিন্ধু উপন্যাসের বিষয়বস্তু, ঐতিহাসিক উপন্যাস হিসেবে বিষাদ সিন্ধু উপন্যাস বিবেচনা, বিষাদ সিন্ধু উপন্যাসের গঠন ও প্রাকরণিক দিক সম্পর্কিত আলোচনা",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "4",
+        "topic": "রবীন্দ্রনাথ ঠাকুর সম্পর্কিত সাধারণ আলোচনা, চতুরঙ্গ উপন্যাসের বিষয়বস্তু, চরিত্র বিশ্লেষণ: শচীশ, শ্রীবিলাস, দামিনী, চতুরঙ্গ উপন্যাসের গঠন সম্পর্কিত বিতর্ক",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "অ্যাসাইনমেন্ট", "কর্মশালা"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "5",
+        "topic": "চতুরঙ্গ উপন্যাসের প্রাকরণিক বৈশিষ্ট্যাবলি, বাংলাদেশের উপন্যাস ও আবু ইসহাক সম্পর্কিত সাধারণ আলোচনা",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "অ্যাসাইনমেন্ট"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "6",
+        "topic": "সূর্য-দীঘল বাড়ী উপন্যাসের বিষয়বস্তু, জয়গুন চরিত্র বিশ্লেষণ, সূর্য-দীঘল বাড়ী উপন্যাসের প্রাকরণিক বৈশিষ্ট্যাবলি",
+        "hours": null,
+        "teachingStrategies": ["বক্তৃতা", "দলগত আলোচনা", "অ্যাসাইনমেন্ট", "কর্মশালা"],
+        "clos": ["CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "আনিসুজ্জামান (২০১৪)। মুসলিম মানস ও বাংলা সাহিত্য। ঢাকা। চারুলিপি প্রকাশন।",
+      "আরা, হোসনে (২০২৪)। আবু ইসহাক: উজানের যাত্রী। ঢাকা। তাম্রলিপি।",
+      "খান, রফিকউল্লাহ (১৯৯৭)। বাংলাদেশের উপন্যাস: বিষয় ও শিল্পরূপ। ঢাকা। বাংলা একাডেমী।",
+      "গোস্বামী, অচ্যুত (২০১৮)। বাংলা উপন্যাসের ধারা। ঢাকা। ভাষাপ্রকাশ।",
+      "চৌধুরী, আবুল আহসান (২০২৩)। মীর মশাররফ হোসেনের সাহিত্যকর্ম ও সমাজচিন্তা। ঢাকা। অন্বেষা প্রকাশন।",
+      "চৌধুরী, মুনীর (২০১৪)। মীর-মানস। ঢাকা। হাওলাদার প্রকাশনী।",
+      "পোদ্দার, অরবিন্দ (২০২৪)। বঙ্কিম-মানস। ঢাকা। বুকস ফেয়ার।",
+      "বন্দ্যোপাধ্যায় শ্রীকুমার (২০১৬)। বঙ্গসাহিত্য উপন্যাসের ধারা। ঢাকা। বিভাস।",
+      "বন্দ্যোপাধ্যায়, সরোজ (২০১২)। বাংলা উপন্যাসের কালান্তর। কলকাতা। দে'জ পাবলিশিং।",
+      "সেনগুপ্ত, সুবোধচন্দ্র (১৩৪৫)। বঙ্কিমচন্দ্র। কলকাতা। এমসি সরকার এন্ড সন্স লিমিটেড।",
+      "হোসেন, সৈয়দ আকরম (২০১৪)। রবীন্দ্রনাথের উপন্যাস: চেতনালোক ও শিল্পরূপ। ঢাকা। ধ্রুবপদ।"
+    ]
+  },
+  {
+    "id": "bangla-212003",
+    "departmentId": "bangla",
+    "yearId": "1",
+    "code": "212003",
+    "title": "Introducing Sociology (Allied Course)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed to provide foundational knowledge of sociology as a social science;",
+      "It will explain key concept, principles and perspectives in sociology;",
+      "It will highlight various structural issues like major social institutions, social classes, inequality, population and urbanization. Besides this;",
+      "The course helps the students to develop sociological thinking to understand society and human behavior."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will be demonstrating knowledge about preliminary ideas of sociology.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "They will be informed about the contributions of sociologists.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "They will apply several procedures of scientific social research.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "They will explain various terms of culture and cultural diversity in society.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Students will get knowledge about different types and evolution of society.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will know both about social institutions and various factors which contribute to social stratification and mobility within society.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "They will recognize different social problems of Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO8",
+        "text": "They will be able to analyse the influences of social forces on individual behaviour and social change which happens globally.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter 1",
+        "topic": "Definition, Scope and Development of Sociology: Definition of Sociology, Nature and scope of Sociology, Emergence of Sociology, Importance of Sociology as a science, Value freeness of sociology, relation with other scientific subjects.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "assignment"],
+        "clos": ["CLO 1"]
+      },
+      {
+        "unit": "Chapter 2",
+        "topic": "Founding thinkers and major theoretical perspectives: Auguste Comte, Karl Marx, Max Weber, Herbert Spencer, Emile Durkheim, Functionalist, conflict and Interactionist perspectives.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "assignment", "group discussion"],
+        "clos": ["CLO 2"]
+      },
+      {
+        "unit": "Chapter 3",
+        "topic": "Major Methods and Techniques of Sociology: Social research, Qualitative and Quantitative techniques, Survey method, fieldwork, Comparative Method, historical method, Scientific method, Case study, FGD, Interviews, Observation, and Experiments. Ethics in social research.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "group presentation"],
+        "clos": ["CLO 3"]
+      },
+      {
+        "unit": "Chapter 4",
+        "topic": "Culture, Society and Civilization: Meaning and characteristics of culture, elements of culture and cultural change, Cultural lag, culture and civilization, civilization, community, organization and group.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "assignment", "group discussion"],
+        "clos": ["CLO 4"]
+      },
+      {
+        "unit": "Chapter 5",
+        "topic": "Evolution and different types of society: Hunting and food gathering society, Horticultural society, Agricultural Society, Industrial society, Primitive communism, Slavery, Feudal, Capital, Socialism, Different types of capitalism, Socialism and modern communism,",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "assignment"],
+        "clos": ["CLO 5"]
+      },
+      {
+        "unit": "Chapter 6",
+        "topic": "Social Institutions: Marriage and family, education, religion, economy and state. Characteristics and functions of each institution. Changing nature of institutions in modern society.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "assignment"],
+        "clos": ["CLO 6"]
+      },
+      {
+        "unit": "Chapter 7",
+        "topic": "Social problems and Inequality: Nature of social problems, Population problem, poverty, unemployment, crime and deviance, corruption, drug addiction, over-urbanization. Social inequality and forms of stratification: caste, class race and gender. Theories of inequality and Social mobility.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "assignment"],
+        "clos": ["CLO 7"]
+      },
+      {
+        "unit": "Chapter 8",
+        "topic": "Social Interaction and Social Change: Social interaction and exchange, socialization, Causes of Social Change, theories of Social Change, technology and Social Change, globalization and its impact. Postmodern and postindustrial society.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "assignment", "group discussion"],
+        "clos": ["CLO 8"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Giddens, A. (2009). Sociology (6th ed.). The Polity Press. Actual",
+      "Halim, S., Amanullah, A.S. M., & Nasir, R.1.(Eds.) (2024). Society and sociology in Bangladesh: A South Asian perspective. Dhaka. The University Press Limited.",
+      "Haralambos, M. & Holborn, M. (2013). Sociology: Themes and Perspectives, Harper Collins publications.",
+      "Schaefer, R., T. (2012). Sociology: A Brief Introduction (10th ed.). McGraw-Hill.",
+      "Ritzer, G. & Murphy W. W. (2019). Introduction to sociology. SAGE publications.",
+      "Stolley, K. S. (2005). The basics of sociology. (1st ed.) Greenwood Press.",
+      "Turner, B. S. (1999). Classical Sociology. (91st ed). Sage Publication.",
+      "সেন, র. (১৯৯৭)। বাংলাদেশের সামাজিক স্তরবিন্যাস, (২য় সংস্করণ)। ঢাকা। নিউ এজ পাবলিকেশনস।",
+      "সেন, র. এবং নাথ, বি.কু. (২০১৭)। প্রারম্ভিক সমাজবিজ্ঞান, (২য় সংস্করণ)। ঢাকা। নিউ এজ পাবলিকেশন্স"
+    ]
+  },
+  {
+    "id": "bangla-212109",
+    "departmentId": "bangla",
+    "yearId": "1",
+    "code": "212109",
+    "title": "Introduction to Social Work (Allied Course)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Introductory social work is an allied course for the registered students of respective disciplines. The focal objective of this course is to spread basic knowledge of social work education along with the concept, methods, relationship of social work with other disciplines, practice in different settings and social work as a profession. The course also covers industrial revolution, the philosophical foundations of social work, the development of professional education and its relationship with various religious creeds. Ethical principles and values are also discussed in this course.",
+    "objectives": [
+      "To familiarize students about historical development and associated disciplines of social work;",
+      "To help students able to understand the social work profession and industrial revolution;",
+      "To attain knowledge about major social problems and intervention of social work;",
+      "To introduce students about social work methods, types and practice in different settings;",
+      "To introduce students to research and social research in social work arenas;",
+      "Introduce students to religious and philosophical foundations of social work."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Know about the related concepts and associated disciplines of social work;",
+        "mappedPlos": ["PLO2"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Elucidate the international growth and development of social work profession;",
+        "mappedPlos": ["PLO2", "PLO5", "PLO11"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate major social problems and social services in Bangladesh;",
+        "mappedPlos": ["PLO3", "PLO9"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Understand the Industrial revolution and its challenges;",
+        "mappedPlos": ["PLO6"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Know about social work types, methods of social work and social research;",
+        "mappedPlos": ["PLO12"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Understanding of social philosophy, religions and social work.",
+        "mappedPlos": ["PLO5", "PLO8", "PLO9"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter 1",
+        "topic": "Concepts Relevant to Social Work Practice: Social Work, Social Welfare, Social Value, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Climate Justice, Field Work.",
+        "hours": null,
+        "teachingStrategies": ["Class Lectures", "PP Presentations", "Content Analysis"],
+        "clos": ["CLOI"]
+      },
+      {
+        "unit": "Chapter 2",
+        "topic": "Associated Disciplines and Their Relations with Social Work: Sociology, Psychology, Economics, Political Science, Law, Journalism, Medical and Public Health, Anthropology.",
+        "hours": null,
+        "teachingStrategies": ["Lesson Plans", "Lectures", "Handouts", "Paraphrasing"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "Chapter 3",
+        "topic": "a. International Growth and Development of Social Work: UK and USA. b. Social Welfare Practices and Movements in Undivided India and Bangladesh: Traditional Welfare Activities and Charity, Social Reformers and their Movements. c. Evolution of Social Work Education in the Sub-continent and Bangladesh.",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Handouts", "Exhibition of Audio-Visual Recordings", "PP Presentations."],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "Chapter 4",
+        "topic": "Social Work Profession: Profession, Occupation, Social Work as a Profession, Values and Professional Code of Ethics of Social Work, NASW.",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Seminar Presentation", "Group Discussion."],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "Chapter 5",
+        "topic": "Social Problems and Social Services in Bangladesh: Major Social Problems and Intervention of Social Work, Social Work Practice in Govt. Organizations (USS, RSS) and NGOs, Probation and Parole.",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Content Analysis", "Visit And Demonstration"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "Chapter 6",
+        "topic": "Industrial Revolution (IR): Renaissance, Globalization, Industrialization, Urbanization, Impacts of IR on Society, Facing 4th IR challenges with Communication skill, Analytical Ability, Problem Solving Ability, Digital Literacy and Adaptability; Skills of Social Work, 5th Industrial Revolution and Social Work.",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Handouts", "Audio-Visual Recordings", "Visit And Demonstration."],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "Chapter 7",
+        "topic": "Types and Methods of Social Work: Types, Green Social Work, Basic and Auxiliary Methods; Concept, Elements, Principles, Significance of Social Work Methods in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Content Analysis", "Seminar presentation", "symposium", "Group Discussion"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "Chapter 8",
+        "topic": "Social Research: Research, Research as a Scientific Method, Social Research, Methods, Techniques and Tools of Social Research, Sampling and Its Types, Research Proposal, Importance of Social Research.",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Handouts", "Reading", "Assignments", "Content Analysis"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "Chapter 9",
+        "topic": "Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Welfare State, Contribution of Major Religions on Social Work and Humanity, Philosophical, Religions and Humanitarian Basis of Social Work.",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "PP presentations", "Workshop etc. according to pedagogy."],
+        "clos": ["CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: NASW Press.",
+      "Friedlander, W.A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Houssian, M.N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka: Bangladesh, Anwari publication.",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: USA, Allyn and Bacon.",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey: USA, Prentice Hall.",
+      "ইসলাম, ড. মো. নুরুল (২০১৪)। সমাজকর্ম পরিচিতি, ঢাকা: বাংলাদেশ, তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, মো. শহিদুল (২০০৮)। সমাজকর্ম, ঢাকা: বাংলাদেশ, গ্রন্থ কুটির।",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি প্লেটো থেকে মার্ক (২য় সংস্করণ), ঢাকা: বাংলাদেশ, আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন, ঢাকা: বাংলাদেশ, জ্ঞানকোষ প্রকাশনী।",
+      "রহমান, হাবিবুর, দাস, তুলসী, ইসলাম, মো. ফখরুল ও ইসলাম, মো. রেজাউল (অনূদিত) (১৯৯৭)। সমাজকর্ম অনুশীলন, ঢাকা: বাংলাদেশ, গতিধারা।"
+    ]
+  },
+  {
+    "id": "bangla-211909",
+    "departmentId": "bangla",
+    "yearId": "1",
+    "code": "211909",
+    "title": "Introduction to Political Science (Allied Course)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To absorb the basic concepts of political organization and their composition, functions and institutional structures;",
+      "To identify various forms of government and organs of the state;",
+      "To identify and explain the central principles, institutions, procedures, and decision-making processes of the political system;",
+      "To evaluate the basic strengths and weaknesses of the political systems of the Western World;",
+      "To give knowledge about the theoretical and practical role of state, their governmental organs and the relationship among legislatures, executives and judiciaries."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "understand the basic concept of political organizations, relations and functions of institutional structure;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "think critically why countries choose different mechanisms and institutions for governing and why these choices are important;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "develop a sound knowledge about the major concepts, and tools of political science and the relationships among organs of the government and their application in different countries.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introducing Political Science, Definition, Scope, Nature, State and Society, State and Government, Theories of the Origin of State. Fundamental Concepts: Sovereignty, Law, Liberty, Rights, Nation, Nationalism, and Internationalism.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Constitution: Definition, Necessity, Methods of Establishing Constitution, Characteristics of a Good Constitution, supremacy of the Constitution, amendment process.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 1"]
+      },
+      {
+        "unit": "3",
+        "topic": "Forms of Government: Democracy and Dictatorship, Parliamentary and Presidential, and Unitary and Federal.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 1", "CLO 2"]
+      },
+      {
+        "unit": "4",
+        "topic": "Organs of State: Legislature-Its Importance and Functions, Unicameral and Bi-cameral Legislature, Decline of the Power of the Legislature; Executive - Its Importance and Functions, Growing Power of the Executive, Cabinet Dictatorship; Judiciary Its Importance and Functions, Independence of Judiciary, Judicial Review.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Separation of Powers, Representation: Proportional and Majoritarian Representation, and Consociationalism.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Political party: Origin and development of Political parties, Coalition Politics, Functions of Pressure Groups, Difference between Political Parties and Pressure Groups, Bureaucracy and Pressure Groups.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 1", "CLO 2"]
+      },
+      {
+        "unit": "7",
+        "topic": "Public Opinion: Its Meaning, and Significance State and Civil Society, Governance, Good Governance.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO 3"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Alan R. B et al. (2000). Modern Politics & Government, New York. Seven Bridges Press.",
+      "Arend L. (1977). Democracy in Plural Societies: A Comparative Exploration, New Haven, Yale University Press.",
+      "Arend L. (2008). Thinking about Democracy: Power Sharing and Majority Rule in Theory and Practice, Abingdon, Routledge.",
+      "Joseph M. C. (2003). Political Institutions, Oxford, Oxford University Press.",
+      "Harold J. L. (1967). A Grammar of Politics, New York, HarperCollins Publishers Ltd, 5th edition.",
+      "Islam, M. (2005). Constitutional law of Bangladesh, Dhaka. BILIA.",
+      "James G. M. et al. (1989). Rediscovering Institutions: The Organizational Basis of Politics, New York, Free Press.",
+      "James Q. W. (1995). Political Organizations, Princeton, Princeton University Press.",
+      "আহমেদ, এমাজউদ্দিন (১৯৯৪)। গণতন্ত্রের ভবিষ্যৎ। ঢাকা। বাংলা একাডেমি।",
+      "নাথ, বিপুল রঞ্জন (১৯৯৭)। রাজনৈতিক তত্ত্ব ও সংগঠন। ঢাকা। বুক সোসাইটি।",
+      "ভূইয়া, মোঃ আবদুল ওদুদ (১৯৯৫)। রাষ্ট্রীয় সংগঠন। ঢাকা। আজিজিয়া বুক ডিপো।"
+    ]
+  },
+  {
+    "id": "bangla-219901",
+    "departmentId": "bangla",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity.",
+      "By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation.",
+      "The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities.",
+      "Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures"],
+        "clos": ["CLO 1-2"]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "reading", "assignments"],
+        "clos": ["CLO 1-2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All-India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions"],
+        "clos": ["CLO 2-3"]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussion"],
+        "clos": ["CLO 2-3"]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion; From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "thematic assignments"],
+        "clos": ["CLO 2-3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions", "thematic assignments"],
+        "clos": ["CLO 1", "CLO 3-4"]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions"],
+        "clos": ["CLO 4"]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture; From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "documentary screening", "thematic assignments"],
+        "clos": ["CLO 1-4"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy, Dhaka: University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. New York, NY: Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "bangla-219903",
+    "departmentId": "bangla",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work. Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education Information Processing Cycle. The Vital Components of the Systems Unit. Classification of Computers",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": ["Classroom lectures and Lab"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border Layout: Page setup, print",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook) Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDOS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam-Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) Access to Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application Intellectual Property Rights, ICT Policy, Software Piracy etc.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc. Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics ( Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Practical Demos", "Assignments", "Discussions"],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "bangla-219904",
+    "departmentId": "bangla",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic.; Formatting the slides & using different tools.; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO4", "CLO5"]
+      },
+      {
+        "unit": "7",
+        "topic": "Use of email; Access information from the internet, use a search engine.; Use of virtual drive for collaboration; Google Meet",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO4", "CLO5"]
+      },
+      {
+        "unit": "8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO6"]
+      },
+      {
+        "unit": "9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": ["Lab", "Hands-on", "Group Work", "Discussion"],
+        "clos": ["CLO7"]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

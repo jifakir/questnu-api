@@ -1,0 +1,2414 @@
+[
+  {
+    "id": "library-and-information-science-8223851",
+    "departmentId": "library-and-information-science",
+    "yearId": "2",
+    "code": "8223851",
+    "title": "Records Management, Archives and Museology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an overview of the concepts, principles, theories, and practices of records management, recordkeeping, archives, museums, preservation, and conservation. It covers records life cycle and continuum, records management policies and practices, digital and electronic records, metadata, appraisal, disposition, archival and museum management, relevant laws, professional ethics, and the application of modern technologies. The course also addresses the causes of deterioration and methods of preservation and conservation of archival, museum, library, and digital materials, including digitization, environmental control, storage, repair, restoration, and long-term access. Emphasis is given to professional practices and the development of records, archives, and museum management in Bangladesh.",
+    "objectives": [
+      "To enhance students' knowledge, skills, and professional attitudes in the fields of records management, archives, and museology.",
+      "To evaluate the current state of records management practices in Bangladesh and compare them with those in other countries.",
+      "To explain the present status of archives and museums, as well as the roles and responsibilities of archivists and museum curators in different national and international contexts.",
+      "To identify the causes of damage to records and documents, apply appropriate preservation techniques, and develop effective strategies for ensuring their security and protection.",
+      "To provide students with practical exposure to the working environment of archives and museums through assignments related to archival institutions and museums."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Obtain knowledge and skills in records management, archives, and museum administration.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Assess the current status of records management, archives, and museums at national and international levels.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the roles, responsibilities, ethics, and professional practices of archivists and curators.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Identify the cultural, informational, educational, and social importance of records, archives, and museums.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply modern methods, trends, and practical approaches in records and archives management.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Evaluate digital records management, preservation, conservation, and security techniques.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Basic concept of Records: Definition of record, its origin and types, records life cycle and continuum theory, record inventory, filing, classifying, and indexing records.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem-solving Exercise",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Records Management: Introduction to record management, principles and practice of records management, manuscript management, historical perspectives, structure of record management program, record management vs. knowledge management, Record Management policies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Quiz"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-5",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Records keeping: Handling records, impact of record in society, recordkeeping functions and theories, regulations, different standards of recordkeeping, professionalism, and ethics, vital record protection, various record room in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Multimedia presentation",
+          "Assignment",
+          "Workshop"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Digital Record Management: Characteristics and types of Digital Records, electronic record management, appraisal, disposition and description, Management and preservation of digital record, digital preservation, digital preservation vs. analogue preservation, Role of metadata and Information taxonomy in managing record.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions",
+          "Question Answer",
+          "Assignment",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO-5",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Archives and Archival Laws: Definition, origin, purposes, importance of archives, ethics in archives, professional ethics, roles and responsibilities of archivists, present scenario of archives management in Bangladesh, acquisition and appraisals of archival materials, the Bangladesh National Archives (BNA), National Archive Bill, 2021, archival education in Bangladesh and in the world, national and international associations i.e., ICA, SAA, FIAF, AAO, ACARM, BARMS, etc., Archives, internet and new technologies, Differences among Library, Archive and Museum.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Multimedia presentation",
+          "Assignment",
+          "Workshop"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Museums and museology: Definition, scope, function, importance of museums; Museology, museography and other developments; Types and classification of museums, changing concepts of museums; History and philosophy of museums in Bangladesh and abroad; Museum movement in Bangladesh; The Bangladesh National Museum Ordinance, 1983; Administration, Personnel Management, Financial Management, Marketing & advocacy; Museum Access, Safety & Security; Collection management and use of IT in museums.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Quiz",
+          "Assignment",
+          "Question-answer"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Preservation and Conservation: Definition, Need, Objectives and issues of preservation, identifying risks of preservation, Storage requirement, Drafting preservation principles, Preservation planning, Preservation management, Preservation and conservation of archives, museums and library materials, the role of conservation, preservation practice in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Class lecture",
+          "Multimedia presentation",
+          "Interactive discussion",
+          "Practice"
+        ],
+        "clos": [
+          "CLO-5",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Deterioration and prevention of materials: Enemies of archival, museums and library materials, causes of deterioration of manuscript. Digital preservation: types, benefits, access. Digitization of archival materials and their retrieval techniques. Preservation of non-paper / non print materials (photographs, AV materials, Maps, etc.), Preventive measures of archives, museums, and library materials, e.g., environmental control, good housekeeping, pest control etc., post deterioration measures, fumigation, de-acidification, repair and restoration, binding, lamination, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Class lecture",
+          "Multimedia presentation",
+          "Tour"
+        ],
+        "clos": [
+          "CLO-5",
+          "CLO-6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Albitz, B., Avery, C., & Zabel, D. (Eds.). (2014). Rethinking collection development and management. Libraries Unlimited.",
+      "Ambrose, T., & Paine, C. (2018). Museum basics (4th ed.). Routledge.",
+      "Basu, P., & Modest, W. (Eds.). (2015). Museums, heritage and international development. Routledge.",
+      "Bradsher, J. G. (1991). Managing archives and archival institutions. University of Chicago Press.",
+      "Brown, C. (2014). Archives and recordkeeping: Theory into practice. Facet Publishing.",
+      "Brunskill, C., & Demb, S. R. (2012). Records management for museums and galleries: An introduction. Chandos Publishing.",
+      "Forde, H., & Rhys-Lewis, J. (1999). Preserving archives. Facet Publishing.",
+      "Millar, L. A. (2010). Archives: Principles and practices. Neal-Schuman Publishers.",
+      "Robertson, C. (2021). The filing cabinet: A vertical history of information. University of Minnesota Press.",
+      "Saffady, W., & Ginn, M. L. (2016). Records and information management: Fundamentals of professional practice. ARMA International.",
+      "Schellenberg, T. R. (1956). Modern archives: Principles and techniques. University of Chicago Press.",
+      "Schellenberg, T. R. (1965). The management of archives. Columbia University Press.",
+      "Vergo, P. (Ed.). (1989). The new museology. Reaction Books."
+    ]
+  },
+  {
+    "id": "library-and-information-science-8223853",
+    "departmentId": "library-and-information-science",
+    "yearId": "2",
+    "code": "8223853",
+    "title": "Information Sources and Services",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Information Sources and Services introduce the concepts, principles, and practices of reference and information services in libraries and information centers. The course covers reference services, reference interviews, major print and electronic information sources, reference collection development, service evaluation, user instruction, electronic and virtual reference services, services for diverse user groups, staff training, referencing systems, information ethics, and intellectual property rights. Emphasis is given to developing students’ skills in identifying information needs, locating, evaluating, retrieving, and delivering appropriate information to users.",
+    "objectives": [
+      "To develop students’ knowledge and skills in designing, organizing, and managing effective information and reference services.",
+      "To familiarize students with the tools, techniques, processes, and procedures required for providing quality information and reference services.",
+      "To prepare students to become competent LIS professionals capable of identifying and fulfilling users’ information needs.",
+      "To enhance students’ understanding of intellectual property, scholarly communication, and ethical practices in information and reference services.",
+      "To develop students’ ability to apply modern technologies and innovative approaches in managing contemporary information and reference services."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Develop fundamental knowledge and skills related to information and reference services.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Identify appropriate techniques and tools for organizing and delivering reference and information services to diverse user groups.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate knowledge of various information sources and their effective use in providing reference services.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Understand the management of reference departments and the continuous professional development of reference staff.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Explain emerging trends, technologies, and their applications in modern reference and information services.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Recognize ethical issues in reference and information services and apply professional practices accordingly.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Fundamentals of Information and Reference Services: Historical Development of Reference Service; Nature, Functions and Objectives of Reference service; major Reference and Information services; Difference between reference and information service; Reference service models.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Interactive Discussion",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Organizing, Delivering Reference Services and Reference Interview: Objectives, Nature, Types, Functions; Determining the questions and finding answers: searching, locating, retrieving and delivering answers; Interview for Specific Situations; User Orientation and Instruction.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Workshop"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Major Reference Sources: Selection and Evaluation of reference sources; Dictionaries; Encyclopedias; Directories; Almanacs, Yearbooks and Handbooks; Biographic sources; Geographical sources; Bibliographical sources; Indexes and Abstracts; Government information and statistical sources.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Workshop"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Developing and Managing Reference Collections and Services: Selecting and Evaluating Reference Materials; Managing Reference Departments; Assessing and Improving Reference Services; Planning and Organizing Data Collection and Analysis; The Role of Standards in Reference Evaluation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Training and Continual Learning of Reference Staff: Training requirements of reference staff; Recruitment and orientation; Basic training: learning the essentials, identifying training needs, selecting methods, evaluation training; Qualities of reference librarians; continual learning: change management, organizational responses, continuing education.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Presentation",
+          "Workshop"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Reference Service for Specific Populations: Reference Service in a Pluralistic Society; Information literacy functions of reference librarians; Reference service for specific populations based on age, education, culture, special needs, etc.; Extension services offered by the reference department.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-4",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Electronic Reference Services: History of Electronic Resources; Electronic resources, features, advantages and disadvantages; Technologies for organizing and managing virtual reference service; Evaluation of electronic information sources; Management of electronic reference services; Virtual Reference Collection Development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Demonstration",
+          "Hands-on Practice",
+          "Workshop"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Referencing Systems and Ethics in Reference Service: Fundamentals of ethics and information ethics; Ethical aspects of reference service; Ethical or Professional Codes; Competencies and Ethical Behavior; Major Ethical Issues Facing Reference Librarians; Intellectual Property Rights and the roles of reference librarians; Referencing styles and their applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Practical Exercise"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bopp, R. E., & Smith, L. C. (Eds.). (2011). Reference and information services: An introduction (4th ed.). Libraries Unlimited.",
+      "Cassell, K. A., & Hiremath, U. (2023). Reference and information services: An introduction (5th ed.). ALA Neal-Schuman.",
+      "Delaney, R., & Long Island University. (2000). Citation style for research papers. B. Davis Schwartz Memorial Library.",
+      "Fox, T., Johns, J., & Keller, S. (2007). Cite it right: The SourceAid guide to citation, research, and avoiding plagiarism. SourceAid LLC.",
+      "Kumar, K. (2005). Reference service. Vikas Publishing House.",
+      "Larson, M. J. P. (2012). A concise guide to documentation: MLA, APA, and Chicago. CreateSpace Independent Publishing Platform.",
+      "Lipson, C. (2011). Cite right: A quick guide to citation styles—MLA, APA, Chicago, the sciences, professions, and more (2nd ed.). University of Chicago Press.",
+      "গাউসুল হক, কাজী মোস্তাক ও হাসান, নাজমুল। (২০১৬)। একুশ শতকের প্রেক্ষাপটে রেফারেন্স ও তথ্যসেবা। নলেজ রেইন।"
+    ]
+  },
+  {
+    "id": "library-and-information-science-8223855",
+    "departmentId": "library-and-information-science",
+    "yearId": "2",
+    "code": "8223855",
+    "title": "Information Resources Development",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive understanding of the principles, practices, and contemporary approaches to information resource development and management in different types of libraries and information institutions. It equips students to assess user needs and community demographics, draft structurally sound collection development policies for academic, public, national, and special libraries, and apply standard selection tools while managing budgets, vendor negotiations, and electronic licensing agreements. The course also covers systematic collection evaluation, weeding, and preservation, conservation, and disaster-mitigation planning for both print and digital materials, grounding these practices in relevant Bangladeshi tools such as the Bangladesh National Bibliography.",
+    "objectives": [
+      "Develop a conceptual understanding of the evolution from collection development to information resources management.",
+      "Acquire analytical skills to conduct user needs assessments and compile demographic profiles to align resource selection with community demand.",
+      "Formulate comprehensive, structurally sound collection development policies for academic, public, national, and special libraries.",
+      "Evaluate selection tools, manage fiscal allocations, navigate vendor negotiations, and analyze electronic licensing agreements.",
+      "Implement systematic collection evaluation, weeding, preservation, and disaster mitigation strategies for print and electronic media."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain key concepts, historical milestones, and contemporary paradigms of collection management in various types of information institutions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Plan, execute, and analyze user population studies to align library collections with the information-seeking behavior of the service community.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Formulate a structurally compliant, logically articulated Collection Development Policy (CDP) addressing intellectual freedom, censorship, and institutional diversity.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Select and acquire library resources utilizing diverse standard selection aids and execute proper accounting, budgeting, and licensing agreements.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply systematic collection assessment techniques, execute weeding procedures, and formulate physical conservation and digital preservation plans.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Fundamentals of Information Resource Development: Concept, scope, and importance of information resource development; need, purpose, principles, and functions of selecting information materials; and fundamentals of collection development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Brainstorming sessions",
+          "Small-group discussion"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Development of Information Resources: Concept, objectives, and significance of resource development; functions and importance of developing information resources; methods and procedures for resource provision in libraries; roles and responsibilities of selectors; and essential qualities of an effective selector.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case-based learning",
+          "Assignment",
+          "Quiz"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Assessing the Value of Books: Concept and methods of assessing book value; evaluation of books based on their inspirational, informational, recreational, and literary qualities; and assessment of fiction and non-fiction materials.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Collaborative policy-writing exercises",
+          "Mock debates"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Evaluation and Selection Criteria for Information Resources: Criteria and principles for selecting books, audiovisual materials, periodicals, pamphlets, graphic materials, microforms, electronic resources, and Internet-based information sources. Concepts and processes of resource evaluation and selection; distinctions between evaluation and selection of books; and the importance of evaluating library and information resources.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions",
+          "Question Answer",
+          "Assignment",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Selection Principles across Different Types of Libraries: Principles, criteria, and practices for selecting information resources in academic, public, special, and national libraries; and factors influencing selection decisions in different library settings. Concept, objectives, and functions of weeding; criteria for withdrawing library resources; procedures and guidelines for systematic weeding.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Multimedia presentation",
+          "Assignment",
+          "Workshop"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Selection Aids and Bibliographic Guides: Types, functions, and uses of selection aids and bibliographic guides; Whitaker’s Reading List, CBI, British National Bibliography (BNB), Indian National Bibliography (INB), Choice, Publishers Weekly, BRD, Bangladesh National Bibliography, Books in Print, and other relevant selection tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical workshop",
+          "Quiz",
+          "Assignment",
+          "Question-answer"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Book Reviewing and Annotation: Concept, purpose, and types of book reviews; written and oral reviewing; pre-publication and post-publication reviews; and principles and techniques of preparing annotations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Multimedia presentation",
+          "Team workshops"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Copyright and Censorship: Concept and significance of copyright in libraries; key provisions of the Copyright Act of Bangladesh, 2000; copyright issues in information resource management; and concepts, principles, and challenges of censorship in libraries.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Visual concept mapping",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Albitz, B., Avery, C., & Zabel, D. (Eds.). (2014). Rethinking collection development and management. Libraries Unlimited.",
+      "Carter, M. D., Bonk, W. J., & Magrill, R. M. (1974). Building library collections (4th ed.). Scarecrow Press.",
+      "Chakrabarti, A. K. (1983). A treatise on book selection. World Press.",
+      "Evans, G. E., & Saponaro, M. Z. (2019). Collection management basics (7th ed.). Libraries Unlimited.",
+      "Gardner, R. K. (1981). Library collections: Their origin, selection, and development. McGraw-Hill.",
+      "Gregory, V. L. (2019). Collection development and management for 21st century library collections: An introduction (2nd ed.). ALA Editions.",
+      "Johnson, P. (2018). Fundamentals of collection development and management (4th ed.). ALA Editions.",
+      "Katz, W. A. (1980). Collection development: The selection of materials for libraries (2nd ed.). Holt, Rinehart and Winston.",
+      "Merritt, L. C. (1970). Book selection and intellectual freedom. H. W. Wilson.",
+      "Rahman, A., & Mezbah-ul-Islam, M. (2007). Book selection and acquisition of information resources. Dhaka. (Bangla version).",
+      "আফিফা রহমান ও মেজবাহ-উল-ইসলাম, মুহাম্মদ। (২০০৭)। গ্রন্থ নির্বাচন ও তথ্যসম্পদ অর্জন। ঢাকা।"
+    ]
+  },
+  {
+    "id": "library-and-information-science-8223857",
+    "departmentId": "library-and-information-science",
+    "yearId": "2",
+    "code": "8223857",
+    "title": "Information Networking and Resource Sharing",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the theoretical, technological, administrative, and legal foundations of library networking, cooperation, and information resource sharing. This course introduces the historical evolution and rationale behind library cooperation, resource sharing, and consortia, before moving into the technical foundations of networking, including hardware, topologies (LAN, WAN, VPN), and protocols (TCP/IP, HTTP, Z39.50, OAI-PMH) that enable interoperability. Students gain practical exposure to shared and copy cataloging, metadata standards (MARC21, Dublin Core, RDA), and global bibliographic utilities like OCLC WorldCat, alongside the administrative and financial workings of interlibrary loan, electronic document delivery, and consortia-based licensing. The course also focuses on the development and operation of library networks and consortia in Bangladesh, including LiCoB and BelCON, enabling students to understand existing practices and formulate strategic approaches for strengthening national information resource-sharing networks.",
+    "objectives": [
+      "Explain the evolutionary theories, conceptual frameworks, and sociological driving forces behind library networks and resource sharing.",
+      "Introduce the fundamental technical infrastructure, hardware components, topologies, and communication protocols that enable network interoperability.",
+      "Provide practical training in copy cataloging, metadata standardization, and utilizing global bibliographic utility services such as OCLC WorldCat.",
+      "Analyze the administrative, financial, and strategic processes involved in establishing and operating library consortia and cooperative electronic resource subscriptions.",
+      "Critically evaluate the strategic, technological, and legal barriers (specifically copyright and intellectual property rights) to effective resource sharing within Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Trace the historical evolution and explain the foundational concepts of library cooperation, resource sharing, networking, and consortia.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Design and differentiate physical and logical computer network architectures, topologies, and protocols optimized for automated library systems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Perform shared bibliographic copy cataloging, map schemas across major metadata standards (MARC21, Dublin Core), and utilize the OCLC systems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Plan and coordinate collaborative library workflows, including interlibrary loans (ILL), electronic document delivery, and consortia-based licensing.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Identify administrative, financial, and copyright barriers and formulate strategic solutions to improve the performance within the context of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Fundamentals of Library Cooperation and Resource Sharing: Definitions, objectives, and historical evolution of library cooperation, resource sharing, and networking; structural differences between informal cooperation, resource networks, and purchasing consortia; economic and sociological drivers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture sessions",
+          "Small-group discussion"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Computer Networking and Library Topologies: Basic concepts of data communication; computer network components (hardware, software, communication media); Local Area Networks (LAN), Wide Area Networks (WAN), and Virtual Private Networks (VPN) in libraries; network topologies (star, ring, bus, mesh, hybrid).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case-based learning",
+          "Brainstorming",
+          "Assignment",
+          "Quiz"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Information Network and Resource-Sharing Processes: Concept and processes of information networking and resource sharing (IN & RS); basic agreements and components of information networks; cooperative acquisition and processing; resource-sharing and service delivery; network layout and host networking; network architecture and communication media; information policies; data security and access control; financial and management issues in networking; and barriers to effective networking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical laboratory classes",
+          "Live search queries in OCLC WorldCat"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Bibliographic Utilities and Shared Cataloging: Concepts of bibliographic utility networks; centralized vs. decentralized networks; shared and copy cataloging workflows; Union Catalogues and Union Lists of Serials; OCLC Database search using online catalogs, WorldCat: history, services, and practical integration in local cataloging workflows.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions",
+          "Question Answer"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Resource Sharing Workflows and Document Delivery: Interlibrary Loan (ILL) standard codes, workflows, and administrative frameworks; physical delivery systems vs. electronic document delivery (EDD); secure transmission tools; cooperative reference services; collaborative storage agreements.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Multimedia presentation",
+          "Assignment",
+          "Workshop"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Library Consortia and Electronic Subscriptions: Definition, objectives, and organizational structures of library consortia; cooperative collection development models; consortia-based licensing of electronic journals and databases; negotiation techniques with publishers; \"Big Deal\" models and subscription packages; site licensing and Digital Rights Management (DRM).",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical workshop",
+          "Quiz",
+          "Assignment",
+          "Question-answer"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Operational Barriers and Legal Frameworks: Strategic barriers to effective networking (technological, financial, administrative, political, and personnel factors); intellectual property rights (IPR) and copyright regulations in networked environments; \"fair use\" exceptions in digital sharing; data privacy and secure transactions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Structured debates dividing the class into copyright",
+          "Analytical review"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Library Networking and Consortia in Bangladesh: Historical background and present scenario of library networks in Bangladesh; Library Consortium of Bangladesh (LiCoB) and Bangladesh Electronic Library Consortium (BelCON): history, current subscriptions, and institutional challenges; roles of BANSDOC, BIDS, and AIC; proposed models for a unified national information network.",
+        "hours": null,
+        "teachingStrategies": [
+          "Policy-formulation workshops",
+          "Class presentations"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "American Library Association. (2021). Code of ethics of the American Library Association. https://www.ala.org/tools/ethics",
+      "Bryson, J. (1990). Effective library and information center management. Gower.",
+      "Chandel, A. S., & Saraf, V. (Eds.). (1987). Planning in library resource sharing. Print House.",
+      "Chatterjee, A. (2010). Elements of information organization and dissemination. Chandos Publishing.",
+      "Disher, W. (2014). Crash course in collection development (2nd ed.). Libraries Unlimited.",
+      "Gorman, G. E., & Shearer, J. R. (Eds.). (2006). Metadata applications and management. Facet Publishing.",
+      "Harries, S. (1993). Networking and telecommunications for information systems: An introduction to information networking. Unipub.",
+      "International Federation of Library Associations and Institutions. (2012). IFLA code of ethics for librarians and other information workers. https://repository.ifla.org/handle/20.500.14598/1464",
+      "Kaul, H. K. (1999). Library resource sharing and networks. Virgo Publications.",
+      "Kent, A. (1974). Resource sharing in libraries: Why, how, when, next action steps. Marcel Dekker.",
+      "MacDougall, A. F., & Prytherch, R. (1991). Handbook of library cooperation. Gower Publishing.",
+      "Mital, R. L. (2007). Library administration: Theory and practice. Metropolitan Book Co.",
+      "Raina, R. (1997). Library resource sharing and networking. Vikas Publishing House.",
+      "Rouse, W. B., & Rouse, S. H. (1980). Management of library networks. John Wiley & Sons."
+    ]
+  },
+  {
+    "id": "library-and-information-science-8221969",
+    "departmentId": "library-and-information-science",
+    "yearId": "2",
+    "code": "8221969",
+    "title": "Fundamentals of Political Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the fundamental concepts, theories, and institutions of Political Science as a systematic field of social inquiry. It covers the discipline's nature and scope; core concepts such as power, authority, legitimacy, sovereignty, liberty, equality, justice, rights, and citizenship; theories of the state; major political ideologies; forms and institutions of government; political processes; and the political development of Bangladesh. The course is designed for allied-discipline students and aims to develop conceptual vocabulary, analytical skills, and civic literacy in accordance with the BNQF Level 7 descriptor.",
+    "objectives": [
+      "To introduce learners to the nature, scope, historical evolution, and principal approaches of Political Science.",
+      "To establish accurate command of core concepts of political analysis—power, authority, legitimacy, sovereignty, liberty, equality, justice, rights, and citizenship.",
+      "To familiarize learners with competing theories of the state, major political ideologies, and principal forms and institutions of government.",
+      "To develop the capacity to analyze political processes—parties, elections, interest groups, civil society, and social movements—with reference to Bangladesh and South Asia.",
+      "To enable learners to evaluate competing explanations of democratization, authoritarian persistence, and democratic backsliding, and to communicate structured political arguments observing academic integrity."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the nature, scope, and historical evolution of Political Science and distinguish among traditional, behavioral, post-behavioral, institutional, and rational-choice approaches.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Apply core concepts of political analysis—power, authority, legitimacy, sovereignty, liberty, equality, justice, rights, and citizenship—to describe and analyze concrete political situations accurately.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Compare principal theories of the state and major forms of government, relating them to the constitutional and institutional architecture of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate competing explanations of democratization, hybrid-regime persistence, and democratic backsliding in Bangladesh, defending a reasoned judgment using appropriate evidence, and communicate structured arguments in written or oral form observing academic integrity.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "The Discipline and Core Concepts of Political Analysis: Meaning, nature, and scope of Political Science; politics as activity and discipline. Classical inheritance to modern discipline; is Political Science a science? Behavioral, post-behavioral, institutional, and rational-choice approaches. Power: decision-making, agenda-setting, third face; influence, force, coercion. Authority and Weberian typology (traditional, charismatic, legal-rational). Legitimacy and sources of political obligation; sovereignty (internal/external). Liberty (negative/positive), equality (opportunity/outcome), justice (Rawls). Rights, duties, and citizenship.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading",
+          "Concept mapping",
+          "Structured classroom debate"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "The State, Nation, and Political Ideologies: Definition and elements of the state; distinctions among state, nation, government, civil society. Theories of state origin: divine right, force, social contract, evolutionary. Theories of the state: liberal-pluralist, elite, Marxist, feminist, post-colonial. Nation, nationalism, and imagined communities (Anderson). Liberalism, conservatism, socialism, Marxism, social democracy. Nationalism (civic vs. ethnic), feminism, environmentalism, populism. Ideological landscape of Bangladeshi party politics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Small-group case analysis",
+          "Ideology-placement exercise",
+          "Manifesto comparison"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Constitution, Forms, and Institutions of Government: Constitution and constitutionalism; classification of constitutions. Rule of law; separation of powers and checks & balances. Unitary vs. federal; parliamentary, presidential, and semi-presidential forms. Legislature (functions, composition, committees); executive (cabinet, PM). Judiciary (independence, judicial review); bureaucracy and local government. Constitution of Bangladesh: fundamental principles, rights, amendment trajectory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Constitutional article reading",
+          "Institutional mapping of Bangladesh"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Political Processes and Participation: Political culture (Almond & Verba); political socialization and agents. Public opinion and mass media; political participation vs. non-participation. Political parties: origins, typologies, functions, organization, institutionalization. Party systems (Duverger, Sartori); pressure/interest groups. Elections and electoral systems (plurality, PR, mixed); electoral integrity. Civil society, NGOs, social movements; student politics and youth mobilization in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Short field-observation task",
+          "Electoral simulation",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Democracy, Political Change, and Bangladesh in the World: Models of democracy: direct, representative, liberal, deliberative, participatory. Authoritarianism and totalitarianism (Linz); military rule and civil-military relations. Hybrid regimes and competitive authoritarianism; democratic backsliding. Democratization: waves, transition, consolidation, breakdown. Bangladesh trajectory 1971 to present (including July–August 2024 uprising). Bangladesh foreign policy: constitutional mandate, relations with India, China, US, climate diplomacy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "Student presentations",
+          "Evidence-based argument workshop",
+          "Synthesis review"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anderson, B. (2006). Imagined communities: Reflections on the origin and spread of nationalism (Rev. ed.). Verso. (Original work published 1983)",
+      "Hague, R., Harrop, M., & McCormick, J. (2019). Comparative government and politics: An introduction (11th ed.). Red Globe Press.",
+      "Heywood, A. (2019). Politics (5th ed.). Red Globe Press.",
+      "Lasswell, H. D. (1936). Politics: Who gets what, when, how. McGraw-Hill.",
+      "Levitsky, S., & Ziblatt, D. (2018). How democracies die. Crown.",
+      "Migdal, J. S. (1988). Strong societies and weak states: State-society relations and state capabilities in the Third World. Princeton University Press.",
+      "Rawls, J. (1971). A theory of justice. Harvard University Press.",
+      "Riaz, A. (2016). Bangladesh: A political history since independence. I.B. Tauris.",
+      "Roskin, M. G., Cord, R. L., Medeiros, J. A., & Jones, W. S. (2017). Political science: An introduction (14th ed.). Pearson.",
+      "Weber, M. (1946). Politics as a vocation. In H. H. Gerth & C. W. Mills (Eds. & Trans.), From Max Weber: Essays in sociology (pp. 77–128). Oxford University Press."
+    ]
+  },
+  {
+    "id": "library-and-information-science-8223461",
+    "departmentId": "library-and-information-science",
+    "yearId": "2",
+    "code": "8223461",
+    "title": "Social Psychology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the fundamental concepts, theories, and applications of Social Psychology, focusing on how individuals’ thoughts, feelings, and behaviors are influenced by social interactions and cultural contexts. It covers key topics including socialization, social perception, attitudes, group behavior, communication, interpersonal attraction, leadership, and mass communication. Students will examine social psychological processes through theoretical perspectives, research methods, and real-life applications to develop analytical, communication, and problem-solving skills for understanding individual and group behavior in society.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, theories, research methods, and processes of social psychology, including socialization, social perception, and attitude formation.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze individual and group behavior by applying concepts related to attitudes, group dynamics, communication, and interpersonal attraction in diverse social contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate leadership, communication, and collective behavior using social psychological theories and empirical evidence to address real-world social issues.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply social psychological principles ethically to understand and solve social, organizational and community problems while demonstrating effective communication, critical thinking, and professional responsibility.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction: Definition and fields, Research methods.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Multimedia presentations",
+          "Brainstorming",
+          "Class discussion",
+          "Question–answer sessions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Socialization: Definition, Socialization Process, Agents and products, Culture and socialization.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Case studies",
+          "Group discussions",
+          "Role-play",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Social Perception: Process of Perceptual response, Perceptual defense, Person perception.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Video demonstrations",
+          "Case analysis",
+          "Classroom discussion",
+          "Reflective activities"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Attitude: Definition, Formation of attitude, Change of attitude, Measures of attitude.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Debates",
+          "Attitude measurement exercises",
+          "Group presentations",
+          "Case studies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Group: Structure and process, Kinds of Group, Method of investigation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Cooperative learning",
+          "Group activities",
+          "Simulations",
+          "Case discussions",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Communication: Communication process, Communication and language, Non-Verbal communication, Culture and thinking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Role-play",
+          "Communication skill exercises",
+          "Video analysis",
+          "Peer learning"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Interpersonal Attraction: Classic explanation, Factors of attraction, Measures of attraction.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case studies",
+          "Role-playing",
+          "Group discussions",
+          "Reflective learning",
+          "Student presentations"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Leadership: Definition, Characteristics, Types, Functions, Effectiveness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Leadership simulations",
+          "Case studies",
+          "Seminars",
+          "Group projects",
+          "Presentations"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Mass Communication & Collective Behavior: Collective Behavior: Public opinion, Crowding, Rumour, Propaganda, Prejudice, Personal Space.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Analysis of media content",
+          "Case studies",
+          "Debates",
+          "Problem-based learning",
+          "Group discussions",
+          "Student presentations"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Krech, D., Crutchfield, R.S. and Ballachey, E. L. (1962). Individual in Society. New York: McGraw Hill Publishing Company Limited.",
+      "Lindgren, A.C. (1972). An Introduction to Social Psychology. New York: Wiley and Sons.",
+      "Myers, D.G. (1993). Social Psychology (10th Edition). New York: McGraw Hill Inc.",
+      "Sargent, S.S. and Willamson, R.C. (1996). Social Psychology. New York: Ronald Press.",
+      "ফখরুজ্জামান, মীর ও সাহা, অশোক কুমার (২০১৪)। সমাজ মনোবিজ্ঞান। ঢাকা: মোস্তফা প্রকাশনী।",
+      "বেগম, হামিদা আখতার (১৯৯৬)। আধুনিক সমাজ মনোবিজ্ঞান। ঢাকা: রাফায়েল শাহরিয়ার",
+      "সরকার, বৈদ্যনাথ (২০২৬)। সমাজ মনোবিজ্ঞান। ঢাকা: প্রত্যয় পাবলিকেশন্স।"
+    ]
+  },
+  {
+    "id": "library-and-information-science-8222059",
+    "departmentId": "library-and-information-science",
+    "yearId": "2",
+    "code": "8222059",
+    "title": "Sociology of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Sociology of Bangladesh offers a comprehensive exploration of the structural foundations, cultural diversity, and dynamic transformations of Bangladeshi society. Designed to bridge academic theory with everyday reality, the course examines how ecological factors, colonial legacies, and the 1971 Liberation War have shaped the nation’s social institutions. Students will critically analyze rural and urban class structures, changing family dynamics, economic shifts driven by the RMG sector and remittances, and the rich tapestry of ethnic coexistence. Through the lens of foundational sociological theories, the curriculum addresses contemporary challenges—including gender inequality, poverty, and climate change vulnerability—empowering students to collaborate effectively and relate sociological insights to national development and real-world issues.",
+    "objectives": [
+      "Develop an understanding of the major features, concepts, and characteristics of Bangladeshi society, including its social, cultural, economic, and political conditions.",
+      "Explain the historical development of Bangladesh society, including the impacts of ecological factors, colonial experiences, the Language Movement, and the Liberation War.",
+      "Understand the structure and functions of major social institutions, including family, culture, education, economy, politics, and governance systems in Bangladesh.",
+      "Analyze contemporary social issues of Bangladesh, including inequality, poverty, gender issues, migration, urbanization, and climate change vulnerability from a sociological perspective.",
+      "Apply basic sociological concepts and theories to understand social problems and social transformation processes in Bangladeshi society.",
+      "Develop awareness of cultural diversity, ethnic coexistence, and changing patterns of identity within Bangladesh.",
+      "Relate sociological knowledge to everyday life, national development, and real-world social challenges.",
+      "Develop collaborative learning skills through discussion, case studies, presentations, and analysis of social issues in Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Appreciate the importance of cultural diversity and ethnic coexistence in Bangladesh.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze several changing social issues of Bangladesh from sociological perspective.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the basic concepts, institutions and characteristics of society of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply fundamental sociological theories to be informed about social problems in Bangladesh.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Illustrate the historical evolution, social background, family system, not only economy but also political system of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Collaborate with peers sociological ideas effectively for Bangladeshi society.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Sociological Background and Historical Context: The physical and environmental factors shaping village society; Impact of British Colonialism, the internal colonialism of the Pakistan era, the Language Movement, and the Liberation War.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Timeline Mapping",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Population Dynamics and Ethnicity: Population composition including age-sex ratios, marital status, literacy rates, and labor force distribution; Patterns of fertility, mortality, migration, and national population control policies; Cultural profile and societal roles of different ethnic groups in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demographic Data Analysis",
+          "Case Studies on Migration",
+          "Documentary Screening"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Socialization, Family, Culture, and Identity: Evolution and changing structures of marriage, divorce, family configurations, and kinship ties; Nature of socialization, religious beliefs, rituals, language groups, and local cultural patterns; Dilemmas of cultural identity, modernization, globalization of culture, and cultural dependency.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflective Essays",
+          "Small Group Debates",
+          "Peer-to-Peer Dialogue"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Macroeconomic Structure and Industrialization: Overview of farm and non-farm economic activities and the complexities of agrarian transformation; Industrial growth patterns, the expansion of the working class/underclass, and the role of the informal economy; Global workforce migration and its role in fostering a remittance-reliant economy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture-Discussion",
+          "Economic Report Reviews",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Rural Society and Urbanization: Land tenure mechanisms and rural class stratifications; Power Dynamics: Traditional rural community systems, conflict resolution bodies, and social hierarchies (Samaj, Salish, and Patron-Client networks); Dynamics and challenges surrounding rural-to-urban domestic migration.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-Playing (Salish system)",
+          "Guest Speaker Lectures",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Social Inequality, Class Structure, and Poverty: Dimensions of systemic social, income, gender, ethnic, and status inequalities; Middle Class & Poverty: The growth, socio-economic nature, and traits of the emerging middle class alongside historical and current poverty trends.",
+        "hours": null,
+        "teachingStrategies": [
+          "Critical Literature Review",
+          "Comparative Analysis",
+          "Student Presentations"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Politics, State, and Governance: Structural nature of the state, civil bureaucracy, and political parties; Prevailing political culture, institutional governance issues, and the structural setup of local government bodies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar Presentations",
+          "Case Studies on Governance",
+          "Group Brainstorming"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Crime, Education, and Social Control: Prevailing patterns of crime, penal frameworks, correctional philosophies, policing styles, and civil society's role in crime prevention; Primary, secondary, and higher education systems; institutional expansion, enrollment/dropout patterns, and curriculum updates; Class variations in education access, social mobility channels, educational policies, systemic barriers, and comprehensive course synthesis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Panel Discussions",
+          "Policy Critique Workshops",
+          "Collaborative Projects"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chowdhury, A. (1982). Agrarian social relations and rural development in Bangladesh. Oxford & IBH Publishing.",
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2002). Bangladesh at the threshold of the twenty-first century. Asiatic Society of Bangladesh.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Rahman, A. (1986). Bangladesher krishi kathamo [Agricultural structure of Bangladesh]. University Press Limited.",
+      "Siddiqui, K. (2000). Jagatpur. University Press Limited."
+    ]
+  },
+  {
+    "id": "library-and-information-science-8222165",
+    "departmentId": "library-and-information-science",
+    "yearId": "2",
+    "code": "8222165",
+    "title": "Bangladesh Society and Culture",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive sociological and anthropological analysis of Bangladesh society and culture. Students will explore the historical evolution, social structures, cultural patterns, and contemporary transformations of the country.",
+    "objectives": [
+      "To provide students with a comprehensive understanding of the historical, social, and cultural evolution of Bangladesh from ancient Bengal to the post-independence era.",
+      "To analyze the core social structures, institutions, and forms of stratification, including class, gender, caste, and power relations in rural and urban settings.",
+      "To explore the pluralistic nature of Bangladeshi culture, covering religious traditions, secular celebrations, folk philosophies, and diverse artistic expressions.",
+      "To examine the socio-economic challenges and cultural dynamics of ethnic minorities and marginalized communities within Bangladesh.",
+      "To critical evaluate the impacts of globalization, urbanization, climate change, and economic transformations on contemporary Bangladeshi society."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Trace and explain the historical trajectories, turning points, and cultural shifts that shaped the national identity of Bangladesh.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Critically analyze structural inequalities, power dynamics, and institutional transitions within rural and urban families and communities.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Demonstrate a nuanced understanding of cultural syncretism, literary heritages, and folk traditions unique to the Bengal delta.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Assess the distinct socio-legal and economic vulnerabilities faced by indigenous peoples and marginalized groups in the country.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Evaluate how global vectors like the Readymade Garment (RMG) industry, international migration, and climate vulnerability drive social change in Bangladesh.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Historical Foundations and Emerging Identity: Ancient roots: Bengal's early history and archaeological heritage. Religious shifts: Expansion of Buddhism, Hinduism, Islam, and Christianity. Colonial impact: British rule, permanent settlement, and social stratification. Language movement: The 1952 struggle as a cultural turning point. Independence: The 1971 Liberation War and birth of Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Video Screenings",
+          "Guided Group Discussions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Social Structure and Stratification: Class dynamics: Agrarian structures, elite groups, and urban working class. Caste system: Historical remnants and manifestation among Hindu communities. Power relations: Patron-client politics in rural and urban settings. Inequality: Income distribution, resource access, and social mobility gaps.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-Based Learning (PBL)",
+          "Case Studies on Power Dynamics",
+          "Sociological Concept Mapping"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Rural and Urban Society: Village life: The traditional Gram structure, Samaj, and local leadership. Agrarian economy: Changing faces of farming, sharecropping, and land reforms. Urbanization: Rapid growth of Dhaka, Chittagong, and secondary cities. Slum dynamics: Migration, informal economies, and urban poverty challenges.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative Group Analysis",
+          "Documentary Analysis",
+          "Guest Speaker (Urban Planner/NGO)"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Family, Kinship, and Marriage: Family types: Transition from joint families to nuclear households. Kinship networks: Ghoti and Bangal identities, lineage, and social capital. Marriage practices: Dowry systems, arranged vs. romantic marriages, and divorce trends. Gender roles: Patriarchy, decision-making power, and changing family expectations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflexive Dialogue Workshops",
+          "Genogram (Family Tree) Exercises",
+          "Think-Pair-Share Activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Religion, Festivals, and Rituals: Religious pluralism: Syncretism, Sufism, and secularist principles in Bengal. Major celebrations: Eid, Durga Puja, Christmas, and Buddha Purnima. Secular festivals: Pohela Boishakh, Nabanna, and national memorial days. Folk religion: Baul philosophy, local shrines (Mazars), and popular myths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field-Observation Presentation",
+          "Textual Analysis of Baul Songs",
+          "Group-led Cultural Panels"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Cultural Expressions: Art, Literature, and Media: Literary giants: Legacies of Rabindranath Tagore, Kazi Nazrul Islam, and Zainul Abedin. Folk culture: Lalon Geeti, Bhatiali, Jatra, and traditional embroidery (Nakshi Kantha). Food culture: Rice, fish, Pitha festivals, and regional culinary variations. Media landscape: Cinema, television dramas, and the rise of digital social media.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia Presentations",
+          "Visual & Textual Artifact Analysis",
+          "Class Debate on Digital Media Impacts"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Ethnicity and Marginalized Communities: Chittagong Hill Tracts: Chakma, Marma, Tripura, and other indigenous groups. Plains tribes: Santal, Garo, Khasi, and Oraon communities. Minority challenges: Land rights, cultural preservation, and state integration. Other margins: The Bihari camp community and Hijra third-gender rights.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study Reviews",
+          "Human Rights Framework Analysis",
+          "Guided Empathy Mapping"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Globalization and Contemporary Social Change: RMG sector: Women’s empowerment, labor rights, and economic transformation. Remittance economy: Impact of Middle East and Western migration on rural life. Climate vulnerability: Social displacement, river erosion, and adaptation strategies. Youth culture: Tech adoption, consumerism, and shifting traditional values.",
+        "hours": null,
+        "teachingStrategies": [
+          "Research Paper Workshops",
+          "Policy Brief Drafting Simulation",
+          "Socratic Seminars"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture",
+          "Open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, I. (Ed.). (2013). The cultural characteristics of Bangladeshis. University Press Limited.",
+      "Ahmed, I. (Ed.). (2013). Culture and culture: Essays in honour of Professor Emeritus Anisuzzaman. University Press Limited.",
+      "Chowdhury, A. M., & Fakrul, A. (Eds.). (2016). Bangladesh: History, politics, economy, society formation in Dhaka City: A study in third world urban sociology. University Press Limited.",
+      "Jansen, E. G. (1987). Rural Bangladesh: Competition for scarce resources. University Press",
+      "Kabeer, N. (2000). The power to choose: Bangladeshi women and labour market decisions in London and Dhaka. Verso.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Lewis, D. (2011). Bangladesh: Politics, economy and civil society. Cambridge University Press.",
+      "Siddiqui, K., Ahmed, J., Kaniz, F., Shafi, S., Islam, M. S., & Asaduzzaman, M. (2010). Social",
+      "Van Schendel, W. (2020). A history of Bangladesh. Cambridge University Press."
+    ]
+  },
+  {
+    "id": "library-and-information-science-8223860",
+    "departmentId": "library-and-information-science",
+    "yearId": "2",
+    "code": "8223860",
+    "title": "Viva-voce (Library and Information Science)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva Voce is a comprehensive oral examination designed to evaluate students' overall academic achievement, professional competence, critical thinking, and communication skills acquired during the Library and Information Science program. Conducted at the end of the Second Year after the completion of written examinations, the course provides students with an opportunity to demonstrate their understanding of the theoretical foundations, practical applications, and emerging trends in Library and Information Science. The examination also assesses students' ability to integrate knowledge from different courses, solve professional problems, and communicate effectively in academic and professional settings.",
+    "objectives": [
+      "Evaluate students' knowledge of core Library and Information Science subjects through oral examination.",
+      "Assess students' ability to apply LIS theories, principles, and professional practices.",
+      "Develop effective oral communication, presentation, and interpersonal skills.",
+      "Evaluate students' critical thinking, problem-solving, and decision-making abilities.",
+      "Assess students' professional attitude, confidence, and overall readiness for the profession.",
+      "Prepare students for professional interviews, higher studies, and career development in Library and Information Science."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Demonstrate comprehensive knowledge of the major concepts, theories, principles, and practices of Library and Information Science.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Explain and apply professional knowledge to solve practical problems related to library and information services.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Communicate ideas effectively and confidently through clear, logical, and professional oral presentations.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze and respond critically to questions related to library management, information organization, information services, digital libraries, archives, records management, and emerging information technologies.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Demonstrate professional ethics, leadership qualities, confidence, and decision-making skills appropriate for library and information professionals.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Exhibit readiness for professional employment, higher education, research, and lifelong professional development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "library-and-information-science-8221171",
+    "departmentId": "library-and-information-science",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "library-and-information-science-8226601",
+    "departmentId": "library-and-information-science",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "library-and-information-science-8226602",
+    "departmentId": "library-and-information-science",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

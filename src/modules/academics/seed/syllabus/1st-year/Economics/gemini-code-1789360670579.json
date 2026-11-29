@@ -1,0 +1,1687 @@
+[
+  {
+    "id": "economics-212201",
+    "departmentId": "economics",
+    "yearId": "1",
+    "code": "212201",
+    "title": "Microeconomics-I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This undergraduate microeconomics course aims to equip students with a fundamental understanding of how individuals, firms, and markets make economic decisions under scarcity. Through analyzing consumer behavior, production theory, market structures, and welfare economics, students will develop critical thinking skills to evaluate resource allocation, pricing mechanisms, and government interventions in various market scenarios."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "(i) Learn the concepts of resources and their limitations. (ii) Explore different possibilities for utilizing scarce resources effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Extent the knowledge to find out different possibilities for use of scare resources.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "(i) Understand how resources are allocated to meet human needs, particularly consumer demands. Grasp the concept of utility from both cardinal and ordinal perspectives. (ii) Learn how consumers reach equilibrium in purchasing decisions for goods and services. (iii) Match consumer preferences with budget limitations to determine demand.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "(i) Analyze producer decision-making in choosing production methods based on profitability. (ii) Study the principles of supply, considering resource constraints and optimality analysis.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate critical decisions by consumers and producers using elasticity analysis (price, quantity, income, etc.).",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "(i) Understand short-run production decisions when to start, continue, or stop production. (ii) Examine the use of production factors through cost analysis.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Learn how production factors are allocated across different market structures.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO8",
+        "text": "(i) Analyze the interaction between consumers and producers and how equilibrium is achieved under various market conditions. (ii) Recognize standard market tools that influence economic behavior.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction: Definition, Nature and Scope of Economics; The Economic Problem: Scarcity and Choice of Economics- Scarcity, Choice, Opportunity Cost, Economic Systems; Microeconomics vs. Macroeconomics; Positive and Normative Economics. Interaction the activity between Producer's and Consumer's thru Circular Flow.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Short Video clips"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Utility Analysis: Total and Marginal Utility; Law of Diminishing Marginal Utility; Equi- Marginal Principle; Derivation of Demand Curves. Indifference curve, budget constraint. Optimizing behavior- consumer's equilibrium.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Demand and Supply: Demand & Supply and their Determinants; the Law of Demand and the Law of Supply; Movement and Shifts of Demand and Supply curves; Market Equilibrium and Changes in Market Equilibrium- Excess Demand and Excess Supply; Consumer's and Producer's Surplus; Government Intervention in the Market.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Field Work",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Elasticity of Supply and Demand: Concepts and Measurements of Various Elasticities of Demand and Supply.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Workshop",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Theory of Production: Production Function and the Technology in Production Function; Production with One Variable Input- Average and Marginal Products, The Law of Diminishing Marginal Returns; Production with Two Variable Inputs- Isoquants; Returns to Scale.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Problem Solving",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Theory of Cost: Economic Opportunity and Sunk Costs; Short-Run Total and Per-Unit Costs Curves; Costs in the Long-Run; Long-Run vs Short-Run Costs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Workshop",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Market-Perfect Competition: Concepts of Market, Assumptions and Implications of Perfect Competition; Profit Maximization- Average and Marginal Revenue; Profit Maximization in the Short- Run- Accounting and Operating Profits and Losses, Shut Down Point; Short-Run Supply Curve of the Firm and the Industry; Long-Run Competitive Equilibrium",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Video Clips",
+          "Field Work",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Market-Imperfect Competition-Monopoly: Demand, Average and Marginal Revenue; Monopolist's Output Decision and Supply Curve; Monopoly Profit-maximizing Price and Output Monopoly Power; Markup Pricing, Inefficiency of Monopoly, Deadweight Loss of Monopoly, Perfect Competition and Monopoly Compared. Natural Monopoly, Causes of Monopoly, Monopoly Behavior: Price Discrimination, First-Degree Price Discrimination, Second-Degree Price Discrimination, Third-Degree Price Discrimination, Bundling, Two-part Tariffs, Monopolistic Competition, Location Model of Product Differentiation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Workshop",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Market-Imperfect Competition-Oligopoly: Strategy Choices, Cournot Model, Bertrand Model, Stackelberg Model, Upstream and Downstream Monopolies, Price Leadership Model, Many Firms in Cournot Model, Collusion, Punishment Strategies, Product Differentiation Models, Contestable Markets Model, Comparison of Solutions, Oligopoly and Monopolistic competition.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Video Clips",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Factor Markets: Determination of factor prices- rent, wages, interest and profit Monopsony- Price and Output Determination, Determining the Demand for Labour.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Workshop",
+          "Video Clips",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Market Failures: Externalities, Public Goods, Natural Monopoly.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "12",
+        "topic": "Information Economics: Moral Hazard and Adverse Selection.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Akerlof, G. A. (1970). The market for 'lemons': Quality uncertainty and the market mechanism. Quarterly Journal of Economics, 84(3), 488-500. https://doi.org/10.2307/1879431",
+      "Case, K. E., & Fair, R. C. (2017). Principles of microeconomics (12th ed.). Pearson. New York. USA.",
+      "Henderson, J. M., & Quandt, R. E. (1980). Microeconomic theory: A mathematical approach (3rd ed.). McGraw-Hill. New York. USA.",
+      "Mankiw, N. G. (2015). Principles of microeconomics (7th ed.). Cengage Learning. Boston, USA",
+      "Samuelson, P. A., & Nordhaus, W. D. (2010). Economics (19th ed.). McGraw-Hill Education. New York. USA."
+    ]
+  },
+  {
+    "id": "economics-212203",
+    "departmentId": "economics",
+    "yearId": "1",
+    "code": "212203",
+    "title": "Macroeconomics-I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This macroeconomics course aims to provide students with a comprehensive understanding of how economies function at the aggregate level, covering key concepts such as national income accounting, inflation, unemployment, money and banking, and fiscal and monetary policy. Students will analyze the determinants of economic growth, business cycles, and the interplay between aggregate demand and supply in both short-run and long-run contexts. The course explores consumption and investment behavior, including Keynesian psychological laws and the marginal efficiency of capital, while examining monetary theories (Quantity Theory, Keynesian and Friedman's approaches) and their implications for inflation and interest rates. Additionally, students will study labor market dynamics, macroeconomic equilibrium under different economic conditions (recessionary gaps, inflationary pressures), and policy tools to stabilize economies. By evaluating real-world economic issues such as financial crises, stagflation, and unemployment, learners will develop critical analytical skills to assess government and central bank policies. The course equips students with the theoretical foundation and practical insights needed for careers in economic policy, financial markets, development planning, and research, fostering an ability to interpret macroeconomic indicators and understand their broader societal impacts."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understand the process of aggregation considering the micro individuals. Grasp the different tools for aggregation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Comprehend the different process for estimating national income",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "(i) Perception the functional relation among national income, consumption and savings. (ii) Learn the critical tools of national income, consumption and savings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Know the determinants of investment and acquire the investment decision.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Understand the tools of inflation/deflation and analyze its effects",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Apprehend money as a medium of exchange and explore its multiplayer role",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Analyze the classical full employment with different dynamics",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO8",
+        "text": "Grasp the employment situation thru different aggregate models",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO9",
+        "text": "Analyze the short run and long run dynamics of macroeconomics and its effects.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction: Objectives and Instruments of Macroeconomics; Fundamental Concepts of Macroeconomics; Potential GNP, GNP Gap, Okun's Law; Natural Rate of Unemployment; Business Cycles; Budget Deficit and International Deficit; Aggregate Demand and Aggregate Supply.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "National Income Accounting: Circular Flow of Income; Injections and Leakages; Various Concepts of National Income: Gross National Product (GNP), Gross Domestic Product (GDP), Net National Income (NNP), National Income at Factor Cost, Market Price and Constant Price, Personal Income, Disposable Income, Real and Nominal GDP, Net Economic Welfare (NEW); The CPI and the GDP Deflator; Methods and problems of computing National Income: The Expenditure Approach, The Income Approach, The Output Approach; Limitations of National Income accounting. Informal Economics, Non-market works and Satellite Accounts of National Income.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Video Clips",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Consumption and Saving Function: Consumption and Consumption Function; Definition of Autonomous Consumption and Induced Consumption; Average Propensity to Consume (APC), Marginal Propensity to Consume (MPC) Saving and Saving Function; Average Propensity to Save (APS), Marginal Propensity to Save (MPS), Short Run and Long Run View; Keynes Psychological Law; Kuznet's Puzzle.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Field Work",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Investment Function: Determinants of Investment; MEC, MEI, Present Value Criteria Autonomous Investment and Induced Investment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Inflation: Definition and Causes of Inflation; Source of Inflationary Pressure; Consequences of Inflation; Control of Inflation; Deflation and its Consequences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Money: Meaning and Functions of Money; Different Types of Money (M1, M2, M3); Credit Creation of Banks; The Money Multiplier; Value of Money, Fisher's Quantity theory of money. Keynesian and Friedman Approach of Money.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group Discussion",
+          "Workshop",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Economy at Full Employment: Classical model, Quantity of labor employed and real GDP, Determinants of demand for labor and supply of labor, Labor market equilibrium, Determinants employment, Real wage rate, Business investment decisions and household saving decisions, Determinants of real interest rate, Classical model and potential GDP.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Video Clips",
+          "Field Work",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Aggregate Demand (AD) and Aggregate Supply (AS): Determinants of AS and AD, Macroeconomic equilibrium, the effects of changes in AS and AD on economic growth, Inflation, and business cycles.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Employment: The Classical and Keynesian Models of Income and employment; Inflationary and Deflationary Gaps and Measures to Bridge the Gap; Theory of Multiplier and Accelerator; Measuring Unemployment and Its Impacts on the Economy; Types of Unemployment; Removing Unemployment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Video Clips",
+          "Workshop"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "The Dynamics of Inflation and Unemployment: Inflation expectation and the aggregate supply curve, short run and long run aggregate supply curve, Change in expected inflation rate, Dynamic AD, Adjustment process, Expectation and sluggish adjustment and dynamic adjustment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Workshop",
+          "Video Clips",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO9"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Case, K. E., & Fair, R. C. (2020). Principles of macroeconomics (Pearson Education Limited). Prentice Hall. New York, USA.",
+      "Dornbusch, R., & Fischer, S. (2005). Macroeconomics (6th ed.). Tata McGraw-Hill Publishing Company Limited. New York, USA.",
+      "Mankiw, N. G. (2010). Principles of macroeconomics (Edition). Cengage Learning. Boston, USA",
+      "Parkin, M. (2022). Macroeconomics (14th ed.). Pearson. New York, USA.",
+      "Samuelson, P. A., & Nordhaus, W. D. (2009). Economics (19th ed.). McGraw-Hill Education. New York, USA."
+    ]
+  },
+  {
+    "id": "economics-212205",
+    "departmentId": "economics",
+    "yearId": "1",
+    "code": "212205",
+    "title": "Mathematics for Economist-I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This Paper focuses on the development of understanding of basic concepts, tools, symbols, terminologies and principles of mathematics used in the area of economics.",
+      "Help students to build elementary skills in mathematical methods.",
+      "Develop the level of students' ability to apply mathematical methods to solve problems in the area of economics and business."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "(i) Acquire a foundational understanding of mathematical principles for real-world application in analysis and problem-solving. (ii) Comprehend essential mathematical elements including numbers, variables, parameters, and constants to develop proficiency in function formulation and model construction.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Understand key concepts and principles foremost set formation and operations",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "(ii) Analyze functional relationships between variables and solve systems of simultaneous equations to address economic problems.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Master geometric interpretation and practical applications of linear equations in economic modeling",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Develop proficiency in static analytical tools and their application to real-world economic problems",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze and model functional relationships among economic variables to understand their interdependencies. Develop the ability to quantify precise relationships between variables and articulate them in the context of economic theories and concepts.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "(i) Apply differential calculus to estimate and analyze critical economic equations (ii) Utilize calculus-based methods to examine dynamic relationships among economic variables",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO8",
+        "text": "(i) Derive optimal solutions for producer and consumer decision problems (ii) Solve economic optimization problems using marginal analysis techniques",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO9",
+        "text": "(i) Analyze time-dependent economic relationships through differential equations (ii) Model continuous economic processes and their progression paths",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Review of Some Core Concepts: Nature of Mathematical Economics; Real Number System; Even, Odd, Prime, Composite Numbers; Fractions; Exponents; Variables, Constants and Parameters; Importance of Model Building, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Concepts of Sets: Some Basic Definitions- Set, Elements, Finite, Infinite, Null, Unique, Equal, Equivalence, Subset, Comparability, Disjoint, Power, Family and Universal Sets; Venn Diagrams; Representation of Set-Basic Operation; Union, Difference and Intersection; De' Morgan's Law; Idempotent Law, Identity Law; Partition of Set.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Equation System: Solution of Equations; Simultaneous Equation System; Solution of Simultaneous Equation Systems with Specific Applications to Economic Problems; Inequalities.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Field Work",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Geometry: Cartesian Co-ordinate System; Distance between Two Points, Straight Line; Application of Linear Equations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Elementary Static Analysis: Meaning of Equilibrium; Partial Equilibrium in Markets; National Income Analysis and its Solution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Function, limit and Continuity: Concept of function, classification and type, and their diagrammatic representation, graphs of the function, slope, intercept, graph of linear function, quadratic, cubic function, inverse function, and two variable functions. Limit of a function, continuity of a function, exponential function, Rules for Logarithms; Common Logarithms; Calculation of Logarithm of a Number; Natural Logarithm.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Elementary Differential Calculus: Derivative, slope of a curvilinear function, differentiation, higher order derivatives, concavity, convexity, curve sketching, inflection point, total derivative, partial derivative, total differential, partial differential, implicit and inverse function rule, differentiation of logarithmic and exponential function.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Optimization: Optimum value and extreme value, relative extremum values, first order and second order derivatives tests, Mclaurin and Taylor series, Nth derivative test, optimization of multivariable function, the differential version, quadratic forms, optimizing with equality constraint, Lagrange multiplier.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Field Work",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Elementary Integral calculus: Definition of Integration- Rules of integration- definite and Indefinite integral.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem solving"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Allen, R. G. D. (1965). Basic mathematics. Allen & Unwin. Macmillan Co. Ltd. London, UK.",
+      "Chiang, A. C. (1984). Fundamental methods of mathematical economics (4th ed.). McGraw-Hill. New York, USA.",
+      "Dinwiddy, C. L. (1967). Elementary mathematics for economists (pp. 370). Oxford University Press. UK",
+      "Dowling, E. T. (2001). Schaum's outline of mathematical economics (3rd ed.). McGraw-Hill. New York, USA.",
+      "Simon C. P. & Blume L. (1994). Mathematics for Economists (3rd ed.). W.W. Norton Company, Inc. New York, USA."
+    ]
+  },
+  {
+    "id": "economics-212207",
+    "departmentId": "economics",
+    "yearId": "1",
+    "code": "212207",
+    "title": "Statistics for Economist -I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course familiarizes students with basic concepts of statistics, introduces the use of statistical methods and tools in evaluating data for economic decision making.",
+      "The course is designed to explain statistical techniques to decision-making situations & how to interpret the results.",
+      "Throughout the learning session the students will be able to apply statistical techniques with the help of data."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "(i) Comprehend the basics of statistics covering scope and its application in economics. (ii) Understand the data and variables",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Apprehend the data sources and its various way for presentations",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Understand the trend of data and figure out its overall concentration to describe the particular economic perspectives",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Grasp the disparity of data thru dispersion analysis",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Understand the overall trend other than central tendency",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "(ii) Analyze and model functional relationships thru the correlation estimate and it specify particular relationship of the variables Justify a specific relationship among the explanatory and explained variables by regression analysis. These estimates secure a particular statement that ensures the economic and business decisions.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Understand the comparison of price, value and other over time. It helps the learners to know the comparative analysis and business decision.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Statistics: Population and Sample; Discrete and Continuous Variables; Random Variables; Statistical Methods; Scope, Importance, and Limitations of Statistics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Collection and Presentation of Data: Data Sources; Methods of Collecting Data; Designing a Questionnaire; Types and Principles of Classification; Tabulation of Data; Arranging Data Using the Data Array and the Frequency Distribution; Construction of a Frequency Distribution; Graphical Representation of Quantitative and Qualitative Data (Histogram, Ogive, Pie-chart, Bar Diagram and Frequency Polygon etc.).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Field Work"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Measures of Central Tendency: Computation, Application, Advantages and Disadvantages of Different Measures of Central Tendency; Arithmetic Mean, Geometric Mean, Harmonic Mean, Median, Mode; Relationship between Mean, Median and Mode.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Field Work",
+          "Problem Solving",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Measures of Dispersion: Definition, Importance and Computation, Application of Different Measures of Dispersion (Absolute and Relative)- Range, Quartiles, Percentiles, Inter-Quartile Range, Mean Deviation, Standard Deviation, Variance, and Coefficient of Variation, Properties of Standard Deviation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Moments, Skewness, and Kurtosis: Concepts and Measures of Skewness, Moments and Kurtosis; Moments of Group Data; Population Moment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Correlation and Regression Analysis: Types of Correlation- Coefficient of Correlation; Limitations of Correlation; Measures of Correlation; Relationship between Correlation and Regression; Definition of Regression; Scatter Diagram; Method of Least Square; Estimating with Regression Line.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Index Number: Index Number and Three Index Numbers- Price, Quantity and Value Indices; Methods of Constructing Index Numbers- Unweighted Aggregates Index, Weighted Aggregates Index; Shifting Bases of Index Numbers; Issues in Constructing an Index Number.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Gupta, S. C., & Kapoor, V. K. (2000). Fundamentals of mathematical statistics (10th ed.). Sultan Chand & Sons. New Delhi, India.",
+      "Gupta, S. C., & Kapoor, V. K. (2022). Fundamentals of applied statistics (4th ed.). Sultan Chand & Sons.",
+      "Mann, P. S. (2010). Introductory statistics (7th ed.). Wiley. New Jersey, USA.",
+      "Mostafa, G. (1989). Methods of statistics (1st ed.). Brothers Publication. Dhaka, Bangladesh.",
+      "Newbold, P., Carlson, W. L., & Thorne, B. (1938). Statistics for business and economics 8th ed.). Pearson. New York, USA.",
+      "Spiegel, M. R., & Stephens, L. J. (1999). Schaum's outline of statistics (3rd ed.). McGraw-Hill. New York, USA."
+    ]
+  },
+  {
+    "id": "economics-212009",
+    "departmentId": "economics",
+    "yearId": "1",
+    "code": "212009",
+    "title": "Introducing Sociology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed to provide foundational knowledge of sociology as a social science.",
+      "It will explain key concept, principles and perspectives in sociology.",
+      "It will highlight various structural issues like major social institutions, social classes, inequality, population and urbanization.",
+      "Besides this, the course helps the students to develop sociological thinking to understand society and human behavior."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will be demonstrating knowledge about preliminary ideas of sociology.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "They will be informed about the contributions of sociologists.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "They will apply several procedures of scientific social research.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "They will explain various terms of culture and cultural diversity in society.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Students will get knowledge about different types and evolution of society.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will know both about social institutions and various factors which contribute to social stratification and mobility within society.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "They will recognize different social problems of Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO8",
+        "text": "They will be able to analyse the influences of social forces on individual behaviour and social change which happens globally.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter 1",
+        "topic": "Definition, Scope and Development of Sociology: Definition of Sociology, Nature and scope of Sociology, Emergence of Sociology, Importance of Sociology as a science, Value freeness of sociology, relation with other scientific subjects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Chapter 2",
+        "topic": "Founding thinkers and major theoretical perspectives: Auguste Comte, Karl Marx, Herbert Spencer, Emile Durkheim, Max Weber, Functionalist, conflict and Interactionist perspectives.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Chapter 3",
+        "topic": "Major Methods and Techniques of Sociology: Social research, Qualitative and Quantitative techniques, Survey method, Comparative Method, historical method, Scientific method, Case study, FGD, Interviews, Observation, and Experiments. Ethics in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Fieldwork",
+          "Group presentation"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Chapter 4",
+        "topic": "Culture, Society and Civilization: Meaning and characteristics of culture, elements of culture and cultural change, Cultural lag, civilization, culture and civilization, community, organization and group.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Chapter 5",
+        "topic": "Evolution and different types of society: Hunting and food gathering society, Horticultural society, Agricultural Society, Industrial society, Primitive communism, Slavery, Feudal, Capital, Socialism, Different types of capitalism, Socialism and modern communism,",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Chapter 6",
+        "topic": "Social Institutions: Marriage and family, education, religion, economy and state. Characteristics and functions of each institution. Changing nature of institutions in modern society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Chapter 7",
+        "topic": "Social problems and Inequality: Nature of social problems, Population problem, poverty, unemployment, crime and deviance, corruption, drug addiction, over-urbanization. Social inequality and forms of stratification: caste, class race and gender. Theories of inequality and Social mobility.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "Chapter 8",
+        "topic": "Social Interaction and Social Change: Social interaction and exchange, socialization, Causes of Social Change, theories of Social Change, technology and Social Change, globalization and its impact. Postmodern and postindustrial society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Giddens, A. (2009). Sociology (6th ed.). Cambridge, UK: The Polity Press.",
+      "Goldthorpe, J. E., & Goldthorpe, J. E. (1985). An introduction to sociology. Cambridge, UK. Cambridge, University Press.",
+      "Haralambos, M., &Holborn, M. (2013) Sociology: Themes and Perspectives. London, UK: Harper Collins publications.",
+      "Ritzer, G., & Murphy, W. W. (2019). Introduction to sociology. London, UK: SAGE publications",
+      "Schaefer, R., T. (2012). Sociology: A Brief Introduction (10th ed.). New York, USA:McGraw-Hill.",
+      "Stolley, K. S. (2005). The Basics of Sociology. (1st ed). Boston, USA: Greenwood Press.",
+      "Turner, B. S. (1999). Classical Sociology. (1st ed). London, UK: Sage Publication.",
+      "ডক্টর সেন, র. (১৯৯৭) বাংলাদেশের সামাজিক স্তরবিন্যাস, (২য় সংস্করণ), ঢাকা, বাংলাদেশ: নিউ এজ পাবলিকেশনস।",
+      "ডক্টর সেন, র. এবং নাথ, বি.কু., ২০০৫. প্রারম্ভিক সমাজবিজ্ঞান, (২য় সংস্করণ), ঢাকা, বাংলাদেশ: নিউ এজ পাবলিকেশন্স।"
+    ]
+  },
+  {
+    "id": "economics-212109",
+    "departmentId": "economics",
+    "yearId": "1",
+    "code": "212109",
+    "title": "Introduction to Social Work",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Introductory social work is an allied course for the registered students of respective disciplines. The focal objective of this course is to spread basic knowledge of social work education along with the concept, methods, relationship of social work with other disciplines, practice in different settings and social work as a profession. The course also covers industrial revolution, the philosophical foundations of social work, the development of professional education and its relationship with various religious creeds. Ethical principles and values are also discussed in this course.",
+    "objectives": [
+      "To familiarize students about historical development and associated disciplines of social work;",
+      "To help students able to understand the social work profession and industrial revolution;",
+      "To attain knowledge about major social problems and intervention of social work;",
+      "To introduce students about social work methods, types and practice in different settings;",
+      "To introduce students to research and social research in social work arenas;",
+      "Introduce students to religious and philosophical foundations of social work."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Know about the related concepts and associated disciplines of social work;",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO9",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Elucidate the international growth and development of social work profession;",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate major social problems and social services in Bangladesh;",
+        "mappedPlos": [
+          "PLO3",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Understand the Industrial revolution and its challenges;",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Know about social work types, methods of social work and social research;",
+        "mappedPlos": [
+          "PLO2",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Understanding of social philosophy, religions and social work.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO8",
+          "PLO9",
+          "PLO11"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter 1",
+        "topic": "Concepts Relevant to Social Work Practice: Social Work, Social Welfare, Social Value, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Climate Justice, Field Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Class Lectures",
+          "PP Presentations",
+          "Content Analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Chapter 2",
+        "topic": "Associated Disciplines and Their Relations with Social Work: Sociology, Psychology, Economics, Political Science, Law, Journalism, Medical and Public Health, Anthropology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson Plans",
+          "Lectures",
+          "Handouts",
+          "Paraphrasing"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Chapter 3",
+        "topic": "a. International Growth and Development of Social Work: UK and USA. b. Social Welfare Practices and Movements in Undivided India and Bangladesh: Traditional Welfare Activities and Charity, Social Reformers and their Movements. c. Evolution of Social Work Education in the Sub-continent and Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Exhibition of Audio-Visual Recordings",
+          "PP Presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Chapter 4",
+        "topic": "Social Work Profession: Profession, Occupation, Social Work as a Profession, Values and Professional Code of Ethics of Social Work. NASW.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Seminar Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Chapter 5",
+        "topic": "Social Problems and Social Services in Bangladesh: Major Social Problems and Intervention of Social Work, Social Work Practice in Govt. Organizations (USS, RSS) and NGOs, Probation and Parole.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Content Analysis",
+          "Visit And Demonstration"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 6",
+        "topic": "Industrial Revolution (IR): Renaissance, Globalization, Industrialization, Urbanization, Impacts of IR on Society, Facing 4th IR challenges with Communication skill, Analytical Ability, Problem Solving Ability, Digital Literacy and Adaptability; Skills of Social Work, 5th Industrial Revolution and Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Audio-Visual Recordings",
+          "Visit And Demonstration",
+          "symposium"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Chapter 7",
+        "topic": "Types and Methods of Social Work: Types, Green Social Work, Basic and Auxiliary Methods; Concept, Elements, Principles, Significance of Social Work Methods in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Content Analysis",
+          "Seminar presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Chapter 8",
+        "topic": "Social Research: Research, Research as a Scientific Method, Social Research, Methods, Techniques and Tools of Social Research, Sampling and Its Types, Research Proposal, Importance of Social Research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Reading",
+          "Assignments",
+          "Content Analysis"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Chapter 9",
+        "topic": "Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Welfare State, Contribution of Major Religions on Social Work and Humanity, Philosophical, Religions and Humanitarian Basis of Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "PP presentations",
+          "Workshop etc. according to pedagogy"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: NASW Press.",
+      "Friedlander, W.A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Houssian, M.N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka: Bangladesh, Anwari publication.",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: USA, Allyn and Bacon.",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey: USA, Prentice Hall.",
+      "ইসলাম, ড. মো. নুরুল (২০১৪)। সমাজকর্ম পরিচিতি, ঢাকা: বাংলাদেশ, তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, মো. শহিদুল (২০০৮)। সমাজকর্ম, ঢাকা: বাংলাদেশ, গ্রন্থ কুটির।",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি প্লেটো থেকে মার্ক (২য় সংস্করণ), ঢাকা: বাংলাদেশ, আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন, ঢাকা: বাংলাদেশ, জ্ঞানকোষ প্রকাশনী।",
+      "রহমান, হাবিবুর, দাস, তুলসী, ইসলাম, মো. ফখরুল ও ইসলাম, মো. রেজাউল (অনূদিত) (১৯৯৭)। সমাজকর্ম অনুশীলন, ঢাকা: বাংলাদেশ, গতিধারা।"
+    ]
+  },
+  {
+    "id": "economics-219901",
+    "departmentId": "economics",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture, and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity. By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation. The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities. Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "reading",
+          "assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion; From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements: The Anti-autocracy Movement of the 1980s, The 1990s Movement for Democracy and Afterwards, The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture; From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1-4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. Dhaka: University Press Limited.",
+      "Ahmed, R. (1981). The Bengal muslims 1871-1906: A quest for identity. Oxford Universit Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengali frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society.",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. New York, NY: Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath. (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "economics-219903",
+    "departmentId": "economics",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work. Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information, Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT, Career opportunities in ICT education, Information Processing Cycle, Classification of Computers, The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices, Communication devices; Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit; Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software; Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera explorer, Mozilla Firefox; Proprietary and Open Source Software, Internet",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures",
+          "Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation. Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border. Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border. Layout: Page setup, print",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook). Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes. Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDoS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software, Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam- Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application, Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML; Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Practical Demos",
+          "Assignments",
+          "Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "economics-219904",
+    "departmentId": "economics",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic.; Formatting the slides & using different tools.; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Use of email; Access information from the internet, use a search engine.; Use of virtual drive for collaboration; Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab",
+          "Hands-on",
+          "Group Work",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

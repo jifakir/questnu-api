@@ -1,0 +1,1779 @@
+[
+  {
+    "id": "english-211101",
+    "departmentId": "english",
+    "yearId": "1",
+    "code": "211101",
+    "title": "English Reading Skills",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course aims at building up reading skills in the students. The learners will develop theoretical aspects of reading for different purposes and contexts. The learners will develop reading skills to communicate in real-life situation. Over all, this course will help develop the required reading skills of the learners.",
+      "enhance the basic skills for reading purposes",
+      "help students interact with various kinds of texts and interpret their meanings using different reading strategies",
+      "develop students' professional skills in editing and proofreading"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "apply different reading strategies while reading texts of different genres",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "recognize the structure, figurative language, and style of a text",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "identify the main and supporting ideas of different texts",
+        "mappedPlos": [
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "develop confidence as an EL reader",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Understanding ornamental expressions, Surveying text organization, Reading for specific information, Reading for general composition",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment",
+          "Class Tests",
+          "Group discussion",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Guessing word meaning by using knowledge of word forms, Word function, Word structure and formation and most importantly contextual clues",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment",
+          "Class Tests",
+          "Oral presentation",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Summarizing, Predicting, and Interpreting",
+        "hours": null,
+        "teachingStrategies": [
+          "Tutorial",
+          "Assignment",
+          "Class Tests",
+          "Oral presentation",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Tackling sentence meaning, Recognizing author's position, tone and attitude",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Class Tests",
+          "Group discussion",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barr, P., Clegg, J., & Wallace, C. (1981). Advance Reading Skills, Longman",
+      "Greenall, S., & Swan, M.. (1986). Effective Reading, Cambridge University Press",
+      "Mosback, G., & Mosback, V. (2010). Practical Faster Reading. Cambridge University Press",
+      "Wallace. (1992). Reading, Oxford: Oxford University Press",
+      "Walter, C. (1988). Class Readers, Oxford: Oxford University Press",
+      "Williams. E. (1984). Reading in the Language Classroom. Macmillan"
+    ]
+  },
+  {
+    "id": "english-211103",
+    "departmentId": "english",
+    "yearId": "1",
+    "code": "211103",
+    "title": "English Writing Skills",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course aims at building up writing skills in the students. The learners will develop theoretical aspects of writing for different purposes and contexts. The learners will develop writing skills to communicate in real-life situation. Over all, this course will help develop the required writing skills of the learners.",
+      "enhance the basic skills for writing purposes",
+      "focus on writing as necessary skills for the upcoming advanced courses on literature and language",
+      "help students interact with various kinds of texts and interpret their meanings using different writing strategies",
+      "teach students how to start writing, how to write effective topic sentences, how to maintain the unity of coherence throughout a composition etc.",
+      "teach students other forms of writing like exam answers, précis, paraphrasing, letters, electronic messages etc.",
+      "develop students' professional skills in editing and proofreading"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "apply different writing strategies while writing different genres",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "recognize the structure, figurative language, and style of a text",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "write grammatical error free, concise, and precise sentences",
+        "mappedPlos": [
+          "PLO 4",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "make themselves critical, eloquent, and precise in their thinking",
+        "mappedPlos": [
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "develop confidence as an EL writer",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Essays: descriptive, narrative, expository, and argumentative, Paragraphs using a variety of techniques, such as examples, listing, cause and effect, comparison-contrast among others,",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Thematic assignment",
+          "Class Tests",
+          "Workshop",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Letters: components of a letter; letter formats; Types of letter: Informal letter, Formal letter, Job application/Cover letter; inquiry, orders; claim and adjustment; complaint.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Class Tests",
+          "Oral presentation",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "E-mail writing, Report writing: definition and purpose of a report; types of report; objectives of a report; format of a report; basic and subsidiary parts of a report; elements of a long formal report; Writing CV",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment",
+          "Class Tests",
+          "Group presentation",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Writing poster, notice, minutes, memo, press release, Writing book review, Presentation/ Multimedia presentation",
+        "hours": null,
+        "teachingStrategies": [
+          "Tutorial",
+          "Assignment",
+          "Class Tests",
+          "Workshop",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Presentation/ Multimedia presentation/ Power Point Presentation, Characteristics of a good presentation, Preparing a presentation, Delivering the presentation",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment",
+          "Short presentation by students",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bazerman, C., & Wiener, H. S. (1998). Writing Skills Handbook (4 ed.). Houghton Mifflin",
+      "Behrens, L., Rosen, L. J. (2017). A Sequence for Academic Writing (7- ed.). Pearson",
+      "Bailey, S. (2015). Academic Writing (4 ed.), Routledge",
+      "Cuddon, J. A. (2013). A Glossary of Literary Terms and Literary Theory. New Jersy: Blackwell",
+      "Zemach, D. E., Rumisek, L.A. (2010). Academic Writing from Paragraph to Essay. Macmillan"
+    ]
+  },
+  {
+    "id": "english-211105",
+    "departmentId": "english",
+    "yearId": "1",
+    "code": "211105",
+    "title": "Introduction to Poetry",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course introduces the students to the world of poetry. By reading a selection of poetic works, the learners will examine the contextual, thematic, and formal aspects of poetry. The course also traces the evolution of poetry and poetics from the Elizabethan to the Postmodern period of English literature.",
+      "introduce the students to the genre of poetry and its distinctive characteristics",
+      "familiarize the students with some major English poets",
+      "provide the students with basic knowledge of the socio-cultural contexts of the selected poems",
+      "make the students competent in reading and analyzing poems of different kinds"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "well familiarized with poems of different languages (translated into English)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "able to attain expertise in genres and forms ranging from the sonnet and elegy to concrete poetry",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "able to write effective papers to analyze style, structure, theme, and other features of poems",
+        "mappedPlos": [
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "able to recognize the structure, figurative language, and style of a poem",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [
+      {
+        "author": "W. Shakespeare",
+        "works": [
+          "That time of year thou mayst in me behold"
+        ],
+        "marks": null
+      },
+      {
+        "author": "Thomas Gray",
+        "works": [
+          "Elegy Written in a Country Churchyard"
+        ],
+        "marks": null
+      },
+      {
+        "author": "Christina Rossetti",
+        "works": [
+          "Echo"
+        ],
+        "marks": null
+      },
+      {
+        "author": "Edgar Allan Poe",
+        "works": [
+          "To Helen"
+        ],
+        "marks": null
+      },
+      {
+        "author": "W. B. Yeats",
+        "works": [
+          "A Prayer for My Daughter"
+        ],
+        "marks": null
+      },
+      {
+        "author": "R. Frost",
+        "works": [
+          "Stopping by Wood on a Snowy Evening"
+        ],
+        "marks": null
+      },
+      {
+        "author": "Dylan Thomas",
+        "works": [
+          "Fern Hill"
+        ],
+        "marks": null
+      },
+      {
+        "author": "Warsan Shire",
+        "works": [
+          "Home"
+        ],
+        "marks": null
+      },
+      {
+        "author": "John Donne",
+        "works": [
+          "The Canonization"
+        ],
+        "marks": null
+      },
+      {
+        "author": "William Wordsworth",
+        "works": [
+          "The Solitary Reaper"
+        ],
+        "marks": null
+      },
+      {
+        "author": "John Keats",
+        "works": [
+          "Ode to Psyche"
+        ],
+        "marks": null
+      },
+      {
+        "author": "R. Browning",
+        "works": [
+          "Patriot"
+        ],
+        "marks": null
+      },
+      {
+        "author": "George Herbert",
+        "works": [
+          "The Collar"
+        ],
+        "marks": null
+      },
+      {
+        "author": "Kaiser Huq",
+        "works": [
+          "Ode on the Lungi"
+        ],
+        "marks": null
+      },
+      {
+        "author": "Seamus Heaney",
+        "works": [
+          "Death of a Naturalist"
+        ],
+        "marks": null
+      },
+      {
+        "author": "Gabriel Okara",
+        "works": [
+          "Snowflakes Sail Gently Down"
+        ],
+        "marks": null
+      },
+      {
+        "author": "Nissim Ezekiel",
+        "works": [
+          "Night on the Scorpion"
+        ],
+        "marks": null
+      }
+    ],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "W. Shakespeare: That time of year thou mayst in me behold, Thomas Gray: Elegy Written in a Country Churchyard, Christina Rossetti: Echo, Edgar Allan Poe: To Helen",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Class Tests",
+          "Workshop",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "W. B. Yeats: A Prayer for My Daughter, R. Frost: Stopping by Wood on a Snowy Evening, Dylan Thomas: Fern Hill, Warsan Shire: Home",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Class Tests",
+          "Group presentation",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "John Donne: The Canonization, William Wordsworth: The Solitary Reaper, John Keats: Ode to Psyche, R. Browning: Patriot, George Herbert: The Collar",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Class Tests",
+          "Group presentation",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Kaiser Huq: Ode on the Lungi, Seamus Heaney: Death of a Naturalist, Gabriel Okara: Snowflakes Sail Gently Down, Nissim Ezekiel: Night on the Scorpion",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Class Tests",
+          "Group discussion",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Literary Terms",
+        "topic": "Simile, Metaphor, Allegory, Epigram, Personification, Metonymy, Symbol, Chiasmus, Irony, Climax, Anticlimax, Alliteration, Assonance, Hyperbole, Paradox, Onomatopoeia, Bathos, Allusion, Conceit, Pun, Imagery, Elegy, Sonnet, Lyric, Dramatic Monologue, Ode, Ballad, Fable, Parable, Satire, Lampoon",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Prosody",
+        "topic": "Accent, Foot/ Measure, Blank Verse, Rhyme, Tercet, Couplet, Heroic Couplet, Scansion of verse and other relevant elements, Iambic meter, Trochaic meter, Anapestic meter, Syllable",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Abrams, M. H., & Harpham, G.G. (2015). A Glossary of Literary Terms (11 ed.). Cengage Learning",
+      "Barnet, S. (2008). An Introduction to Literature: Fiction, Poetry, and Drama. New York: Pearson Longman",
+      "Bohn, W. (2011). Reading Visual Poetry. UK: Fairleigh University Press",
+      "Eagleton, T. (2007). How to Read a Poem. Malden: Blackwell",
+      "Wolosky, S. (2001). The Art of Poetry: How to Read a Poem. Oxford: Oxford University Press",
+      "Lennard, J. (2006). The Poetry Handbook (2nd ed.). Oxford: Oxford University Press"
+    ]
+  },
+  {
+    "id": "english-211107",
+    "departmentId": "english",
+    "yearId": "1",
+    "code": "211107",
+    "title": "Introduction to Prose: Fiction and Non-Fiction",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course introduces the students to different forms of prose, such as reflective and personal essays, short stories, and a novel. The students will be taught to analyze and appreciate prose through their reading of selected texts. They will progress from using these techniques to examine shorter pieces to undertaking the study of a complete novel",
+      "make students aware of the form, structure and stylistic features of different prose texts",
+      "familiarize the students with writing from different sub-genres (essay, short story, and novel)",
+      "enhance learners' knowledge of the historical, social and cultural contexts of each text",
+      "sensitize the students to various sub-genres of prose and a variety of themes chosen from different periods through close reading"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "identify and distinguish the sub-genres of prose",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "critically examine and analyze texts",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "demonstrate knowledge about the development of prose",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "respond to literary works as an expression of cultural values and connect them with their own culture",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [
+      {
+        "author": "F. Bacon",
+        "works": [
+          "Of Great Place"
+        ],
+        "marks": null
+      },
+      {
+        "author": "A. Lincoln",
+        "works": [
+          "Gettysburg Address"
+        ],
+        "marks": null
+      },
+      {
+        "author": "R. Tagore",
+        "works": [
+          "Letter to Lord Chelmsford Rejecting Knighthood"
+        ],
+        "marks": null
+      },
+      {
+        "author": "Chinua Achebe",
+        "works": [
+          "The Novelist as Teacher"
+        ],
+        "marks": null
+      },
+      {
+        "author": "S. Maugham",
+        "works": [
+          "The Luncheon"
+        ],
+        "marks": null
+      },
+      {
+        "author": "O Henry",
+        "works": [
+          "The Gift of the Magi"
+        ],
+        "marks": null
+      },
+      {
+        "author": "E. Hemingway",
+        "works": [
+          "A Cat in the Rain"
+        ],
+        "marks": null
+      },
+      {
+        "author": "Han Kang",
+        "works": [
+          "The Fruits of My Woman"
+        ],
+        "marks": null
+      },
+      {
+        "author": "R. K. Narayan",
+        "works": [
+          "The Guide"
+        ],
+        "marks": null
+      }
+    ],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Non-fiction: F. Bacon: Of Great Place, A. Lincoln: Gettysburg Address, R. Tagore: Letter to Lord Chelmsford Rejecting Knighthood, Chinua Achebe: The Novelist as Teacher",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Thematic assignment",
+          "Class Tests",
+          "Group presentation",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Fiction: S. Maugham: The Luncheon, O Henry: The Gift of the Magi, E. Hemingway: A Cat in the Rain, Han Kang: The Fruits of My Woman",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Thematic assignment",
+          "Class Tests",
+          "Group presentation",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Novel: R. K. Narayan: The Guide",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Class Tests",
+          "Stage presentation by students",
+          "Final Examination"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barnet, S. (2008). An Introduction to Literature: Fiction, Poetry, and Drama. New York: Pearson Longman",
+      "Hadfield, A. (Ed). (2013). The Oxford Handbook of English Prose (1500-1640). London: Oxford University Press",
+      "Kennedy, X. J., & Gioia, D. (1995). Literature: An Introduction to Fiction, Poetry, and Drama. Harper Collins",
+      "Lodge, D. (2012). The Art of Fiction. UK: Random House",
+      "Sen. K. (1982). R. K. Narayan-A Critical Appreciation, University of Chicago Press"
+    ]
+  },
+  {
+    "id": "english-211009",
+    "departmentId": "english",
+    "yearId": "1",
+    "code": "211009",
+    "title": "Bangla Language and Literature",
+    "titleBn": "বাংলা ভাষা ও সাহিত্য",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "'বাংলা ভাষা ও সাহিত্য' শিরোনামের বক্ষ্যমাণ কোর্সটি প্রণয়নের উদ্দেশ্য স্নাতক (সম্মান) শ্রেণির ইংরেজি বিষয়ের শিক্ষার্থীদের বাংলা ভাষা ও সাহিত্যের ইতিহাস সম্পর্কে প্রয়োজনীয় ধারণা দেওয়া, বিভিন্ন কাজে বাংলা ভাষা ব্যবহারে দক্ষতা বৃদ্ধি করা এবং বাংলা সাহিত্যের প্রতি আগ্রহ জাগিয়ে তোলা। ভাষিক যোগাযোগের উদ্দেশ্যে নির্ভুল ও প্রমিত নিয়মে বাংলা লিখন, শুদ্ধ উচ্চারণে বাচনিক অনুশীলন আয়ত্ত করা এবং শিক্ষার্থীদের মধ্যে সাহিত্যবোধ জাগ্রত করার পাশাপাশি তাদের উদ্ভাবনী ও সৃজনীশক্তির প্রায়োগিক উৎকর্ষ সাধন করাও এই কোর্স প্রণয়নের অন্যতম উদ্দেশ্য। এর মাধ্যমে বাঙালির শিকড়ের সংস্কৃতিকে ধারণ করে শিক্ষার্থীরা ভবিষ্যতের চ্যালেঞ্জ মোকাবিলায় স্বদেশপ্রেমের চেতনায় উজ্জীবিত হয়ে জ্ঞান, দক্ষতা, মানবিক মূল্যবোধ ও ইতিবাচক দৃষ্টিভঙ্গিসম্পন্ন সুনাগরিক হিসেবে জাতির বৃহত্তর কল্যাণে অবদান রাখবে।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "বাংলা ভাষার উদ্ভব ও বিকাশ এবং বাংলা ভাষারীতি সম্বন্ধে শিক্ষার্থীবৃন্দ প্রয়োজনীয় জ্ঞান অর্জন করতে পারবে।",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "বাংলা ভাষা শুদ্ধরূপে ব্যবহারে নানাবিধ অসুবিধা ও অসঙ্গতি দূরীকরণে শিক্ষার্থীবৃন্দ সচেতন হতে পারবে।",
+        "mappedPlos": [
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "শিক্ষার্থীবৃন্দ ভাষিক যোগাযোগে দক্ষতা বৃদ্ধি, বিদেশি ভাষায় ব্যুৎপত্তি অর্জন এবং নিরবচ্ছিন্ন লেখন আয়ত্তে সক্ষমতা অর্জন করবে।",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "শিক্ষার্থীবৃন্দ বাংলা সাহিত্যের উদ্ভব ও বিকাশের ইতিহাস সম্পর্কে প্রয়োজনীয় ধারণা অর্জন করতে পারবে।",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "শিক্ষার্থীবৃন্দ সাহিত্যের 'নির্বাচিত পাঠ' অধ্যয়নে বাংলা সাহিত্যের প্রধান কয়েকটি আঙ্গিকের প্রতিনিধিত্বশীল রচনা পাঠ করে যে সাহিত্যবোধ অর্জন করবে তার মধ্যে দিয়ে বাংলা সাহিত্যের প্রতি তাদের আগ্রহ জন্মলাভ করবে।",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "শিক্ষার্থীবৃন্দ বাংলা সাহিত্যচর্চায় উদ্বুদ্ধ হবে।",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [
+      {
+        "author": "কাজী নজরুল ইসলাম",
+        "works": [
+          "মানুষ"
+        ],
+        "marks": null
+      },
+      {
+        "author": "জীবনানন্দ দাশ",
+        "works": [
+          "বনলতা সেন"
+        ],
+        "marks": null
+      },
+      {
+        "author": "ফররুখ আহমদ",
+        "works": [
+          "সাত সাগরের মাঝি"
+        ],
+        "marks": null
+      },
+      {
+        "author": "শামসুর রাহমান",
+        "works": [
+          "তোমাকে পাওয়ার জন্য হে স্বাধীনতা"
+        ],
+        "marks": null
+      },
+      {
+        "author": "আল মাহমুদ",
+        "works": [
+          "সোনালি কাবিন-৬"
+        ],
+        "marks": null
+      },
+      {
+        "author": "রবীন্দ্রনাথ ঠাকুর",
+        "works": [
+          "পোস্টমাস্টার"
+        ],
+        "marks": null
+      },
+      {
+        "author": "আবুল মনসুর আহমদ",
+        "works": [
+          "হুজুর কেবলা"
+        ],
+        "marks": null
+      },
+      {
+        "author": "মানিক বন্দ্যোপাধ্যায়",
+        "works": [
+          "প্রাগৈতিহাসিক"
+        ],
+        "marks": null
+      },
+      {
+        "author": "হাসান আজিজুল হক",
+        "works": [
+          "খাঁচা"
+        ],
+        "marks": null
+      },
+      {
+        "author": "মাহমুদুল হক",
+        "works": [
+          "অশরীরী"
+        ],
+        "marks": null
+      },
+      {
+        "author": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "works": [
+          "বাঙ্গালা ভাষা"
+        ],
+        "marks": null
+      },
+      {
+        "author": "প্রমথ চৌধুরী",
+        "works": [
+          "সাধুভাষা বনাম চলিত ভাষা"
+        ],
+        "marks": null
+      },
+      {
+        "author": "রোকেয়া সাখাওয়াত হোসেন",
+        "works": [
+          "স্ত্রীজাতির অবনতি"
+        ],
+        "marks": null
+      },
+      {
+        "author": "মোতাহের হোসেন চৌধুরী",
+        "works": [
+          "সংস্কৃতি-কথা"
+        ],
+        "marks": null
+      },
+      {
+        "author": "সৈয়দ আলী আহসান",
+        "works": [
+          "পূর্বাপর"
+        ],
+        "marks": null
+      }
+    ],
+    "outline": [
+      {
+        "unit": "ভাষা",
+        "topic": "ভাষা কী, ভাষার সংজ্ঞার্থ ও বৈশিষ্ট্য, বাংলা ভাষা, বাংলা ভাষার বিশ্বায়ন, বাংলা ভাষার উৎপত্তি ও বিকাশ, বাংলা ভাষারীতি, সাধু ও চলিত ভাষার প্রকৃতি ও পার্থক্য, প্রমিত বাংলার রূপ-রূপান্তর, বাংলা ভাষায় গুরুচণ্ডালী মিশ্রণ।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "ব্যাকরণ",
+        "topic": "বাংলা ধ্বনি ও বর্ণ, সংযুক্ত ব্যঞ্জনবর্ণ, প্রমিত বাংলা বানানের নিয়ম, যতিচিহ্ন ও ব্যাকরণিক চিহ্নের ব্যবহার, বাংলা ভাষার প্রয়োগ ও অপপ্রয়োগ, বাংলা পরিভাষা।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "নির্মিতি",
+        "topic": "অনুবাদ (ইংরেজি থেকে বাংলা), প্রতিবেদন বা রিপোর্ট রচনা, বক্তব্য লেখন, পত্রাদি লেখন, জীবন-বৃত্তান্ত লেখন, কার্য-বিবরণী লেখন। নিবন্ধ লেখন: (আন্তর্জাতিক মাতৃভাষা দিবস, স্বদেশপ্রেম ও বাংলা সাহিত্য, বাংলা নববর্ষ, বাংলার উৎসব-পার্বণ, বাংলার লোকসংস্কৃতি, বিশ্বায়ন, মানবিকতা ও নৈতিক মূল্যবোধ, শিষ্টাচার ও সৌজন্যবোধ, পরমতসহিষ্ণুতা, সর্বজনীন শিক্ষা, একুশে বইমেলা, সাম্প্রদায়িক সম্প্রীতি, স্বনির্ভর বাংলাদেশ, সাহিত্যপাঠের প্রয়োজনীয়তা/ আনন্দ, চতুর্থ শিল্পবিপ্লব)।",
+        "hours": null,
+        "teachingStrategies": [
+          "লেকচার",
+          "গ্রুপ আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "বাংলা সাহিত্যের সংক্ষিপ্ত ইতিহাস",
+        "topic": "বাংলা সাহিত্যের সংক্ষিপ্ত ইতিহাস (৬৫০-২০০০)",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "কবিতা",
+        "topic": "কবি ও পাঠ পরিচিতি: কাজী নজরুল ইসলাম: মানুষ; জীবনানন্দ দাশ: বনলতা সেন; ফররুখ আহমদ: সাত সাগরের মাঝি; শামসুর রাহমান: তোমাকে পাওয়ার জন্য হে স্বাধীনতা; আল মাহমুদ: সোনালি কাবিন-৬",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "কর্মশালা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "ছোটগল্প",
+        "topic": "গল্পকার পরিচিতি ও গল্পের প্রকরণ ও শৈলি বিশ্লেষণ: রবীন্দ্রনাথ ঠাকুর: পোস্টমাস্টার; আবুল মনসুর আহমদ: হুজুর কেবলা; মানিক বন্দ্যোপাধ্যায়: প্রাগৈতিহাসিক; হাসান আজিজুল হক: খাঁচা; মাহমুদুল হক: অশরীরী",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "কর্মশালা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "প্রবন্ধ",
+        "topic": "প্রবন্ধকার পরিচিতি ও প্রবন্ধের বিষয়বস্তু বিশ্লেষণ: বঙ্কিমচন্দ্র চট্টোপাধ্যায়: বাঙ্গালা ভাষা; প্রমথ চৌধুরী: সাধুভাষা বনাম চলিত ভাষা; রোকেয়া সাখাওয়াত হোসেন: স্ত্রীজাতির অবনতি; মোতাহের হোসেন চৌধুরী: সংস্কৃতি-কথা; সৈয়দ আলী আহসান: পূর্বাপর",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "কর্মশালা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "আজাদ, হুমায়ুন। (১৯৯২) লাল নীল দীপাবলি। ঢাকা। আগামী প্রকাশনী",
+      "আনিসুজ্জামান। (২০১৬)। রূপের সন্ধানে। ঢাকা। সাহিত্য প্রকাশ",
+      "আলম, মাহবুবুল (২০১৮) বাংলা সাহিত্যের ইতিহাস। ঢাকা। খান ব্রাদার্স অ্যান্ড কোম্পানি",
+      "আহমদ, ওয়াকিল। (২০১৫)। বাংলা সাহিত্যের পুরাবৃত্ত। ঢাকা। খান ব্রাদাস অ্যান্ড কোম্পানি",
+      "আহসান, সৈয়দ আলী (১৯৮১) মধুসূদন: কবি, কবিতা ও কাব্যদর্শ। ঢাকা। মুক্তধারা",
+      "ইসলাম, রফিকুল (১৯৮৪) কাজী নজরুল ইসলাম: জীবন ও সৃষ্টি। কলকাতা। কে পি বাগচী অ্যান্ড কোম্পানি",
+      "একাডেমি, বাংলা (১৯৯২) প্রমিত বাংলা বানানের নিয়ম। ঢাকা। বাংলা একাডেমি",
+      "মামুদ, হায়াৎ (১৯৯২) বাংলা লেখার নিয়ম কানুন। ঢাকা। প্রতীক",
+      "মুসা, মনসুর (১৯৯২) বাংলা পরিভাষা: ইতিহাস ও সমস্যা। ঢাকা। বাংলা একাডেমি",
+      "শহীদুল্লাহ্, মুহম্মদ (২০১৮)। বাংলা ভাষার ইতিবৃত্ত। ঢাকা। মাওলা ব্রাদার্স",
+      "শেখর, সৌমিত্র। (২০২৫) প্রমিত বাংলা বানানের নিয়মনীতি। ঢাকা। অগ্নি পাবলিকেশন্স",
+      "হক, মাহবুবুল (২০২০) বাংলা বানানের নিয়ম। ঢাকা। সাহিত্য প্রকাশ"
+    ]
+  },
+  {
+    "id": "english-212009",
+    "departmentId": "english",
+    "yearId": "1",
+    "code": "212009",
+    "title": "Introducing Sociology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed to provide foundational knowledge of sociology as a social science.",
+      "It will explain key concept, principles and perspectives in sociology.",
+      "It will highlight various structural issues like major social institutions, social classes, inequality, population and urbanization.",
+      "Besides this, the course helps the students to develop sociological thinking to understand society and human behavior."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will be demonstrating knowledge about preliminary ideas of sociology.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "They will be informed about the contributions of sociologists.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "They will apply several procedures of scientific social research.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "They will explain various terms of culture and cultural diversity in society.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Students will get knowledge about different types and evolution of society.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will know both about social institutions and various factors which contribute to social stratification and mobility within society.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "They will recognize different social problems of Bangladesh.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "They will be able to analyze the influences of social forces on individual behavior and social change which happens globally.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter 1",
+        "topic": "Definition, Scope and Development of Sociology: Definition of Sociology, Nature and scope of Sociology, Emergence of Sociology, Importance of Sociology as a science, Value freeness of sociology, relation with other scientific subjects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Chapter 2",
+        "topic": "Founding thinkers and major theoretical perspectives: Auguste Comte, Karl Marx, Herbert Spencer, Emile Durkheim, Max Weber, Functionalist, conflict and Interactionist perspectives.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Chapter 3",
+        "topic": "Major Methods and Techniques of Sociology: Social research, Qualitative and Quantitative techniques, Survey method, Comparative Method, historical method, Scientific method, Case study, FGD, Interviews, Observation, and Experiments. Ethics in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Fieldwork",
+          "Group presentation"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Chapter 4",
+        "topic": "Culture, Society and Civilization: Meaning and characteristics of culture, elements of culture and cultural change, Cultural lag, civilization, culture and civilization, community, organization and group.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Chapter 5",
+        "topic": "Evolution and different types of society: Hunting and food gathering society, Horticultural society, Agricultural Society, Industrial society, Primitive communism, Slavery, Feudal, Capital, Socialism, Different types of capitalism, Socialism and modern communism,",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Chapter 6",
+        "topic": "Social Institutions: Marriage and family, education, religion, economy and state. Characteristics and functions of each institution. Changing nature of institutions in modern society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "Chapter 7",
+        "topic": "Social problems and Inequality: Nature of social problems, Population problem, poverty, unemployment, crime and deviance, corruption, drug addiction, over-urbanization. Social inequality and forms of stratification: caste, class race and gender. Theories of inequality and Social mobility.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "Chapter 8",
+        "topic": "Social Interaction and Social Change: Social interaction and exchange, socialization, Causes of Social Change, theories of Social Change, technology and Social Change, globalization and its impact. Postmodern and postindustrial society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO 8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Giddens, A. (2009). Sociology (6th ed.). The Polity Press. Actual",
+      "Goldthorpe, J. E. (1985). An introduction to sociology (3 rd ed.). Cambridge University Press.",
+      "Haralambos, M., & Holborn, M. (2013) Sociology: Themes and Perspectives, Harper Collins publications.",
+      "Ritzer, G., & Murphy, W. W. (2019). Introduction to sociology. SAGE publications.",
+      "Schaefer, R., T. (2012). Sociology: A Brief Introduction (10th ed.). McGraw-Hill.",
+      "Stolley, K. S. (2005). The basics of sociology. (1 st ed.). Greenwood Press.",
+      "Turner, B. S. (1999). Classical Sociology. (9st ed.). Sage Publication."
+    ]
+  },
+  {
+    "id": "english-211909",
+    "departmentId": "english",
+    "yearId": "1",
+    "code": "211909",
+    "title": "Introduction to Political Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To absorb the basic concepts of political organization and their composition, functions and institutional structures;",
+      "To identify various forms of government and organs of the state;",
+      "To identify and explain the central principles, institutions, procedures, and decision-making processes of the political system;",
+      "To evaluate the basic strengths and weaknesses of the political systems of the Western World;",
+      "To give knowledge about the theoretical and practical role of state, their governmental organs and the relationship among legislatures, executives and judiciaries."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "understand the basic concept of political organizations, relations and functions of institutional structure;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "think critically why countries choose different mechanisms and institutions for governing and why these choices are important;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "develop a sound knowledge about the major concepts, and tools of political science and the relationships among organs of the government and their application in different countries.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introducing Political Science, Definition, Scope, Nature, State and Society, State and Government, Theories of the Origin of State. Fundamental Concepts: Sovereignty, Law, Liberty, Rights, Nation, Nationalism, and Internationalism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Constitution: Definition, Necessity, Methods of Establishing Constitution, Characteristics of a Good Constitution, supremacy of the Constitution, amendment process",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Forms of Government: Democracy and Dictatorship, Parliamentary and Presidential, and Unitary and Federal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Organs of State: Legislature-Its Importance and Functions, Unicameral and Bi-cameral Legislature, Decline of the Power of the Legislature; Executive Its Importance and Functions, Growing Power of the Executive, Cabinet Dictatorship; Judiciary Its Importance and Functions, Independence of Judiciary, Judicial Review",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Separation of Powers, Representation: Proportional and Majoritarian Representation, and Consociationalism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Political party: Origin and development of Political parties, Coalition Politics, Functions of Pressure Groups, Difference between Political Parties and Pressure Groups, Bureaucracy and Pressure Groups",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Public Opinion: Its Meaning, and Significance State and Civil Society, Governance, Good Governance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ball, A. R. & Peters B. G. (2000). Modern Politics & Government, New York, Seven Bridges Press.",
+      "Islam, M. (2005). Constitutional law of Bangladesh, BILIA, Dhaka.",
+      "James Q. Wilson. (1995). Political Organizations, Princeton, Princeton University Press.",
+      "Josep M. C. (2003). Political Institutions, Oxford, Oxford University Press.",
+      "Laski H. J. (1967). A Grammar of Politics. (5th ed.). New York, Harper Collins Publishers Ltd.",
+      "Lijphart A. (1977). Democracy in Plural Societies: A Comparative Exploration, New Haven, Yale University Press.",
+      "Lijphart A. (2008). Thinking about Democracy: Power Sharing and Majority Rule in Theory and Practice, Abingdon, Routledge.",
+      "March, J.G. & Olsen, J.P. (1989), Rediscovering Institutions: The Organizational Basis of Politics, New York, Free Press.",
+      "Wilson, J. Q. (1995). Political organizations. Princeton University Press."
+    ]
+  },
+  {
+    "id": "english-219901",
+    "departmentId": "english",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh; Language, Culture, and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity. By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation. The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities. Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "reading",
+          "assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion; From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements: The Anti-autocracy Movement of the 1980s, The 1990s Movement for Democracy and Afterwards, The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture; From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1-4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. Dhaka: University Press Limited.",
+      "Ahmed, R. (1981). The Bengal muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengali frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. New York, NY: Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath. (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "english-219903",
+    "departmentId": "english",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work. Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information, Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT, Career opportunities in ICT education, Information Processing Cycle, Classification of Computers, The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices, Communication devices; Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit; Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software; Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures",
+          "Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation. Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border. Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border. Layout: Page setup, print",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook). Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes. Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDoS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software, Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam- Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application, Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); Al Tools: OpenAl GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), Al in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML; Benefits & Challenges of Data Analytics, Al, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Practical Demos",
+          "Assignments",
+          "Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "english-219904",
+    "departmentId": "english",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic.; Formatting the slides & using different tools.; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Use of email; Access information from the internet, use a search engine.; Use of virtual drive for collaboration; Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab, Hands-on",
+          "Group Work",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

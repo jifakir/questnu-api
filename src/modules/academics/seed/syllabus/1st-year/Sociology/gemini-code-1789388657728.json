@@ -1,0 +1,1757 @@
+[
+  {
+    "id": "sociology-212001",
+    "departmentId": "sociology",
+    "yearId": "1",
+    "code": "212001",
+    "title": "Introduction to Sociology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The aim of this course is to provide primary knowledge about sociology. The fresheners can get fundamental concepts which used in sociology. It will highlight various structural issues like major social institutions, inequality, media and communications, population and urbanization. By learning this course students can realize social issues from sociological perspectives"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will get knowledge both about definition of Sociology and contributions of classical sociologists.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "They will have a preliminary idea about scientific social research.",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "They will explain different terms about the culture of society.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Students will learn about social structures and functions of various social institutions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "They will be able to analyse the influences of social forces on individual behaviour and social change.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will know about various factors which contribute to social stratification and mobility within society.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "They will differentiate between various types of crime and deviance.",
+        "mappedPlos": [
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Students will understand the changes that take place in society with different social perspectives. Besides this they will apply sociological concepts in real world life.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction: Definition, nature and scope of sociology, relationship with other social sciences. Development of Sociology: Contributions of Auguste Comte, Herbert Spencer, Emile Durkheim, Max Weber, Karl Marx.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Methods and Measures in Sociology: Scientific method, experiment, survey, participant observation, participatory techniques and historical sociology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Group discussion and Fieldwork"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Culture, Beliefs and Values: Norms, sanctions, symbols, language, subculture, counter-culture, hegemony and resistance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Social Interaction and Social Structure: agencies of socialization, Socialization and life cycle. Social interaction, exchange, status, role, group, types of group",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Social Institutions: Definition, nature and role of institutions, family and marriage, economic institution, political institutions, education. bureaucracy, property.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Social Stratification and Mobility: Meaning of stratification, slavery, caste, class, role and status, age, gender; theories of stratification-- Marx, Weber, Davis and Moore; social mobility - factors affecting mobility.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Deviance and Social Control: Definition of deviance, theories of deviance; crime and justice system, agencies of social control.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Change: Factors of social change, theories of social change: functionalism, conflict, modernization, dependency, world system and globalization.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Amanullah, A. S. M., & Alam, M. F. (2026). Tattwa Katha: Classical theke Meta-Modern Juge Samajik Biggyaner Tattwer Biborton [in Bangla].",
+      "Dressler, D. (1969). Sociology: The Study of Human Interaction New York, USA: Alfred A.Knopf.",
+      "Giddens, A. (2009). Sociology (6th ed.). Cambridge, UK: The Polity Press.",
+      "Goldthorpe, J. E. & Goldthorpe, J. E. (1985). An introduction to sociology, Cambridge, UK: Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Haralambos, M. & Holborn, M. (2013) Sociology: Themes and Perspectives. London, UK: Harper Collins publications.",
+      "Ritzer, G. & Murphy, W. W. (2019). Introduction to sociology. London, UK: SAGE publications.",
+      "Schaefer, R.T. (2012). Sociology: A Brief Introduction (10th ed.). New York, USA: McGraw-Hill.",
+      "Sen, Rangalal. (1997). Social Stratification in Bangladesh (2nd ed.). Dhaka, Bangladesh: New Age Publications.",
+      "Stolley, K. S. (2005). The Basics of Sociology ( 1st ed). Boston, USA: Greenwood Press.",
+      "Turner, B. S. (1999). Classical Sociology ( 1st ed). London, UK: Sage Publications."
+    ]
+  },
+  {
+    "id": "sociology-212003",
+    "departmentId": "sociology",
+    "yearId": "1",
+    "code": "212003",
+    "title": "Social History and World Civilization",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to introduce students with the past societies in world and with its systems, ideologies, governments, cultures It also discusses on changing pattern. This course helps us to know about in the past of the world. It provides social history of both orient and occident."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will evaluate and describe major historical events in world history with appropriate sociological point of views;",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "They will have a preliminary idea about scientific social research.",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Students will relate multitudinous historical events with current sociological issues and events. They can differentiate the idea of Marx and Lenski in explaining society.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "They will be able to deliver theoretical knowledge regarding the rise, development and fall of major civilizations around the world.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "They will be able to analyse the influences of social forces on individual behaviour and social change.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will be elaborately informed about the Greek and Roman civilization specially its inner and outer conflicts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "They will be able to analyse the formation of feudal society and its dominant classes. Moreover they will get ideas about the formation of middle age cities, economic growth and development of new ideas and thoughts which lead to renaissance.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "They will realize the formation of industrial society relating to the rise of capitalism and concern social changes and inequalities.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "They will learn about the different historical part of Bangladesh.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction: Definition, scope and recent trends in social history, relations with history and historical sociology",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Culture of Prehistoric Age (Stone Age): (a) The Eolithic Age (b) The Neolithic Age",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Types of societies: a) Marxist view classifying societies on the basis of type of control over economic resources. b) Lenski's view classifying societies by their main means of subsistence",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Assignment, group discussion."
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Civilization: Definition of Civilization. Different theories regarding its rise, growth and downfall",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Birth of civilization: Indus valley civilization, Babylonian civilization, Egyptian civilization, Chinese civilization. Aztec civilization",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Rise and fall of Greek and Roman civilizations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Assignment"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Political and Social Structure of Feudalism in the Middle Ages: the manorial system, cities in the middle ages, economy, conflict between the pope and the emperor; education, origin and growth of the universities, philosophy, renaissance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture Assignment and group discussion"
+        ],
+        "clos": [
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Advent of Capitalism and Industrial Society: Historical forces relating to the growth of capitalism; capitalism and rapid social change; capitalism, gender relations and inequality",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Social history of the emergence of Bangladesh: Political, cultural and economic background; six point movement, mass upsurge in 1969 and the freedom struggle of Bangladesh",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Assignment and Audio-visual presentation"
+        ],
+        "clos": [
+          "CLO-9"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Amanullah, A. S. M., & Alam, M. F. (2026). Tattwa Katha: Classical theke Meta-Modern Juge Samajik Biggyaner Tattwer Biborton [in Bangla].",
+      "Adler, P. J., & Pouwels, R., (2017). World Civilizations (8th ed.). Boston, USA: Cengage Learning.",
+      "Basham, A. L.(Ed.) (1975). A cultural history of India. Delhi, India: Oxford Press Ltd.",
+      "Barman, Reboti. (1952). Samaj o Sabhyatar Chramabikash (1st ed.). National Book Agency, Kolkata, India.",
+      "Childe, G. (1942). What Happened in History. London, UK: Penguin Books.",
+      "Craig, A. M., Graham, W. A., Kagan, D., Ozment, S. E., & Turner, F. M. (2014). The heritage of world civilizations. New Jersey, USA: Prentice Hall.",
+      "Edward, M. B., Robert, E. L., & Meacham, S., (1993). Western Civilization, 12th ed. New York, USA: W.W Norton & Company.",
+      "Frankopan, P. (2015). The Silk Roads: A New History of the World. London, UK: Bloomsbury.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Stearns, P. N., Adas, M. Schwartz, S.B. & Gilbert, M. J. (2011). World civilizations: In The Global.Experience. (6th ed.), Newyork, USA: Longman."
+    ]
+  },
+  {
+    "id": "sociology-212005",
+    "departmentId": "sociology",
+    "yearId": "1",
+    "code": "212005",
+    "title": "Sociology of Marriage and Family",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed to present fundamental issues on marriage and family from sociological perspective. This course will help us to understand the role and functions of marriage and family. After learning the course the students can critically evaluate the changing structure of family. In addition to that the course will also help us to realize the legal aspects of marriage."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrating knowledge about the importance of family life.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Understanding several types of theories about origin and development of family and marriage",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Students will get knowledge about theoretical perspectives of family and marriage.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Students will be informed properly about various terms of family.",
+        "mappedPlos": [
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Students will identify and analyze details both about marriage arrangements of different societies and variations in intimate relationships.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will critically evaluate perspectives on changing structure of family",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Students describe details of the power structure of the family",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Students will achieve a complete idea about legal aspects of marriage.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction: Importance of studying family and marriage.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Origin and Development of Family and Marriage: Theories- Morgan, Westermark, Briffault, Bachofen, Marx and Engels.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures and Assignments"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Theoretical Perspectives of Famaly and marriage: Functionalist, Conflict; Symbolic Interactionist; Feminist.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Family: Meaning, Forms and Functions of Family; the Family Life Cycle; Alternative Family Patterns and Variations in Family Life.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Marriage: Meaning, Forms and Functions of Marriage; Variation in Intimate Relationship; Courtship and Mate Selection; Marriage Payments; Marriage in Traditional and Industrial Societies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Perspective on Changing Structure of Family: Ogburn's Theory of Social Change and Family; E.W. Burgess and Symbolic Interactions; Talcott Parsons and Isolated Nuclear Family.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Power Structure Family: Micro-Systemic and Macro- systemic views of family power Structure; Power, violence, Authority and Family; Role difference in family planning.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Marriage Registration and Legal Aspects of Marriage and Family: Muslim and Hindu Family Property Laws; Laws Relating to Dowry and Domestic Violence; Laws Relating to Divorce; Child Marriage in Bangladesh; Muslim Family Law of 1961.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Group discussion Assignments, Field visit etc."
+        ],
+        "clos": [
+          "CLO-8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Amanullah, A. S. M., & Alam, M. F. (2026). Tattwa Katha: Classical theke Meta-Modern Juge Samajik Biggyaner Tattwer Biborton [in Bangla].",
+      "Boss. P., Doherty, W.J. LaRossa, R., & Schumm, WR., (2004). Source book of family Theories and Method: A Contextual Approach. Switzerland: Springer.",
+      "Dressler, D. (1969). Sociology: The Study of Human Interaction. New York, USA: Alfred A. Knopf.",
+      "Fox, R. (1967). Kinship and Marriage: An Anthropological Perspective. Cambridge, UK: Cambridge University Press.",
+      "Goode, W. J., (1994). The Family. New Delhi, India: Prentice-Hall.",
+      "Hutter, M(1980) The Changing Family. New Jersey, USA: Prentice Hall",
+      "McGee. R & others (1977) Sociology: an Introduction, Illinois, USA: Dryden press,",
+      "Simpson, B. (1998). Changing Familie: An Ethnographic Approach to Divorce and Separation. New York, USA: Bloomsbury Academic.",
+      "Sussmam, M.B., Steinmetz, S.K. & Peterson, (1999). Handbook of Marriage and the Family (2nd ed.). New York, USA: Springer."
+    ]
+  },
+  {
+    "id": "sociology-212007",
+    "departmentId": "sociology",
+    "yearId": "1",
+    "code": "212007",
+    "title": "Social Problem and Issues",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "By learning this course students can aware how social problems interact and what roles these can play on social development and to use sociological perspective on how to resolve these social problems in order to have a peaceful society."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will recognize various social problems and theoretical perspectives of those problems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Students will be informed about population problems. They can show how population problems affect the environment.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "They will differentiate between urbanization and over urbanization.",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Students will identify the interaction of globalization and culture in this era.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "They can realize dimensions of social inequality.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "They will recognize health and illness issues from the sociological point of view. They will also evaluate the existing health care system in Bangladesh",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "They will be informed about various types of institutional problems.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "They will be able to explain a situational analysis of crime and deviance.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Students will get an idea about prostitution, social stigma and discrimination.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO10",
+        "text": "Students will show the impact of natural disasters on the environment and social crisis in developing countries.",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "The Sociology of Social Problems: a. Nature of social problems b. Sociological approaches c. Theoretical perspective on social problems d. Research on social problems in developing countries",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Population and Environment: a. Nature and the scope of the problem b. Population growth in developing countries c. Malthusian trap",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Urbanization: a. Definition of urbanization and urbanism b. Process of urbanization in developing c. societies and social formation d. Nexus among over-urbanization, growth e. of slum and poverty",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Culture in the Age of Globalization: a. Diffusion of culture and cultural globalization b. Impact of cultural imperialism in developing countries c. Threat and challenges to indigenous and local culture in developing countries",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment and Discussion"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Social Inequality: a. Nature and scope of the problem b. Dimensions of social inequality: Class, gender, age, minority group, lower class and economic vulnerability c. Social inequalities in developed and developing countries",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Health and Illness: a. Nature & scope of the problem b. Urbanizations, acute, chronic and life style diseases c. Social, environmental and behavioral factors affecting health d. Communicable and behavioral diseases: STD, HIV/AIDS, TB, Hep-B etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Institutional Problems: a. The educational system b. The workplace c. The family d. The health care system",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment and Group field visit."
+        ],
+        "clos": [
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Crime, Delinquency and Deviance: a. Drugs, alcoholism and crime b. Peer group pressure, deviance and crime",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Prostitution, Pornography and the Sex Trade: a. Sex trade and collapse of social control and morality b. Prostitution, pornography, social stigma and discrimination",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-9"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Natural Disaster and Environmental Problems: a. Climatic variability and its impact on society b. Natural disaster and social crisis in developing societies",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Amanullah, A. S. M., & Alam, M. F. (2026). Tattwa Katha: Classical theke Meta-Modern Juge Samajik Biggyaner Tattwer Biborton [in Bangla].",
+      "Best, J. (2017). Social problems (2nd ed.). New York, USA: W. W. Norton & Company.",
+      "Eitzen, D. S., Zinn, M. B., & Smith, K. E. (2013). Social problems (13th ed.) London, UK: Pearson.",
+      "Henslin, J. M. (2019). Social problems: A down-to-earth approach (12th ed.). London, UK: Pearson.",
+      "Kornblum, M., Seccombe, K. T., & Julian, J. (2016). Social Problems (15th ed.). London, UK: Pearson.",
+      "Leon-Guerrero, A. (2022). Social problems: Community, policy, and social action (7th ed.). California, USA: SAGE Publications.",
+      "McKee, M., & Robertson, I. (1980). Social Problems. UK: Random House",
+      "Merton & R.A. Nisbet (eds.), 1971. Contemporary Social Problems. New York, USA.",
+      "Mooney, L. A., Knox, D., & Schacht, C. (2020). Understanding social problems (11th ed.). Boston, USA:Cengage Learning.",
+      "Ravetz, J. R. (1995). Scientific knowledge and its social problems. (2nd ed). USA: Routledge.",
+      "Stombler, M. & Jungels, A. M. (2016). Focus on Social Problems: Contemporary (1st ed.). London, UK: Oxford Press."
+    ]
+  },
+  {
+    "id": "sociology-212209",
+    "departmentId": "sociology",
+    "yearId": "1",
+    "code": "212209",
+    "title": "Principles of Economics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course provides students with fundamental economic principles covering microeconomic and macroeconomic concepts, including supply and demand analysis, consumer behavior, production theory, market structures (perfect competition and monopoly), national income accounting, international trade, money and inflation, and government finance. Students will develop analytical skills to understand economic decision-making at individual, firm, and national levels, while examining contemporary economic issues and Bangladesh's economic context."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain core economic concepts including scarcity, opportunity cost, and production possibilities",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze market forces using supply-demand models and elasticity concepts.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply utility theory to explain consumer choice and calculate consumer surplus.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Differentiate between short-run and long-run production costs and analyze production functions.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Compare market structures (perfect competition vs monopoly) and their equilibrium outcomes.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Calculate key macroeconomic indicators (GDP, GNP) and explain national income accounting.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Evaluate arguments for free trade vs protectionism using comparative advantage theory",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO8",
+        "text": "Distinguish between economic growth and development, identifying measurement challenges.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO9",
+        "text": "Explain monetary concepts (money supply measures, inflation) and their economic impacts.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO10",
+        "text": "Analyze government budgets, tax systems, and fiscal policy implications. Resources, Various forms of Economic Organization.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Fundamentals of Economics: Definition, Nature and Scope of Economics, Scarcity of Three Fundamental Problems of Economics, Production Possibility Frontier, Opportunity Cost, Efficiency and Equity, Informal Economics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Supply and Demand: Demand and Quantity Demanded, Determinants of Quantity Demanded, Demand Schedule, Demand Curve, Supply and stock, Quantity Supplied, Determinants of Supply, Supply Schedule, Supply Curve, Equilibrium of Supply and Demand, Movement along the Supply and Demand Curve and Shift of Supply and Demand Curve and Its Effects on Equilibrium Price and Quantity. Elasticity of Supply and Demand; Determinants of Elasticity of Demand, Cross Elasticity of Demand.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Group Discussion, Problem Solving and Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "The Theory of Consumer Behavior: Cardinal and Ordinal Utility Analyses, Total and Marginal Utility; Law of Diminishing Marginal Utility, Equi-Marginal Utility; Consumer Surplus.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Problem Solving, Tutorial and Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Production and Cost: Production Function and Technology; Production with One Variable Input; Production with Two Variable Inputs; Returns to Scale; Costs in the Short-run; Costs in the Long-run, LAC, SAC, LMC, SMC.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Group Discussion and Tutorial"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Market Analysis: i)Perfect Competition: Definition of Market, Characteristics of Perfect Competition; Average and Marginal Revenue; Short-run equilibrium of a competitive firm Long run Equilibrium under Perfectly Competitive Market, Causes of Disequilibrium Condition. ii) Monopoly: Characteristics of Monopoly Market, Average and Marginal Revenue; Supply Curve of the Monopolist; Equilibrium Position of a Monopolist. Compare between Perfect Competitive Market and Monopoly Market.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Problem Solving, Group Discussion and Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Overview of Macro Economics: Objective and Instruments of Macroeconomics, Methods of National Income Accounting, Gross Domestic Product (GDP), Problem of Double Counting, Net Domestic Product, Gross National Product (GNP), From GDP to Disposable Income.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Practical Example and Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "International Trade: Domestic Vs. International Trade-Balance of Trade Vs. Balance of Payment- Trend of Changes in International Trade of Bangladesh. Free Trade Vs. Protection, Absolute Advantage Theory, Comparative Advantage Theory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Group Discussion and Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Growth and Development: Economic Development and Economic Growth, Measurement of Economic Development, Obstacles to Economic Development, Contemporary Concept of Development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Group Discussion, and Assignment"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Money: Definition and Functions of Money- Importance of Money in Modern Economy-Different Concepts of Money (M1, M2, M3)-Value of Money. Concept, Causes and Effects of Inflation and Deflation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Group Discussion, and Assignment"
+        ],
+        "clos": [
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Government Revenue and Expenditure: Difference between Public Sector and Private Sector finance, Different Sources of Govt. Revenues. Taxation and Different Kinds of Taxes, Direct and Indirect Taxation. Definition of Revenue Budget, Development Budget, Revenue Budget Vs. Development Budget, Surplus, Deficit and Balanced Budget.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Group Discussion, Practical Example and Assignment"
+        ],
+        "clos": [
+          "CLO10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Case, K. E., & Fair, R. C. (2020). Principles of economics (13th ed.). Pearson.",
+      "Mankiw, N. G. (2021). Principles of economics (9th ed.). Cengage Learning.",
+      "Parkin, M. (2022). Economics (13th ed.). Pearson.",
+      "Samuelson, P. A., & Nordhaus, W. D. (2021). Economics (20th ed.). McGraw-Hill."
+    ]
+  },
+  {
+    "id": "sociology-211909",
+    "departmentId": "sociology",
+    "yearId": "1",
+    "code": "211909",
+    "title": "Introduction to Political Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To absorb the basic concepts of political organization and their composition, functions and institutional structures;",
+      "To identify various forms of government and organs of the state;",
+      "To identify and explain the central principles, institutions, procedures, and decision-making processes of the political system;",
+      "To evaluate the basic strengths and weaknesses of the political systems of the Western World;",
+      "To give knowledge about the theoretical and practical role of state, their governmental organs and the relationship among legislatures, executives and judiciaries."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "understand the basic concept of political organizations, relations and functions of institutional structure;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO-2",
+        "text": "think critically why countries choose different mechanisms and institutions for governing and why these choices are important;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO-3",
+        "text": "develop a sound knowledge about the major concepts, and tools of political science and the relationships among organs of the government and their application in different countries.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter: 1",
+        "topic": "Introducing Political Science, Definition, Scope, Nature, State and Society, State and Government, Theories of the Origin of State. Fundamental Concepts: Sovereignty, Law, Liberty, Rights, Nation, Nationalism, and Internationalism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Chapter: 2",
+        "topic": "Constitution: Definition, Necessity, Methods of Establishing Constitution, Characteristics of a Good Constitution, supremacy of the Constitution, amendment process",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Chapter: 3",
+        "topic": "Forms of Government: Democracy and Dictatorship, Parliamentary and Presidential, and Unitary and Federal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Chapter: 4",
+        "topic": "Organs of State: Legislature-Its Importance and Functions, Unicameral and Bi-cameral Legislature, Decline of the Power of the Legislature; Executive - Its Importance and Functions, Growing Power of the Executive, Cabinet Dictatorship; Judiciary Its Importance and Functions, Independence of Judiciary, Judicial Review",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Chapter: 5",
+        "topic": "Separation of Powers, Representation: Proportional Representation, and Majoritarian and Consociationalism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Chapter: 6",
+        "topic": "Political party: Origin and development of Political parties, Coalition Politics, Functions of Pressure Groups, Difference between Political Parties and Pressure Groups, Bureaucracy and Pressure Groups",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Chapter: 7",
+        "topic": "Public Opinion: Its Meaning, and Significance State and Civil Society, Governance, Good Governance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ball, A. R. & Peters, B. G. (2000), Modern Politics & Government, New York, USA: Seven Bridges Press.",
+      "Lijphart, A. (1977), Democracy in Plural Societies: A Comparative Exploration, New Haven, Yale University Press.",
+      "Lijphart, A. (2008), Thinking about Democracy: Power Sharing and Majority Rule in Theory and Practice. Abingdon, Routledge.",
+      "Laski, H. J. (1967). A Grammar of Politics, New York, USA: Harper Collins Publishers Ltd., 5th edition.",
+      "March, J. G. & Olsen, J.P. (1989), Rediscovering Institutions: The Organizational Basis of Politics, New York, USA: Free Press.",
+      "Wilson, J. Q.(1995). Political Organizations, Princeton, Princeton University Press.",
+      "Colomer, J. M. (2003), Political Institutions, Oxford, Oxford University Press.",
+      "Islam, M. (2005), Constitutional law of Bangladesh, BILIA, Dhaka."
+    ]
+  },
+  {
+    "id": "sociology-219901",
+    "departmentId": "sociology",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh; Language, Culture and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity. By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation. The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities. Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: a. Life and Culture of the People in Ancient Bengal b. Bengal Under Muslim Rulers: Society, Culture, and Religion c. Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society d. Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): a. The Battle of Plassey (1757) and the Beginning of British Colonialism b. Bengal Renaissance c. Reforms in Hindu Society d. New Forms in Bengali Literature and Culture e. The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures, reading, and assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): a. Partition of Bengal (1905) b. Hindu-Muslim Disagreements c. Formation of the All India Muslim League (AIML) d. Muslim Shahitya Samaj e. Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society f. Growth of Religion-based Identity g. Politics of Hindutva and the Two-Nation Theory h. Spread of Communalism in Society i. The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): a. Language Movement b. Political, Economic, and Cultural Aspects c. Growth of Vernacular Nationalism d. Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: a. The Evolution of Bengali Identity in the Context of Language, Culture, and Religion b. From Ancient Times to the Present c. The Role of the Bengali Language in Shaping Identity d. The Language Movement of 1952 and Its Long-term Impact on National Consciousness e. The Influence of Religion on Bengali Identity f. The Impact of Socio-political Movements on Identity Formation g. The Liberation War of 1971 h. Contemporary Debates on Bengali Identity i. The Role of Youth in Redefining Identity j. The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and thematic assignments"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: a. The Political and Economic Exploitation of East Pakistan by West Pakistan b. Six (6) Points Movement, Uprising of 1969 c. The 1970 General Elections d. The Non-cooperation Movement and the Declaration of Independence e. The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman f. The Liberation War of 1971 g. Genocide and Resistance h. The Role of the Mukti Bahini i. Post-independence Challenges j. Nation-building k. Political Instability l. Mass Uprisings and Democratic Movements m. The Anti-autocracy Movement of the 1980s n. The 1990s Movement for Democracy and Afterwards o. The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures, group discussions, and thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: a. The Indigenous Communities of Bangladesh b. Historical Presence c. Cultural Practices d. Land Rights and Cultural Assimilation e. Contributions and Sacrifices f. Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: a. The Evolution of Bengali Culture b. From Ancient Traditions to Modern Expressions c. The Role of Literature, Music, and Art in Shaping Bengali Identity d. Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons e. The Impact of Globalization on Bengali Culture f. The Revival of Traditional Arts g. The Role of Youth in Cultural Innovation Urbanization h. Environmental Changes i. The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures, documentary screening, and thematic assignments"
+        ],
+        "clos": [
+          "CLO 1-4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. Dhaka: University Press Limited.",
+      "Ahmed, R. (1981). The Bengal muslims 1871-1906: A quest for identity. Oxford Universit Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society.",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. New York, NY: Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath. (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "sociology-219903",
+    "departmentId": "sociology",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work. Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education Information Processing Cycle. Classification of Computers The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software Internet Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures and Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses Creating a Document Using a Word Processor Saving a Document Using the 'Save As' command Editing a Word Document Using Common Editing Tools: Copy/cut, paste, Undo and redo, find, replace, clipboard Creating a Document with More Sub-Headings and Paragraphs Text correction, Wrapping options, Text orientation Formatting and saving a Word document using the formatting tools: font (style, size, color, etc.), bold, underline, italic, superscript, subscript, shadow, strikeout, font color Editing: Paragraph alignment, bullet & numbering, indent, line spacing, table border Collaborative Editing: Using the highlighting option to track changes in a document, accepting or rejecting changes Insert: Adding text comments, Inserting Tables in a Word Document and inserting Symbols and Pictures in a Word Document. Header, footer, page number, drop cap, word art Page Design: watermark, page border Layout: Page setup/print",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab, and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel Importance of Spreadsheet application in Data Management, Spreadsheet Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook) Features in the Spreadsheet Window Tool Bars: formatting bar, standard bar, formulae bar Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Constructing and Inserting Simple Formulae and Functions Formatting Worksheet Using Formatting Tools Draw a Graph/chart Editing and Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide Layout, Slide transitions, Slide show, etc.), Identification of Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes Prepare a Presentation: Adding elements and formatting slides, slide Show, slide transition, animation Effects Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides, and Number of copies",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDoS Attack, Key Management, Digital Signature and Certifications, Data Security, privacy, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Fishing, Plagiarism, Software Piracy, Worms and Viruses, Spam, Adware, Spyware, Antivirus Software Malware, Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Access and Communicate Information: Intranet, Internet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Unsolicited Emails, Spam-People's Privacy, Intellectual Property Rights, etc. Creating an E-mail: Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: What is Data? Types of Data, Basic Steps in Data Analytics, Simple Tools; Artificial Intelligence (AI): Making Machines Capable of Performing Tasks that Require Human-Like Thinking. Common Examples: Voice Assistants, Facial Recognition, GPS Route Suggestions, Chatbots.; AI Capabilities: Understanding Language, Recognizing Patterns, Making Decisions; Machine Learning (ML): Define Machine Learning (ML), How It Works, and Classification Examples: Relationship Between Data Analytics, AI, and ML Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "sociology-219904",
+    "departmentId": "sociology",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": 15,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare power point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction using AI, ML, Data Analytics",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "a. Assemble different hardware b. Install different software c. Operate the computer Drive, folder and file management d. Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: a. Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications) b. Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster c. Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: a. Prepare a grade sheet b. Prepare a family expenditure c. Prepare a business expenditure report d. Prepare a report with payroll management, e. Create graphs on the given data f. Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: a. Prepare an academic presentation on a specific topic. b. Formatting the slides & using different tools. c. Apply animation and transition d. Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "a. Use of email b. Access information from the internet, use a search engine. c. Use of virtual drive for collaboration d. Google Meet, Zoom",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "a. Data Collection and Visualization b. Simple Prediction Using Trendlines",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Assemble different hardware",
+        "Install different software",
+        "Operate the computer Drive, folder and file management",
+        "Maintenance",
+        "Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications)",
+        "Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster",
+        "Print documents with different paper and printers",
+        "Prepare a grade sheet",
+        "Prepare a family expenditure",
+        "Prepare a business expenditure report",
+        "Prepare a report with payroll management,",
+        "Create graphs on the given data",
+        "Print Excel files",
+        "Prepare an academic presentation on a specific topic.",
+        "Formatting the slides & using different tools.",
+        "Apply animation and transition",
+        "Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "Use of email",
+        "Access information from the internet, use a search engine.",
+        "Use of virtual drive for collaboration",
+        "Google Meet, Zoom",
+        "Data Collection and Visualization",
+        "Simple Prediction Using Trendlines"
+      ],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": null
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press."
+    ]
+  },
+  {
+    "id": "sociology-212009",
+    "departmentId": "sociology",
+    "yearId": "1",
+    "code": "212009",
+    "title": "Introducing Sociology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed to provide foundational knowledge of sociology as a social science. It will explain key concept, principles and perspectives in sociology. It will highlight various structural issues like major social institutions, social classes, inequality, population and urbanization. Besides this, the course helps the students to develop sociological thinking to understand society and human behavior."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will be demonstrating knowledge about preliminary ideas of sociology.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "They will be informed about the contributions of sociologists.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "They will apply several procedures of scientific social research.",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "They will explain various terms of culture and cultural diversity in society.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Students will get knowledge about different types and evolution of society.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will know both about social institutions and various factors which contribute to social stratification and mobility within society.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "They will recognize different social problems of Bangladesh.",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "They will be able to analyse the influences of social forces on individual behaviour and social change which happens globally.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Definition, Scope and Development of Sociology: Definition of Sociology, Nature and scope of Sociology, Emergence of Sociology, Importance of Sociology as a science, Value freeness of sociology, relation with other scientific subjects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Founding thinkers and major theoretical perspectives: Auguste Comte, Karl Marx, Herbert Spencer, Emile Durkheim, Max Weber, Functionalist, conflict and Interactionist perspectives.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Assignment and Group discussion"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Major Methods and Techniques of Sociology: Social research, Qualitative and Quantitative techniques, Survey method, Comparative Method, historical method, Scientific method, Case study, FGD, Interviews, Observation, and Experiments. Ethics in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Fieldwork and Group presentation"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Culture, Society and Civilization: Meaning and characteristics of culture, elements of culture and cultural change, Cultural lag, civilization, culture and civilization, community, organization and group.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Evolution and different types of society: Hunting and food gathering society, Horticultural society, Agricultural Society, Industrial society, Primitive communism, Slavery, Feudal, Capital, Socialism, Different types of capitalism, Socialism and modern communism,",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Social Institutions: Marriage and family, education, religion, economy and state. Characteristics and functions of each institution. Changing nature of institutions in modern society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Social problems and Inequality: Nature of social problems, Population problem, poverty, unemployment, crime and deviance, corruption, drug addiction, over-urbanization. Social inequality and forms of stratification: caste, class race and gender. Theories of inequality and Social mobility.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Interaction and Social Change: Social interaction and exchange, socialization, Causes of Social Change, theories of Social Change, technology and Social Change, globalization and its impact. Postmodern and postindustrial society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Amanullah, A. S. M., & Alam, M. F. (2026). Tattwa Katha: Classical theke Meta-Modern Juge Samajik Biggyaner Tattwer Biborton [in Bangla].",
+      "Giddens, A. (2009). Sociology (6th ed.). Cambridge, UK: The Polity Press.",
+      "Goldthorpe, J. E., & Goldthorpe, J. E. (1985). An introduction to sociology. Cambridge, UK. Cambridge, University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Haralambos, M., & Holborn, M. (2013). Sociology: Themes and Perspectives. London, UK: Harper Collins publications.",
+      "Ritzer, G. & Murphy, W. W.(2019). Introduction to sociology. London, UK: SAGE publications.",
+      "Schaefer, R., T. (2012). Sociology: A Brief Introduction (10th ed.). New York, USA:McGraw-Hill.",
+      "Sen, Rangalal. (1997). Bangladesher Samajik Starbinnyas (2nd ed.). Dhaka, Bangladesh: New Age Publications[in Bangla].",
+      "Stolley, K. S. (2005). The Basics of Sociology. ( 1st ed). Boston, USA: Greenwood Press.",
+      "Turner, B. S. (1999). Classical Sociology. (1st ed). London, UK: Sage Publications."
+    ]
+  }
+]

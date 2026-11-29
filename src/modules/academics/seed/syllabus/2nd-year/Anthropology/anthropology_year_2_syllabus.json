@@ -1,0 +1,2094 @@
+[
+  {
+    "id": "anthropology-8224051",
+    "departmentId": "anthropology",
+    "yearId": "2",
+    "code": "8224051",
+    "title": "Early Anthropological Theory (EAT)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course presents a brief introduction on the early formative years of anthropology as an academic discipline. It has focused on the history of anthropological thoughts and theories developing between late 19th and early 20th centuries. The content consists of a critical assessment of the prominent theoretical traditions, their shortcomings and contributions to the discipline.",
+    "objectives": [
+      "To familiarize students with a discipline that was primarily highly Western and colonial in nature at its inception. However, through a close chronological reading of the discipline, this course will give the students a valid scientific lens to work with on human nature, society and culture."
+    ],
+    "outcomes": [
+      {
+        "id": "EAT-CLO 1",
+        "text": "Recall and describe the precursors of anthropological thought from ancient Greece and Rome through the Enlightenment and Renaissance, identifying key thinkers and their contributions.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "EAT-CLO 2",
+        "text": "Explain the core tenets of the 19th-century Evolutionary School, including Darwin's influence and the contributions of Engels, Spencer, McLennan, Morgan, and Tylor, and the reasons for its rejection.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "EAT-CLO 3",
+        "text": "Explain the Diffusion School of Thought, distinguishing between German, British, and American variants and their key propositions on migration and borrowing.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "EAT-CLO 4",
+        "text": "Explain the key principles of Historical Particularism as developed by Franz Boas, Alfred Kroeber, and Robert Lowie.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "EAT-CLO 5",
+        "text": "Explain Functionalism (Durkheim, Malinowski) and Structural Functionalism (Radcliffe-Brown), identifying their central arguments and methodological approaches.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "EAT-CLO 6",
+        "text": "Explain the Culture and Personality School, including the contributions of Benedict and Mead, and their core assumptions.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "EAT-CLO 7",
+        "text": "Compare and contrast different early theoretical schools on fundamental anthropological questions (e.g., culture, society, evolution, diffusion).",
+        "mappedPlos": [
+          "PLO3"
+        ]
+      },
+      {
+        "id": "EAT-CLO 8",
+        "text": "Critically evaluate the strengths, weaknesses, and limitations of each early theoretical school, including the reasons for their rejection or modification.",
+        "mappedPlos": [
+          "PLO4"
+        ]
+      },
+      {
+        "id": "EAT-CLO 9",
+        "text": "Critically evaluate the critiques leveled against Functionalism, Structural Functionalism, and the Culture and Personality School.",
+        "mappedPlos": [
+          "PLO4"
+        ]
+      },
+      {
+        "id": "EAT-CLO 10",
+        "text": "Analyze the historical and intellectual contexts that shaped the emergence and development of early anthropological theories.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "EAT-CLO 11",
+        "text": "Assess the overall contributions of early anthropological theories to the development of the discipline and their legacy for contemporary anthropology.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "EAT-CLO 12",
+        "text": "Construct a critical synthesis and argument assessing the relevance of early anthropological theories to understanding contemporary social and cultural issues.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1 (Week 1,2)",
+        "topic": "Precursors of anthropological traditions: from ancient Greece and Rome to Enlightenment and Renaissance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Timeline Activity",
+          "Comparative Analysis"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2 (Week 3,4,5,6)",
+        "topic": "19th Century evolutionary school of thought: Darwin's impact, social and cultural theories of evolution (Engels, McLennan, Spencer, Morgan and Taylor) and the rejection of the school.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classification Simulation",
+          "Debate & Concept Mapping"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 3 (Week 7,8,9)",
+        "topic": "Diffusion School of Thought: Migration and borrowing, rise and fall of German, British and American Schools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Map-based analytical task",
+          "Comparative matrix"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 4 (Week 10,11,12,13)",
+        "topic": "Historical Particularism: Franz Boas; Alfred Kroeber and Robert Lowie.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-play Debate",
+          "Comparative Essay"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 5 (Week 14,15,16,17)",
+        "topic": "Functionalism (Durkheim, Malinowski), Structural Functionalism (Radcliffe-Brown) and their critiques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case-study analysis",
+          "Comparative critique"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Unit 6 (Week 18,19,20,21)",
+        "topic": "Culture and Personality School (Benedict, Mead) and the critique.",
+        "hours": null,
+        "teachingStrategies": [
+          "Textual reading response",
+          "Group presentation"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Unit 7 (Week 22-24)",
+        "topic": "Early Anthropological Theories: A critical assessment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Structured seminar discussion",
+          "Comparative matrix submission"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 8 (Week 25-28)",
+        "topic": "Early Anthropological Theories: Contribution to the development of the discipline.",
+        "hours": null,
+        "teachingStrategies": [
+          "Theory genealogy exercise",
+          "Case analysis"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "চৌধুরী, আনোয়ারউল্লাহ। ২০২৪। নৃবিজ্ঞানের তত্ত্ব ও মতবাদ। অনন্যা।",
+      "Barnard, A. (2000). History and theory in anthropology. Cambridge University Press.",
+      "Eriksen, T. H., & Nielsen, F. S. (2001). A history of anthropology. Pluto Press.",
+      "Harris, M. (1968). The rise of anthropological theory. Harper and Row.",
+      "Layton, R. (1997). An introduction to theory in anthropology. Cambridge University Press.",
+      "McGee, R. J., & Warms, R. L. (2024). Anthropological theory: An introductory history (8th ed.). Rowman & Littlefield Publishers."
+    ]
+  },
+  {
+    "id": "anthropology-8224053",
+    "departmentId": "anthropology",
+    "yearId": "2",
+    "code": "8224053",
+    "title": "Research Methodology - I (RM-I)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This is a course primarily to introduce the term \"research\" in its basic technical form meant for undergraduate level students. It has touched upon, in the process, all the important concepts, tools, and methods in use in the realm of social sciences research at large.",
+    "objectives": [
+      "To familiarize students with the idea of research and its various methodologies while teaching them about the indispensability of research for the production and transmission of objective knowledge in anthropology as well as in other academic disciplines."
+    ],
+    "outcomes": [
+      {
+        "id": "RM-CLO1",
+        "text": "Define and differentiate key concepts in research methodology including method, research methodology, and the distinctive features of anthropological research.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "RM-CLO2",
+        "text": "Distinguish between different types of research (quantitative, qualitative, exploratory, explanatory, action, evaluative, comparative, academic, applied, and ethnographic) based on their main features and purposes.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "RM-CLO3",
+        "text": "Explain the range of data collection tools used in anthropological research including census, survey, participant observation, case study, life history, key informant interview, local history, oral history, group discussion, and mapping.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "RM-CLO4",
+        "text": "Analyze the issues in participant observation including extent of participation, participant vs. partisan observation, ethical and political issues, and role conflicts.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "RM-CLO5",
+        "text": "Apply techniques for preparing questionnaires, transferring data from questionnaires to master sheets, compiling and presenting qualitative data, and organizing and managing field notes.",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "RM-CLO6",
+        "text": "Explain the role and application of statistics in anthropological research.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "RM-CLO7",
+        "text": "Construct frequency distributions, frequency tables, and graphical presentations of data for effective summarization and visualization.",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "RM-CLO8",
+        "text": "Calculate and interpret measures of central tendency (mean, median, mode), measures of dispersion (range, variance, mean deviation, standard deviation, coefficient of variation), and measures of association (correlation and regression).",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "RM-CLO9",
+        "text": "Critically reflect on fieldwork experiences and discuss the field experiences of different anthropologists.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "RM-CLO10",
+        "text": "Design a basic research proposal incorporating appropriate methodology, data collection techniques, and ethical considerations for anthropological research.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1 (Week 1,2)",
+        "topic": "Research: Method, methodology and anthropological research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classification exercise",
+          "Analytical response"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2 (Week 3,4,5,6)",
+        "topic": "Main features & differences: Quantitative and qualitative, exploratory, explanatory (descriptive/analytical), action, evaluative, comparative, academic, applied, and ethnographic research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Scenario classification exercise",
+          "Case-analysis task",
+          "Mini research proposal"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3 (Week 7,8,9,10,11)",
+        "topic": "Data collection tools: Quantitative (Census, survey) and qualitative (participant observation, case study, collection of life history, key informant interview (KII), local history, oral history, group discussion, mapping).",
+        "hours": null,
+        "teachingStrategies": [
+          "Observation practical",
+          "Interview practical",
+          "Mock KII/life history role-play"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 4 (Week 12,13,14)",
+        "topic": "Issues in participant observation: Extent of participation; participant or partisan observation, ethical and political issues, role conflicts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Positioning exercise",
+          "Case analysis",
+          "Ethical dilemma exercise"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 5 (Week 15,16,17,18,19)",
+        "topic": "Preparation of questionnaires: transferring data from questionnaires to master sheets; compilation and presentation of qualitative data, reflections on fieldwork, discussion on field experiences of different anthropologists, organization and management of field notes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Questionnaire design task",
+          "Data-management practical",
+          "Reflective field-note portfolio"
+        ],
+        "clos": [
+          "CLO 5",
+          "CLO 9"
+        ]
+      },
+      {
+        "unit": "Unit 6 (Week 20,21)",
+        "topic": "Statistics in Anthropology: role and scope of statistics in anthropological research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Structured debate",
+          "Statistical decision-making exercise"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "Unit 7 (Week 22,23,24)",
+        "topic": "Data summarization and presentation: Frequency distribution, frequency table, tabulation and graphic presentation of data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Individual practical exercise",
+          "Data-visualization assignment"
+        ],
+        "clos": [
+          "CLO 6",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "Unit 8 (Week 25,26,27,28)",
+        "topic": "Data and its interpretations: Measures of Central Tendency (mean, median, mode), measures of dispersion (range, variance, mean deviation, standard deviation, coefficient of variation), and measures of association (correlation and regression).",
+        "hours": null,
+        "teachingStrategies": [
+          "Statistical practical problem sets",
+          "Applied statistics exercise"
+        ],
+        "clos": [
+          "CLO 6",
+          "CLO 7",
+          "CLO 8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bernard, H. R., & Wutich, A. (2026). Research methods in anthropology: Qualitative and quantitative approaches (7th ed.). Bloomsbury Academic.",
+      "Gupta, S. P., & Gupta, M. P. (2017). Business statistics. Sultan Chand & Sons.",
+      "Madrigal, L. (1998). Statistics for anthropology. Cambridge University Press.",
+      "Pelto, P. J., & Pelto, G. H. (1989). Anthropological research: The structure of enquiry. Cambridge University Press.",
+      "Spradley, J. P. (1979). The ethnographic interview. Holt, Rinehart and Winston.",
+      "Spradley, J. P. (1981). Participant observation. Holt, Rinehart and Winston.",
+      "Wardell, S. (2025). Ethnography: The basics. Routledge"
+    ]
+  },
+  {
+    "id": "anthropology-8224055",
+    "departmentId": "anthropology",
+    "yearId": "2",
+    "code": "8224055",
+    "title": "Economic Anthropology (EA)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the study of man and his socio-cultural disposition through the lens of economy. Its content consists of intellectual landmarks related to a wide range of topics between the relevance and significance of this particular area and theories and ethnographies on commodity, exchange, money, and market.",
+    "objectives": [
+      "To generate a historically embedded understanding of economy that is both cross-cultural and human-centered in nature.",
+      "To develop a critical sense on the nature of money and market and the way these two define modern man and his understanding of the world."
+    ],
+    "outcomes": [
+      {
+        "id": "EA-CLO1",
+        "text": "Define the nature, scope, and contemporaneity of economic anthropology as a field of study.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "EA-CLO2",
+        "text": "Explain the historical development of economic anthropology as a field of knowledge.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "EA-CLO3",
+        "text": "Explain the Formalist-Substantivist debate, including the contributions of Herskovits, Firth, Goodfellow, Polanyi, Malinowski, and Dalton.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "EA-CLO4",
+        "text": "Explain Marxist anthropology and the contributions of Godelier, Meillassoux, Rey, and Terray.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "EA-CLO5",
+        "text": "Analyze the concept of commodity and exchange, including the process of commoditization in the world economy and commodity fetishism.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "EA-CLO6",
+        "text": "Distinguish between spheres of exchange including reciprocity, redistribution, and market exchange.",
+        "mappedPlos": [
+          "PLO3"
+        ]
+      },
+      {
+        "id": "EA-CLO7",
+        "text": "Analyze the forms, functions, and evolution of money; features and functions of markets; and the growth and development of market relations, market society, and market culture.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "EA-CLO8",
+        "text": "Analyze units of consumption and consumption networks in different cultural contexts.",
+        "mappedPlos": [
+          "PLO3"
+        ]
+      },
+      {
+        "id": "EA-CLO9",
+        "text": "Critically evaluate the Formalist-Substantivist debate and its significance for understanding economic systems.",
+        "mappedPlos": [
+          "PLO4"
+        ]
+      },
+      {
+        "id": "EA-CLO10",
+        "text": "Critically evaluate the contributions of Marxist anthropology to the study of economic systems.",
+        "mappedPlos": [
+          "PLO4"
+        ]
+      },
+      {
+        "id": "EA-CLO11",
+        "text": "Apply economic anthropology concepts to analyze contemporary economic issues, globalization, and market transformations.",
+        "mappedPlos": [
+          "PLO9"
+        ]
+      },
+      {
+        "id": "EA-CLO12",
+        "text": "Construct an argument synthesizing different theoretical perspectives on exchange, money, and consumption in comparative cultural contexts.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1 (Week 1,2)",
+        "topic": "Introduction to economic anthropology: Definition, scope, nature, and its contemporaneity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Concept quiz and definition exercise",
+          "Short analytical response"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2 (Week 3,4,5,6)",
+        "topic": "Development of economic anthropology as a field of knowledge.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reading response",
+          "Annotated timeline",
+          "Contextual analysis"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3 (Week 7,8,9,10,11)",
+        "topic": "Theoretical issues in economic anthropology: Formalist (Herskovits, Firth, Goodfellow) and Substantivist (Polanyi, Malinowski, and Dalton) debate.",
+        "hours": null,
+        "teachingStrategies": [
+          "Concept comparison exercise",
+          "Case-analysis task",
+          "Debate & Comparative essay"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 4 (Week 12,13,14,15,16)",
+        "topic": "Marxist anthropology (Godelier, Meillassoux, Rey, and Terray).",
+        "hours": null,
+        "teachingStrategies": [
+          "Concept application exercise",
+          "Comparative theorist matrix",
+          "Case analysis"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 5 (Week 17,18,19,20)",
+        "topic": "Commodity and Exchange: Process of commoditization in the world economy, commodity fetishism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Commodity-chain mapping",
+          "Critical case analysis",
+          "Group presentation"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Unit 6 (Week 21,22,23)",
+        "topic": "Spheres of Exchange: Reciprocity, redistribution, market exchange.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classification matrix",
+          "Simulation reflection",
+          "Short case analysis"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 7 (Week 24,25,26)",
+        "topic": "Money and Market: Forms, functions, and evolution of money; features and functions of markets; growth and development of market relations, market society, market culture.",
+        "hours": null,
+        "teachingStrategies": [
+          "Market observation report",
+          "Analytical field report",
+          "Critical response"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Unit 8 (Week 27,28)",
+        "topic": "Consumption: Unit of consumption, consumption network.",
+        "hours": null,
+        "teachingStrategies": [
+          "Consumption-network map",
+          "Integrative presentation"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bloch, M. (1982). Marxism and anthropology. Clarendon Press.",
+      "Carrier, J. G. (Ed.). (2022). A handbook of economic anthropology (3rd ed). Edward Elgar Publishing.",
+      "Dalton, G. (1968). Primitive, archaic and modern economies. Anchor.",
+      "Gudeman, S. (Ed.). (1998). Economic anthropology. Edward Elgar Publishing.",
+      "Hann, C., & Hart, K. (2011). Economic anthropology: History, ethnography, critique. Polity Press.",
+      "Meillassoux, C. (1981). Maidens, meal and money: Capitalism and the domestic community. Cambridge University Press.",
+      "Plattner, S. (1989). Economic anthropology. Stanford University Press.",
+      "Sahlins, M. (1972). Stone age economics. Aldine."
+    ]
+  },
+  {
+    "id": "anthropology-8224057",
+    "departmentId": "anthropology",
+    "yearId": "2",
+    "code": "8224057",
+    "title": "European Social History and Culture (ESHC)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This is an introductory course meant for the students who are slowly entering into the realm of a modern academic discipline that was once essentially European, colonial, and racial. In this course student will come across historical and ethnographic materials on European society and culture ranging from Renaissance through Enlightenment and the Age of Revolution to the mid-nineteenth century to end with.",
+    "objectives": [
+      "To know the history of the socio-cultural origin of a discipline that they study while learning about epoch making events that leave deep impression on future man and society as well as on his knowledge base and knowledge making processes."
+    ],
+    "outcomes": [
+      {
+        "id": "ESHC-CLO1",
+        "text": "Recall the key features of the Renaissance and the Reformation, including their intellectual and social transformations.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "ESHC-CLO2",
+        "text": "Explain geographical discoveries and analyze the resulting economic and social transformations including the expansion of agriculture, trade, industry, and growth of capitalism.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "ESHC-CLO3",
+        "text": "Analyze seventeenth-century decline and renewal, including traditional and popular culture, reform of traditional culture, and the phenomenon of witchcraft and witch craze.",
+        "mappedPlos": [
+          "PLO3"
+        ]
+      },
+      {
+        "id": "ESHC-CLO4",
+        "text": "Explain the Age of Enlightenment, including reason and reform (the science of religion), Christianity under attack, and the formation of secular culture through salons, Freemasons, and scientific academies.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "ESHC-CLO5",
+        "text": "Explain the political thoughts of Locke, Voltaire, Rousseau, and Montesquieu, and the social thoughts on epistemology, education, humanitarianism, and economy.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "ESHC-CLO6",
+        "text": "Analyze the Age of Revolution including the American War of Independence, French Revolution, and the Industrial Revolution and their social impacts.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "ESHC-CLO7",
+        "text": "Explain early 19th-century social thought including Romanticism, German Idealism, empiricism and conservatism, liberalism and radicalism, democracy and socialism.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "ESHC-CLO8",
+        "text": "Explain the social thoughts of the mid-nineteenth century.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "ESHC-CLO9",
+        "text": "Compare and contrast different intellectual and political traditions of modern Europe and their relationships to social change.",
+        "mappedPlos": [
+          "PLO3"
+        ]
+      },
+      {
+        "id": "ESHC-CLO10",
+        "text": "Critically evaluate the relationship between European intellectual history and the development of anthropological theory.",
+        "mappedPlos": [
+          "PLO4"
+        ]
+      },
+      {
+        "id": "ESHC-CLO11",
+        "text": "Analyze the connections between European social transformations (capitalism, industrialization, revolution) and the emergence of modern social sciences.",
+        "mappedPlos": [
+          "PLO3"
+        ]
+      },
+      {
+        "id": "ESHC-CLO12",
+        "text": "Synthesize European historical developments to construct an argument on the intellectual foundations of modern social science and anthropology.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO8",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1 (Week 1,2)",
+        "topic": "Renaissance and Reformation: Medieval vs Renaissance worldview, humanism, individual conscience, scriptural authority.",
+        "hours": null,
+        "teachingStrategies": [
+          "Concept quiz and comparison chart",
+          "Source-analysis exercise"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2 (Week 3,4,5,6)",
+        "topic": "European expansion: Geographical discoveries of economic and social transformation, expansion of agriculture, trade and industry, growth of capitalism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Annotated map/timeline",
+          "Causal concept map",
+          "Short essay"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 3 (Week 7,8,9)",
+        "topic": "Seventeenth century decline and renewal: Traditional and popular culture, reform of traditional culture, witchcraft and witch craze.",
+        "hours": null,
+        "teachingStrategies": [
+          "Source-analysis task",
+          "Multi-perspective case analysis",
+          "Critical response"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 4 (Week 10,11,12,13)",
+        "topic": "The Age of Enlightenment: Reason and reform (the science of religion), Christianity under attack (skeptics, free thinkers and philosophers) the formation of secular culture-salons, Freemasons, scientific academies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Concept-map assessment",
+          "Textual analysis",
+          "Salon role-play",
+          "Critical analytical essay"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 5 (Week 14,15,16,17)",
+        "topic": "Political thoughts (of Locke, Voltaire, Rousseau, and Montesquieu) and social thoughts (on epistemology, education, humanitarianism, and economy).",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative matrix",
+          "Short analytical response",
+          "Debate"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6 (Week 18,19,20,21)",
+        "topic": "The Age of Revolution (American War of Independence, French Revolution, the Industrial Revolution).",
+        "hours": null,
+        "teachingStrategies": [
+          "Revolution case brief",
+          "Historical source analysis",
+          "Comparative presentation"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 7 (Week 22,23,24)",
+        "topic": "The Early 19th Century's social thought: Romanticism, German Idealism, Empiricism and Conservatism, Liberalism and Radicalism, Democracy, and Socialism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Mind map",
+          "Comparative analysis",
+          "Critical position paper"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 8 (Week 25,26,27,28)",
+        "topic": "Social thoughts of mid-nineteenth century: Comte, Marx, Spencer, Mill, Tocqueville.",
+        "hours": null,
+        "teachingStrategies": [
+          "Theorist comparison exercise",
+          "Comparative source analysis",
+          "Theory genealogy assignment"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Burke, P. (1978). Popular culture in early modern Europe. Temple Smith.",
+      "Darnton, R. (1984). The great cat massacre and other episodes in French cultural history. Basic Books.",
+      "Davies, N. (1997). Europe: A history. Pimlico.",
+      "Eriksen, T. H., & Nielsen, F. S. (2001). A history of anthropology. Pluto Press.",
+      "Hobsbawm, E. J. (1996). The age of revolution: 1789-1848. Vintage Books.",
+      "Hobsbawm, E. J. (1996). The age of capital: 1848-1875. Vintage Books.",
+      "Hobsbawm, E. J. (1989). The age of empire: 1875-1914. Abacus.",
+      "Kramer, L., Palmer, R. R., & Colton, J. (2020). A history of Europe in the modern world (12th ed.). McGraw-Hill Education.",
+      "Perry, M., Chase, M., Jacob, J. R., Jacob, M. C., & Von Laue, T. H. (1992). Western civilization: Ideas, politics, and society. Houghton Mifflin Co.",
+      "Wolf, E. R. (1982). Europe and the people without history. University of California Press."
+    ]
+  },
+  {
+    "id": "anthropology-8222059",
+    "departmentId": "anthropology",
+    "yearId": "2",
+    "code": "8222059",
+    "title": "Sociology of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the sociological study of Bangladeshi society, examining its structure, institutions, and the social forces that shape everyday life. It covers the family, kinship, and stratification systems that organize rural and urban communities; the enduring role of religion in social life; and the changing position of women within a patriarchal but rapidly modernizing society. The course also confronts pressing social problems- poverty, dowry, child marriage, and substance abuse and the processes of social change driven by NGOs, globalization, and development policy. By grounding sociological concepts in the Bangladeshi context, the course equips students to read political events and public policy as embedded within a living social fabric, not apart from it.",
+    "objectives": [
+      "This course is designed to introduce students to the major features of Bangladeshi society and its changing social, cultural, economic and political Condition.",
+      "It aims to help students understand the relationship between different social institutions and contemporary social issues.",
+      "The course also encourages students to develop an interest in familiarity with the realities of Bangladeshi society and to relate sociological ideas to everyday life and national development."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Appreciate the importance of cultural diversity and ethnic coexistence in Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze several changing social issues of Bangladesh from sociological perspective.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the basic concepts, institutions and characteristics of society of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply fundamental sociological theories to be informed about social problems in Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Illustrate the historical evolution, social background, family system, not only economy but also political system of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO5",
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Collaborate with peers sociological ideas effectively for Bangladeshi society.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter 1 (Week 1-3)",
+        "topic": "Sociological Background and Historical Context: The physical and environmental factors shaping village society. Impact of British Colonialism, the internal colonialism of the Pakistan era, the Language Movement, and the Liberation War.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "brainstorming",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Chapter 2 (Week 4-6)",
+        "topic": "Population Dynamics and Ethnicity: Population composition including age-sex ratios, marital status, literacy rates, and labor force distribution. Patterns of fertility, mortality, migration, and national population control policies. Cultural profile and societal roles of different ethnic groups in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "case-based discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Chapter 3 (Week 7-9)",
+        "topic": "Socialization, Family, Culture, and Identity: Evolution and changing structures of marriage, divorce, family configurations, and kinship ties. Nature of socialization, religious beliefs, rituals, language groups, and local cultural patterns. Dilemmas of cultural identity, modernization, globalization of culture, and cultural dependency.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Chapter 4 (Week 10-12)",
+        "topic": "Macroeconomic Structure and Industrialization: Overview of farm and non-farm economic activities and the complexities of agrarian transformation. Industrial growth patterns, the expansion of the working class/underclass, and the role of the informal economy. Global workforce migration and its role in fostering a remittance-reliant economy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "case study analysis"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 5 (Week 13-14)",
+        "topic": "Rural Society and Urbanization: Land tenure mechanisms and rural class stratifications. Power Dynamics: Traditional rural community systems, conflict resolution bodies, and social hierarchies (Samaj, Salish, and Patron-Client networks). Dynamics and challenges surrounding rural-to-urban domestic migration.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Chapter 6 (Week 15-17)",
+        "topic": "Social Inequality, Class Structure, and Poverty: Dimensions of systemic social, income, gender, ethnic, and status inequalities. Middle Class & Poverty: The growth, socio-economic nature, and traits of the emerging middle class alongside historical and current poverty trends.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 7 (Week 18-22)",
+        "topic": "Politics, State, and Governance: Structural nature of the state, civil bureaucracy, and political parties. Prevailing political culture, institutional governance issues, and the structural setup of local government bodies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Chapter 8 (Week 23-26)",
+        "topic": "Crime, Education, and Social Control: Prevailing patterns of crime, penal frameworks, correctional philosophies, policing styles, and civil society's role in crime prevention. Primary, secondary, and higher education systems; institutional expansion, enrollment/dropout patterns, and curriculum updates. Class variations in education access, social mobility channels, educational policies, and systemic barriers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Revision (Week 27-28)",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture and open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (2011). Education in Bangladesh: Overcoming hurdles to equity with quality. University Press Limited.",
+      "Arens, J. (2014). Women, land and power in Bangladesh: Jhagrapur revisited. The University Press Limited.",
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2002). Bangladesh at the threshold of the twenty-first century. Asiatic Society of Bangladesh.",
+      "Chowdhury, A. (1982). Agrarian social relations and rural development in Bangladesh. Oxford & IBH Publishing.",
+      "Gardner, K. (2012). Discordant development: Global capitalism and the struggle for connection in Bangladesh. Pluto Press.",
+      "Hossain, N. (2017). The aid lab: Understanding Bangladesh's unexpected success. Oxford University Press.",
+      "Kabeer, N. (2000). The power to choose: Bangladeshi women and labour market decisions in London and Dhaka. Verso.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Karim, L. (2011). Microfinance and its discontents: Women in debt in Bangladesh. University of Minnesota Press.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Kibria, N. (2011). Muslims in motion: Islam and national identity in the Bangladeshi diaspora. Rutgers University Press.",
+      "Lewis, D. (2011). Bangladesh: Politics, economy and civil society. Cambridge University Press.",
+      "Rahman, A. (1986). Bangladesher krishikathamo [Agricultural structure of Bangladesh]. University Press Limited.",
+      "Shafi, S. A. (2013). Urban crime and violence in Dhaka. University Press Limited.",
+      "Siddiqui, K. (2000). Jagatpur. University Press Limited.",
+      "Siddiqui, K., Ahmed, J., Siddique, K., Huq, S., Hossain, A., Nazimud-Doula, S., & Rezawana, N. (2010). Social Formation in Dhaka, 1985-2005: A Longitudinal Study of Society in a Third World Megacity. Routledge."
+    ]
+  },
+  {
+    "id": "anthropology-8222259",
+    "departmentId": "anthropology",
+    "yearId": "2",
+    "code": "8222259",
+    "title": "Bangladesh Economy",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the structure, performance, and policy management of the Bangladesh economy, with emphasis on how economic decisions are shaped by, and in turn shape, political and administrative processes. It begins with an overview of macroeconomic trends in growth, savings, and investment before moving into the fiscal, monetary, and external sectors that underpin national economic management. Particular attention is given to the agriculture and industrial sectors, the role of state-owned enterprises, and the ongoing shift toward private sector-led development. The course also examines employment, wages, and poverty trends alongside government efforts in human development and social protection, and closes with a look at infrastructure, environmental challenges, and Bangladesh's climate vulnerability. Rather than treating economics as a technical subject in isolation, the course consistently draws out its political dimensions: budget-making as a political act, regulatory reform as a contest of interests, and development planning as a reflection of governance priorities. By the end, students should be able to follow Bangladesh's economic policy debates with confidence and understand economic performance as part of the larger picture of governance.",
+    "objectives": [
+      "Build a working understanding of Bangladesh's macroeconomic structure, growth performance, and the institutional framework within which economic policy is formulated and implemented.",
+      "Examine the role and performance of the agriculture, industrial, and external sectors in Bangladesh's development, along with the government policies that shape them.",
+      "Assess the fiscal and monetary management practices of Bangladesh, including public revenue and expenditure, taxation, budgetary management, banking, and financial sector reforms.",
+      "Analyze trends in employment, wages, prices, and poverty in Bangladesh, and evaluate the effectiveness of government programs addressing these areas.",
+      "Develop the ability to critically connect Bangladesh's economic performance with questions of governance, public policy, and political decision-making, so that economic issues can be read through a political science lens."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate a clear and working understanding of Bangladesh's macroeconomic performance, national income, savings, and investment trends, and the institutional structure guiding economic policy.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the contribution, performance, and challenges of the agriculture, industrial, and external (trade) sectors to Bangladesh's overall economic development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate the fiscal and monetary management systems of Bangladesh, including public finance, taxation, budgetary practices, banking, and financial sector reforms.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess trends in employment, wages, prices, and poverty in Bangladesh, along with the design and effectiveness of related government programs.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Critically appraise the political economy dimensions of Bangladesh's development policy, linking economic outcomes with governance, planning, and public administration.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter 1 (Week 1-3)",
+        "topic": "Overview of the Bangladesh Economy: growth performance, savings and investment trends, and the institutional and policy framework guiding macroeconomic management, including the medium-term macroeconomic framework and ongoing reform programs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "discussion on recent Bangladesh Economic Review data"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Chapter 2 (Week 4-7)",
+        "topic": "National Income and Price Trends: sector-wise growth of GDP, savings and investment; consumer price index and inflation; wage trends, labor force, employment, overseas employment, and remittances.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "data reading exercises",
+          "class discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Chapter 3 (Week 8-10)",
+        "topic": "Fiscal Policy and Public Finance Management: government receipts and tax management, revenue collection, public expenditure and the Annual Development Programme, budget balance and financing, and public debt management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "case-based discussion",
+          "budget document review"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 4 (Week 11-14)",
+        "topic": "Monetary Management and Financial Market Development: monetary policy, money and credit situation, the banking and non-banking financial sector, interest rate movements, financing of agriculture, industry and SMEs, and capital market development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion",
+          "guided reading assignments"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 5 (Week 15-19)",
+        "topic": "The External Sector: world trade scenario, export and import policy, tariff structure, Bangladesh's position in the WTO and regional trade arrangements, balance of payments, exchange rate policy, and foreign exchange reserves.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Chapter 6 (Week 20-21)",
+        "topic": "Agriculture, Industry and State-Owned Enterprises: management of food grain production and agricultural credit; growth and performance of the manufacturing sector and SMEs; the production, financial performance, and reform of state-owned enterprises.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "sector case studies",
+          "group presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Chapter 7 (Week 22-23)",
+        "topic": "Power, Energy, Transport, Communication and Human Development: power generation and transmission, transport and communication infrastructure, and human development outlays covering education, health, women and children's affairs, and social welfare.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Chapter 8 (Week 24-26)",
+        "topic": "Poverty Alleviation, Private Sector Development and Environment: poverty trends and reduction strategies, employment generation programs, a private-investment-friendly environment, privatization and public-private partnership, and environmental and climate change challenges facing Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "thematic assignments",
+          "policy debate"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Revision (Week 27-30)",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture and open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bangladesh Bank. (Current issue). Annual report. Dhaka, Bangladesh: Bangladesh Bank.",
+      "Islam, Nurul. (2003). Making of a nation, Bangladesh: An economist's tale. Dhaka, Bangladesh: University Press Limited.",
+      "Islam, S. M. Mujahidul. (Latest edition). Bangladesh economy. Dhaka, Bangladesh: Bangladesh Publishers.",
+      "Khan, Akbar Ali. (1996). Discovery of Bangladesh. Dhaka, Bangladesh: University Press Limited.",
+      "Mahmud, Wahiduddin (Ed.). (n.d.). Bangladesh's development experience: Some selected issues. Dhaka, Bangladesh: University Press Limited.",
+      "Ministry of Finance, Government of Bangladesh. (Latest edition). Bangladesh economic review. Dhaka, Bangladesh: Finance Division.",
+      "Sen, Binayak, & Ali, Zaidi. (Eds.). (n.d.). Bangladesh development studies (Journal, current issues). Dhaka, Bangladesh: Bangladesh Institute of Development Studies (BIDS).",
+      "Sobhan, Rehman. (2016). Untranquil recollections: Nation building in post-liberation Bangladesh. New Delhi, India: SAGE Publications.",
+      "অর্থ মন্ত্রণালয়, গণপ্রজাতন্ত্রী বাংলাদেশ সরকার। (২০২৫). বাংলাদেশ অর্থনৈতিক সমীক্ষা অর্থ বিভাগ.",
+      "ইসলাম, আ. (২০১৫), উন্নয়নভাবনায় কর্মসংস্থান ও শ্রমবাজার, ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল).",
+      "ইসলাম, আ. (২০২৩), উন্নয়নের অর্থনীতি, ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল).",
+      "উল্লাহ, ম. (২০০৩), বাংলাদেশ অর্থনীতি বাংলাদেশ পাবলিশার্স.",
+      "খান, আ. আ. (২০২০), দারিদ্র্যের অর্থনীতি: অতীত, বর্তমান ও ভবিষ্যৎ, প্রথমা প্রকাশন.",
+      "বায়েস, অ., ও হোসেন, ম. (২০১৩), গল্পে গল্পে অর্থনীতি, জি এইচ ডেভেলপমেন্ট পাবলিশিং হাউজ.",
+      "মুহাম্মদ, আ. (২০১০), অর্থশাস্ত্র পরিচয়, সংহতি প্রকাশন.",
+      "রহমান, র. ই. (২০১২). বাংলাদেশের অর্থনীতি ও উন্নয়ন, সাহিত্য প্রকাশ."
+    ]
+  },
+  {
+    "id": "anthropology-8224060",
+    "departmentId": "anthropology",
+    "yearId": "2",
+    "code": "8224060",
+    "title": "Viva-voce (Anthropology)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva Voce is a comprehensive oral examination designed to evaluate students' overall academic achievement, subject knowledge, communication skills, and professional readiness acquired during the anthropology program. Conducted after the completion of written examinations, this course provides students with an opportunity to demonstrate their understanding of anthropological theories, research methodology, economic anthropology, European social history and culture, and related academic areas. The examination also assesses students ability to explain anthropological concepts, analyze ethnographic works, apply research methods, discuss historical and cultural aspects, and communicate effectively in academic and professional settings.",
+    "objectives": [
+      "Evaluate students' knowledge of major areas of anthropological theory, research methods, economic anthropology, and cultural history through oral examination.",
+      "Assess students' ability to explain anthropological texts, concepts, theories, and ethnographic contributions.",
+      "Develop effective oral communication, presentation skills, and confidence among students.",
+      "Evaluate students' analytical thinking and ability to answer academic questions related to anthropological studies.",
+      "Assess students' understanding of socio-cultural diversity, history, and human institutions.",
+      "Prepare students for higher studies, research, community engagement, and professional opportunities related to anthropology and social sciences."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Demonstrate comprehensive knowledge of anthropological theories, research methods, economic anthropology, and social history.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Explain and analyze important anthropological concepts, texts, authors, and ethnographic contributions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Communicate academic ideas effectively and confidently through oral presentation.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze and respond critically to questions related to early anthropological theory, research methodology, economic systems, and cultural history.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Demonstrate professional attitude, confidence, ethical values, and academic responsibility.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Show readiness for higher education, research, teaching, and career development in anthropology-related fields.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "anthropology-8221171",
+    "departmentId": "anthropology",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "anthropology-8226601",
+    "departmentId": "anthropology",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "anthropology-8226602",
+    "departmentId": "anthropology",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

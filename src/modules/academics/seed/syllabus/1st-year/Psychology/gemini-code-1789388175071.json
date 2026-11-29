@@ -1,0 +1,2476 @@
+[
+  {
+    "id": "psychology-213401",
+    "departmentId": "psychology",
+    "yearId": "1",
+    "code": "213401",
+    "title": "Introduction to Psychology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides an introduction to psychology, covering the various approaches, subfields, and methods in the discipline. Students will explore the biological foundations of behavior, sensation and perception, learning, memory, language, and problem-solving. The course also delves into theories of motivation, emotion, personality, and intelligence, providing a broad understanding of psychological concepts and processes. It will offer a foundation for understanding human behavior from both a scientific and practical perspective.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define the key concepts of psychology, including its nature as a science, and explain the different approaches to the study of psychology (neurobiological, behavioral, cognitive, psychoanalytic, and humanistic approaches)",
+        "mappedPlos": [
+          "PLO2",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the biological bases of behavior, including the structure and function of the nervous system, neural transmission, and the major divisions of the nervous system",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply of sensation and perception to real-world scenarios, understanding sensory thresholds, attention, and depth perception",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Demonstrate an understanding of the learning process, including classical and operant conditioning, and apply these theories to human behavior and cognitive development",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Psychology: Definition and nature of psychology, Psychology as a science, Approaches to the study of psychology: neurobiological approach, behavioral approach, cognitive approach, psychoanalytic approach, humanistic approach, The subfields of psychology: experimental and physiological psychology, clinical and counseling psychology, industrial, personnel and engineering psychology, school and educational psychology, social psychology, developmental psychology, personality psychology; The methods of psychology: experimental method, observational method, archival research, case history, survey method",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "handouts",
+          "power point presentations",
+          "seminar presentation"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Biological Bases of Behavior: Cells, tissues, organs and systems of the body, Basic units of nervous system: neurons, structure and connectors, Transmission of neural impulses, The major divisions of nervous system: the central nervous system, brain and spinal cord, the peripheral nervous system-somatic and autonomic system, Glands: exocrine and endocrine glands; genetic influences of behavior",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "group activity on cosmic timeline",
+          "guided Q&A"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Sensation and Perception: What is sensation? Measuring sensory experience- absolute, differential, and terminal thresholds, Visual auditory and other senses, The nature of perception, Selectivity in perception: selective attention, determiners of stimulus selection, Form perception: figure and ground, contour perceptual organization, Perceptual constancy-size and brightness constancy, Depth perception- monocular and binocular cues to depth perception",
+        "hours": null,
+        "teachingStrategies": [
+          "PPT-based lecture",
+          "discussion",
+          "solar system model interpretation",
+          "visual quiz"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Learning: Definition of learning, Classical conditioning: processes in classical conditioning, classical conditioning and human behavior, Operant conditioning: processes on operant conditioning, types of reinforcement, schedules of reinforcement, shaping, Cognitive mapping: latent learning, insight learning, observational learning",
+        "hours": null,
+        "teachingStrategies": [
+          "Diagram demonstration",
+          "3D globe activity",
+          "interactive lecture",
+          "problem-solving"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Memory and Forgetting: Defining memory, Types of memory: sensory memory, short-term memory, long term memory, Memory dysfunction, Improving memory, The physiology of memory, Why do we forget? interferences, decay, retrieval failure, repression",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson plans",
+          "class lectures",
+          "handouts",
+          "PowerPoint presentations",
+          "seminar presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Language, Thinking and Problem Solving: The structure and rules of language, How language is learned, Language and concepts, The thinking process, Problem solving",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with animation",
+          "diagram-based demonstration",
+          "almanac analysis",
+          "class discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Motivation: Defining motivation, Theories of motivation: instinct theory, drive theory, arousal theory, opponent process theory, incentive theory, cognitive theory, Maslow's Hierarchy Theory of motivation, Classification of motives: biological motives, social motives, Activity and stimulation needs, Motivation and behavior",
+        "hours": null,
+        "teachingStrategies": [
+          "Timeline construction",
+          "comparative charting",
+          "calendar workshop",
+          "case-based learning"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Emotion: Defining emotion, Theories of emotion: James-Lange Theory of emotion, Cannon-Bard Theory of emotion and Schachter-Singer Theory of emotion, Physiological correlates of emotion, The brain and emotions, Primary emotions",
+        "hours": null,
+        "teachingStrategies": [
+          "Case studies (real-life emotional responses)",
+          "video-based observation and analysis of emotions",
+          "role-play to demonstrate theories",
+          "group discussion on emotional experiences",
+          "lecture with multimedia animation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Personality: Defining personality, Determinants of personality, Approaches to personality: Freud and Neo-Freudians, Allport-identifying basic characteristics, Cattle & Eysenck: factoring out personality, Are we born with personality? Measuring personality",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "personality test demonstrations",
+          "group discussions",
+          "case study analysis",
+          "self-reflection exercises"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Intelligence and Creativity: Definition of intelligence, Measurement of intelligence, Representative intelligence tests, Creativity and intelligence",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration of IQ tests",
+          "group problem-solving tasks",
+          "creative thinking workshops",
+          "case studies on giftedness",
+          "interactive lectures",
+          "brainstorming sessions"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Crider, A.B., Goethals, G.R., Roberts, D. Kavanaugh, R.D., Solomon, P.R. (1993). Psychology. New York: Harper Collins college publishers.",
+      "Coon. D. and Martini, T. S. (2018). Introduction to Psychology: Gateways to Mind and Behavior. Cengage Learning.",
+      "Feldman, R. S. (2019). Understanding Psychology. New York: McGraw Hill Education.",
+      "Morgan, C.T. (2007). Introduction to Psychology. New York: McGraw-Hill Publishing Company Limited.",
+      "উদ্দীন, আফসার (২০০২)। সাধারণ মনোবিজ্ঞান, রাজশাহী: রাজশাহী বিশ্ববিদ্যালয় প্রকাশন বোর্ড।",
+      "ছিদ্দিক, আবু বক্কর (২০২৩)। সাধারণ ও পরীক্ষণ মনোবিজ্ঞান, ঢাকা: প্রত্যয় পাবলিকেন্স।",
+      "মন্ডল, যোগেন্দ্র কুমার (২০০৮)। সাধারণ মনোবিজ্ঞান, ঢাকা: হাসান বুক হাউস।",
+      "সাইফুদ্দীন, কাজী (২০০৭)। সাধারণ মনোবিজ্ঞান, ঢাকা: আবির পাবলিকেসন্স।",
+      "সরকার, নিহাররঞ্জন (১৯৯০)। মনোবিজ্ঞান ও জীবন, ঢাকা: জ্ঞানকোষ প্রকাশনী।",
+      "হক, মোঃ আমিনুল (২০১৯)। সাধারণ মনোবিজ্ঞান ও পরীক্ষণ, ঢাকা: হাসান বুক হাউস।"
+    ]
+  },
+  {
+    "id": "psychology-213403",
+    "departmentId": "psychology",
+    "yearId": "1",
+    "code": "213403",
+    "title": "Experimental Psychology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "The core branch of psychology which is concerned with the scientific investigation of the individuals' responses to stimuli in situations is called Experimental Psychology. This subfield of psychology explores, and seeks to better understand behavior through the lens of empirical research methods. This course is designed primarily to provide students with knowledge about the principles, methods, and designs of psychological experiments.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understand the principles of scientific methods, the role of science in psychology, and the various types of scientific inquiry in psychological research",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Identify and apply the various research methodologies, including designing experiments, identifying variables, and conducting hypothesis testing",
+        "mappedPlos": [
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze experimental designs, including factors like control, sampling, and psychophysical methods, and demonstrate effective communication through writing experimental reports",
+        "mappedPlos": [
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply ethical principles and guidelines in experimental research, particularly when working with human participants or animal subjects in psychology",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Psychology and Science: Science and commonsense, Goals or objective of science, Rules of science, Scientific method and its characteristics, Classification of science, Psychology as a science",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "Group discussion",
+          "Concept mapping",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Nature and Scope of Experimental Psychology: Experimental psychology, its scope, characteristics of experimental method, experiment versus systematic observation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "3D model demonstration",
+          "Group activity",
+          "Video analysis",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Variables: Nature and types of variables, Independent, dependent, and intervening variables, Types of relationships between different variables studied in psychology, Measures of dependent variables, Nature and meaning of control, Control of independent variables, Extraneous variables",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Role-play (on inter-sphere interaction)",
+          "Field observation",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Research Problem: Nature of a research problem, Sources of a research problem, Selection of a research problem",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Group Discussion",
+          "PPT"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Hypothesis: Definition and types of hypothesis, Sources of hypothesis, Functions of hypothesis, Importance or functions of hypothesis, Criteria of hypothesis",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Presentation",
+          "Question-answer sessions"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Designing and Conducting Experiments: Types of experiments, Relationship studies in psychological experiments, Steps in planning an experiment, Conducting an experiment",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group project on ecosystem system models",
+          "Simulation videos",
+          "Field trip/case visit"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Experimental Designs: Importance of design in research, Basis of selecting a design, Two independent groups design, Multiple groups design, Two matched groups design, Repeated measurement design, Factorial design, co-relational design",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Diagram drawing workshop",
+          "Model demonstration",
+          "Group poster presentation"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Psychophysical Methods: Basic concepts of psychophysics, Historical background of psychophysics, Founders of Psychophysics-Weber and Fechner laws, Method of limit, method of constant stimuli, Method of average error",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Animated video",
+          "Concept mapping",
+          "Field-based discussion (aquifer visit or case study)"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Writing Experimental Reports: Writing style, Organization of the report, The use of headings, Citing and referencing sources",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group discussion",
+          "Peer review",
+          "Report writing workshops"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Ethics of Experimental Research: Research with human participants, Ethical principles for animal research",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case study analysis",
+          "Group discussion",
+          "Debate on ethical dilemmas"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anderson, B. F. (1969). The Psychology of Experiment: A Introduction to Science Method. Belment California: Books/Cole publishing company.",
+      "Andreas B. G (1967). Experimental Psychology. New York: John Wiley and Sons Inc.",
+      "Brown, C.W. and Ghiselli, E.F. (1955). Scientific Methods in Psychology. New York: McGraw Hill.",
+      "McGuigan. F. J. (2011). Experimental Psychology: Methods of Research. New Jersey: Prentice Hall.",
+      "উজ্জামান, মুহাম্মাদ আকরাম (২০২৩)। পরীক্ষন মনোবিজ্ঞান, ঢাকা: প্রত্যয় পাবলিকেসন্স।",
+      "ছিদ্দিক, আবু বক্কর (২০২৩)। সাধারণ ও পরীক্ষণ মনোবিজ্ঞান, ঢাকা: প্রত্যয় পাবলিকেসন্স।",
+      "সাইফুদ্দীন, কাজী (২০০৮)। পরীক্ষন মনোবিজ্ঞান ও গবেষণা পদ্ধতি, ঢাকা: আবীর পাবলিকেসন্স।",
+      "হক, মোঃ আমিনুল (২০১৯)। সাধারণ মনোবিজ্ঞান ও পরীক্ষণ মনোবিজ্ঞান, ঢাকা: হাসান বুক হাউস।"
+    ]
+  },
+  {
+    "id": "psychology-213405",
+    "departmentId": "psychology",
+    "yearId": "1",
+    "code": "213405",
+    "title": "Statistics in Psychology I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the fundamental principles and techniques of statistics with a focus on their application in psychology. It covers the basic concepts of data collection, classification, graphical representation, and descriptive statistical analysis. Students will learn how to compute and interpret measures of central tendency, variability, skewness, kurtosis, correlation, and regression. The course emphasizes the importance of statistical thinking and its role in psychological research, enabling students to make informed decisions based on data and to interpret psychological phenomena through a quantitative lens.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate a comprehensive understanding of the fundamentals of statistics, including the nature, scope, and types of data, variables, and scales of measurement in psychological research",
+        "mappedPlos": [
+          "PLO4",
+          "PLOS",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze and interpret frequency distributions, measures of central tendency, and variability in psychological data, and apply appropriate statistical tools for data analysis",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO8",
+          "PLO10",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply advanced statistical concepts such as correlation, regression, and transformations in the context of psychological data, demonstrating the ability to select and use the correct statistical methods for analysis",
+        "mappedPlos": [
+          "PLO2",
+          "PLOS",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Critically assess and interpret statistical results in psychology, including the evaluation of skewness, kurtosis, and the appropriateness of statistical measures in research",
+        "mappedPlos": [
+          "PLOS",
+          "PLO8",
+          "PLO10",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction: Nature, scope definition and classification of statistics, Why statistics in psychology, Data and their types, The idea of quantification, scales of measurement, Variable and their types, Nature of psychological research",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "Group Discussion",
+          "Q&A",
+          "Concept Mapping",
+          "Short Quiz"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Symbolic Representation of Data: Advantages of symbol in mathematics, Conventional rules for symbolic representation of data",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Thematic Maps Analysis",
+          "Case Study",
+          "Group Discussion",
+          "Multimedia Demonstration"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Frequency Distribution: Grouping of data, Choosing class intervals, Apparent and true limits of class intervals, Frequency and cumulative frequency distributions, Graphic representation of data: histogram, frequency polygon and cumulative frequency polygon",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Activities",
+          "Practical Demonstrations",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Measures of Central Tendency: What is central tendency? Computing mean, median, and mode, Properties and uses of the three measure of central tendency, When to apply mean, median and mode",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Activities",
+          "Practical Demonstrations",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Measures of Variability: Need to measure variability, Computing range, inter-quartile range, semi-interquartile range, mean deviation, the variance, standard deviation and coefficient of variation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Activities",
+          "Practical Demonstrations",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Measures of Skewness and Kurtosis: Moments about the mean, Positive and negative skewness, Leptokurtic mesokurtic, and platykurtic distribution",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Activities",
+          "Practical Demonstrations",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Correlation: Positive versus negative correlation, linear versus non-linear correlation, low, moderate, strong, and perfect correlation, The scatter diagram, Bivariate correlation: Pearson product-moment correlation, Spearman rank order correlation, Kendall's rank-order correlation, Pearson biserial and point biserial correlations; partial and semi-partial (or part) correlations",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Studies",
+          "Data Analysis Activities",
+          "Group Work"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Regression: Some important information about straight lines, The method of least squares, Assessing the goodness of fit: sum of squares, R and R2, Assessing individual predictors, Types of regressions",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Activities",
+          "Practical Demonstrations",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Score Transformations: The need for transformed/derived scores, Types of transformations: linear transformation-z and T scores, non-linear transformation percentile points and percentile ranks, normalized transformation- stanines, Combining measures from different distributions",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Activities",
+          "Practical Demonstrations",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Blommers, P. & Lindquist, E. F. (1960). Elementary Statistical Methods in Psychology and Education. New Delhi: Book Company.",
+      "Ferguson, G. A. & Takane.Y. (1989). Statistical Analysis in Psychology and Education. NY: McGraw Hill Book Company",
+      "Garrett, H. F. (2012). Statistics in Psychology and Education. Kamla Nagar: Surjeet Publications.",
+      "Guilford, J. P. (1979). Fundamental Statistics in Psychology and Education. NY: McGraw Hill.",
+      "Minium, E. W., King, B. M., & Bear. G. (2004). Statistical Reasoning in Psychology and Education. Singapore: John Wiley & Sons, Inc.",
+      "আহমদ, মোঃ নাজির ও রহমান, মোঃ মিজানুর (২০২১)। মনোবিজ্ঞানে পরিসংখ্যা-১, ঢাকা: প্রত্যয় পাবলিকেশন্স।",
+      "তাহের, মোঃ আবু ও হক, মোঃ আমিনুল (২০২১)। মনোবিজ্ঞানে পরিসংখ্যান, ঢাকা: হাসান বুক হাউস।",
+      "সরকার, বৈদ্যনাথ (২০২৩)। মনোবিজ্ঞানে পরিসংখ্যান প্রথম খণ্ড, ঢাকা: প্রত্যয় পাবলিকেশন্স।"
+    ]
+  },
+  {
+    "id": "psychology-213406",
+    "departmentId": "psychology",
+    "yearId": "1",
+    "code": "213406",
+    "title": "Practical: Introduction to Psychology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course provides hands-on experience in designing, conducting, and analyzing psychological experiments. Students will explore foundational psychological processes through laboratory-based activities focusing on learning, memory, reaction time, attention, motor performance, and sensory perception. The course aims to develop students' practical skills in applying experimental methods and using scientific techniques to study human behavior.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understand and apply the principles of estimating time under both filled and unfilled conditions in experimental settings",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLOS",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Identify and classify different types of variables used in psychological research",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Investigate the role of stimulus orientation in visual short-term memory and its impact on memory retention",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLOS",
+          "PLO8",
+          "PLO9",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Design and conduct basic psychological experiments using appropriate tools and methods",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLOS",
+          "PLO6",
+          "PLO8",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Estimation of time under filled and unfilled conditions",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with Demonstration",
+          "Guided Drawing Practice",
+          "Q/A Session",
+          "Class Discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Effect of feedback on sensory motor performance",
+        "hours": null,
+        "teachingStrategies": [
+          "Group Work",
+          "Hands-on Exercise",
+          "Field Demonstration",
+          "Use of Graph Paper"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Effect of stimulus orientation on visual short-term memory",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "To study the retention as a function of time",
+        "hours": null,
+        "teachingStrategies": [
+          "On-site Task",
+          "Visual Demonstration",
+          "Manual Exercise",
+          "Observation Task"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "To study the effect of division of attention on learning/performance",
+        "hours": null,
+        "teachingStrategies": [
+          "Experimental",
+          "Hands-on Activities",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "To investigate the phenomenon of bilateral transfer of learning",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Experimental",
+          "Class Discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "To compare incidental versus intentional learning.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "To study the effect of natural and emotional word on reaction time.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with Demonstration",
+          "Guided Drawing Practice",
+          "Q/A Session",
+          "Class Discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "To study the role of verbal organization on learning",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Experimental",
+          "Class Discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "To study the effect of retroactive inhibition on paired-associate learning",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with Demonstration",
+          "Guided Drawing Practice",
+          "Q/A Session",
+          "Class Discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [],
+      "exam": {
+        "format": "Marks Distribution: Laboratory Note Book (10 marks), Conduction (20 marks), Report/Script (50 marks), Viva (20 marks)",
+        "experimentMarks": 70,
+        "vivaMarks": 20,
+        "total": 100
+      }
+    },
+    "books": [
+      "Baddeley, A. D. (1986). Working memory. Oxford: Oxford University Press.",
+      "Baddeley, A. D. (2000). The episodic buffer: A new component of working memory? Trends in Cognitive Science 4, 417-423.",
+      "Ebbinghaus, H. (1985). Memory: A Contribution to Experimental Psychology. New York: Colombia University",
+      "Hull, G. L. (1933). The Meaningfulness of 320 selected Nonsense Syllables. Amer J. Psy 45, 730-734.",
+      "রহমান, মো. আবদুর (২০১৪)। উচ্চতর ব্যবহারিক মনোবিজ্ঞান, বগুড়া: প্রকাশিকা সা. রহমান।",
+      "সাহা, নিতাই কুমার (২০১৯)। হাতে কলমে মনোবিজ্ঞান প্রথম খন্ড, ঢাকা: হাসান বুক হাউস।"
+    ]
+  },
+  {
+    "id": "psychology-219901",
+    "departmentId": "psychology",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture, and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity.",
+      "By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation.",
+      "The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities.",
+      "Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "reading",
+          "assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion; From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture; From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation; Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1-4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. Dhaka: University Press Limited.",
+      "Ahmed, R. (1981). The Bengal muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. New York, NY: Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath. (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "psychology-219903",
+    "departmentId": "psychology",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work.",
+      "Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information, Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education, Information Processing Cycle. Classification of Computers, The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices, Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit, Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software; Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Distinguish between Open Source and Proprietary Software.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures and Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation. Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border. Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border. Layout: Page setup, print.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook), Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes. Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDoS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software, Ethics in the digital world.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam-Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages. Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application. Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn,etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML. Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Practical Demos",
+          "Assignments",
+          "Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "psychology-219904",
+    "departmentId": "psychology",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic; Formatting the slides & using different tools; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "1. Use of email; 2. Access information from the internet, use a search engine; 3. Use of virtual drive for collaboration; 4. Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab, Hands-on",
+          "Group Work",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  },
+  {
+    "id": "psychology-212009",
+    "departmentId": "psychology",
+    "yearId": "1",
+    "code": "212009",
+    "title": "Introducing Sociology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed to provide foundational knowledge of sociology as a social science.",
+      "It will explain key concept, principles and perspectives in sociology.",
+      "It will highlight various structural issues like major social institutions, social classes, inequality, population and urbanization.",
+      "Besides this, the course helps the students to develop sociological thinking to understand society and human behavior."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will be demonstrating knowledge about preliminary ideas of sociology",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "They will be informed about the contributions of sociologists",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "They will apply several procedures of scientific social research",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "They will explain various terms of culture and cultural diversity in society",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Students will get knowledge about different types and evolution of society",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will know both about social institutions and various factors which contribute to social stratification and mobility within society",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "They will recognize different social problems of Bangladesh",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO8",
+        "text": "They will be able to analyze the influences of social forces on individual behavior and social change which happens globally",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Definition, Scope and Development of Sociology: Definition of Sociology, Nature and scope of Sociology, Emergence of Sociology, Importance of Sociology as a science, Value freeness of sociology, relation with other scientific subjects",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Founding thinkers and major theoretical perspectives: Auguste Comte, Karl Marx, Herbert Spencer, Emile Durkheim, Max Weber, Functionalist, conflict and",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Major Methods and Techniques of Sociology: Social research, Qualitative and Quantitative techniques, Survey method, Comparative Method, historical method, Scientific method, Case study, FGD, Interviews, Observation, and Experiments. Ethics in social research",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Fieldwork and Group presentation"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Culture, Society and Civilization: Meaning and characteristics of culture, elements of culture and cultural change, Cultural lag, civilization, culture and civilization, community, organization and group",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Evolution and different types of society: Hunting and food gathering society, Horticultural society, Agricultural Society, Industrial society, Primitive communism, Slavery, Feudal, Capital, Socialism, Different types of capitalism, Socialism and modern communism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Social Institutions: Marriage and family, education, religion, economy and state. Characteristics and functions of each institution. Changing nature of institutions in modern society",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Social problems and Inequality: Nature of social problems, Population problem, poverty, unemployment, crime and deviance, corruption, drug addiction, over-urbanization. Social inequality and forms of stratification: caste, class race and gender. Theories of inequality and Social mobility",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Interaction and Social Change: Social interaction and exchange, socialization, Causes of Social Change, theories of Social Change, technology and Social Change, globalization and its impact. Postmodern and postindustrial society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Giddens, A. (2009). Sociology (6th ed.). Cambridge, UK: The Polity Press.",
+      "Goldthorpe, J. E., & Goldthorpe, J. E. (1985). An introduction to sociology. Cambridge, UK.Cambridge, University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Haralambos, M., & Holborn, M. (2013). Sociology: Themes and Perspectives. London, UK: Harper Collins publications.",
+      "Ritzer, G. & Murphy, W. W.(2019). Introduction to sociology. London, UK: SAGE publications.",
+      "Schaefer, R., T. (2012). Sociology: A Brief Introduction (10th ed.). New York, USA: McGraw-Hill.",
+      "Stolley, K. S. (2005). The Basics of Sociology. (1st ed). Boston, USA: Greenwood Press.",
+      "Turner, B. S. (1999). Classical Sociology. (1st ed). London, UK: Sage Publications.",
+      "সেন, রঙ্গলাল (১৯৯৭). বাংলাদেশের সামাজিক স্তরবিন্যাস, (২য় সংস্করণ), ঢাকা, বাংলাদেশ: নিউ এজ পাবলিকেশন।"
+    ]
+  },
+  {
+    "id": "psychology-212109",
+    "departmentId": "psychology",
+    "yearId": "1",
+    "code": "212109",
+    "title": "Introduction to Social Work",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Introductory social work is an allied course for the registered students of respective disciplines. The focal objective of this course is to spread basic knowledge of social work education along with the concept, methods, relationship of social work with other disciplines, practice in different settings and social work as a profession. The course also covers industrial revolution, the philosophical foundations of social work, the development of professional education and its relationship with various religious creeds. Ethical principles and values are also discussed in this course.",
+    "objectives": [
+      "To familiarize students about historical development and associated disciplines of social work;",
+      "To help students able to understand the social work profession and industrial revolution;",
+      "To attain knowledge about major social problems and intervention of social work;",
+      "To introduce students about social work methods, types and practice in different settings;",
+      "To introduce students to research and social research in social work arenas;",
+      "Introduce students to religious and philosophical foundations of social work."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Know about the related concepts and associated disciplines of social work;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Elucidate the international growth and development of social work profession;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate major social problems and social services in Bangladesh;",
+        "mappedPlos": [
+          "PLO7",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Understand the Industrial revolution and its challenges;",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO8",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Know about social work types, methods of social work and social research;",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO6",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Understanding of social philosophy, religions and social work.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO8",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Concepts Relevant to Social Work Practice: Social Work, Social Welfare, Social Value, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Climate Justice, Field Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Class Lectures",
+          "PP Presentations",
+          "Content Analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Associated Disciplines and Their Relations with Social Work: Sociology, Psychology, Economics, Political Science, Law, Journalism, Medical and Public Health, Anthropology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson Plans",
+          "Lectures",
+          "Handouts",
+          "Paraphrasing"
+        ],
+        "clos": [
+          "CLOI"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "a. International Growth and Development of Social Work: UK and USA. b. Social Welfare Practices and Movements in Undivided India and Bangladesh: Traditional Welfare Activities and Charity, Social Reformers and their Movements. c. Evolution of Social Work Education in the Sub-continent and Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Exhibition of Audio-Visual Recordings",
+          "PP Presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Social Work Profession: Profession, Occupation, Social Work as a Profession, Values and Professional Code of Ethics of Social Work, NASW.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Seminar Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Social Problems and Social Services in Bangladesh: Major Social Problems and Intervention of Social Work, Social Work Practice in Govt. Organizations (USS, RSS) and NGOs, Probation and Parole.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Content Analysis",
+          "Visit And Demonstration"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Industrial Revolution (IR): Renaissance, Globalization, Industrialization, Urbanization, Impacts of IR on Society, Facing 4th IR challenges with Communication skill, Analytical Ability, Problem Solving Ability, Digital Literacy and Adaptability; Skills of Social Work, 5th Industrial Revolution and Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Audio-Visual Recordings",
+          "Visit And Demonstration",
+          "symposium"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Types and Methods of Social Work: Types, Green Social Work, Basic and Auxiliary Methods; Concept, Elements, Principles, Significance of Social Work Methods in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Content Analysis",
+          "Seminar presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Research: Research, Research as a Scientific Method, Social Research, Methods, Techniques and Tools of Social Research, Sampling and Its Types, Research Proposal, Importance of Social Research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Reading",
+          "Assignments",
+          "Content Analysis"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Welfare State, Contribution of Major Religions on Social Work and Humanity, Philosophical, Religions and Humanitarian Basis of Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "PP presentations",
+          "Workshop etc. according to pedagogy"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: NASW Press.",
+      "Friedlander, W.A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Houssian, M.N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka: Bangladesh, Anwari publication.",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: USA, Allyn and Bacon.",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey: USA, Prentice Hall.",
+      "ইসলাম, ড. মো. নুরম্নল (২০১৪)। সমাজকর্ম পরিচিতি, ঢাকা: বাংলাদেশ, তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, মো. শহিদুল (২০০৮)। সমাজকর্ম, ঢাকা: বাংলাদেশ, গ্রন্থ কুটির।",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি প্লেটো থেকে মার্ক (২য় সংস্করণ), ঢাকা: বাংলাদেশ, আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন, ঢাকা: বাংলাদেশ, জ্ঞানকোষ প্রকাশনী।",
+      "রহমান, হাবিবুর, দাস, তুলসী, ইসলাম, মো. ফখরম্নল ও ইসলাম, মো. রেজাউল (অনূদিত) (১৯৯৭)। সমাজকর্ম অনুশীলন, ঢাকা: বাংলাদেশ, গতিধারা।"
+    ]
+  },
+  {
+    "id": "psychology-211909",
+    "departmentId": "psychology",
+    "yearId": "1",
+    "code": "211909",
+    "title": "Introduction to Political Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Introduction to Political Science introduces students to the fundamental concepts of state, government, law, rights, and political institutions. The course explores different systems of governance, the role of constitutions, political parties, and public opinion, while linking these with human behavior and social psychology. It helps psychology students understand how political structures influence attitudes, decision-making, and collective action in society.",
+    "objectives": [
+      "To absorb the basic concepts of political organization and their composition, functions and institutional structures;",
+      "To identify various forms of government and organs of the state;",
+      "To identify and explain the central principles, institutions, procedures, and decision-making processes of the political system;",
+      "To evaluate the basic strengths and weaknesses of the political systems of the Western World;",
+      "To give knowledge about the theoretical and practical role of state, their governmental organs and the relationship among legislatures, executives and judiciaries."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "understand the basic concept of political organizations, relations and functions of institutional structure:",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "think critically why countries choose different mechanisms and institutions for governing and why these choices are important;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "develop a sound knowledge about the major concepts, and tools of political science and the relationships among organs of the government and their application in different countries.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introducing Political Science, Definition, Scope, Nature, State and Society, State and Government, Theories of the Origin of State. Fundamental Concepts: Sovereignty, Law, Liberty, Rights, Nation, Nationalism, and Internationalism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Constitution: Definition, Necessity, Methods of Establishing Constitution, Characteristics of a Good Constitution, supremacy of the Constitution, amendment process",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Forms of Government: Democracy and Dictatorship, Parliamentary and Presidential, and Unitary and Federal",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Organs of State: Legislature-Its Importance and Functions, Unicameral and Bi-cameral Legislature, Decline of the Power of the Legislature; Executive Its Importance and Functions, Growing Power of the Executive, Cabinet Dictatorship; Judiciary Its Importance and Functions, Independence of Judiciary, Judicial Review",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Separation of Powers, Representation: Proportional and Majoritarian Representation, and Consociationalism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Political party: Origin and development of Political parties, Coalition Politics, Functions of Pressure Groups, Difference between Political Parties and Pressure Groups, Bureaucracy and Pressure Groups",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Public Opinion: Its Meaning, and Significance State and Civil Society, Governance, Good Governance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ball, A. R. & Peters B. G. (2000). Modern Politics & Government, New York, Seven Bridges Press.",
+      "Islam, M. (2005). Constitutional law of Bangladesh, BILIA, Dhaka.",
+      "James Q. Wilson. (1995). Political Organizations, Princeton, Princeton University Press.",
+      "Josep M. C. (2003). Political Institutions, Oxford, Oxford University Press.",
+      "Laski H. J. (1967). A Grammar of Politics. (5th ed.). New York, Harper Collins Publishers Ltd.",
+      "Lijphart A. (1977). Democracy in Plural Societies: A Comparative Exploration, New Haven, Yale University Press.",
+      "Lijphart A. (2008). Thinking about Democracy: Power Sharing and Majority Rule in Theory and Practice, Abingdon, Routledge.",
+      "March, J.G. & Olsen, J.P. (1989), Rediscovering Institutions: The Organizational Basis of Politics, New York, Free Press.",
+      "Wilson, J. Q. (1995). Political organizations. Princeton University Press."
+    ]
+  },
+  {
+    "id": "psychology-211709",
+    "departmentId": "psychology",
+    "yearId": "1",
+    "code": "211709",
+    "title": "Introduction to Philosophy",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces psychology students to the fundamental questions of philosophy and their relevance to human thought and behavior. It covers key topics such as knowledge, truth, reality, mind-body relation, values, freedom, and the existence of God. The course emphasizes the connection between philosophical reasoning and psychological inquiry. Through lectures, discussions, and debates, students will learn to analyze arguments. It helps psychology students strengthen critical thinking, logical reasoning, and an understanding of the philosophical foundations of human behavior.",
+    "objectives": [
+      "Introduce students to the core areas of philosophy (metaphysics, epistemology, ethics).",
+      "Familiarize students with major philosophical figures and their contributions.",
+      "Develop students' abilities to understand, analyze, and evaluate philosophical arguments.",
+      "Enhance students' critical thinking, reasoning, and communication skills.",
+      "Encourage students to develop their own philosophical perspectives and engage in philosophical discussions."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students should be able to define and explain key philosophical terms and concepts.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Students should be able to identify premises and conclusions in arguments, distinguish different types of arguments, and evaluate their validity and soundness.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Students should be able to apply philosophical methods to analyze problems and develop reasoned positions on philosophical issues.",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Students should be able to formulate their own philosophical perspectives on key issues and support them with reasoned arguments.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Students should be able to participate in philosophical discussions, presenting their views clearly and respectfully, and responding to the arguments of others.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Students should be able to analyze information, identify biases, evaluate evidence, and form well-reasoned judgments.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Students should be able to apply ethical principles to real-world situations and evaluate the ethical implications of different actions and decisions.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO8",
+        "text": "Students should be able to understand the historical development of philosophical ideas and their relationship to broader social and cultural contexts.",
+        "mappedPlos": [
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Origin, nature & scope of philosophy; Philosophy and its related subjects: science, religion, life and common-sense",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Class Discussion",
+          "Reading Assignments"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Epistemological problems: rationalism, empiricism, criticism and intuitionism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Debate",
+          "Group Work"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Object of knowledge: idealism and realism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Analytical Exercises",
+          "Case Study"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Theories of truth: correspondence theory, coherence theory and pragmatic theory",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Critical Analysis"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Concept of space, time and matter; Nature of life: mechanism, vitalism and the concept of emergence",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Question-Answer",
+          "Reflective Writing"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Creation and evolution, theories of evolution: mechanical, teleological, creative and emergent evolution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Multimedia Presentation",
+          "Class Debate"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Theories of reality: monism, dualism and pluralism, idealism and materialism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem-Solving Tasks",
+          "Group Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Nature of mind and mind-body relation. Idea of God: proofs for the existence of God",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Nature of value and its classification: intrinsic and extrinsic value. Freedom of will and immortality of the soul",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Debate",
+          "Argument Analysis"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO6",
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Matin, A. (1968), An outline of philosophy. Mullick Brothers, Dhaka.",
+      "Patrick, G. T. W. (1935), An introduction to philosophy. Houghton Mifflin Company, New York.",
+      "Titus, H. H. (1944), Living issues in philosophy. American Book Company, New York.",
+      "ইসলাম, আনিসুল. (২০০২), জগৎ জীবন দর্শন (২য় সংস্করণ), শিক্ষা প্রকাশনী, ঢাকা।",
+      "ইসলাম, আনিসুল. (২০০২) দার্শনিক সমস্যা ও সমকাল, মৌলী প্রকাশনী, ঢাকা।",
+      "রহমান, এম. মতিউর (২০১৪), দর্শনের চিরায়ত সমস্যা [প্রথম খণ্ড: জ্ঞানতত্ত্ব , অবসর প্রকাশনা সংস্থা, ঢাকা।",
+      "রহমান, এম. মতিউর (২০১৪), দর্শনের চিরায়ত সমস্যা [দ্বিতীয় খণ্ড: পরাতত্ত্ব, অবসর প্রকাশনা সংস্থা, ঢাকা।",
+      "রহমান, এম. মতিউর ও ঢালী, মুহাম্মদ আবুল হাই (২০১০), দর্শনের মূলনীতি, নভেল পাবলিশিং হাউজ, ঢাকা।",
+      "দেব, গোবিন্দ চন্দ্র (১৯৭৫) তত্ত্ববিদ্যাসার, কেন্দ্রীয় বাঙলা উন্নয়ন বোর্ড, ঢাকা।",
+      "বারি, মুহাম্মদ আব্দুর (১৯৮৮), দর্শনের কথা, দিদার পাবলিশিং হাউজ, ঢাকা।",
+      "নুরনবী, মোঃ. (১৯৯০). শনের সমস্যাবলী (৫ম সংস্করণ), লাইব্রেরী, ঢাকা।",
+      "আলম, রশীদুল (১৯৭৯), দর্শনের ভূমিকা (২য় সংস্করণ), সাহিত্য কুটির, বগুড়া।"
+    ]
+  },
+  {
+    "id": "psychology-213207",
+    "departmentId": "psychology",
+    "yearId": "1",
+    "code": "213207",
+    "title": "Introduction to Geography and Environment",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides the basic concept of geography and earth system science with the definition, meaning, nature and scope. The content of the course is also described the astronomical aspects of the earth. After completion of this course students will learn about the universe, galaxy, solar system and the earth along with the understanding of latitude, longitude and global timing.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Able to understand the introduction of geography and environment, and their relations giving emphasis on astronomical knowledge.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Able to describe the creation of Universe, formation of galaxy, Solar System and differences between Earth and other planets in the Solar System",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO7",
+          "PLO8",
+          "PLO10",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Able to explain earth's co-ordination system, global calendar system and its application in the real life.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Able to analyze the Earth's movement (rotation and revolution) and its effects on time, day length, seasons, and illumination.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Able to interpret time zone differences and calendar systems from different cultural and geographic perspectives.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Able to evaluate the interrelationships between environment, society, and geography with emphasis on human-environment interaction.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO7",
+          "PLO8",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Able to collaborate in group activities and demonstrate critical thinking through map reading, timeline analysis, and concept mapping.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Geography and Environment: Meaning, fundamental concepts, scope, nature and branches. The relationship between geography and astronomy",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "short video clips",
+          "concept mapping",
+          "group discussion",
+          "Q&A",
+          "think-pair-share"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Universe: Big-Bang theory, creation of primary elements, formation of galaxy, and stars.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "group activity on cosmic timeline",
+          "guided Q&A"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Solar System: Planets and Satellites, Sun, Earth and Moon.",
+        "hours": null,
+        "teachingStrategies": [
+          "PPT-based lecture",
+          "discussion",
+          "solar system model interpretation",
+          "visual quiz"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Earth System: Form and shape of the earth including oblate and spheroid curvature of the earth. Common centre of gravity. Polar axis and equatorial axis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Diagram demonstration",
+          "3D globe activity",
+          "interactive lecture",
+          "problem-solving"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Earth's Circumference and Area: Latitude and Longitude determination. Prime meridian. Length of latitudes and longitudes. Great circle. Rhumb line.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical mapping task",
+          "group exercise",
+          "case examples",
+          "peer feedback discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Rotation and Revolution: Illumination of the globe. Circle of illumination. Almanac and analema. Length of day and night, and altitude of the sun. Solstices and equinoxes. Twilight types, determination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with animation",
+          "diagram-based demonstration",
+          "almanac analysis",
+          "class discussion"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Time: Longitude and time. Local and standard time, division of the earth according to standard time. Standard time of USA, India and Bangladesh. International Date Line. Calendar-Astronomical, Jewish, Mohammedan, Roman, Julian, Gregorian and World. Time Zone Calculation: Mathematics of Time Zone Calculation. International and Local Time Zones.",
+        "hours": null,
+        "teachingStrategies": [
+          "Timeline construction",
+          "comparative charting",
+          "calendar workshop",
+          "case-based learning"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Environment: Meaning, structure, types and components of Environment; Geography and Environment; Environment and Society, Ecology, Sustainability.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture with PPT",
+          "case study analysis on human-environment interaction"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Adhikari, S. (2011). Fundamentals of geographical thought. Chaitanya Publishing House, Allahabad, India.",
+      "Arny, T., & Schneider, S. E. (1994). Explorations: An introduction to astronomy. Mosby.",
+      "Berry, B. J. L. (1973). A paradigm for modern geography. In R. J. Chorley (ed.), Directions in geography. Methuen, London.",
+      "Broek, J. O. (1965). Geography: Its scope and spirit. Charles E. Merrill, Columbus, Ohio. Branley, F. M. (1975). Astronomy. Thomas Y. Crowell & Co., New York.",
+      "Singh, S. (2001). Environmental geography. Prayag Pustak Bhawan, India.",
+      "Strahler, A. H., & Strahler, A. N. (2006). Introducing physical geography. Wiley."
+    ]
+  },
+  {
+    "id": "psychology-213107",
+    "departmentId": "psychology",
+    "yearId": "1",
+    "code": "213107",
+    "title": "Zoology -I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is an introduction to basic concepts in biology through study of the major lineages of invertebrate with emphasis on the ontogeny, structure, and function of organ systems.",
+      "The students will be able to understand the living organisms with a focus on the animal kingdom and their direct impact on our economy."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Fundamental Knowledge: Explain the scope, levels of biological organization, and foundational zoological concepts with emphasis on animal diversity and phylogeny.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Biodiversity & Taxonomy: Identify and classify major animal phyla and economically significant species using morphological, ecological, and systematic criteria, with focus on Bangladesh's fauna.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Practical Research Skills: Apply field and laboratory techniques to study animal anatomy, life cycles, and biodiversity, including calculations of diversity indices for local ecosystems.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Applied Zoology: Analyze the role of zoology in agriculture, fisheries, and public health, proposing context-specific solutions for Bangladesh.",
+        "mappedPlos": [
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Ethics & Communication: Present scientific findings on animal systems through structured reports or presentations, adhering to ethical guidelines in wildlife research and conservation.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Group-A - 1",
+        "topic": "Introduction to Zoology: Definition and scope of zoology. Foundation of animal life: Level of organization (protoplasmic, cellular, tissue, organ, organ system, organism, species, individual, population, community, fauna, biota, ecosystem, biosphere, biodiversity. Cells: Cell and cell theory, structure and functions of cell organelles. Gametogenesis: Spermatogenesis and oogenesis; placentation. Classification of animals: Animal kingdoms; classification up to phyla based on organization, symmetry, coelom and phylogeny; different taxa, Linnean hierarchy and nomenclature",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Group-A - 2",
+        "topic": "Biodiversity: Concept, types, components, importance and values, bioresources - threats and conservation importance, estimation and calculation process of biodiversity, faunal diversity in Bangladesh",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignments and tutorial sessions"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Group-A - 3",
+        "topic": "Methods of Studying Animals: Survey of aquatic and terrestrial animals; Methods of animal collection, transportation, preservation, identification, description, tagging",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignments"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Group-A - 4",
+        "topic": "Systematics: Identifying characteristics, life cycle, habitats, and economic importance of a. Zooplankton: Radiolarians, foraminiferans, and dinoflagellates, cnidarians, and crustaceans b. Parasitic and vector insects: Fleas, lice, mites, ticks, mosquitoes, and various flies c. Aquatic Insects: Trichoptera, Ephemeroptera, True bugs, Odonata, Plecoptera, Beetles, Caddisflies, Non-biting midges, Coleoptera, Diptera, Dragonflies and damselflies, Mayflies, Stoneflies",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Lab demo and Field visit"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Group B - 1",
+        "topic": "Short study: Diagnostic characteristics and economic importance of the following non-chordates with examples Apicomplexa, Ciliophor, Porifera, Cnidaria, Ctenophora, Platyhelminthes, Gastrotricha, Nematomorpha, Rotifera, Trypanosoma, Leishmania, Amoeba, Monocystis, Nosema, Spongilla, Adamsia, Fasciola, Schistosoma, Convoluta, Diphyllobothrium, Ancylostoma, Enterobius, Wuchereria, Loa, Trichuris, Loligo, Octopus, Mytillus, Sepia, Tubifex, Limulus, Eupagurus, Squilla, moths & butterflies, termite, bugs and bees",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignments"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Group B - 2",
+        "topic": "Descriptive study: Systematic position, habitats, external morphology, organ systems such as digestion, movement, circulation, respiration, excretion, nervous, and reproduction and development; food and feeding habits- a. Phylum Sarcomastigophora: Euglena b. Phylum Ciliophora: Paramecium c. Phylum Porifera: Scypha d. Phylum Cnidaria: Obelia e. Phylum Nematoda: Ascaris f. Phylum Platyhelminthes: Taenia g. Phylum Mollusca: Pila h. Phylum Arthropoda: Prawn i. Phylum Echinodermata: Astropecten j. Phylum Hemichordata: Balanoglossus",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "tutorial sessions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Group B - 3",
+        "topic": "Applied Zoology: a. Introduction to the major fields of Applied Zoology: Entomology, Fisheries, Wildlife Biology, Parasitology and others. b. Agricultural Pests: Major Pests of Rice, Jute, Sugarcane & stored grain. c. Integrated Fish Farming: Types; Poultry, Livestock and Paddy-cum-Fish Culture. d. Poultry farming: g of poultry farming, diseases of poultry and their control, economic importance of poultry and their impacts on socio-economic condition of Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignments and Field visit"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Campbell, N., & Reece, J. (2005). Biology, (7th ed.). 2005, Pearson",
+      "Gaston, K. J., & Spicer, J. I. (2013). Biodiversity: An Introduction (2nd ed.). John Wiley and Sons Inc., New York.",
+      "Hickman, C.P., Keen, S. L., Eisenhour, D.J., Larson. A. & I'Anson, H. (2023). Integrated Principles of Zoology (19th ed.). McGraw-Hill Co. Inc., New York, USA.",
+      "Nigam, H. C. (2013): Biology of Non-chordates. Vishal Publishing Co., India",
+      "Parker, T. J. & Haswell, W. A. (2005): Text Book of Zoology, Vol. I, Macmillan",
+      "Ruppert, E. E., Fox, R. S., & Barnes, R. D. (2006). Invertebrate Zoology (8th ed.). Holt Saunders International edition",
+      "Singla, M., Kaur, A., Sitre, S. R. & Gupta, A. (2023). Applied Zoology and Animal Biotechnology. (1 st ed.). AG Publishing House, India."
+    ]
+  }
+]

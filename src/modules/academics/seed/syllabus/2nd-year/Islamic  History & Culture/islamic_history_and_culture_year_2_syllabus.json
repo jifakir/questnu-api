@@ -1,0 +1,3083 @@
+[
+  {
+    "id": "islamic-history-and-culture-8221651",
+    "departmentId": "islamic-history-and-culture",
+    "yearId": "2",
+    "code": "8221651",
+    "title": "History of the Muslim Rule in Syria, Egypt and North Africa (Fatimids, Ayyubids and Mamluks)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course examines the political, religious, administrative, military, socio-economic, intellectual and cultural history of Muslim rule in North Africa, Egypt and Syria under the Fatimids, Ayyubids and Mamluks. It traces the Fatimid establishment of Cairo and its Ismaili Shiʿi institutions, the Ayyubid restoration of Sunni political authority and the leadership of Salah al-Din during the Crusades, and the emergence of the Mamluk Sultanate and its defence of Egypt and Syria against Mongol and Crusader expansion. Alongside political history, the course considers Islamic institutions, scholarship, education, jurisprudence, Sufism, economy, trade, society, women, minorities, science, art and architecture. Primary sources and modern historiography are used to distinguish historical evidence from interpretation and to develop balanced, critical and evidence-based understanding of the Muslim past.",
+    "objectives": [
+      "The course aims to develop students knowledge and analytical understanding of the emergence, development and decline of the Fatimid, Ayyubid and Mamluk states; examine their political institutions, administration, military systems, economy and society; understand the Islamic intellectual, educational and cultural developments of the period; critically examine the roles of Salah al-Din, Baybars and other major historical figures; analyze Muslim responses to the Crusades and Mongol expansion; assess the contributions of these dynasties to Islamic civilization; and develop competence in interpreting primary sources and constructing evidence-based historical arguments while distinguishing the teachings and institutions of Islam from the historically contingent actions of rulers and political groups."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain the geographical, political, religious and socio-economic background of North Africa, Egypt and Syria and the rise of the Fatimids.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze Fatimid political authority, administration, economy, religious institutions and intellectual-cultural contributions.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Analyze the rise of the Ayyubids, state consolidation under Salah al-Din, and Muslim responses to the Crusades.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze the formation, administration, military organization and political economy of the Mamluk Sultanate.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Evaluate the Muslim response to the Crusades and Mongol expansion and their significance for the wider Islamic world.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Evaluate Islamic scholarship, education, jurisprudence, theology, Sufism, science, literature, architecture, economy and social institutions under the three dynasties.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 7",
+        "text": "Critically interpret primary sources and compare them with modern historiographical interpretations.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 8",
+        "text": "Construct evidence-based historical arguments on selected issues of Fatimid, Ayyubid or Mamluk history.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-2",
+        "topic": "Historical Setting and Rise of the Fatimids: Geography of Maghrib, Egypt and Bilad al-Sham; political conditions after Abbasid decentralization; Tulunids and Ikhshidids; Ismaili daʿwah; Fatimid origins; ʿAbd Allah al-Mahdi; conquest of Egypt; Jawhar al-Siqilli; foundation of Cairo; Fatimid claim to the khilafat and Imamate.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "map study",
+          "timeline",
+          "discussion"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3-4",
+        "topic": "Fatimid State, Administration and Economy: Major Fatimid khalifat political authority; vizierate and bureaucracy; judiciary; provincial administration; military and naval organization; taxation, agriculture and irrigation; Nile economy; coinage; Mediterranean, Red Sea and Indian Ocean trade; relations with Abbasids, Umayyads of al-Andalus and Byzantium.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "institutional analysis",
+          "map/trade-route study"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5-6",
+        "topic": "Fatimid Islam, Society and Civilization: Ismaili doctrine and daʿwah; Sunni–Shiʿi relations; al-Azhar and Dar al-ʿIlm; Quran, Hadith, jurisprudence, theology, philosophy, medicine and astronomy; literature and manuscripts; architecture; Christians and Jews; women and social life; al-Hakim bi-Amr Allah and historical interpretations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Source analysis",
+          "seminar",
+          "visual study"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 6",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "7-8",
+        "topic": "Fatimid Crisis, Decline and Legacy: al-Mustansir; famine and economic crisis; military factionalism; Badr al-Jamali; vizierial government; external pressures; Nur al-Din, Shirkuh and Salah al-Din; abolition of Fatimid rule in 1171; restoration of Sunni institutions; Fatimid legacy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Causal analysis",
+          "lecture",
+          "discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "9-10",
+        "topic": "Rise of the Ayyubids: Ayyubid family; Nur al-Din Zangi; Shirkuh; Salah al-Din; abolition of the Fatimid Khilafat; consolidation of Egypt; unification/coordination of Egypt and Syria; relations with the Abbasid khilafat; administration, military organization and iqtaʿ; wider Ayyubid expansion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "maps",
+          "institutional analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "11-12",
+        "topic": "Salah al-Din and the Crusades: Crusader states; Muslim political fragmentation; Hattin; recovery of Jerusalem in 1187; Third Crusade; Richard I; diplomacy and Treaty of Ramla; military leadership and statecraft of Salah al-Din; Muslim and Western historical representations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Map study",
+          "source comparison",
+          "debate"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "13-14",
+        "topic": "Ayyubid State and Islamic Civilization: Succession after Salah al-Din; al-Adil and al-Kamil; family politics and fragmentation; administration, agriculture, taxation and trade; Sunni madrasas; ulama; Sufism; Qur'an, Hadith and Fiqh; science, medicine and literature; architecture; Christians and Jews; women and dynastic politics; transition to Mamluk rule.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "seminar",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "15-16",
+        "topic": "Rise of the Mamluks: Mamluk institution and military households; recruitment, training and patronage; Shajar al-Durr; Aybak and Qutuz; establishment of the Sultanate in 1250; Bahri and later Burji/Circassian Mamluks; Sultan, amirs, Abbasid khilafat, ulama and bureaucracy; legitimacy and succession.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "institutional analysis",
+          "discussion"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "17-18",
+        "topic": "Baybars and Mamluk Consolidation: Baybars; administrative and military reforms; iqta’ provincial government; restoration of the Abbasid Caliphate in Cairo; relations with Anatolia, Syria, Hijaz and other Muslim powers; Mamluk state-building.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "map study",
+          "presentation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "19-20",
+        "topic": "Mamluks against Mongols and Crusaders: Mongol expansion and fall of Baghdad; Syrian invasion; Battle of ʿAyn Jalut; Qutuz and Baybars; Mamluk–Ilkhanid conflict; defence of Egypt and Syria; campaigns of Baybars and Qalawun; fall of Acre in 1291; end of Crusader political power in the Levant; diplomacy with Europe.",
+        "hours": null,
+        "teachingStrategies": [
+          "Military-map analysis",
+          "source study",
+          "debate"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "21-22",
+        "topic": "Mamluk Administration, Economy and Society: Sultanate and Amirate; military households; iqta and landholding; taxation; agriculture and irrigation; crafts; Cairo, Damascus and Alexandria; Red Sea, Mediterranean and Indian Ocean trade; merchants and artisans; peasants and Bedouins; ulama; Sufis; Christians and Jews; slavery and manumission; women and charitable endowments.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "economic analysis",
+          "case study"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "23-24",
+        "topic": "Islamic Intellectual and Cultural Civilization under the Mamluks: Quran, Hadith, Tafsir, Fiqh and theology; four Sunni madhhabs; madrasas, mosques and libraries; Sufism; Ibn Taymiyyah and religious debates; Ibn Khaldun and historical thought; medicine, astronomy and geography; Arabic literature; manuscripts; calligraphy; Mamluk architecture, urbanism and artistic patronage.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "source and visual analysis",
+          "seminar"
+        ],
+        "clos": [
+          "CLO 6",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "25-26",
+        "topic": "Later Mamluks and Transformation: Bahri and Burji periods; political factionalism; Barquq and later rulers; Timur’s invasion; Damascus and Aleppo; plague, famine and demographic change; agriculture and economic pressures; Portuguese maritime expansion; changing trade routes; debate concerning Mamluk “decline” and resilience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Causal analysis",
+          "historiographical debate"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "27",
+        "topic": "Ottoman Conquest and Historical Legacy: Ottoman–Mamluk rivalry; Marj-i-Dabiq (1516); conquest of Egypt (1517); continuity of Mamluk elites; political, religious, economic and cultural consequences; legacy of Fatimids, Ayyubids and Mamluks in Egypt, Syria, North Africa and the wider Islamic world.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative analysis",
+          "discussion"
+        ],
+        "clos": [
+          "CLO 5",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "28",
+        "topic": "Sources, Historiography and Comparative Assessment: Ibn al-Athir, Ibn Khaldun, al-Maqrizi, Ibn Taghribirdi and other chronicles; biographies, inscriptions, coins, architecture and archaeological evidence; source criticism; Muslim and non-Muslim perspectives; comparison of Fatimid, Ayyubid and Mamluk governance, Islamic institutions, military systems, economy and civilization; formulation of evidence-based historical arguments.",
+        "hours": null,
+        "teachingStrategies": [
+          "Primary-source workshop",
+          "seminar",
+          "student presentation"
+        ],
+        "clos": [
+          "CLO 7",
+          "CLO 8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Hitti, Philip K. (2002). History of the Arabs (10th ed.). New York: Palgrave Macmillan.",
+      "Humphreys, R. Stephen. (1977). From Saladin to the Mongols: The Ayyubids of Damascus, 1193–1260. Albany: State University of New York Press.",
+      "Ibn Khaldun, A. (1958). The Muqaddimah: An Introduction to History (F. Rosenthal, Trans., Vols. 1–3). Princeton University Press.",
+      "Ibn Taghribirdi, J. (2005). History of Egypt, 1382–1469 A.D.: An English Translation of the Chronicles of Ibn Taghribirdi (W. Popper, Trans., Vols. 1–6). University of California Press.",
+      "Irwin, Robert. (1986). The Middle East in the Middle Ages: The Early Mamluk Sultanate, 1250–1382. Carbondale: Southern Illinois University Press.",
+      "Kennedy, Hugh. (2016). The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century (3rd ed.). London: Routledge",
+      "Lev, Yaacov. (1991). State and Society in Fatimid Egypt. Leiden: Brill.",
+      "Levanoni, Amalia. (1995). A Turning Point in Mamluk History: The Third Reign of al-Nasir Muhammad ibn Qalawun (1310–1341). Leiden: Brill.",
+      "Muir, W. The Mamluke or Slave Dynasty Of Egypt, London, 1996",
+      "O’ Leary, De Lacy., History of the Fatimid Khilafat, London, 1923",
+      "Petry, Carl F. (1998). The Cambridge History of Egypt, Volume 1: Islamic Egypt, 640–1517. Cambridge: Cambridge University Press.",
+      "Walker, Paul E. (2002). Exploring an Islamic Empire: Fatimid History and Its Sources. London: I.B. Tauris.",
+      "রহমান, শেখ মুহাম্মদ লুৎফর (২০১৭)। আরব জাতির ইতিহাস (৪র্থ সংস্করণ)। ঢাকা : ফেমাস বুকস।",
+      "রেজা -ই- করিম (১৯৮৯)। আরব জাতির ইতিহাস, বাংলা একাডেমি, ঢাকা।"
+    ]
+  },
+  {
+    "id": "islamic-history-and-culture-8221653",
+    "departmentId": "islamic-history-and-culture",
+    "yearId": "2",
+    "code": "8221653",
+    "title": "History of the Sultanate and Mughal Rule in India (712-1857)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course examines the development of Muslim political authority and civilization in the Indian subcontinent from the Arab conquest of Sindh in 712 to the termination of Mughal sovereignty in 1857. It traces the emergence, consolidation, transformation and decline of the Delhi Sultanate and Mughal Empire while situating them within the wider Islamic, South Asian and global historical contexts. Particular attention is given to political institutions, administration, military organization, judicial and revenue systems, economic networks, society, Islamic scholarship, Sufism, literature, art, architecture, inter-community relations and regional political formations. The course also critically examines the contributions and limitations of individual rulers and institutions, the interaction between Islamic and indigenous traditions, the rise of regional powers, European commercial expansion and the transition to British political dominance. Primary and secondary sources are used to develop evidence-based historical reasoning and to distinguish the principles and institutions of Islam from the historically contingent policies and conduct of particular rulers.",
+    "objectives": [
+      "The course aims to enable students to understand the political evolution of Muslim rule in India from 712 to 1857; analyze the institutions of the Delhi Sultanate and Mughal Empire; evaluate administrative, military, judicial and revenue systems; examine socio-economic, religious, intellectual and cultural developments; assess Muslim interactions with diverse Indian communities and regional powers; analyze the causes of imperial expansion, transformation and decline; understand the transition from Mughal to British political authority; and develop competence in primary-source criticism, historiographical analysis, research and evidence-based historical argumentation."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain the major political developments, dynasties, rulers and turning points in the history of Muslim India from 712 to 1857.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze the administrative, military, judicial, land-revenue and fiscal institutions of the Sultanate and Mughal states.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Analyze the socio-economic, religious, intellectual and cultural transformation of medieval and early-modern India.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Evaluate the causes of the rise, expansion, consolidation, transformation and decline of the Sultanate and Mughal political order.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Critically interpret primary and secondary sources and construct evidence-based historical arguments concerning major controversies in Muslim Indian history.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Assess the contribution of Muslim rule to Indian political institutions, economy, education, scholarship, architecture, literature and cultural heritage.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 7",
+        "text": "Compare Muslim Indian developments with wider Islamic and global historical processes and communicate historical findings effectively.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-2",
+        "topic": "Background and Sources of Muslim India: Scope and historiography; geography and political condition of early medieval India; Arab conquest of Sindh (712); Muhammad b. Qasim; early Muslim settlements; Umayyad and Abbasid connections; cultural and administrative significance; Arabic, Persian, Sanskrit and archaeological sources.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "maps",
+          "source criticism",
+          "discussion"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "3-4",
+        "topic": "Formation of the Delhi Sultanate: Ghurid expansion; Qutb al-Din Aibak; Iltutmish; Razia; Balban; establishment of sovereignty; iqtaʿ; central administration; military organization; relations with regional powers and the Mongols.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "map analysis",
+          "source study"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "5-6",
+        "topic": "Khalji Transformation: Jalal al-Din Khalji; Alauddin Khalji’s expansion; Mongol challenges; market and price regulations; military reforms; land revenue; administrative centralization; Deccan campaigns; debate concerning Alauddin’s state-building.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "source analysis",
+          "seminar"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "7-8",
+        "topic": "Tughlaq Experiments and Sultanate Transformation: Ghiyasuddin Tughlaq; Muhammad bin Tughlaq; capital transfer; token currency; taxation; agricultural policies; administrative experiments; Firuz Shah Tughlaq; irrigation and public works; welfare measures; religious policy; causes of political fragmentation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "document analysis",
+          "debate"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "9-10",
+        "topic": "Later Delhi Sultanate and Regionalization: Sayyids and Lodis; Afghan political traditions; provincial autonomy; Bengal, Gujarat, Malwa, Jaunpur, Bahmani and other regional Sultanates; Ibrahim Lodi; First Battle of Panipat (1526); political and cultural significance of regional Muslim states.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "comparative mapping",
+          "presentation"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 4",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "11-12",
+        "topic": "Babur, Humayun and the Sur Interlude: Babur’s Central Asian background; First Battle of Panipat; Rajput and Afghan challenges; Mughal military methods; Humayun's difficulties; Sher Shah Suri; administrative and revenue reforms; roads, communications and currency; Humayun’s restoration.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative analysis",
+          "maps",
+          "source discussion"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "13-15",
+        "topic": "Akbar and Imperial Consolidation: Expansion and integration; mansabdari; jagirdari; zabt and revenue administration; Todar Mal; provincial government; military organization; Rajput policy; Sulh-i Kul; religious debates; administration of justice; imperial legitimacy; assessment of Akbar’s statecraft.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "institutional analysis",
+          "debate",
+          "primary sources"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "16-17",
+        "topic": "Jahangir and Shah Jahan: Succession and imperial governance; Jahangir’s political and judicial image; Nur Jahan and court politics; Mughal relations with Safavids, Ottomans and Central Asia; Shah Jahan’s administration; Deccan policy; architecture, urbanism and imperial culture; economy and commerce.",
+        "hours": null,
+        "teachingStrategies": [
+          "Source analysis",
+          "visual study",
+          "seminar"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "18-19",
+        "topic": "Aurangzeb and the Mughal Empire: Accession and succession war; imperial expansion; Deccan campaigns; Marathas; Sikh and other regional developments; mansabdari and jagirdari pressures; revenue and military demands; religious and judicial policies; reimposition of jizya; debates over Aurangzeb and the nature of Mughal state and society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Historiographical debate",
+          "primary-source analysis"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "20-21",
+        "topic": "Mughal Administration, Law and Political Institutions: Emperor and sovereignty; central and provincial administration; diwan, mir bakhshi,and other offices; mansabdari and jagirdari; judicial hierarchy; qadi and mufti; Islamic law and imperial regulations; zamindars; land revenue; military structure; strengths and structural tensions of Mughal governance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Institutional analysis",
+          "comparative tables",
+          "source study"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "22-23",
+        "topic": "Society, Economy and Religious Life: Agrarian system; peasants and zamindars; urbanization; crafts and manufacturing; internal and overseas trade; ports and merchants; social classes; women and family; Sufi orders; ulama and madrasas; Muslim–Hindu relations; Sikh, Jain and other communities; Bhakti traditions; religious interaction and accommodation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "economic maps",
+          "discussion",
+          "case studies"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "24",
+        "topic": "Islamic and Indo-Islamic Civilization: Qur’anic and Hadith scholarship; Fiqh and theology; Persian and Arabic literature; Urdu’s development; historiography; education; Sufism; science and medicine; Mughal painting; calligraphy; architecture and garden design; mosques, forts, tombs and cities; Taj Mahal and wider architectural heritage.",
+        "hours": null,
+        "teachingStrategies": [
+          "Visual analysis",
+          "source reading",
+          "presentation"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 6",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "25-26",
+        "topic": "Mughal Transformation and Rise of Regional Powers: Bahadur Shah I and successors; succession politics; administrative and fiscal pressures; Marathas, Sikhs, Jats and Rajputs; Bengal, Awadh and Hyderabad; Afghan interventions; Nadir Shah’s invasion; Ahmad Shah Abdali; changing balance of power and competing explanations of Mughal decline.",
+        "hours": null,
+        "teachingStrategies": [
+          "Historiographical seminar",
+          "maps",
+          "causal analysis"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "27",
+        "topic": "European Expansion and the End of Mughal Sovereignty: Portuguese, Dutch, French and English commercial presence; East India Company; Plassey and Buxar; Diwani of Bengal; Anglo-Mysore and Anglo-Maratha conflicts; Company expansion; changing sovereignty and economy; Mughal emperor under Company authority.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "maps",
+          "documentary analysis"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 6",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "28",
+        "topic": "1857 and the End of the Mughal Era: Political, economic, military and social causes of the Revolt of 1857; Bahadur Shah II; major centres and leadership; Hindu-Muslim participation; British suppression; trial and exile of Bahadur Shah II; abolition of Mughal sovereignty; competing interpretations of 1857; historical legacy of Muslim rule in India.",
+        "hours": null,
+        "teachingStrategies": [
+          "Primary-source workshop",
+          "debate",
+          "research presentation"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5",
+          "CLO 6",
+          "CLO 7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ali, M. A. (2006). The Mughal Nobility under Aurangzeb (Rev. ed.). New Delhi: Oxford University Press.",
+      "Al-Biruni, Abu Raihan., kitab al Hind (Tr.into English by E.C Sachau), 2 Vols.London, 1990",
+      "Chandra, S. (2005). Medieval India: From Sultanat to the Mughals, Part I (1206–1526). New Delhi: Har-Anand Publications.",
+      "Chandra, S. (2005). Medieval India: From Sultanat to the Mughals, Part II (1526–1748). New Delhi: Har-Anand Publications.",
+      "Habib, I. (1999). The Agrarian System of Mughal India (1556–1707) (2nd ed.). New Delhi: Oxford University Press.",
+      "Haleem,Abdul.,History of the Ladhi Sulrans of Delhi and Agra, Dacca, 1961",
+      "Jackson, P. (1999). The Delhi Sultanate: A Political and Military History. Cambridge: Cambridge University Press.",
+      "Prasad,Ishwari. A Short History Of musllim Rule in india, allahbad,1939, Medieval india,Allahabad, 1976",
+      "Lal, k.s., History of the khaljis, Delhi, 1950,Tughlaq Dynasty, Calcutta, 1963",
+      "Richards, J. F. (1993). The Mughal Empire. Cambridge: Cambridge University Press.",
+      "Satish Chandra. (2010). Medieval India: Society, the Jagirdari Crisis, and the Village. New Delhi: Har-Anand Publications.",
+      "আলীম, আ.ক.ম আবদুল (১৯৭৩)। ভারতে মুসলিম রাজত্বের ইতিহাস, ঢাকা: বাংলা একাডেমি",
+      "করিম, আব্দুল (১৯৭৪)। ভারতীয় উপমহাদেশে মুসলিম শাসন, ঢাকা বাংলা একাডেমি,",
+      "ফিরিশতা, আবুল কাসিম হিন্দুশাহ (১৯৭৭)। ভারতে মুসলিম বিজয়ের ইতিহাস (তারিখ-ই-ফিরিশতার বাংলা অনুবাদ,অনুবাদক: মুহাম্মদ শহীদুল্লাহ). ঢাকা: বাংলা একাডেমি"
+    ]
+  },
+  {
+    "id": "islamic-history-and-culture-8221655",
+    "departmentId": "islamic-history-and-culture",
+    "yearId": "2",
+    "code": "8221655",
+    "title": "History of Bengal Up to 1338",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a systematic study of the history of Bengal from prehistoric times to the emergence of an independent Bengal Sultanate in the fourteenth century, with particular attention to the region’s political evolution, state formation, society, economy, religion, intellectual life and cultural development. It examines the major political formations from ancient Bengal through the Mauryas, Guptas, Gauda and Shashanka, Pala and Sena dynasties, and the establishment and consolidation of early Muslim rule. Archaeological, epigraphic, numismatic, literary and foreign sources are critically examined to reconstruct Bengal’s past. The course also explores the development of Buddhism, Hinduism, Jainism and Islam, the expansion of agriculture and trade, the growth of settlements and urban centres, the development of education, literature, art and architecture, and Bengal’s connections with wider South Asian and Islamic networks. Particular emphasis is placed on evidence-based historical interpretation, historiographical debates and the distinction between established historical evidence and later assumptions or narratives.",
+    "objectives": [
+      "The course aims to enable students to develop comprehensive knowledge of Bengal’s political, social, economic, religious, intellectual and cultural history up to 1338; understand the geographical and historical factors influencing Bengal’s state formation; analyze the administrative and socio-economic structures of major dynasties; examine the development and interaction of Buddhism, Hinduism, Jainism and Islam; assess Bengal’s regional and transregional commercial, cultural and political connections; critically evaluate archaeological, epigraphic, numismatic and literary evidence; understand the emergence of Muslim political authority and the transition toward an independent Bengal Sultanate; and develop historical research, source criticism, analytical reasoning and academic communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain the major political, social, economic, religious and cultural developments in Bengal from prehistoric times to the emergence of an independent Bengal Sultanate in the fourteenth century.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze the evolution of state formation, political authority, administration, economy and regional identities under the major kingdoms and dynasties of Bengal.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Evaluate the influence of Buddhism, Hinduism, Jainism, Islam and wider cultural, intellectual and economic interactions on the formation and transformation of Bengal’s society and civilization.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Critically interpret archaeological, epigraphic, numismatic, literary and foreign sources and assess competing historiographical interpretations of early and medieval Bengal.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Construct coherent, evidence-based historical arguments in written and oral forms through the synthesis of primary and secondary sources.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-2",
+        "topic": "Introduction, Geography and Sources of Bengal: Geographical boundaries and physical environment; Bengal Delta; regional divisions; Vanga, Pundra, Gauda, Samatata and Harikela; historiography; archaeological, epigraphic, numismatic, literary and foreign sources; problems of reconstructing early Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "maps",
+          "source analysis",
+          "discussion"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Prehistoric and Protohistoric Bengal: Paleolithic, Mesolithic and Neolithic cultures; Chalcolithic settlements; early agriculture; technology; habitation; major archaeological sites; material culture and environmental adaptation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "archaeological study",
+          "visual analysis",
+          "map work"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Early Bengal in Literary and Foreign Accounts: References to Bengal in Vedic, epic, Puranic, Buddhist and Jain literature; Greek and Roman accounts; Chinese travellers; early political communities; Mahajanapada context; emergence of organized political authority",
+        "hours": null,
+        "teachingStrategies": [
+          "Textual analysis",
+          "seminar",
+          "comparative source study"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "5-6",
+        "topic": "Mauryan and Gupta Bengal: Mauryan political influence; Ashokan context; administration and economy; Gupta expansion; provincial organization; land grants; society; Buddhism and Brahmanism; trade and cultural development; inscriptions and archaeological evidence",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "document analysis",
+          "comparative study"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "7-8",
+        "topic": "Gauda and Shashanka: Emergence of Gauda; Shashanka; political consolidation; relations with Harsha and neighbouring powers; administration; religious policies and historical interpretations; post-Shashanka political fragmentation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "historical debate",
+          "source criticism"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "9-11",
+        "topic": "The Pala Empire: Gopala, Dharmapala, Devapala and successors; imperial expansion; administration; land grants; agrarian economy; trade; Buddhism; Mahayana and Vajrayana traditions; Nalanda, Vikramashila and Somapura; international relations; decline of Pala authority",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "maps",
+          "case study",
+          "source interpretation"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "12-13",
+        "topic": "The Sena Dynasty: Vijayasena, Ballalasena and Lakshmanasena; political organization; administration; landholding; Brahmanical institutions; caste and social structure; religion; literature; education; economic life; causes of decline",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative lecture",
+          "seminar",
+          "presentation"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "14-15",
+        "topic": "Society and Economy of Early Bengal: Agrarian expansion; land grants; village organization; irrigation; agriculture; crafts; internal and maritime trade; ports; merchants; urbanization; social groups; women; labour; coinage and economic evidence",
+        "hours": null,
+        "teachingStrategies": [
+          "Thematic lecture",
+          "source analysis",
+          "quantitative exercises"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "16-17",
+        "topic": "Religion, Education and Intellectual-Cultural Life: Buddhism, Hinduism, Jainism and Tantric traditions; monasteries and temples; Brahmanical institutions; education; philosophy; literature; Sanskrit and regional linguistic development; art; sculpture; architecture; intellectual networks",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "textual analysis",
+          "visual study",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "18-19",
+        "topic": "Turkish Conquest of Bengal: Political condition of Bengal before the conquest; Bakhtiyar Khalji; conquest of Nadia; Lakhnauti; military and political transformation; early Turkish administration; evidence concerning the conquest; historiographical debates",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "map study",
+          "debate",
+          "source criticism"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "20-21",
+        "topic": "Bengal under Delhi Sultanate Authority: Early Turkish governors; administrative organization; Lakhnauti; political instability; Iwaz Khalji; Balban’s intervention; rebellions; relations with Delhi; emergence of regional political autonomy",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "institutional analysis",
+          "maps"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "22-23",
+        "topic": "Emergence of Muslim Society and Culture in Bengal: Muslim settlements; Islamization processes; Sufis and religious networks; ulama; mosques; madrasas; Persian and Arabic influence; agriculture and frontier expansion; interaction with existing communities; social and cultural transformation",
+        "hours": null,
+        "teachingStrategies": [
+          "Source study",
+          "seminar",
+          "case study"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "24-25",
+        "topic": "Economic and Cultural Transformation in Early Medieval Bengal: Expansion of cultivation; riverine frontier; trade routes; ports; coinage; urban centres; crafts; architecture; inscriptions; literary development; Bengal’s connections with North India, Southeast Asia and the wider Islamic world",
+        "hours": null,
+        "teachingStrategies": [
+          "Maps",
+          "numismatic analysis",
+          "archaeological study"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "26",
+        "topic": "Emergence of Political Independence: Decline of effective Delhi control; Fakhruddin Mubarak Shah; Sonargaon; political developments of 1338; Shamsuddin Ilyas Shah and subsequent consolidation; territorial conception of Bengal; administrative independence",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "chronology",
+          "historiographical discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "27-28",
+        "topic": "Historical Assessment: From Ancient Bengal to the Independent Sultanate: Continuity and change; state formation; society and economy; religious and cultural transformation; emergence of Islam; political autonomy; significance of the fourteenth-century transition.",
+        "hours": null,
+        "teachingStrategies": [
+          "Research seminar",
+          "presentation",
+          "synthesis",
+          "discussion"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Dani, A. H. (1992). History of Bangladesh: Early Bengal in regional perspectives (Vol. 1). Asiatic Society of Bangladesh.",
+      "Eaton, R. M. (1993). The rise of Islam and the Bengal frontier, 1204–1760. University of California Press.",
+      "Habib, I. (1963). The agrarian system of Mughal India, 1556–1707. Asia Publishing House.",
+      "Islam, S. (Ed.). (1997). History of Bangladesh (Vols. 1–3). Asiatic Society of Bangladesh.",
+      "Majumdar, R. C. (1943). The history of Bengal (Vol. 1: Hindu period). University of Dacca.",
+      "Majumdar, R. C. (1973). Bangladesher itihas: Prachin jug [History of Bangladesh: Ancient",
+      "Sarkar, j.n,(1953), History of Bengal, Vol-2. Dhaka University, 1953",
+      "মমিন, আব্দুল (সম্পা.) (২০২০)। বাংলাদেশের ইতিহাস, ১ম ও ২য় খণ্ড, আঞ্চলিক পরিপ্রেক্ষিতে আদি বাংলা, ঢাকা,বাংলাদেশ এশিয়াটিক সোসাইটি",
+      "মজুমদার, রমেশ চন্দ্র (১৩৭৭)। বাংলাদেশের ইতিহাস (প্রাচীন যুগ), কলকাতা, বাংলা সন",
+      "মুখোপাধ্যায় সুশীল (১৯৮৪)। ভারতের প্রাচীন ইতিহাস, ২য় খণ্ড, কলকাতা",
+      "রায়, নীহার রঞ্জন.(১৯৪৯)। বাঙ্গালীর ইতিহাস (আদিপর্ব), কলকাতা"
+    ]
+  },
+  {
+    "id": "islamic-history-and-culture-8221657",
+    "departmentId": "islamic-history-and-culture",
+    "yearId": "2",
+    "code": "8221657",
+    "title": "History of Bengal (1338 to 1757)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course examines the political, administrative, economic, social, religious and cultural transformation of Bengal from the emergence of independent Muslim political authority in the fourteenth century to the Battle of Plassey in 1757. It traces the development, consolidation and transformation of the Bengal Sultanate, the Mughal incorporation and administration of Bengal, the rise of the Nawabi system, and the increasing intervention of European trading companies. Particular attention is given to state formation, territorial expansion, administrative and revenue institutions, agrarian development, commerce, urbanization, maritime connections, religious and intellectual life, literature, architecture and material culture. The course critically examines the interaction between Bengal and wider South Asian and global political and commercial networks and evaluates the complex processes that culminated in the loss of effective independent political authority in 1757. Primary and secondary sources, including Persian chronicles, Bengali literary materials, inscriptions, coins, archaeological evidence and European accounts, are used to develop evidence-based historical interpretation.",
+    "objectives": [
+      "Explain the political evolution of Bengal from the emergence of independent political authority in 1338 to the Battle of Plessey in 1757.",
+      "Analyze the administrative, military, judicial, revenue and economic institutions of the Bengal Sultanate, Mughal provincial state and Nawabi administration.",
+      "Evaluate the social, religious, intellectual and cultural transformation of Bengal, including developments in Islam, Sufism, Hindu traditions, literature, education, art and architecture.",
+      "Analyse agrarian expansion, landholding, trade, commerce, textile production, urbanization, maritime connections and Bengal’s integration into regional and global economic networks.",
+      "Evaluate the interaction of Bengal with the Delhi Sultanate, Mughal Empire, neighbouring powers and European commercial companies, and assess the political and economic processes leading to Plessey.",
+      "Critically interpret primary and secondary sources and distinguish historical evidence from later interpretations and historiographical assumptions.",
+      "Construct evidence-based historical arguments through written research, oral presentation, source criticism and comparative historical analysis."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Discuss the major political developments and changing centres of political authority in Bengal between 1338 and 1757.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze the administrative, military, judicial and revenue institutions and the economic structures of Sultanate, Mughal and Nawabi Bengal.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Evaluate the social, religious, intellectual, literary, artistic and architectural developments of medieval and early-modern Bengal.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze and evaluate agrarian expansion, trade, commerce, textile production, urbanization and Bengal’s regional and global economic connections.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 5",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Evaluate the expansion of European commercial and political influence and the internal and external factors that culminated in the Battle of Plassey.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Critically interpret Persian, Bengali and European textual sources, inscriptions, coins, archaeological materials and modern historiography relating to Bengal.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5"
+        ]
+      },
+      {
+        "id": "CLO 7",
+        "text": "Construct coherent, evidence-based historical arguments by synthesizing primary and secondary sources in written and oral forms.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-2",
+        "topic": "Sources, Geography and Historiography of Medieval Bengal: Geographical setting; Bengal Delta; regional divisions; political geography; Persian chronicles; Bengali literature; inscriptions; coins; archaeology; European accounts; historiographical approaches and source criticism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "map analysis",
+          "source workshop",
+          "discussion"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "3-4",
+        "topic": "Emergence of Independent Bengal, 1338–1415: Decline of effective Delhi authority; Fakhruddin Mubarak Shah; Sonargaon; Shamsuddin Ilyas Shah; unification of Bengal; Ilyas Shahi administration; territorial expansion; relations with Delhi and neighbouring states",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "chronology",
+          "maps",
+          "source analysis"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "5-6",
+        "topic": "The Later Ilyas Shahi and Ganesha Interlude: Political instability; Ilyas Shahi restoration; Raja Ganesha; Jalaluddin Muhammad Shah; relations between Muslim political authority and regional elites; political legitimacy; historiographical interpretations",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "debate",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "7-8",
+        "topic": "The Husain Shahi Sultanate, 1494–1538: Alauddin Husain Shah; Nasiruddin Nusrat Shah; territorial expansion; administration; military organization; relations with Assam, Orissa and other neighbouring regions; diplomacy; coinage; political culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "maps",
+          "source study",
+          "seminar"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "9-10",
+        "topic": "Administration, Economy and Urbanization under the Bengal Sultanate: Central and provincial administration; military institutions; judicial arrangements; revenue; landholding; agrarian expansion; coinage; trade; ports; river routes; commercial centres; urbanization; state and economy",
+        "hours": null,
+        "teachingStrategies": [
+          "Institutional analysis",
+          "maps",
+          "quantitative exercises"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "11-12",
+        "topic": "Society, Religion and Culture under the Bengal Sultanate: Social organization; rural society; elites; peasants and occupational groups; Islam; Sufism; mosques and madrasas; Hindu religious traditions; interaction between communities; literature; Persian and Bengali cultural development; education",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "textual analysis",
+          "group discussion",
+          "visual study"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "13-14",
+        "topic": "Art, Architecture and Material Culture of the Bengal Sultanate: Sultanate architecture; Adina Mosque; Sixty Dome Mosque; Choto Sona Mosque; Ekdala and Gaur-Pandua; terracotta and stone ornamentation; inscriptions; coins; distinctive features of Bengal’s Islamic architecture",
+        "hours": null,
+        "teachingStrategies": [
+          "visual presentation",
+          "site-based study"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "15-16",
+        "topic": "Afghan Rule and the Transition to Mughal Bengal: Afghan political authority; Sher Shah and Bengal; Sur administration; Humayun’s intervention; Sulaiman Karrani; Daud Khan Karrani; Mughal-Afghan conflict; Battle of Rajmahal and Mughal conquest",
+        "hours": null,
+        "teachingStrategies": [
+          "Timeline",
+          "map analysis",
+          "comparative lecture"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "17-18",
+        "topic": "Mughal Conquest and Incorporation of Bengal: Akbar’s expansion; Munim Khan; Khan Jahan; Mughal campaigns; Battle of Rajmahal; establishment of Mughal authority; Baro-Bhuiyans; Isa Khan; resistance and accommodation; incorporation of Bengal into the Mughal Empire",
+        "hours": null,
+        "teachingStrategies": [
+          "Maps",
+          "case study",
+          "primary-source analysis",
+          "debate"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "19-20",
+        "topic": "Mughal Administration and Revenue System in Bengal: Subah Bengal; Subahdar; Diwan; Faujdars; Qazis; Kotwals; zamindars; mansabdars; jagirdars; revenue administration; land measurement; agrarian expansion; Mughal administrative integration; Dhaka as provincial capital",
+        "hours": null,
+        "teachingStrategies": [
+          "Institutional diagrams",
+          "lecture",
+          "documentary analysis",
+          "quantitative exercises"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "21-22",
+        "topic": "Economy, Trade and Urban Society under the Mughals: Agriculture; rice production; textiles and muslin; silk; salt; sugar; handicrafts; inland trade; maritime commerce; European merchants; ports; Dhaka, Chittagong, Satgaon, Hugli and Murshidabad; banking and credit; Bengal’s position in the Indian Ocean economy",
+        "hours": null,
+        "teachingStrategies": [
+          "Data",
+          "maps",
+          "case studies"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "23",
+        "topic": "Society, Religion and Culture in Mughal Bengal: Social hierarchy; zamindars; peasants; artisans; merchants; women; Islam and Sufi traditions; Hindu religious traditions; religious institutions; education; Persian and Bengali literature; intellectual life; cultural interaction",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "textual analysis",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "24",
+        "topic": "Architecture, Literature and Cultural Development under Mughal Bengal: Mughal and regional architectural traditions; Lalbagh Fort; Mughal mosques; terracotta temples; architecture of Bishnupur and Bengal; painting; manuscript culture; Bengali literature; Persian literary culture; cultural patronage",
+        "hours": null,
+        "teachingStrategies": [
+          "Visual analysis",
+          "presentations",
+          "comparative study"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 6",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "25-26",
+        "topic": "Nawabi Bengal, 1717–1757: Murshid Quli Khan; transfer of political centre to Murshidabad; Shuja-ud-Din; Sarfaraz Khan; Alivardi Khan; administrative and revenue reforms; Maratha incursions; regional autonomy; economy and military organization; European settlements and privileges",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "maps",
+          "source criticism",
+          "seminar"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "27-28",
+        "topic": "European Commercial Expansion and the Battle of Plassey, 1757: Portuguese, Dutch, English, French and Danish commercial presence; factories and settlements; European competition; East India Company; farmans and commercial privileges; political intervention; Siraj-ud-Daulah; Calcutta crisis; conspiracy and Mir Jafar; Battle of Plassey; immediate consequences; historiographical interpretations; transition toward Company political dominance",
+        "hours": null,
+        "teachingStrategies": [
+          "Debate",
+          "research presentation",
+          "historiographical assessment"
+        ],
+        "clos": [
+          "CLO 5",
+          "CLO 6",
+          "CLO 7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Akhtaruzzaman, M. (2009). Society and urbanization in medieval Bengal. Asiatic Society of Bangladesh.",
+      "Ahmed, R. (Ed.). (2012). Banglapedia: National Encyclopedia of Bangladesh (2nd ed.). Asiatic Society of Bangladesh.",
+      "Eaton, R. M. (1993). The Rise of Islam and the Bengal Frontier, 1204–1760. University of California Press.",
+      "Habib, I. (1963). The Agrarian System of Mughal India. Asia Publishing House.",
+      "Karim, A. (2007). History of Bengal: Muslim Period (1200–1757). Academic Publishers.",
+      "Marshall, P. J. (1987). Bengal: The British Bridgehead. Cambridge University Press.",
+      "Ray, A. K. (1979). The Sultanate of Bengal (1204–1576). Firma KLM.",
+      "Richards, J. F. (1993). The Mughal Empire. Cambridge University Press",
+      "Sarkar, J. (1948). History of Bengal (Vol. II). University of Dhaka.",
+      "রহিম, এম এ (১৯৯৪), বাংলার মুসলমানদের ইতিহাস, ১৭৫৭-১৯৪৭। ঢাকা, আহমদ পাবলিশিং হাউস",
+      "হাদিউজ্জামান, সৈয়দ (২০২০)। বাংলাদেশের ইতিহাসচর্চার ধারা: ইতিহাসবিদ মুহম্মদ আবদুর রহিম, ঢাকা, ইসলামিক ফাউন্ডেশন (গবেষণা বিভাগ)"
+    ]
+  },
+  {
+    "id": "islamic-history-and-culture-8222059",
+    "departmentId": "islamic-history-and-culture",
+    "yearId": "2",
+    "code": "8222059",
+    "title": "Sociology of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course is designed to provide students with a comprehensive and analytical understanding of Bangladeshi society as a historically evolved, culturally diverse and continuously changing social system. It examines the interaction of historical forces, social institutions, family and kinship, religion and culture, population dynamics, rural and urban transformation, agrarian and industrial structures, class and inequality, education, migration, politics, governance, crime and social change. Particular attention is given to the effects of colonialism, the Pakistan period, the Language Movement, the Liberation War, globalization, urbanization, technological transformation and contemporary socioeconomic change.",
+    "objectives": [
+      "The course aims to enable students to connect sociological concepts and theories with the lived realities of Bangladesh, critically assess social problems and institutions, appreciate cultural and ethnic diversity, and develop evidence-based analytical, communicative, collaborative and research-oriented skills relevant to national development."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain the historical development, basic characteristics, institutions and structural features of Bangladeshi society.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze population dynamics, family, kinship, religion, culture, socialization and identity formation in Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Examine and evaluate rural transformation, urbanization, agrarian relations, industrialization, migration, employment and socioeconomic change.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze and assess social stratification, inequality, poverty, gender relations, ethnic diversity and changing social classes in Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Evaluate political institutions, governance, education, crime, social control and contemporary social problems using relevant sociological concepts and theories.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Apply sociological perspectives, empirical information and collaborative learning to interpret contemporary Bangladeshi society and communicate evidence-based conclusions.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-3",
+        "topic": "Chapter 1: Sociological Background and Historical Context: The physical and environmental factors shaping village society; Impact of British Colonialism, the internal colonialism of the Pakistan era, the Language Movement, and the Liberation War",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Timeline Mapping",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "4-6",
+        "topic": "Chapter 2: Population Dynamics and Ethnicity: Population composition including age-sex ratios, marital status, literacy rates, and labor force distribution; Patterns of fertility, mortality, migration, and national population control policies; Cultural profile and societal roles of different ethnic groups in Bangladesh",
+        "hours": null,
+        "teachingStrategies": [
+          "Demographic Data Analysis",
+          "Case Studies on Migration",
+          "Documentary Screening"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "7-10",
+        "topic": "Chapter 3: Socialization, Family, Culture, and Identity: Evolution and changing structures of marriage, divorce, family configurations, and kinship ties; Nature of socialization, religious beliefs, rituals, language groups, and local cultural patterns; Dilemmas of cultural identity, modernization, globalization of culture, and cultural dependency",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflective Essays",
+          "Small Group Debates",
+          "Peer-to-Peer Dialogue"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 5",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "11-13",
+        "topic": "Chapter 4: Macroeconomic Structure and Industrialization: Overview of farm and non-farm economic activities and the complexities of agrarian transformation; Industrial growth patterns, the expansion of the working class/underclass, and the role of the informal economy; Global workforce migration and its role in fostering a remittance-reliant economy",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture-Discussion",
+          "Economic Report Reviews",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "14-17",
+        "topic": "Chapter 5: Rural Society and Urbanization: Land tenure mechanisms and rural class stratifications; Power Dynamics: Traditional rural community systems, conflict resolution bodies, and social hierarchies (Samaj, Salish, and Patron-Client networks); Dynamics and challenges surrounding rural-to-urban domestic migration",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-Playing (Salish system)",
+          "Guest Speaker Lectures",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "18-20",
+        "topic": "Chapter 6: Social Inequality, Class Structure, and Poverty: Dimensions of systemic social, income, gender, ethnic, and status inequalities; Middle Class & Poverty: The growth, socio-economic nature, and traits of the emerging middle class alongside historical and current poverty trends",
+        "hours": null,
+        "teachingStrategies": [
+          "Critical Literature Review",
+          "Comparative Analysis",
+          "Student Presentations"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "21-23",
+        "topic": "Chapter 7: Politics, State, and Governance: Structural nature of the state, civil bureaucracy, and political partie; Prevailing political culture, institutional governance issues, and the structural setup of local government bodies",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar Presentations",
+          "Case Studies on Governance",
+          "Group Brainstorming"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "24-28",
+        "topic": "Chapter 8: Crime, Education, and Social Control: Prevailing patterns of crime, penal frameworks, correctional philosophies, policing styles, and civil society's role in crime prevention; Primary, secondary, and higher education systems; institutional expansion, enrollment/dropout patterns, and curriculum updates; Class variations in education access, social mobility channels, educational policies, systemic barriers, and comprehensive course synthesis",
+        "hours": null,
+        "teachingStrategies": [
+          "Panel Discussions",
+          "Policy Critique Workshops",
+          "Collaborative Projects"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4",
+          "CLO 6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2002). Bangladesh at the threshold of the twenty-first century. Asiatic Society of Bangladesh.",
+      "Chowdhury, A. (1982). Agrarian social relations and rural development in Bangladesh. Oxford & IBH Publishing.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Rahman, A. (1986). Bangladesher krishi kathamo [Agricultural structure of Bangladesh]. University Press Limited.",
+      "Siddiqui, K. (2000). Jagatpur. University Press Limited."
+    ]
+  },
+  {
+    "id": "islamic-history-and-culture-8222159",
+    "departmentId": "islamic-history-and-culture",
+    "yearId": "2",
+    "code": "8222159",
+    "title": "Social Work Practice",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides an introductory and comprehensive understanding of Social Work as a knowledge-based, value-oriented and practice-focused discipline. It introduces students to the fundamental concepts, principles, values, ethics, historical development and contemporary fields of Social Work practice in Bangladesh and global context. The course highlights Social Work as an emerging profession in Bangladesh and examines its applications in hospitals, government social welfare programs, NGOs, community settings, probation and correctional services. It also explores major social problems and social services, basic Social Work methods and skills, social research, climate justice, sustainable development, and the implications of the Fourth and Fifth Industrial Revolutions and Artificial Intelligence for Social Work. Through field-based learning, students will develop basic communication, analytical, problem-solving, digital, AI-assisted and employability skills relevant to contemporary society and public and private service sectors.",
+    "objectives": [
+      "Introduce students to the fundamental concepts, principles, values, ethics, scope and contemporary relevance of Social Work",
+      "Provide students with a brief understanding of the historical emergence and development of Social Work in Bangladesh and the global context, and its evolution as an emerging profession",
+      "Familiarize students with major fields of Social Work practice in Bangladesh, including hospitals, government social welfare services, NGOs, community settings, probation and correctional services",
+      "Develop students’ ability to understand and respond to contemporary social problems through basic Social Work methods, communication, helping, advocacy, networking, problem-solving, climate justice and sustainable development perspectives",
+      "Develop awareness of the implications of the Fourth and Fifth Industrial Revolutions, Artificial Intelligence and digital transformation for Social Work practice, professional development and employment",
+      "Develop students’ basic research, field-based and employability skills through evidence-based learning, responsible use of AI tools, field observation, teamwork, communication, analytical reasoning and reflective practice."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain the fundamental concepts, principles, values, ethics, scope, and historical foundations of Social Work, Social Welfare, and related social development practices.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Describe and analyze the emergence, development, and contemporary practice of Social Work in Bangladesh and the global context.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Analyze major social problems, social services, Social Work interventions, basic methods, research approaches, and emerging social risks from individual, community, and societal perspectives.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply basic Social Work knowledge, communication, helping, advocacy, networking, and problem-solving skills to contemporary social issues and field-based situations.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Evaluate and develop personal digital, AI-assisted, analytical, communication, teamwork, adaptability, and employability skills to respond effectively to the challenges of the Fourth and Fifth Industrial Revolutions.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Develop evidence-informed and socially responsible responses to social problems, climate vulnerability, social inequality, and sustainable development challenges through Social Work perspectives.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 6",
+          "PLO 7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-3",
+        "topic": "Chapter 1: Basic concepts and Issues relating to Social Work: Social Work, Social Welfare, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Relevancy to social work with allied disciplines.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "short case analysis",
+          "classroom discussion",
+          "real-life examples from Bangladesh"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "4-6",
+        "topic": "Chapter 2: Social Work: Global and Bangladesh Perspective: Origin and evolution of Social Work; major stages of development in the UK and USA, social reform, reformers and humanitarian movements in undivided India; Development of Social Work in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "timeline activity",
+          "visual presentation",
+          "comparative discussion",
+          "documentary/video-based learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "7-8",
+        "topic": "Chapter 3: Social Work Profession and Its Practice: Profession, occupation, characteristics of a profession; Social Work as an emerging profession in Bangladesh: problem and prospects, probation, parole and correctional services, counselling and positive parenting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "practitioner interaction",
+          "role play",
+          "field-based examples",
+          "problem-based learning"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "9-10",
+        "topic": "Chapter 4: Social Problems and Social Services in Bangladesh Concept, characteristics, major social problems in Bangladesh and its interventions, social policy and planning for social problem mitigation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "case analysis",
+          "group discussion",
+          "service-mapping exercise",
+          "short presentations"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "11-13",
+        "topic": "Chapter 5: Social Work Methods and Skills: Types, methods and practicing skills in Social Work; rapport building, advocacy, networking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "role play",
+          "simulation",
+          "peer learning",
+          "skills practice",
+          "case exercises"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "14-16",
+        "topic": "Chapter 6: Industrial Transformation and Emerging Technologies: Renaissance, Industrial Revolution, globalization; 4th IR and emerging social risks; AI and Social Work; digital literacy, analytical ability; communication; problem-solving; adaptability; ethical use of AI; 5th IR and need of human-centered technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "AI-assisted learning",
+          "digital tools demonstration",
+          "scenario analysis",
+          "group problem-solving",
+          "presentation"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "17-19",
+        "topic": "Chapter 7: Climate Justice and Sustainable Development: Climate change and justice; migration and livelihood insecurity; community resilience; Sustainable Development Goals (SDGs), Social Work responses to climate-related problems, Green Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "community mapping",
+          "SDG activity",
+          "problem-solving exercise",
+          "field observation"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "20-22",
+        "topic": "Chapter 8: Social Research and AI Tools: Social Research: types, methods, techniques and tools; sampling, qualitative and quantitative data; research proposal; ethics in research; basic use of AI tools in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Mini research exercise",
+          "questionnaire design",
+          "sampling exercise",
+          "data interpretation",
+          "AI/digital demonstration",
+          "group assignment"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "23-25",
+        "topic": "Chapter 9: Social Work Practice and Field-Based Learning: Social Work practice in hospital, GO and NGOs, field work, report writing; presentation and teamwork.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field visit (mandatory)",
+          "observation",
+          "structured field notes",
+          "interview with practitioner/ service provider",
+          "reflective report",
+          "group presentation",
+          "viva/field assessment"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "26-28",
+        "topic": "Chapter 10: Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Practice of Welfare State in Bangladesh, Religions and Humanitarian Basis of Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "short case analysis",
+          "classroom discussion",
+          "real-life examples from Bangladesh"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: NASW Press.",
+      "Dominelli, L. (2012). Green social work: From environmental crises to environmental justice. Polity Press",
+      "Friedlander, W.A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Houssian, M.N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka: Bangladesh, Anwari publication.",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: USA, Allyn and Bacon.",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey: USA, Prentice Hall.",
+      "ইসলাম, ড. মো. নুরুল (২০১৪)। সমাজকর্ম পরিচিতি। তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, মোঃ শহিদুল এবং হাসান, মো. খালিদ। (২০২৫)। সমাজকর্ম পরিচিতি। মাইলস্টোন পাবলিকেশন্স।",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি প্লেটো থেকে মার্ক (২য় সংস্করণ)। আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন। জ্ঞানকোষ প্রকাশনী।",
+      "রহমান, হাবিবুর, দাস, তুলসী, ইসলাম, মো. ফখরুল ও ইসলাম, মো. রেজাউল (অনূদিত) (১৯৯৭)। সমাজকর্ম অনুশীলন। গতিধারা।"
+    ]
+  },
+  {
+    "id": "islamic-history-and-culture-8222259",
+    "departmentId": "islamic-history-and-culture",
+    "yearId": "2",
+    "code": "8222259",
+    "title": "Bangladesh Economy",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces the students about the structure, performance, and policy management of the Bangladesh economy, with emphasis on how economic decisions are shaped by, and in turn shape, political and administrative processes. It begins with an overview of macroeconomic trends in growth, savings, and investment before moving into the fiscal, monetary, and external sectors that underpin national economic management. Particular attention is given to the agriculture and industrial sectors, the role of state-owned enterprises, and the ongoing shift toward private sector-led development. The course also examines employment, wages, and poverty trends alongside government efforts in human development and social protection, and closes with a look at infrastructure, environmental challenges, and Bangladesh's climate vulnerability. Rather than treating economics as a technical subject in isolation, the course consistently draws out its political dimensions: budget-making as a political act, regulatory reform as a contest of interests, and development planning as a reflection of governance priorities. By the end, students should be able to follow Bangladesh's economic policy debates with confidence and understand economic performance as part of the larger picture of governance.",
+    "objectives": [
+      "Build a working understanding of Bangladesh's macroeconomic structure, growth performance, and the institutional framework within which economic policy is formulated and implemented.",
+      "Examine the role and performance of the agriculture, industrial, and external sectors in Bangladesh's development, along with the government policies that shape them.",
+      "Assess the fiscal and monetary management practices of Bangladesh, including public revenue and expenditure, taxation, budgetary management, banking, and financial sector reforms.",
+      "Analyze trends in employment, wages, prices, and poverty in Bangladesh, and evaluate the effectiveness of government programs addressing these areas.",
+      "Develop the ability to critically connect Bangladesh's economic performance with questions of governance, public policy, and political decision-making, so that economic issues can be read through a political science lens."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Demonstrate a clear and working understanding of Bangladesh's macroeconomic performance, national income, savings, and investment trends, and the institutional structure guiding economic policy.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze the contribution, performance, and challenges of the agriculture, industrial, and external (trade) sectors to Bangladesh's overall economic development.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Evaluate the fiscal and monetary management systems of Bangladesh, including public finance, taxation, budgetary practices, banking, and financial sector reforms.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 5",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Assess trends in employment, wages, prices, and poverty in Bangladesh, along with the design and effectiveness of related government programs.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 4",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Critically appraise the political economy dimensions of Bangladesh's development policy, linking economic outcomes with governance, planning, and public administration.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4",
+          "PLO 6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-3",
+        "topic": "Chapter 1: Overview of the Bangladesh Economy: growth performance, savings and investment trends, and the institutional and policy framework guiding macroeconomic management, including the medium-term macroeconomic framework and ongoing reform programs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "discussion on recent Bangladesh Economic Review data"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "4-7",
+        "topic": "Chapter 2: National Income and Price Trends: sector-wise growth of GDP, savings and investment; consumer price index and inflation; wage trends, labor force, employment, overseas employment, and remittances.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "data reading exercises",
+          "class discussion"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8-10",
+        "topic": "Chapter 3: Fiscal Policy and Public Finance Management: government receipts and tax management, revenue collection, public expenditure and the Annual Development Programme, budget balance and financing, and public debt management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "case-based discussion",
+          "budget document review"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "11-14",
+        "topic": "Chapter 4: Monetary Management and Financial Market Development: monetary policy, money and credit situation, the banking and non-banking financial sector, interest rate movements, financing of agriculture, industry and SMEs, and capital market development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion",
+          "guided reading assignments"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "15-19",
+        "topic": "Chapter 5: The External Sector: world trade scenario, export and import policy, tariff structure, Bangladesh's position in the WTO and regional trade arrangements, balance of payments, exchange rate policy, and foreign exchange reserves.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "20-21",
+        "topic": "Chapter 6: Agriculture, Industry and State-Owned Enterprises: management of food grain production and agricultural credit; growth and performance of the manufacturing sector and SMEs; the production, financial performance, and reform of state-owned enterprises.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "sector case studies",
+          "group presentations"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "22-23",
+        "topic": "Chapter 7: Power, Energy, Transport, Communication and Human Development: power generation and transmission, transport and communication infrastructure, and human development outlays covering education, health, women and children's affairs, and social welfare.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "24-26",
+        "topic": "Chapter 8: Poverty Alleviation, Private Sector Development and Environment: poverty trends and reduction strategies, employment generation programs, a private-investment-friendly environment, privatization and public-private partnership, and environmental and climate change challenges facing Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "thematic assignments",
+          "policy debate"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "27-28",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture and open discussion"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bangladesh Bank. (Current issue). Annual report. Dhaka, Bangladesh: Bangladesh Bank.",
+      "Islam, Nurul. (2003). Making of a nation, Bangladesh: An economist's tale. Dhaka, Bangladesh: University Press Limited.",
+      "Islam, S. M. Mujahidul. (Latest edition). Bangladesh economy. Dhaka, Bangladesh: Bangladesh Publishers.",
+      "Khan, Akbar Ali. (1996). Discovery of Bangladesh. Dhaka, Bangladesh: University Press Limited.",
+      "Mahmud, Wahiduddin (Ed.). (n.d.). Bangladesh's development experience: Some selected issues. Dhaka, Bangladesh: University Press Limited.",
+      "Ministry of Finance, Government of Bangladesh. (Latest edition). Bangladesh economic review. Dhaka, Bangladesh: Finance Division.",
+      "Sen, Binayak, & Ali, Zaidi. (Eds.). (n.d.). Bangladesh development studies (Journal, current issues). Dhaka, Bangladesh: Bangladesh Institute of Development Studies (BIDS).",
+      "Sobhan, Rehman. (2016). Untranquil recollections: Nation building in post-liberation Bangladesh. New Delhi, India: SAGE Publications.",
+      "অর্থ মন্ত্রণালয়, গণপ্রজাতন্ত্রী বাংলাদেশ সরকার। (২০২৫)। বাংলাদেশ অর্থনৈতিক সমীক্ষা। ঢাকা: অর্থ বিভাগ।",
+      "ইসলাম, রিজওয়ানুল। (২০১৫)। উন্নয়ন ভাবনায় কর্মসংস্থান ও শ্রমবাজার। ঢাকা: ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "ইসলাম, রিজওয়ানুল। (২০২৩)। উন্নয়নের অর্থনীতি। ঢাকা: ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "উল্লাহ, মাহবুব। (২০০৩)। বাংলাদেশ অর্থনীতি। ঢাকা: বাংলাদেশ পাবলিশার্স।",
+      "খান, আকবর আলী। (২০২০)। দারিদ্র্যের অর্থনীতি: অতীত, বর্তমান ও ভবিষ্যৎ। ঢাকা: প্রথমা প্রকাশন।",
+      "বায়েস, আবদুল ও হোসেন, মাহবুব। (২০১৩)। গল্পে গল্পে অর্থনীতি। ঢাকা: এ এইচ ডেভেলপমেন্ট পাবলিশিং হাউজ।",
+      "মুহাম্মদ, আনু। (২০১০)। অর্থশাস্ত্র পরিচয়। ঢাকা: সংহতি প্রকাশন।",
+      "রহমান, রুশিদান ইসলাম। (২০১২)। বাংলাদেশের অর্থনীতি ও উন্নয়ন। ঢাকা: সাহিত্য প্রকাশ।"
+    ]
+  },
+  {
+    "id": "islamic-history-and-culture-8241661",
+    "departmentId": "islamic-history-and-culture",
+    "yearId": "2",
+    "code": "8241661",
+    "title": "Islamic Economic System",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the fundamental principles, institutions and practices of the Islamic economic system. It examines the Qur’anic and Sunnah-based foundations of economic life, the Islamic conception of ownership, wealth, production, consumption, trade, labour, markets, finance and distribution. Particular attention is given to prohibition of riba, gharar and maysir, zakat, waqf, inheritance, charitable institutions, ethical markets and the relationship between individual economic freedom and social responsibility. The course also examines the historical development of Islamic economic institutions and their contribution to Muslim societies, followed by an assessment of contemporary Islamic banking, Islamic finance, takaful, sukuk, Islamic microfinance and other emerging institutions. Students will critically compare Islamic economic principles with conventional economic approaches and evaluate their relevance to contemporary economic challenges, including poverty, inequality, financial instability and sustainable development.",
+    "objectives": [
+      "The course aims to develop students knowledge of the foundations and principles of Islamic economics; explain the Qur’anic, Prophetic and classical foundations of Islamic economic thought; analyze Islamic approaches to ownership, production, consumption, trade and distribution; evaluate zakat, waqf and inheritance as mechanisms of social and economic justice; examine the prohibition of riba, gharar and maysir; understand Islamic banking and contemporary Islamic financial institutions; compare Islamic and conventional economic systems; and develop the ability to interpret economic information and construct evidence-based arguments concerning Islamic economic issues."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain the philosophical, ethical, Qur’anic and Prophetic foundations of the Islamic economic system.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze Islamic concepts of ownership, wealth, production, consumption, labour and market exchange.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Analyze the principles and economic implications of zakat, waqf, sadaqah and the Islamic law of inheritance.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Evaluate the Islamic prohibition of riba, gharar and maysir and distinguish their implications from conventional financial practices.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Evaluate Islamic approaches to trade, market regulation, pricing, competition, public welfare and economic justice.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Analyze the development and operation of Islamic banking, Islamic finance, takaful, sukuk and Islamic microfinance.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 7",
+        "text": "Interpret selected economic and financial data and critically compare Islamic economic institutions with conventional economic models.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 5",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 8",
+        "text": "Construct evidence-based arguments and policy recommendations concerning the application of Islamic economic principles to contemporary economic problems.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-2",
+        "topic": "Introduction to Islamic Economics: Meaning and scope of Islamic economics; economy and economic activity in Islam; objectives of Islamic economic life; relationship between Islam, ethics and economics; distinctive features of Islamic economics; sources of Islamic economic principles.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Qur’an and Hadith-based discussion",
+          "conceptual analysis"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "3-4",
+        "topic": "Foundations of Islamic Economic Thought: Qur’anic principles of wealth and economic activity; Sunnah; Islamic jurisprudence; maqasid al-shari‘ah; justice, moderation and social responsibility; development of Islamic economic thought; contributions of classical Muslim scholars.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "source analysis",
+          "seminar",
+          "discussion"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5-6",
+        "topic": "Ownership, Wealth and Property in Islam: Concept of ownership; Allah as ultimate owner; individual and public ownership; private property; lawful and unlawful wealth; acquisition and use of property; economic freedom and social responsibility; protection of property.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "textual analysis",
+          "comparative discussion"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "7-8",
+        "topic": "Production, Labour and Entrepreneurship: Islamic principles of production; factors of production; labour and dignity of work; wages; contracts; entrepreneurship; profit; productivity; prohibition of exploitation; business ethics; partnership and cooperation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "case study",
+          "discussion",
+          "problem-based learning"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Consumption and Islamic Economic Ethics: Lawful and unlawful consumption; moderation; avoidance of extravagance and waste; consumer responsibility; ethical consumption; environmental responsibility; balance between material and spiritual welfare.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "case study",
+          "discussion"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "10-11",
+        "topic": "Islamic Market and Trade System: Principles of lawful trade; market freedom; mutual consent; fair dealing; honesty and transparency; hoarding; monopoly; fraud and deception; price manipulation; market supervision; hisbah; role of the muhtasib.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "source analysis",
+          "historical case study",
+          "debate"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "12-13",
+        "topic": "Zakat and Redistribution of Wealth: Meaning and objectives of zakat; eligible assets; nisab; zakatable wealth; categories of beneficiaries; collection and distribution; zakat and poverty reduction; redistribution; zakat institutions in contemporary society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "numerical exercises",
+          "case study",
+          "data analysis"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "14-15",
+        "topic": "Waqf, Sadaqah and Social Welfare: Concept and historical development of waqf; types of waqf; economic functions of waqf; sadaqah and charitable giving; education, healthcare and public welfare; institutional management; contemporary waqf and development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "historical analysis",
+          "case study",
+          "presentation"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "16-17",
+        "topic": "Islamic Inheritance and Distribution of Wealth: Qur’anic foundations of inheritance; heirs and shares; principles of fara’id; distribution of estates; prevention of concentration of wealth; economic and social implications; comparison with selected conventional approaches.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "problem-solving",
+          "numerical exercises",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "18-19",
+        "topic": "Riba, Gharar and Maysir: Meaning and forms of riba; Qur’anic prohibition; riba al-nasi’ah and riba al-fadl; concept of gharar; maysir and qimar; rationale for prohibition; contemporary financial applications; debate concerning interest and Islamic finance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Qur’an and Hadith analysis",
+          "case study",
+          "structured debate"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "20-21",
+        "topic": "Islamic Contracts and Modes of Finance: Bay‘, murabaha, mudarabah, musharakah, salam, istisna‘, ijarah and qard; risk-sharing; asset-backed transactions; contractual principles; applications in contemporary finance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "contract analysis",
+          "case study",
+          "comparative exercise"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "22-23",
+        "topic": "Islamic Banking and Financial Institutions: Concept and evolution of Islamic banking; Islamic banks and financial institutions; deposit and investment mechanisms; Shariah governance; profit-and-loss sharing; Islamic banking operations; opportunities and challenges.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "institutional analysis",
+          "case study",
+          "presentation"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "24-25",
+        "topic": "Contemporary Islamic Finance: Sukuk; takaful; Islamic capital markets; Islamic investment funds; Islamic microfinance; fintech and digital Islamic finance; Shariah-compliant investment; contemporary regulatory issues.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "financial-product analysis",
+          "data interpretation",
+          "seminar"
+        ],
+        "clos": [
+          "CLO 6",
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "26",
+        "topic": "Islamic Economics, Poverty, Inequality and Development: Poverty and inequality in Islamic thought; economic justice; zakat and redistribution; social security; human welfare; development and maqasid al-shari‘ah; sustainable development; Islamic approaches to contemporary economic problems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "comparative analysis",
+          "case study",
+          "policy discussion"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5",
+          "CLO 8"
+        ]
+      },
+      {
+        "unit": "27-28",
+        "topic": "Islamic and Conventional Economics: Comparative Assessment and Contemporary Prospects: Islamic and conventional economic assumptions; market and state; interest and risk-sharing; ownership and distribution; welfare and development; strengths and limitations; contemporary relevance of Islamic economics; prospects and challenges in Muslim countries including Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative analysis",
+          "seminar",
+          "student presentation",
+          "policy workshop"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5",
+          "CLO 7",
+          "CLO 8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chapra, M. U. (1992). Islam and the economic challenge. Islamic Foundation.",
+      "Chapra, M. U. (2000). The future of economics: An Islamic perspective. Islamic Foundation.",
+      "Chapra, M. U. (2014). Morality and justice in Islamic economics and finance. Edward Elgar Publishing.",
+      "Iqbal, Z., & Mirakhor, A. (2011). An introduction to Islamic finance: Theory and practice (2nd ed.). John Wiley & Sons.",
+      "Mannan, M. A. (1983). Islamic economics: Theory and practice: A comparative study. Sh. Muhammad Ashraf Publishers.",
+      "Naqvi, S. N. H. (1994). Islam, economics, and society. Kegan Paul International.",
+      "Siddiqi, M. N. (1981). Muslim economic thinking: A survey of contemporary literature. International Centre for Research in Islamic Economics, King Abdul Aziz University.",
+      "Usmani, M. T. (2001). An introduction to Islamic finance. Kluwer Law International.",
+      "রহমান, হ. (১৯৮২)। ইসলামের অর্থনৈতিক ব্যবস্থা (আবদুল আওয়াল, অনুবাদ)। ইসলামিক ফাউন্ডেশন।",
+      "মান্নান, এম. এ. (১৯৮৩)। ইসলামী অর্থনীতি, তত্ত্ব ও প্রয়োগ। ইসলামিক রিসার্চ ব্যুরো।",
+      "হামিদ, এম. এ. (১৯৯৯)। ইসলামী অর্থনীতি। রাজশাহী বিশ্ববিদ্যালয়।"
+    ]
+  },
+  {
+    "id": "islamic-history-and-culture-8221662",
+    "departmentId": "islamic-history-and-culture",
+    "yearId": "2",
+    "code": "8221662",
+    "title": "Viva-voce (Islamic History and Culture)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-voce is a comprehensive oral examination designed to evaluate students’ overall academic achievement, subject knowledge, communication skills, critical thinking ability, and professional competence acquired in the Islamic History and Culture Program. After the completion of written examinations, this course provides students with an opportunity to demonstrate their understanding of the core areas of Islamic History and Culture including Islamic civilization. The examination also assesses students’ ability to explain Islamic cultural concepts clearly, apply knowledge of Islamic History in practical contexts, analyze academic questions critically, and demonstrate ethical values, confidence, and readiness for higher studies and professional life.",
+    "objectives": [
+      "Evaluate students’ knowledge of major areas of Islamic History and Culture through oral examination.",
+      "Assess students’ understanding of the Islamic history, civilization, and Islamic culture.",
+      "Develop students’ communication skills, confidence, and ability to present Islamic Historical concepts effectively.",
+      "Evaluate students’ analytical thinking and ability to relate Islamic culture to contemporary social issues.",
+      "Assess students’ professional attitude, ethical values, and problem-solving ability.",
+      "Prepare students for higher education, research, professional interviews, and career development related to Islamic History and Culture."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate comprehensive knowledge of fundamental concepts, principles, and practices of Islamic History and Culture.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and analyze major themes related to the Islamic History and Culture",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Communicate Islamic culture clearly and confidently through effective oral presentation.",
+        "mappedPlos": [
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze contemporary issues using Islamic culture, and academic approaches.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate critical thinking, professional ethics, leadership qualities, and decision-making skills.",
+        "mappedPlos": [
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Show readiness for higher studies, research, professional development, and lifelong learning.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO7",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "islamic-history-and-culture-8221171",
+    "departmentId": "islamic-history-and-culture",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "islamic-history-and-culture-8226601",
+    "departmentId": "islamic-history-and-culture",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "islamic-history-and-culture-8226602",
+    "departmentId": "islamic-history-and-culture",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

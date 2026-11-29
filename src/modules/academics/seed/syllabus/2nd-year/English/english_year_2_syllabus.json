@@ -1,0 +1,1926 @@
+[
+  {
+    "id": "english-8221151",
+    "departmentId": "english",
+    "yearId": "2",
+    "code": "8221151",
+    "title": "Introduction to Drama",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to drama as a major literary genre and theatrical form through selected representative plays from Greek, English, Irish, African, Bengali, and Islamic/Sufi traditions. It develops students' understanding of the origins, forms, conventions, techniques, and critical principles of drama while emphasizing the relationship between dramatic texts and theatrical performance. The course begins with the origins of drama, major dramatic genres, elements of dramatic structure, and Aristotle's theory of tragedy. Particular emphasis is placed on Sophocles' Antigone as a foundational Greek tragedy. The play is studied in relation to law and morality, individual conscience and state authority, family and citizenship, gender and power, divine and human law, political authority, and tragic conflict. The course subsequently examines Shakespearean comedy through As You Like It, modern British social drama through Shaw's Arms and the Man, African/postcolonial drama through Soyinka's The Lion and the Jewel, and English Restoration comedy through Aphra Behn's The Rover. Through close reading, comparative analysis, discussion, presentation, dramatic reading, and selected performance activities, students develop the ability to interpret drama as both literary text and performance.",
+    "objectives": [
+      "Understand the origin, development, genres, and conventions of drama.",
+      "Identify and analyze major elements and techniques of drama.",
+      "Apply basic dramatic theories, particularly Aristotle's theory of tragedy.",
+      "Analyze selected plays in their historical, social, and cultural contexts.",
+      "Compare dramatic traditions across different cultures and periods.",
+      "Develop critical reading, discussion, presentation, and performance skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the origin, development, major concepts, principles, and fundamental ideas related to the course topics.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the major theories, concepts, and principles of the subject area with appropriate examples.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze important texts, concepts, issues, and elements by examining structure, characteristics, relationships, and significance.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Critically examine different perspectives, arguments, and ideas in relation to social, cultural, ethical, and theoretical contexts.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Compare different concepts, theories, traditions, or practices and identify similarities, differences, and their significance.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Introduction to Drama: Meaning and nature of drama; drama as literature and performance; origins of drama; theatre and society; tragedy, comedy, tragicomedy, farce, melodrama, problem play, symbolic and allegorical drama; elements of drama: plot, character, dialogue, conflict, setting, theme, action, spectacle and stagecraft.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "discussion",
+          "textual examples"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-7",
+        "topic": "Aristotle - Poetics: tragedy; plot; character; hamartia; peripeteia; anagnorisis; catharsis; dramatic irony; chorus; Greek theatre and its conventions; Sophocles and the Theban tradition.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "close reading",
+          "discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 8-11",
+        "topic": "Sophocles - Antigone: Sophocles and Greek tragedy; Theban background; plot and structure; Antigone and Creon; divine law and human law; individual conscience and state authority; family and citizenship; burial and religious obligation; political power; gender and patriarchy; Ismene; Haemon; Tiresias; Eurydice; Chorus; dramatic irony; symbolism; tragic conflict; hubris; suffering and recognition; Antigone as tragedy; contemporary interpretations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "close reading",
+          "group discussion",
+          "role play",
+          "scene reading"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 12-16",
+        "topic": "William Shakespeare - As You Like It: Elizabethan theatre; Shakespearean comedy; plot and comic structure; Forest of Arden; disguise and identity; gender; love and marriage; nature and society; Rosalind; Orlando; Celia; Jacques; Touchstone; humor, wit, wordplay, songs, and dramatic techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "close reading",
+          "dramatic reading",
+          "discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 17-20",
+        "topic": "G. B. Shaw - Arms and the Man: British drama; realism and social criticism; comedy of ideas; anti-romanticism; war and heroism; love and marriage; class and social hierarchy; characterization; satire, irony, wit, and paradox.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "debate",
+          "textual analysis"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 21-24",
+        "topic": "Aphra Behn - The Rover: About the writer, and the historical, social, and literary contexts of Restoration comedy and British theatre.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "close reading",
+          "textual analysis"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 25-28",
+        "topic": "Wole Soyinka - The Lion and the Jewel: African drama; Nigerian cultural context; tradition and modernity; colonial influence; Lakunle, Sidi, Baroka and social order; power; marriage; cultural identity; Yoruba performance traditions; music, dance, ritual, humor and satire.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "group discussion",
+          "performance-oriented analysis"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Abrams, M. H., & Harpham, G. G. (2015). A glossary of literary terms (11th ed.). Cengage Learning.",
+      "Aristotle. (1996). Poetics (M. Heath, Trans.). Penguin Books.",
+      "Brockett, O. G., & Hildy, F. J. (2013). History of the theatre (10th ed.). Pearson.",
+      "Brown, J. R. (Ed.). (1995). The Oxford illustrated history of theatre. Oxford University Press.",
+      "Goldhill, S. (1986). Reading Greek tragedy. Cambridge University Press.",
+      "Pavis, P. (1998). Dictionary of the theatre: Terms, concepts, and analysis (C. Shantz, Trans.). University of Toronto Press.",
+      "Shakespeare, W. (2008). As you like it (A. Brissenden, Ed.). Oxford University Press.",
+      "Shaw, G. B. (2003). Plays pleasant. Penguin Books.",
+      "Soyinka, W. (1963). The lion and the jewel. Oxford University Press.",
+      "Styan, J. L. (1960). The elements of drama. Cambridge University Press."
+    ]
+  },
+  {
+    "id": "english-8221153",
+    "departmentId": "english",
+    "yearId": "2",
+    "code": "8221153",
+    "title": "Romantic Poetry",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the major poets and poetic achievements of the English Romantic Age. It explores Romanticism as a literary, cultural, and intellectual movement that emerged in response to the Enlightenment and the Industrial Revolution. Through a close reading of the prescribed poems of William Blake, William Wordsworth, Samuel Taylor Coleridge, Lord Byron, Percy Bysshe Shelley, and John Keats, students examine Romantic concepts such as imagination, nature, emotion, freedom, revolution, the supernatural, beauty, and poetic creativity. The course emphasizes literary appreciation, critical analysis, comparative interpretation, and the enduring influence of Romantic poetry on English and world literature. It also introduces students to selected Bangladeshi scholars and critical responses to Romantic poetry.",
+    "objectives": [
+      "Explain the historical, social, political, and literary background of the English Romantic Age.",
+      "Analyze the themes, imagery, symbolism, language, and poetic techniques of the prescribed Romantic poems.",
+      "Critically evaluate the philosophical, aesthetic, and political ideals of Romanticism.",
+      "Compare the literary contributions and poetic styles of the major Romantic poets.",
+      "Apply literary theories and critical approaches in interpreting Romantic poetry.",
+      "Develop analytical, communication, and research skills through close reading."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Describe the historical background, literary characteristics, and major ideas of English Romanticism.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret the themes, imagery, symbolism, language, and poetic techniques of the prescribed Romantic poems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Critically examine Romantic concepts such as imagination, nature, liberty, revolution, beauty, and the supernatural.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze the poetic styles, philosophical outlooks, and literary contributions of the major Romantic poets.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Develop literary interpretations effectively and conduct independent literary inquiry using appropriate academic resources with intellectual integrity.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Introduction to the Romantic Age: Historical, social, political, and literary background; French Revolution; Industrial Revolution; Reaction against Neoclassicism; Characteristics of Romanticism; Romantic theory of poetry; Nature, imagination, emotion, and individualism; Introduction to the influence of Romanticism on English studies and selected Bangladeshi literary criticism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "multimedia presentation",
+          "discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-8",
+        "topic": "William Blake: Songs of Innocence and of Experience; Close reading of 'Introduction', 'The Lamb', 'The Chimney Sweeper', 'The Nurse\\'s Song', 'Holy Thursday' (Songs of Innocence); 'Introduction', 'The Tyger', 'The Chimney Sweeper', 'The Nurse\\'s Song', 'Holy Thursday', and 'London' (Songs of Experience).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "close textual reading",
+          "seminar",
+          "discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 9-12",
+        "topic": "William Wordsworth: 'Intimations of Immortality from Recollections of Early Childhood' and 'Tintern Abbey'.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "textual analysis",
+          "discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 13-16",
+        "topic": "Samuel Taylor Coleridge: 'The Rime of the Ancient Mariner' and 'Dejection: An Ode'.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "seminar",
+          "student presentation"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 17-20",
+        "topic": "George Gordon Byron: Don Juan (Canto I).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "discussion",
+          "group presentation"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 21-24",
+        "topic": "Percy Bysshe Shelley: 'To a Skylark' and 'Ode to the West Wind'.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "seminar",
+          "comparative discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 25-28",
+        "topic": "John Keats: 'Ode on a Grecian Urn', 'Ode to a Nightingale', and 'To Autumn'.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "textual analysis",
+          "seminar"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Abrams, M. H. (1971). The mirror and the lamp: Romantic theory and the critical tradition. Oxford University Press.",
+      "Blake, W. (2008). Songs of innocence and of experience (R. N. Essick, Ed.). Oxford University Press.",
+      "Byron, G. G. (2008). Don Juan. Penguin Classics.",
+      "Coleridge, S. T. (2005). The rime of the ancient mariner and other poems. Dover Publications.",
+      "Rahman, A. (2012). Romantic poetry: An analytical study. Khan Brothers & Company.",
+      "Roe, N. (Ed.). (2005). Romanticism: An Oxford guide. Oxford University Press.",
+      "Shelley, P. B. (2006). Shelley's poetry and prose (2nd ed., D. H. Reiman & N. Fraistat, Eds.). W. W. Norton & Company.",
+      "Wordsworth, W. (2008). Selected poems (S. Gill, Ed.). Penguin Classics."
+    ]
+  },
+  {
+    "id": "english-8221155",
+    "departmentId": "english",
+    "yearId": "2",
+    "code": "8221155",
+    "title": "History of English Literature",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive survey of the historical development of English literature from the Old English period to the Postmodern Age. It examines the major literary periods, socio-political, religious, and cultural movements, and the evolution of literary genres and critical ideas that have shaped English literature. The course introduces students to the representative writers, major literary works, and distinctive characteristics of each period while exploring the relationship between literature and historical change. It also provides a brief overview of the study and teaching of English literary history in Bangladesh to enhance students' contextual understanding.",
+    "objectives": [
+      "Explain the chronological development of English literature from the Early English period to the Postmodern Age.",
+      "Identify the historical, social, political, religious, and cultural contexts influencing different literary periods.",
+      "Analyze the major literary characteristics, genres, movements, and representative authors of each age.",
+      "Compare the literary developments and transitions between successive periods of English literature.",
+      "Evaluate the contribution of major writers and literary movements to English literary tradition.",
+      "Develop historical, analytical, communication, and research skills through the study of literary history."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the historical development and defining characteristics of the major periods of English literature.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the relationship between historical events, literary movements, and representative authors across different literary periods.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate the literary, cultural, and intellectual contributions of major writers and literary movements.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Compare the characteristics, themes, and literary developments of successive periods in English literature.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Communicate historical and literary knowledge effectively through academic discussion, presentation, and independent research.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Early and Middle English Period: Historical background; Anglo-Saxon England; Norman Conquest; Old English literature; Middle English literature; religious writings; romances; mystery and morality plays; development of the English language.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "timeline analysis",
+          "discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-6",
+        "topic": "Age of Chaucer: Fourteenth-century England; social and political background; Geoffrey Chaucer; Chaucer's contribution to English poetry; contemporary writers including William Langland and John Gower.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "textual illustration",
+          "discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Reformation Period: Renaissance Humanism; Protestant Reformation; printing press; Thomas More; Thomas Wyatt; Henry Howard, Earl of Surrey; development of prose and poetry; religious and intellectual changes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "seminar"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 9-12",
+        "topic": "Renaissance: Elizabethan, Jacobean and Puritan Ages; Renaissance ideals; flourishing of drama; Shakespeare, Marlowe, Ben Jonson, Bacon, Donne, Milton; Metaphysical poetry; Cavalier poets; Puritan literature.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "comparative discussion",
+          "presentation"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 13-15",
+        "topic": "Restoration Period: Historical background; Restoration drama: Comedy of Manners; John Dryden; Samuel Butler; John Bunyan; emergence of literary criticism and satire.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "seminar"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 16-18",
+        "topic": "Neoclassical Age: Age of Pope and Johnson; Enlightenment; reason and order; satire; Alexander Pope; Jonathan Swift; Daniel Defoe; Samuel Richardson; Henry Fielding; Samuel Johnson; rise of the novel.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 19-21",
+        "topic": "Romantic Age: Historical background; French Revolution; Romantic Movement; William Blake, Wordsworth, Coleridge, Byron, Shelley, Keats; Romantic prose and criticism; imagination, nature, and individualism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-24",
+        "topic": "Victorian Age: Industrial Revolution; social reform; Victorian poetry and fiction; Tennyson, Browning, Arnold, Dickens, Thackeray, George Eliot, Hardy, Ruskin, Carlyle; realism and moral concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "seminar"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 25-27",
+        "topic": "Modern and Postmodern Ages: Modernism; World Wars; Modern poetry, drama, and fiction; Yeats, Eliot, Joyce, Woolf, Lawrence, Beckett; Postmodernism; Pinter, Angela Carter, Julian Barnes; major literary characteristics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "student presentation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Comparative review of all literary periods; continuity and change in English literary history; revision through literary timelines and thematic comparison; student seminar and examination preparation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Review session",
+          "preparation activity"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Abrams, M. H., & Greenblatt, S. (Eds.). (2018). The Norton anthology of English literature (11th ed.). W. W. Norton & Company.",
+      "Barnard, R. (2003). A short history of English literature (3rd ed.). Blackwell Publishing.",
+      "Carter, R., & McRae, J. (2016). The Routledge history of literature in English: Britain and Ireland (3rd ed.). Routledge.",
+      "Daiches, D. (1994). A critical history of English literature (Vols. 1-4). Mandarin.",
+      "Ford, B. (Ed.). (1974-1978). The New Pelican guide to English literature (Vols. 1-9). Penguin Books.",
+      "Hussain, S. S. (1984). Engraji Shahityer Itihash. Friend's Book Corner.",
+      "Long, W. J. (2006). English literature: Its history and its significance for the life of the English-speaking world. Maple Press.",
+      "Peck, J., & Coyle, M. (2012). A brief history of English literature (2nd ed.). Palgrave Macmillan.",
+      "Sampson, G. (1970). The concise Cambridge history of English literature (3rd ed.). Cambridge University Press.",
+      "Sanders, A. (2004). The short Oxford history of English literature (3rd ed.). Oxford University Press."
+    ]
+  },
+  {
+    "id": "english-8221157",
+    "departmentId": "english",
+    "yearId": "2",
+    "code": "8221157",
+    "title": "Postcolonial Literature",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the major themes, theories, and literary expressions of postcolonial literature through selected African and South Asian texts. It examines the cultural, political, linguistic, and psychological consequences of colonialism and explores issues such as identity, nationhood, language, hybridity, resistance, migration, memory, displacement, and decolonization. Through the study of Ngũgĩ wa Thiong'o's essay, the poetry of Derek Walcott, Amitav Ghosh's The Shadow Lines, Begum Rokeya's 'Sultana's Dream', and Niaz Zaman's 'Didima's Necklace', students develop critical perspectives on colonial and postcolonial experiences. The course also introduces key postcolonial theoretical concepts and provides a brief comparative discussion of postcolonial literary studies in Bangladesh.",
+    "objectives": [
+      "Explain the historical background and theoretical foundations of postcolonial literature.",
+      "Analyze the prescribed literary texts using major postcolonial concepts and critical approaches.",
+      "Evaluate the representation of colonialism, nationalism, identity, language, migration, and cultural resistance.",
+      "Compare African and South Asian postcolonial literary traditions and their shared concerns.",
+      "Apply postcolonial literary theories in the interpretation of literary texts.",
+      "Develop analytical, communication, and research skills through critical literary inquiry."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the historical background, key concepts, and major theories of postcolonial literature.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze postcolonial themes, literary techniques, and cultural representations in the prescribed texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Critically evaluate issues of colonialism, identity, language, nationalism, migration, and resistance from postcolonial perspectives.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Compare African and South Asian postcolonial literary traditions and examine their relevance in contemporary literary studies.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Communicate critical interpretations effectively and conduct independent literary inquiry using appropriate scholarly resources.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Introduction to Postcolonial Literature: Colonialism and imperialism; emergence of postcolonial studies; decolonization; major concepts including identity, hybridity, mimicry, otherness, nationalism, diaspora, migration, language, and resistance; overview of major postcolonial theorists; brief introduction to postcolonial literary studies in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "discussion",
+          "multimedia presentation"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-8",
+        "topic": "Ngũgĩ wa Thiong'o: Life and literary contribution; The Language of African Literature; language and identity; linguistic imperialism; decolonizing the mind; cultural nationalism; literature and resistance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "textual analysis",
+          "seminar"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 9-13",
+        "topic": "Derek Walcott: Life and literary background; close reading of 'A Far Cry from Africa' and 'Ruins of a Great House'; colonial violence; identity crisis; history; memory; hybridity; race; postcolonial poetic language and imagery.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "close reading",
+          "discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 14-18",
+        "topic": "Amitav Ghosh: Life and literary career; The Shadow Lines; partition; nationalism; borders; memory; migration; identity; communal violence; history and imagination; narrative technique; postcolonial South Asia.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "textual analysis",
+          "seminar"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 19-23",
+        "topic": "Begum Rokeya - 'Sultana's Dream': About the writer, several historical, social, and literary contexts, Colonial Bengal and Early Feminism, social reform movements etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative discussion",
+          "student presentation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 24-28",
+        "topic": "Niaz Zaman - 'Didima's Necklace': About the writer, the historical & cultural context of the then Bangladesh, characteristics of Postcolonial Fiction, Feminist Realism and Domestic Fiction etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "review session",
+          "presentation"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ashcroft, B., Griffiths, G., & Tiffin, H. (1989). The empire writes back: Theory and practice in post-colonial literatures. Routledge.",
+      "Ashcroft, B., Griffiths, G., & Tiffin, H. (Eds.). (1995). The post-colonial studies reader. Routledge.",
+      "Ashcroft, B., Griffiths, G., & Tiffin, H. (2013). Post-colonial studies: The key concepts (3rd ed.). Routledge.",
+      "Childs, P., & Williams, P. (1997). An introduction to post-colonial theory. Longman.",
+      "Ghosh, A. (2005). The shadow lines. Ravi Dayal/Penguin Books India.",
+      "Gilbert, H., & Tompkins, J. (1996). Post-colonial drama: Theory, practice, politics. Routledge.",
+      "King, B. (Ed.). (1998). New national and post-colonial literatures: An introduction. Clarendon Press.",
+      "Loomba, A. (2015). Colonialism/Postcolonialism (3rd ed.). Routledge.",
+      "Nayar, P. K. (2008). Postcolonial literature: An introduction. Pearson Longman.",
+      "Ngũgĩ wa Thiong'o. (1986). Decolonising the mind: The politics of language in African literature. James Currey.",
+      "Soyinka, W. (1965). The road. Oxford University Press.",
+      "Thieme, J. (2003). Post-colonial studies: The essential glossary. Arnold.",
+      "Walcott, D. (1986). Collected poems: 1948-1984. Faber & Faber."
+    ]
+  },
+  {
+    "id": "english-8222159",
+    "departmentId": "english",
+    "yearId": "2",
+    "code": "8222159",
+    "title": "Social Work Practice",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an introductory and comprehensive understanding of Social Work as a knowledge-based, value-oriented and practice-focused discipline. It introduces students to the fundamental concepts, principles, values, ethics, historical development and contemporary fields of Social Work practice in Bangladesh and global context. The course highlights Social Work as an emerging profession in Bangladesh and examines its applications in hospitals, government social welfare programs, NGOs, community settings, probation and correctional services. It also explores major social problems and social services, basic Social Work methods and skills, social research, climate justice, sustainable development, and the implications of the Fourth and Fifth Industrial Revolutions and Artificial Intelligence for Social Work. Through field-based learning, students will develop basic communication, analytical, problem-solving, digital, AI-assisted and employability skills relevant to contemporary society and public and private service sectors.",
+    "objectives": [
+      "Introduce students to the fundamental concepts, principles, values, ethics, scope and contemporary relevance of Social Work.",
+      "Provide students with a brief understanding of the historical emergence and development of Social Work in Bangladesh and the global context, and its evolution as an emerging profession.",
+      "Familiarize students with major fields of Social Work practice in Bangladesh, including hospitals, government social welfare services, NGOs, community settings, probation and correctional services.",
+      "Develop students' ability to understand and respond to contemporary social problems through basic Social Work methods, communication, helping, advocacy, networking, problem-solving, climate justice and sustainable development perspectives.",
+      "Develop awareness of the implications of the Fourth and Fifth Industrial Revolutions, Artificial Intelligence and digital transformation for Social Work practice, professional development and employment.",
+      "Develop students' basic research, field-based and employability skills through evidence-based learning, responsible use of AI tools, field observation, teamwork, communication, analytical reasoning and reflective practice."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, principles, values, ethics, scope, and historical foundations of Social Work, Social Welfare, and related social development practices.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Describe and analyze the emergence, development, and contemporary practice of Social Work in Bangladesh and the global context.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze major social problems, social services, Social Work interventions, basic methods, research approaches, and emerging social risks from individual, community, and societal perspectives.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply basic Social Work knowledge, communication, helping, advocacy, networking, and problem-solving skills to contemporary social issues and field-based situations.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate and develop personal digital, AI-assisted, analytical, communication, teamwork, adaptability, and employability skills to respond effectively to the challenges of the Fourth and Fifth Industrial Revolutions.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Develop evidence-informed and socially responsible responses to social problems, climate vulnerability, social inequality, and sustainable development challenges through Social Work perspectives.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Chapter 1: Basic concepts and Issues relating to Social Work: Social Work, Social Welfare, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Relevancy to social work with allied disciplines.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "short case analysis",
+          "classroom discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 4-6",
+        "topic": "Chapter 2: Social Work: Global and Bangladesh Perspective: Origin and evolution of Social Work; major stages of development in the UK and USA, social reform, reformers and humanitarian movements in undivided India; Development of Social Work in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "timeline activity",
+          "visual presentation",
+          "comparative discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Chapter 3: Social Work Profession and Its Practice: Profession, occupation, characteristics of a profession; Social Work as an emerging profession in Bangladesh: problem and prospects, probation, parole and correctional services, counseling and positive parenting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "practitioner interaction",
+          "role play",
+          "field-based examples"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 9-10",
+        "topic": "Chapter 4: Social Problems and Social Services in Bangladesh: Concept, characteristics, major social problems in Bangladesh and its interventions, social policy and planning for social problem mitigation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "case analysis",
+          "group discussion",
+          "service-mapping exercise"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 11-13",
+        "topic": "Chapter 5: Social Work Methods and Skills: Types, methods and practicing skills in Social Work; rapport building, advocacy, networking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "role play",
+          "simulation",
+          "peer learning",
+          "skills practice"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 14-16",
+        "topic": "Chapter 6: Industrial Transformation and Emerging Technologies: Renaissance, Industrial Revolution, globalization; 4th IR and emerging social risks; AI and Social Work; digital literacy, analytical ability; communication; problem-solving; adaptability; ethical use of AI; 5th IR and need of human-centered technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "AI-assisted learning",
+          "digital tools demonstration",
+          "scenario analysis"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 17-19",
+        "topic": "Chapter 7: Climate Justice and Sustainable Development: Climate change and justice; migration and livelihood insecurity; community resilience; Sustainable Development Goals (SDGs), Social Work responses to climate-related problems, Green Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "community mapping",
+          "SDG activity",
+          "field observation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 20-22",
+        "topic": "Chapter 8: Social Research and AI Tools: Social Research: types, methods, techniques and tools; sampling, qualitative and quantitative data; research proposal; ethics in research; basic use of AI tools in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Mini research exercise",
+          "questionnaire design",
+          "sampling exercise",
+          "data interpretation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 23-25",
+        "topic": "Chapter 9: Social Work Practice and Field-Based Learning: Social Work practice in hospital, GO and NGOs, field work, report writing; presentation and teamwork.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field visit (mandatory)",
+          "observation",
+          "structured field notes",
+          "interview with practitioner"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 26-28",
+        "topic": "Chapter 10: Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Practice of Welfare State in Bangladesh, Religions and Humanitarian Basis of Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "short case analysis",
+          "classroom discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington, DC: NASW Press.",
+      "Dominelli, L. (2012). Green social work: From environmental crises to environmental justice. Polity Press.",
+      "Friedlander, W. A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Houssian, M. N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka, Bangladesh: Anwari Publication.",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston, USA: Allyn and Bacon.",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey, USA: Prentice Hall.",
+      "ইসলাম, ড. মোঃ নূরুল (২০১৪)। সমাজকর্ম পরিচিতি। তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, মোঃ শহীদুল এবং হাসান, মোঃ খালিদ (২০২৫)। সমাজকর্ম পরিচিতি। মাইলস্টোন পাবলিকেশন্স।",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি: প্লেটো থেকে মার্ক্স (২য় সংস্করণ)। আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন। জ্ঞানকোষ প্রকাশনী।",
+      "রহমান, হাবিবুর; দাস, তুলসী; ইসলাম, মোঃ ফখরুল এবং ইসলাম, মোঃ রেজাউল (অনূদিত) (১৯৯৭)। সমাজকর্ম অনুশীলন। গতিধারা।"
+    ]
+  },
+  {
+    "id": "english-8222259",
+    "departmentId": "english",
+    "yearId": "2",
+    "code": "8222259",
+    "title": "Economy of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the structure, performance, and policy management of the Bangladesh economy, with emphasis on how economic decisions are shaped by, and in turn shape, political and administrative processes. It begins with an overview of macroeconomic trends in growth, savings, and investment before moving into the fiscal, monetary, and external sectors that underpin national economic management. Particular attention is given to the agriculture and industrial sectors, the role of state-owned enterprises, and the ongoing shift toward private sector-led development. The course also examines employment, wages, and poverty trends alongside government efforts in human development and social protection, and closes with a look at infrastructure, environmental challenges, and Bangladesh's climate vulnerability. Rather than treating economics as a technical subject in isolation, the course consistently draws out its political dimensions: budget-making as a political act, regulatory reform as a contest of interests, and development planning as a reflection of governance priorities. By the end, students should be able to follow Bangladesh's economic policy debates with confidence and understand economic performance as part of the larger picture of governance.",
+    "objectives": [
+      "Build a working understanding of Bangladesh's macroeconomic structure, growth performance, and the institutional framework within which economic policy is formulated and implemented.",
+      "Examine the role and performance of the agriculture, industrial, and external sectors in Bangladesh's development, along with the government policies that shape them.",
+      "Assess the fiscal and monetary management practices of Bangladesh, including public revenue and expenditure, taxation, budgetary management, banking, and financial sector reforms.",
+      "Analyze trends in employment, wages, prices, and poverty in Bangladesh, and evaluate the effectiveness of government programs addressing these areas.",
+      "Develop the ability to critically connect Bangladesh's economic performance with questions of governance, public policy, and political decision-making, so that economic issues can be read through a political science lens."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate a clear and working understanding of Bangladesh's macroeconomic performance, national income, savings, and investment trends, and the institutional structure guiding economic policy.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the contribution, performance, and challenges of the agriculture, industrial, and external (trade) sectors to Bangladesh's overall economic development.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate the fiscal and monetary management systems of Bangladesh, including public finance, taxation, budgetary practices, banking, and financial sector reforms.",
+        "mappedPlos": [
+          "PLO7",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess trends in employment, wages, prices, and poverty in Bangladesh, along with the design and effectiveness of related government programs.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Critically appraise the political economy dimensions of Bangladesh's development policy, linking economic outcomes with governance, planning, and public administration.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Chapter 1: Overview of the Bangladesh Economy: growth performance, savings and investment trends, and the institutional and policy framework guiding macroeconomic management, including the medium-term macroeconomic framework and ongoing reform programs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "discussion on recent Bangladesh Economic Review data"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-7",
+        "topic": "Chapter 2: National Income and Price Trends: sector-wise growth of GDP, savings and investment; consumer price index and inflation; wage trends, labor force, employment, overseas employment, and remittances.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "data reading exercises",
+          "class discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 8-10",
+        "topic": "Chapter 3: Fiscal Policy and Public Finance Management: government receipts and tax management, revenue collection, public expenditure and the Annual Development Programme, budget balance and financing, and public debt management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "case-based discussion",
+          "budget document review"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Chapter 4: Monetary Management and Financial Market Development: monetary policy, money and credit situation, the banking and non-banking financial sector, interest rate movements, financing of agriculture, industry and SMEs, and capital market development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion",
+          "guided reading assignments"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-19",
+        "topic": "Chapter 5: The External Sector: world trade scenario, export and import policy, tariff structure, Bangladesh's position in the WTO and regional trade arrangements, balance of payments, exchange rate policy, and foreign exchange reserves.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 20-21",
+        "topic": "Chapter 6: Agriculture, Industry and State-Owned Enterprises: management of food grain production and agricultural credit; growth and performance of the manufacturing sector and SMEs; the production, financial performance, and reform of state-owned enterprises.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "sector case studies",
+          "group presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 22-23",
+        "topic": "Chapter 7: Power, Energy, Transport, and Human Development: power generation and transmission, transport and communication infrastructure, and human development outlays covering education, health, women and children's affairs, and social welfare.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 24-26",
+        "topic": "Chapter 8: Poverty Alleviation, Private Sector Development and Environment: poverty trends and reduction strategies, employment generation programs, a private investment-friendly environment, privatization and public-private partnership, and environmental and climate change challenges facing Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "thematic assignments",
+          "policy debate"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 27-28",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture and open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bangladesh Bank. (Current issue). Annual report. Dhaka, Bangladesh: Bangladesh Bank.",
+      "Islam, Nurul. (2003). Making of a nation, Bangladesh: An economist's tale. Dhaka, Bangladesh: University Press Limited.",
+      "Islam, S. M. Mujahidul. (Latest edition). Bangladesh economy. Dhaka, Bangladesh: Bangladesh Publishers.",
+      "Khan, Akbar Ali. (1996). Discovery of Bangladesh. Dhaka, Bangladesh: University Press Limited.",
+      "Mahmud, Wahiduddin (Ed.). (n.d.). Bangladesh's development experience: Some selected issues. Dhaka, Bangladesh: University Press Limited.",
+      "Ministry of Finance, Government of Bangladesh. (Latest edition). Bangladesh economic review. Dhaka, Bangladesh: Finance Division.",
+      "Sen, Binayak, & Ali, Zaidi. (Eds.). (n.d.). Bangladesh development studies (Journal, current issues). Dhaka, Bangladesh: Bangladesh Institute of Development Studies (BIDS).",
+      "Sobhan, Rehman. (2016). Untranquil recollections: Nation building in post-liberation Bangladesh. New Delhi, India: SAGE Publications.",
+      "অর্থ মন্ত্রণালয়, গণপ্রজাতন্ত্রী বাংলাদেশ সরকার। (২০২৫)। বাংলাদেশ অর্থনৈতিক সমীক্ষা অর্থ বিভাগ।",
+      "ইসলাম, আর. (২০১৫)। উন্নয়ন ভাবনায় কর্মসংস্থান ও শ্রমবাজার। ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "ইসলাম, আর, (২০২৩)। উন্নয়নের অর্থনীতি। ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "উল্লাহ, এম. (২০০৩)। বাংলাদেশের অর্থনীতি। বাংলাদেশ পাবলিশার্স।",
+      "খান, এ. এ. (২০২০)। দারিদ্র্যের অর্থনীতি: অতীত, বর্তমান ও ভবিষ্যৎ। প্রথমা প্রকাশন।",
+      "বায়েস, এ., ও হোসেন, এম. (২০১৩)। গড়ে ওঠে অর্থনীতি। এএইচ ডেভেলপমেন্ট পাবলিশিং হাউস।",
+      "মুহাম্মদ, এ. (২০১০)। অর্থশাস্ত্র পরিচয়। সংহতি প্রকাশন।",
+      "রহমান, আর. আই. (২০১২)। বাংলাদেশের অর্থনীতি ও উন্নয়ন। সাহিত্য প্রকাশ।"
+    ]
+  },
+  {
+    "id": "english-8221162",
+    "departmentId": "english",
+    "yearId": "2",
+    "code": "8221162",
+    "title": "Viva-voce (English)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-voce course is designed to assess students' overall academic knowledge, communication skills, confidence, and understanding of English language, literature, linguistics, and related areas. It provides students with an opportunity to demonstrate their knowledge gained throughout the academic year through oral examination. The viva examination evaluates students' ability to discuss literary texts, explain literary concepts, analyze language-related issues, and communicate academic ideas effectively. It also measures students' awareness of English literary traditions, critical approaches, and professional communication skills.",
+    "objectives": [
+      "Evaluate students' knowledge of English language, literature, linguistics, and literary studies.",
+      "Assess students' ability to explain major literary concepts, genres, periods, writers, and critical ideas.",
+      "Develop students' confidence and effective oral communication skills.",
+      "Evaluate students' analytical and critical thinking abilities through academic discussions.",
+      "Assess students' understanding of literary, cultural, historical, and social contexts related to English studies.",
+      "Prepare students for higher studies, research, teaching, and professional careers."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate knowledge of major concepts, terms, genres, literary periods, and important works of English literature.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain basic literary theories, critical concepts, and linguistic principles related to English language and literature.",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply literary and linguistic knowledge to discuss and interpret different texts and academic topics.",
+        "mappedPlos": [
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Communicate ideas clearly and effectively through oral discussion, presentation, and academic conversation.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO6",
+          "PLO9",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate awareness of cultural, historical, and social contexts reflected in literary studies.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Develop confidence, professional behavior, academic honesty, and lifelong learning skills.",
+        "mappedPlos": [
+          "PLO10",
+          "PLO11"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "english-8221171",
+    "departmentId": "english",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "english-8226601",
+    "departmentId": "english",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "english-8226602",
+    "departmentId": "english",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

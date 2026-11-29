@@ -1,0 +1,2195 @@
+[
+  {
+    "id": "political-science-8221951",
+    "departmentId": "political-science",
+    "yearId": "2",
+    "code": "8221951",
+    "title": "Political and Constitutional Development in British India (1757 to 1947)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "The course is about the Political and Constitutional Development in British India (1757–1947). It studies the development of political movements, resistance and constitutional change under British colonial rule. It looks at how these developments shaped the Indian sub-continent and helped to bring into being Bangladesh. Students will study the effects of colonial policies on social, economic, religious and political life through the study of major events, rebellions, reform initiatives and legislative measures. The course examines how these changes led to division and unity resulting in independence and partition. Important topics include the Battle of Plessey, peasant uprisings, rise of political organizations such as the Indian National Congress and the Muslim League and major movements such as Swadeshi and Non-Cooperation movements. It traces the major constitutional developments from the Act of 1892 to the Indian Independence Act of 1947. The course uses historical analysis and critical reflection to deepen students' understanding of the legacies of colonialism. It also encourages them to relate these findings to contemporary problems of governance, national integration and ethical choices in a plural society.",
+    "objectives": [
+      "Understand the political and constitutional development of British India relevant to the understanding of the historical roots and colonial influences in Bangladesh.",
+      "Explore socio-economic, religious and cultural factors influenced resistances, reforms and movements in the colonial period.",
+      "Evaluate the effects of colonial policies on communal relations, national identity and the demand for self-rule in the Indian subcontinent.",
+      "Analyze the role of prominent leaders, associations and international situations in influencing political developments towards independence.",
+      "Develop strategies for translating lessons of history into practices of inclusive governance, consensus-building, and participatory democracy in Bangladesh today."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate a comprehensive understanding of the establishment of British rule, early resistances and major political movements in British India, with reference to their socio-economic and religious dimensions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the rise and function of political associations, communal relations and major nationalist movements leading to demands for independence and partition.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze the growth of constitutional reforms, acts and conferences under the British rule and their impact on governance and autonomy.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Critically evaluate the relationship among political violence, reform attempts and diplomatic negotiations during the period of partition in 1947.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Propose critical perspectives on the legacies of colonialism, with lessons for contemporary national integration, identity and ethical governance.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1–2",
+        "topic": "Chapter 1: British Rule: Early Resistances to Colonial Rule; Various Peasant Rebellions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Brainstorming",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 3–6",
+        "topic": "Chapter 2: Reform Movements and Associations: Socio-economic and Religious Reform Movements - Faraizi, Wahabi, and Brahmo; Groups and Associations in British India; Formation of Indian National Congress (1885); Muhammedan Literary Society (1863); Central National Muhammedan Association (1877).",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Reading",
+          "Assignments"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 7–9",
+        "topic": "Chapter 3: Partition of Bengal and Related Movements: Partitions of Bengal (1905 - 1911); Swadeshi Movements; Rise of Militant Nationalism; Hindu-Muslim Relations; Foundation of All-India Muslim League (1906).",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussions"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 10–11",
+        "topic": "Chapter 4: Major Nationalist Movements: Khilafat - Non-cooperation Movement (1919-1922) - Swarajya Party and C. R. Das; Krishak-Praja Movement and A.K. Fazlul Huq; Civil Disobedience Movement (1930).",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 12–14",
+        "topic": "Chapter 5: Demand for Pakistan and Final Events: Muslim Separation and Demand for Pakistan; Bengali View of Pakistan; Muslim League's Direct Action Day (16 August 1946) and Great Calcutta Killings; Move for United Independent Bengal (1947); Partition of Bengal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 15–18",
+        "topic": "Chapter 6: Early Constitutional Developments: Act of 1892; Simla Deputation of 1906; Act of 1909; Lucknow Pact (1916); Montague-Chelmsford Reform Act of 1919 and Diarchy; Bengal Pact (1923).",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussions",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 19–21",
+        "topic": "Chapter 7: Interwar Reforms and Conferences: Simon Commission (1927); Nehru report (1928); Jinnah's 14 Point (1929); Round Table Conferences (1930 - 32); Act of 1935 and Provincial Autonomy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussions"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 22–26",
+        "topic": "Chapter 8: Elections, Missions, and Independence: 1937 Elections and Formation of Ministry; Lahore Resolution (1940); Cripps Mission (1942); 1945-46 Elections; Ministries in Bengal; Cabinet Mission Plan (1946); Mountbatten Plan; Indian Independence Act of 1947.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Documentary screening",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 27–28",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture",
+          "Open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed Khan, M. U. (1965). History of the Faraizi movement in Bengal. Asiatic Society of Pakistan.",
+      "Chatterji, J. (1994). Bengal divided: Hindu communalism and the partition of Bengal, 1932–1947. Cambridge: Cambridge University Press.",
+      "Gordon, L. A. (1974). Bengal: The nationalist movement, 1876–1940. New York: Columbia University Press.",
+      "Hodson, H. V. (1969). The great divide: Britain India Pakistan. London: Oxford University Press.",
+      "Jalal, A. (1985). The sole spokesman: Jinnah, the Muslim League and the demand for Pakistan. Cambridge University Press.",
+      "Majumdar, R. C. (1962). History of the freedom movement in India. Calcutta: Firma K. L. Mukhopadhyay.",
+      "Sayeed, K. B. (1967). Pakistan: The formative phase, 1857–1948. London: Oxford University Press.",
+      "Seal, A. (1968). The emergence of Indian nationalism: Competition and collaboration in the later nineteenth century. Cambridge: Cambridge University Press.",
+      "Sen, S. (1993). Muslim politics in Bengal, 1937–1947. New Delhi: Impex India.",
+      "খান, মুইন উদ্দিন আহমদ. (১৯৬৫). বাংলায় ফরাজি আন্দোলনের ইতিহাস। ঢাকা: এশিয়াটিক সোসাইটি।",
+      "ভূঁইয়া, মো. আব্দুল ওদুদ. (১৯৯৫). বাংলাদেশের রাজনৈতিক উন্নয়ন। ঢাকা: বাংলা একাডেমি।"
+    ]
+  },
+  {
+    "id": "political-science-8221953",
+    "departmentId": "political-science",
+    "yearId": "2",
+    "code": "8221953",
+    "title": "Oriental Political Thought",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "The course Oriental Political Thought deals with the rich traditions of political thought in the East. It examines fundamental ideas such as the state, government, and social justice in ancient, medieval, and modern times. Students will study major thinkers and intellectual traditions from India, China, the Muslim world and the Indian subcontinent. They will investigate the impact of Eastern philosophies on systems of governance, ethical values and social structures. The important topics include Kautilya's statecraft, Confucian and Taoist principles, and the Muslim political tradition in its entire spectrum from the classical philosophy of Al-Farabi, Ibn Rushd, Ibn Khaldun and Imam Ghazzali to the medieval constitutional theory of Al-Mawardi and Ibn Taymiyyah and the modernist and nationalist thought of Sir Syed Ahmad Khan and Allama Iqbal, alongside the influential figures of Bengal such as Rabindranath Tagore and Moulana Bhashani. The course seeks to advance students' understanding of the role of Eastern thought in developing global political theory by using historical texts and comparative analysis. This approach encourages critical thinking and cultural awareness, as well as flexible applications to current issues in a globalized world.",
+    "objectives": [
+      "Gain a thorough understanding of the concept, importance and basic principles of oriental political thought, ideas of state, government and social justice.",
+      "Investigate the contributions of ancient and medieval oriental thinkers like Kautilya, Abul Fazl, Al-Mawardi and Nizam al-Mulk to political theory and statecraft.",
+      "Evaluate Chinese ancient political thought, particularly the impact of Confucianism and Taoism on governance and ethics, including the historical dialogue between Islamic and Confucian thought in China.",
+      "Examine the ideas of authority, justice, and the state of Muslim political thinkers such as Al-Farabi, Ibn Rushd, Ibn Khaldun, Imam Ghazzali, Al-Mawardi, and Ibn Taymiyyah in depth.",
+      "Develop flexible perspectives on political thinking in Bengal and the Indian subcontinent, highlighting civic duty and lifelong adaptability through eminent political thinkers."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate a thorough understanding of the meaning and significance of oriental political thought, including the basic ideas of state, government, and social justice in the Orient.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the political thought of the ancient and medieval period with special reference to thinkers like Kautilya, Abul Fazl, Al-Mawardi and Nizam al-Mulk.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate Chinese ancient political thought, such as Confucianism and Taoism, and their implications for political philosophy, and the historical Islamic engagement with Confucian ethics in China.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Critically evaluate the Muslim political thinkers such as Al-Farabi, Ibn Rushd, Ibn Khaldun, Imam Ghazzali, Al-Mawardi, and Ibn Taymiyyah, and their theories of authority, justice, and the state.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Propose a well-reasoned understanding of South Asian political thought through important personalities.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1–4",
+        "topic": "Chapter 1: Ancient Oriental Political Thought: A comparative discussion on how the major oriental traditions - Hindu, Confucian-Taoist and Islamic - conceive of political authority; Islamic concepts of Khilafah (vicegerency), Shura (consultation), Hakimiyyah (sovereignty), and Adl (justice); Kautilya's Arthashastra and statecraft.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Brainstorming",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 5–8",
+        "topic": "Chapter 2: Medieval Oriental Political Thought: Abul Fazl's Ain-i-Akbari and Mughal administrative theory; medieval Muslim theories of governance - Al-Mawardi's Al-Ahkam al-Sultaniyyah on the office and duties of the Caliphate, and Nizam al-Mulk's Siyasatnama on kingship, statecraft, and the ruler's obligations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Reading",
+          "Assignments"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 9–11",
+        "topic": "Chapter 3: Chinese Ancient Political Thought: Confucian and Taoist principles of governance and ethics; historical encounter and intellectual synthesis between Islamic and Confucian thought in China - particularly the Han Kitab tradition of Hui Muslim scholars such as Wang Daiyu and Liu Zhi.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussions"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 12–17",
+        "topic": "Chapter 4: Muslim Political Thinkers: Al-Farabi's theory of the virtuous city, Ibn Rushd's political philosophy, Ibn Khaldun's theory of Asabiyyah and the cyclical rise and fall of states, and Imam Ghazzali's conception of justice and legitimate authority; Al-Mawardi's constitutional theory of the Caliphate and Ibn Taymiyyah's theory of Siyasah Shar'iyyah (governance in accordance with Islamic law).",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 18–26",
+        "topic": "Chapter 5: Contemporary Political Thinkers and thinking before and after 1947: Muhammad Ali Jinnah, Muzaffar Ahmed Chowdhury, Hossain Shaheed Suhrawardy, A. K. Fazlul Hoq, Professor Abdur Razzaq, Professor Talukder Moniruzzman, Professor Emajuddin Ahmed; Sir Syed Ahmad Khan's Islamic modernism and educational reformism, Allama Iqbal's philosophy of Khudi (selfhood) and his idea of Muslim political self-determination; Muslim political thought in the subcontinent's reform, independence, and nation-building debates.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 27–28",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture",
+          "Open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Al-Mawardi. (1996). The ordinances of government (Wafaa H. Wahba, Trans.). Reading, England: Garnet Publishing.",
+      "Altekar, A. S. (2002). State and government in ancient India. New Delhi, India: Motilal Banarsidass.",
+      "Black, A. (2011). Ibn Taymiyya (1263–1328): Shari'a governance (al-siyasa al-shar'iyya). In The history of Islamic political thought: From the Prophet to the present (pp. 158–163). Edinburgh, Scotland: Edinburgh University Press.",
+      "Gernet, J. (1996). A history of Chinese civilization (2nd ed.). Cambridge, England: Cambridge University Press.",
+      "Graham, A. C. (1989). Disputers of the Tao: Philosophical argument in ancient China. La Salle, IL: Open Court.",
+      "Grier, H. G. (2000). Confucius and the Chinese way. Gloucester, MA: Peter Smith.",
+      "Grover, V. (1990). Political thinkers of modern India. New Delhi, India: Deep & Deep Publications.",
+      "Kautilya. (1992). The Arthashastra (R. Shamasastry, Trans.). New Delhi, India: Penguin Books.",
+      "Kohli, R. (1995). Kautilya's political theory. New Delhi, India: Deep & Deep Publications.",
+      "Moniruzzaman, T. (19..). Group Interests and Political Changes: Studies of Pakistan and Bangladesh. Sucheepatra, Dhaka.",
+      "Moniruzzaman, T. (1980). The Bangladesh Revolution and Its aftermath. UPL, Dhaka.",
+      "Razzaq, A. (2022). Political Parties in India. UPL, Dkaka.",
+      "Said, E. W. (1978). Orientalism. New York, NY: Vintage Books.",
+      "Selatore, B. A. (1963). Ancient Indian political thought and institutions. Bombay, India: Asia Publishing House.",
+      "Sherwani, H. K. (1976). Muslim political thought and administration. New Delhi, India: Idara-i-Adaliyat.",
+      "আলম, শামসুল. (১৯৯৫). মুসলিম রাজনৈতিক চিন্তা: আল-ফারাবী থেকে ইবন খালদুন. ঢাকা: আগামী প্রকাশনী।",
+      "জিলানী, আব্দুল কাদের. (২০২২). আল্লামা ইশবাল. ঢাকা: একাডেমিয়া পাবলিশিং হাউজ লিমিটেড (এপিএল), ঢাকা।",
+      "ভুঁইয়া, জাফর আহমদ। (২০১৪)। স্যার সৈয়দ আহমদ রচনাবল, ঢাকা: ঝিঙেফুল।",
+      "হক, আবুল কাসেম ফজলুল। (২০০৪)। কায়েদে আজম মুহাম্মদ আলী জিন্নাহ, ঢাকা: বাংলা একাডেমি।",
+      "হাসান, আব্দুল জলিল। (২০০৪)। চীনা রাজনৈতিক চিন্তা: কনফুসিয়াস ও তাওবাদ, ঢাকা: বাংলা একাডেমি।",
+      "হায়দার, মো. মোজাফফর। (২০০১)। কৌটিল্য ও প্রাচীন রাষ্ট্রতত্ত্ব, ঢাকা: তাম্রলিপি প্রকাশনী।"
+    ]
+  },
+  {
+    "id": "political-science-8221955",
+    "departmentId": "political-science",
+    "yearId": "2",
+    "code": "8221955",
+    "title": "Geopolitics and Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "The course Geopolitics and Bangladesh investigate the complex relationship among geography, politics, and power dynamics, with a specific emphasis on Bangladesh's strategic position in South Asia. Through an exploration of classical geopolitical theories, historical events, and contemporary issues, students will examine how physical landscapes, resource distributions, and regional rivalries influence national policies and international relations. Key topics include Bangladesh's bilateral ties with neighbors, for example, India and Myanmar, the impact of global powers such as China and the USA, maritime disputes in the Bay of Bengal, and emerging challenges such as climate change and digital geopolitics. By integrating theoretical frameworks with real-world case studies, the course aims to cultivate a nuanced understanding of Bangladesh's role in a multipolar world, encouraging critical thinking, ethical reasoning, and adaptive strategies for future geopolitical scenarios.",
+    "objectives": [
+      "Gain a thorough understanding of essential geopolitical principles, models, and historical progressions, tailored to Bangladesh's unique territorial and governmental setting.",
+      "Investigate how physical features, natural assets, and area-specific interactions affect Bangladesh's diplomatic approaches and global engagements.",
+      "Appraise current geopolitical hurdles in Bangladesh, such as territorial conflicts, rivalry over resources, and environmental effects, through South Asian examples.",
+      "Examine the contributions of leading international actors and bodies in influencing Bangladesh's geopolitical tactics, while encouraging moral and group-based dialogues.",
+      "Develop flexible plans for Bangladesh to navigate changing geopolitical landscapes, highlighting civic duty and lifelong adaptability."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate a comprehensive understanding of core geopolitical concepts, theories, and their historical evolution, with specific reference to Bangladesh's geographical and political landscape.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the influence of geographical factors, resources, and regional dynamics on Bangladesh's foreign policy and international relations.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate contemporary geopolitical challenges facing Bangladesh, including border disputes, resource competition, and climate impacts, using case studies from South Asia.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Critically assess the roles of major global powers and international organizations in shaping Bangladesh's geopolitical strategies.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Propose adaptive strategies for Bangladesh in response to evolving geopolitical environments, emphasizing responsible citizenship and continuous learning.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1–4",
+        "topic": "Chapter 1: Studying Geopolitics; Classical theories of Geopolitics: Mackinder's Heartland Theory, Nicholas Spykman's Rimland Theory, Mahan's Sea Power, and Friedrich Ratzel's Organic State Theory. Relevance to Bangladesh's location in South Asia.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Brainstorming",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 5–7",
+        "topic": "Chapter 2: Geographical Determinants in Politics: Physical geography of Bangladesh (rivers, deltas, borders); Impact of physical geography of Bangladesh on national security and development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Reading",
+          "Assignments"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 8–11",
+        "topic": "Chapter 3: Historical Geopolitics of South Asia: Colonial legacies; Partition of 1947: The princely states of British India - Historical context, post-partition Reality in 1947 and the Politics of Integration in India: Kashmir, Junagadh, Hyderabad and Sikkim; The emergence of Bangladesh in 1971; Key events shaping regional power dynamics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussions"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 12–14",
+        "topic": "Chapter 4: Bangladesh's Bilateral Relations: Relations with neighboring countries (India, Myanmar); Border disputes, water sharing (Ganga River, Teesta River, Other shared rivers with India), and refugee issues (Rohingya crisis).",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 15–17",
+        "topic": "Chapter 5: Global Powers and Bangladesh: Influence of China (Belt and Road Initiative), India, USA, and Russia on Bangladesh's economy and politics; Balancing acts in foreign policy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 18–21",
+        "topic": "Chapter 6: Maritime and Resource Geopolitics: Bay of Bengal disputes, maritime boundaries, blue economy potential, and energy resources; Bangladesh's claims and international arbitration.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussions",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 22–23",
+        "topic": "Chapter 7: Environmental Geopolitics: Climate change vulnerabilities (sea-level rise, cyclones); Migration, food security, and international cooperation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussions"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 24–26",
+        "topic": "Chapter 8: Future Geopolitical Scenarios: Emerging trends such as digital geopolitics, multipolarity, and Bangladesh's role in regional organizations, Ziaur Rahman and SAARC, Policy recommendations for sustainable growth.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Documentary screening",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 27–28",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture",
+          "Open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Agnew, J. (2016). Geopolitics: Re-visioning world politics (2nd ed.). London, England: Routledge.",
+      "Ali, S. M. (2010). Understanding Bangladesh. London, England: Hurst Publishers.",
+      "Bailes, A. J. K., & Cottey, A. (2006). Regional security cooperation in the early 21st century. Oxford, England: Oxford University Press.",
+      "Cohen, S. B. (2015). Geopolitics: The geography of international relations (3rd ed.). Lanham, MD: Rowman & Littlefield.",
+      "Heiduk, F., & Wacker, G. (2020). From Asia-Pacific to Indo-Pacific: Significance, implementation and challenges. Berlin, Germany: German Institute for International and Security Affairs.",
+      "Islam, M. S. (2018). Bangladesh–India relations: Politics of trade and transit. Dhaka, Bangladesh: University Press Limited.",
+      "Islam, R. (2020). Maritime security of Bangladesh: Blue economy and strategic challenges. Dhaka, Bangladesh: Bangladesh Institute of International and Strategic Studies.",
+      "Karim, M. A. (2023). The Bay of Bengal geopolitics and the QUAD. New York, NY: Nova Science Publishers.",
+      "Mackinder, H. J. (1919). Democratic ideals and reality. London, England: Constable & Company.",
+      "Mahan, A. T. (1890). The influence of sea power upon history, 1660–1783. Boston, MA: Little, Brown and Company.",
+      "Moniruzzaman, T. (1982). The Security of Small States in the Third World. Canbera, Miami.",
+      "Rahman, M. M. (2015). Bangladesh–China relations: Strategic engagements. Dhaka, Bangladesh: Bangladesh Institute of International and Strategic Studies.",
+      "Rashid, H. (1991). Geography of Bangladesh. Dhaka, Bangladesh: University Press Limited.",
+      "Riaz, A. (2022). More than meets the eye: Essays on Bangladeshi politics. Dhaka, Bangladesh: University Press Limited.",
+      "Roy, D. (2013). Return of the dragon: Rising China and regional security. New York, NY: Columbia University Press.",
+      "আক্তার, ফাহমিদা. (২০২০). বাংলাদেশ-ভারত সম্পর্ক. শোভা প্রকাশ, ঢাকা।",
+      "আহমেদ, এমাজউদ্দিন. (২০০৮). ভূ-রাজনৈতিক বিশ্লেষণ ও বাংলাদেশ. বাংলা একাডেমি, ঢাকা।",
+      "আহমেদ, এমাজউদ্দিন, গণতন্ত্রের ভবিষ্যত, মৌলি প্রকাশনী, ঢাকা।",
+      "ভূইয়া, মোঃ আব্দুল. (২০১২). দক্ষিণ এশিয়ার রাজনৈতিক ইতিহাস. আজিজিয়া বুক ডিপো, ঢাকা",
+      "রেহমান, তারেক শামসুর. (২০০৯). বাংলাদেশের পূর্বমুখী পররাষ্ট্রনীতি. শোভা প্রকাশ, ঢাকা।",
+      "রেহমান, তারেক শামসুর. (২০১৮). বাংলাদেশের নিরাপত্তা ভাবনা. শোভা প্রকাশ, ঢাকা।",
+      "হোসেন, মো. তৌহিদ. (২০২৩). ১৯৭১-২০২১: বাংলাদেশ-ভারত সম্পর্কের পঞ্চাশ বছর. প্রথমা প্রকাশন, ঢাকা।",
+      "শিকদার, এ কে মোহাম্মদ আলী. (২০১৬). সমকালীন ভূ-রাজনীতি ও বাংলাদেশ. বিজয় প্রকাশ, ঢাকা।",
+      "হক, মোঃ আসিরুল. (২০২৬). ভূ-রাজনীতি ও বাংলাদেশ. এন এস পাবলিকেশন্স, ঢাকা।"
+    ]
+  },
+  {
+    "id": "political-science-8221957",
+    "departmentId": "political-science",
+    "yearId": "2",
+    "code": "8221957",
+    "title": "International Politics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "International Politics is an introductory, analytical course that introduces students to the major concepts, theories and practices of world politics. It deals with relations between states, international institutions and non-state actors in an evolving international system. Students will study key theoretical perspectives including realism, liberalism and constructivism, and key issues such as power, security, diplomacy, foreign policy and global governance. Special attention is paid to post-Cold War developments, multipolarity, regionalism, globalization and emerging issues such as human and environmental security. The course also highlights the challenges of small and developing countries like Bangladesh in the international arena. Combining theory and practice, the course is designed to enhance students' analytical skills, ethical reasoning and understanding of the international political process in a rapidly changing world environment.",
+    "objectives": [
+      "Gain a comprehensive knowledge of the concept, essence, dimensions and importance of international politics adapted to modern world problems and interdisciplinary links.",
+      "Investigate international politics as an academic discipline and its relation with international relations, law and history, together with new developments in economics and technology.",
+      "Assess the main theoretical approaches to the study of international politics (e.g. realist, liberal and constructivist) through the use of real world cases.",
+      "Examine security concepts such as conventional, unconventional, national, group, human and small state security.",
+      "Create flexible plans to analyze national power, foreign policy, diplomacy, and current international political issues, with an emphasis on civic duty and lifelong adaptability."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate a sound understanding of the basic ideas, the nature and the scope of international politics and its relationship with international relations, law and history.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Examine major theoretical approaches to international politics - realist, liberal, and constructivist - and analyze them in relation to current global issues.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate major issues relating to power, security and balance of power, including traditional and non-traditional security issues affecting states and the international system.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze the formulation and implementation of foreign policy and diplomacy including economic and environmental diplomacy in a globalized world.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Critically analyze post-Cold War international politics, globalization, regionalism, and the changing international economic and political order.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1",
+        "topic": "Chapter 1: Introduction to International Politics",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Brainstorming",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 2–4",
+        "topic": "Chapter 2: International Politics as an Academic Discipline: International Politics and International Relations; International Politics and Law; International Politics and History.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Reading",
+          "Assignments"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 5–7",
+        "topic": "Chapter 3: Approaches to the Study of International Politics: Realist, Liberal and Constructivist Approaches.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussions"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 8–11",
+        "topic": "Chapter 4: Security: Traditional and Non-traditional Security, National Security, Collective Security, Human Security, Security of Small States",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 12–13",
+        "topic": "Chapter 5: Elements of National Power; Economic Instrument of National Power; Balance of Power; Balance of Power vs. Balance of Terror",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 14–16",
+        "topic": "Chapter 6: Foreign Policy: Meaning, Objectives and Principles of foreign policy; Domestic and Systemic Determinants",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussions",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 17–18",
+        "topic": "Chapter 7: Diplomacy: Diplomacy as an Instrument of Foreign Policy; Role of Diplomats; Economic Diplomacy and Environmental Diplomacy; Diplomatic immunities.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussions"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 19–26",
+        "topic": "Chapter 8: Current Issues of International Politics: Nature of the Post-Cold War International Politics; New World Order; Regionalism and Globalization; New International Economic Order; Geoeconomic Confrontation; US-China Rivalry; Nuclear Risks and Arms Control; Climate Security and Environmental Conflicts; Cyber Threats and Digital Geopolitics",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Documentary screening",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 27–28",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture",
+          "Open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Art, R. J., & Jervis, R. (1992). International politics: Enduring concepts and contemporary issues. New York, NY: HarperCollins.",
+      "Baylis, J., Smith, S., & Owens, P. (Eds.). (2020). The globalization of world politics: An introduction to international relations (8th ed.). Oxford, England: Oxford University Press.",
+      "Burchill, S., Linklater, A., Devetak, R., Donnelly, J., Paterson, M., & True, J. (2013). Theories of international relations (5th ed.). New York, NY: Palgrave Macmillan.",
+      "Gilpin, R. (1981). War and change in world politics. Cambridge, England: Cambridge University Press.",
+      "Goldstein, J. S., & Pevehouse, J. C. (2019). International relations (12th ed.). Boston, MA: Pearson.",
+      "Jervis, R. (1976). Perception and misperception in international politics. Princeton, NJ: Princeton University Press.",
+      "Kaplan, M. A. (1957). System and process in international politics. New York, NY: Wiley.",
+      "Katzenstein, P. J. (1996). The culture of national security: Norms and identity in international politics. New York, NY: Columbia University Press.",
+      "Knorr, K., & Rosenau, J. N. (1969). Contending approaches to international politics. Princeton, NJ: Princeton University Press.",
+      "Mearsheimer, J. J. (2001). The tragedy of great power politics. New York, NY: W. W. Norton.",
+      "Morgenthau, H. J., & Thompson, K. W. (1985). Politics among nations: The struggle for power and peace (6th ed.). New York, NY: Knopf.",
+      "Padelford, N. J., & Lincoln, G. A. (1962). The dynamics of international politics. London, England: Macmillan.",
+      "Paul, T. V., & Hall, J. A. (1999). International order and the future of world politics. Cambridge, England: Cambridge University Press.",
+      "Waltz, K. N. (1979). Theory of international politics. Boston, MA: McGraw-Hill.",
+      "Wendt, A. (1999). Social theory of international politics. Cambridge, England: Cambridge University Press.",
+      "আহমেদ, এমাজউদ্দিন. (২০০৮). আন্তর্জাতিক রাজনীতি: তত্ত্ব ও বিষয়. ঢাকা: বাংলা একাডেমি।",
+      "রহমান, তারেক শামসুর. (২০১৮). আন্তর্জাতিক নিরাপত্তা ও রাষ্ট্রীয় স্বার্থ. ঢাকা: শোভা প্রকাশ।",
+      "শিকদার, এ কে মোহাম্মদ আলী. (২০১৬). সমকালীন ভূ-রাজনীতি ও বাংলাদেশ. বিজয় প্রকাশ, ঢাকা।"
+    ]
+  },
+  {
+    "id": "political-science-8222059",
+    "departmentId": "political-science",
+    "yearId": "2",
+    "code": "8222059",
+    "title": "Sociology of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces Political Science Honours students to the sociological study of Bangladeshi society, examining its structure, institutions, and the social forces that shape everyday life. It covers the family, kinship, and stratification systems that organize rural and urban communities; the enduring role of religion in social life; and the changing position of women within a patriarchal but rapidly modernizing society. The course also confronts pressing social problems — poverty, dowry, child marriage, and substance abuse — and the processes of social change driven by NGOs, globalization, and development policy. By grounding sociological concepts in the Bangladeshi context, the course equips students to read political events and public policy as embedded within a living social fabric, not apart from it.",
+    "objectives": [
+      "This course is designed to introduce students to the major features of Bangladeshi society and its changing social, cultural, economic and political Condition. It aims to help students understand the relationship between different social institutions and contemporary social issues. The course also encourages students to develop an interest in familiarity with the realities of Bangladeshi society and to relate sociological ideas to everyday life and national development."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Appreciate the importance of cultural diversity and ethnic coexistence in Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze several changing social issues of Bangladesh from sociological perspective.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the basic concepts, institutions and characteristics of society of Bangladesh.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply fundamental sociological theories to be informed about social problems in Bangladesh.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Illustrate the historical evolution, social background, family system, not only economy but also political system of Bangladesh.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1–3",
+        "topic": "Chapter 1: Sociological Background and Historical Context: The physical and environmental factors shaping village society. Impact of British Colonialism, the internal colonialism of the Pakistan era, the Language Movement, and the Liberation War.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Brainstorming",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 4–6",
+        "topic": "Chapter 2: Population Dynamics and Ethnicity: Population composition including age-sex ratios, marital status, literacy rates, and labor force distribution. Patterns of fertility, mortality, migration, and national population control policies. Cultural profile and societal roles of different ethnic groups in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Case-based discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 7–9",
+        "topic": "Chapter 3: Socialization, Family, Culture and Identity: Evolution and changing structures of marriage, divorce, family configurations, and kinship ties. Nature of socialization, religious beliefs, rituals, language groups, and local cultural patterns. Dilemmas of cultural identity, modernization, globalization of culture, and cultural dependency.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 10–12",
+        "topic": "Chapter 4: Macroeconomic Structure and Industrialization: Overview of farm and non-farm economic activities and the complexities of agrarian transformation. Industrial growth patterns, the expansion of the working class/underclass, and the role of the informal economy. Global workforce migration and its role in fostering a remittance-reliant economy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 13–14",
+        "topic": "Chapter 5: Rural Society and Urbanization: Land tenure mechanisms and rural class stratifications. Power Dynamics: Traditional rural community systems, conflict resolution bodies, and social hierarchies (Samaj, Salish, and Patron-Client networks). Dynamics and challenges surrounding rural-to-urban domestic migration.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Documentary screening"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 15–17",
+        "topic": "Chapter 6: Social Inequality, Class Structure and Poverty: Dimensions of systemic social, income, gender, ethnic, and status inequalities. Middle Class & Poverty: The growth, socio-economic nature, and traits of the emerging middle class alongside historical and current poverty trends.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 18–22",
+        "topic": "Chapter 7: Politics, State and Governance: Structural nature of the state, civil bureaucracy, and political parties. Prevailing political culture, institutional governance issues, and the structural setup of local government bodies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussion",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 23–26",
+        "topic": "Chapter 8: Crime, Education and Social Control: Prevailing patterns of crime, penal frameworks, correctional philosophies, policing styles, and civil society's role in crime prevention. Primary, secondary, and higher education systems; institutional expansion, enrollment/dropout patterns, and curriculum updates. Class variations in education access, social mobility channels, educational policies, and systemic barriers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2002). Bangladesh at the threshold of the twenty-first century. Asiatic Society of Bangladesh.",
+      "Chowdhury, A. (1982). Agrarian social relations and rural development in Bangladesh. Oxford & IBH Publishing.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Rahman, A. (1986). Bangladesher krishi kathamo [Agricultural structure of Bangladesh]. University Press Limited.",
+      "Siddiqui, K. (2000). Poverty and Social Change in Rural Bangladesh. University Press Limited, Dhaka."
+    ]
+  },
+  {
+    "id": "political-science-8222165",
+    "departmentId": "political-science",
+    "yearId": "2",
+    "code": "8222165",
+    "title": "Bangladesh Society and Culture",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive sociological and anthropological analysis of Bangladesh society and culture. Students will explore the historical evolution, social structures, cultural patterns, and contemporary transformations of the country.",
+    "objectives": [
+      "To provide students with a comprehensive understanding of the historical, social, and cultural evolution of Bangladesh from ancient Bengal to the post-independence era.",
+      "To analyze the core social structures, institutions, and forms of stratification, including class, gender, caste, and power relations in rural and urban settings.",
+      "To explore the pluralistic nature of Bangladeshi culture, covering religious traditions, secular celebrations, folk philosophies, and diverse artistic expressions.",
+      "To examine the socio-economic challenges and cultural dynamics of ethnic minorities and marginalized communities within Bangladesh.",
+      "To critical evaluate the impacts of globalization, urbanization, climate change, and economic transformations on contemporary Bangladeshi society."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Trace and explain the historical trajectories, turning points, and cultural shifts that shaped the national identity of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Critically analyze structural inequalities, power dynamics, and institutional transitions within rural and urban families and communities.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate a nuanced understanding of cultural syncretism, literary heritages, and folk traditions unique to the Bengal delta.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess the distinct socio-legal and economic vulnerabilities faced by indigenous peoples and marginalized groups in the country.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate how global vectors like the Readymade Garment (RMG) industry, international migration, and climate vulnerability drive social change in Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1–3",
+        "topic": "Chapter 1: Historical Foundations and Emerging Identity: Ancient roots: Bengal's early history and archaeological heritage. Religious shifts: Expansion of Buddhism, Hinduism, Islam, and Christianity. Colonial impact: British rule, permanent settlement, and social stratification. Language movement: The 1952 struggle as a cultural turning point. Independence: The 1971 Liberation War and birth of Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Video Screenings",
+          "Guided Group Discussions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 4–7",
+        "topic": "Chapter 2: Social Structure and Stratification: Class dynamics: Agrarian structures, elite groups, and urban working class. Caste system: Historical remnants and manifestation among Hindu communities. Power relations: Patron-client politics in rural and urban settings. Inequality: Income distribution, resource access, and social mobility gaps.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-Based Learning (PBL)",
+          "Case Studies on Power Dynamics",
+          "Sociological Concept Mapping"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 8–11",
+        "topic": "Chapter 3: Rural and Urban Society: Village life: The traditional Gram structure, Samaj, and local leadership. Agrarian economy: Changing faces of farming, sharecropping, and land reforms. Urbanization: Rapid growth of Dhaka, Chittagong, and secondary cities. Slum dynamics: Migration, informal economies, and urban poverty challenges.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative Group Analysis",
+          "Documentary Analysis",
+          "Guest Speaker (Urban Planner/NGO)"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 12–14",
+        "topic": "Chapter 4: Family, Kinship and Marriage: Family types: Transition from joint families to nuclear households. Kinship networks: Bangal identities, lineage, and social capital. Marriage practices: Dowry systems, arranged vs. romantic marriages, and divorce trends. Gender roles: Patriarchy, decision-making power, and changing family expectations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflexive Dialogue Workshops",
+          "Genogram (Family Tree) Exercises",
+          "Think-Pair-Share Activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 15–17",
+        "topic": "Chapter 5: Religion, Festivals and Rituals: Religious pluralism: Syncretism, Sufism, and secularist principles in Bengal. Major celebrations: Eid, Durga Puja, Christmas, and Buddha Purnima. Secular festivals: Pohela Boishakh, Nabanna, and national memorial days. Folk religion: Baul philosophy, local shrines (Mazars), and popular myths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field-Observation Presentation",
+          "Textual Analysis of Baul Songs",
+          "Group-led Cultural Panels"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 18–20",
+        "topic": "Chapter 6: Cultural Expressions: Art, Literature, and Media: Literary giants: Legacies of Rabindranath Tagore, Kazi Nazrul Islam and Zainul Abedin. Folk culture: Lalon Geeti, Bhatiali, Jatra, and traditional embroidery (Nakshi Kantha). Food culture: Rice, fish, Pitha festivals, and regional culinary variations. Media landscape: Cinema, television dramas, and the rise of digital social media.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia Presentations",
+          "Visual & Textual Artifact Analysis",
+          "Class Debate on Digital Media Impacts"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 21–23",
+        "topic": "Chapter 7: Ethnicity and Marginalized Communities in Bangladesh: Chakma, Marma, Tripura, and other ethnic groups. Plain land ethnic communities: Santal, Garo, Khasi, and Oraon. Minority challenges: Land rights, cultural preservation, and state integration. Other margins: The Bihari camp community and third-gender rights.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study Reviews",
+          "Human Rights Framework Analysis",
+          "Guided Empathy Mapping"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 24–26",
+        "topic": "Chapter 8: Globalization and Contemporary Social Change: RMG sector: Women's empowerment, labor rights, and economic transformation. Remittance economy: Impact of Middle East and Western migration on rural life. Climate vulnerability: Social displacement, river erosion, and adaptation strategies. Youth culture: Tech adoption, consumerism, and shifting traditional values.",
+        "hours": null,
+        "teachingStrategies": [
+          "Research Paper Workshops",
+          "Policy Brief Drafting Simulation",
+          "Socratic Seminars"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 27–28",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture",
+          "Open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, I. (Ed.). (2013). The cultural characteristics of Bangladeshis. University Press Limited.",
+      "Chowdhury, A. M., & Fakrul, A. (Eds.). (2016). Bangladesh: History, politics, economy, society formation in Dhaka City: A study in third world urban sociology. University Press Limited.",
+      "Jansen, E. G. (1987). Rural Bangladesh: Competition for scarce resources. University Press",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House, New Delhi.",
+      "Lewis, D. (2011). Bangladesh: Politics, economy and civil society. Cambridge University Press. Limited. London and Dhaka. Verso.",
+      "Siddiqui, K., Ahmed, J., Kaniz, F., Shafi, S., Islam, M. S., & Asaduzzaman, M. (2010). Social formation in Dhaka, 1985-2005: A longitudinal study of society in a third world megacity. Routledge.",
+      "Van Schendel, W. (2020). A history of Bangladesh. Cambridge University Press"
+    ]
+  },
+  {
+    "id": "political-science-8222259",
+    "departmentId": "political-science",
+    "yearId": "2",
+    "code": "8222259",
+    "title": "Bangladesh Economy",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces Political Science Honours students to the structure, performance, and policy management of the Bangladesh economy, with emphasis on how economic decisions are shaped by, and in turn shape, political and administrative processes. It begins with an overview of macroeconomic trends in growth, savings, and investment before moving into the fiscal, monetary, and external sectors that underpin national economic management. Particular attention is given to the agriculture and industrial sectors, the role of state-owned enterprises, and the ongoing shift toward private sector-led development. The course also examines employment, wages, and poverty trends alongside government efforts in human development and social protection, and closes with a look at infrastructure, environmental challenges, and Bangladesh's climate vulnerability. Rather than treating economics as a technical subject in isolation, the course consistently draws out its political dimensions: budget-making as a political act, regulatory reform as a contest of interests, and development planning as a reflection of governance priorities. By the end, students should be able to follow Bangladesh's economic policy debates with confidence and understand economic performance as part of the larger picture of governance.",
+    "objectives": [
+      "Build a working understanding of Bangladesh's macroeconomic structure, growth performance, and the institutional framework within which economic policy is formulated and implemented.",
+      "Examine the role and performance of the agriculture, industrial, and external sectors in Bangladesh's development, along with the government policies that shape them.",
+      "Assess the fiscal and monetary management practices of Bangladesh, including public revenue and expenditure, taxation, budgetary management, banking, and financial sector reforms.",
+      "Analyze trends in employment, wages, prices, and poverty in Bangladesh, and evaluate the effectiveness of government programs addressing these areas.",
+      "Develop the ability to critically connect Bangladesh's economic performance with questions of governance, public policy, and political decision-making, so that economic issues can be read through a political science lens."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate a clear and working understanding of Bangladesh's macroeconomic performance, national income, savings, and investment trends, and the institutional structure guiding economic policy.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the contribution, performance, and challenges of the agriculture, industrial, and external (trade) sectors to Bangladesh's overall economic development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate the fiscal and monetary management systems of Bangladesh, including public finance, taxation, budgetary practices, banking, and financial sector reforms.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess trends in employment, wages, prices, and poverty in Bangladesh, along with the design and effectiveness of related government programs.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Critically appraise the political economy dimensions of Bangladesh's development policy, linking economic outcomes with governance, planning, and public administration.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1–3",
+        "topic": "Chapter 1: Overview of the Bangladesh Economy: growth performance, savings and investment trends, and the institutional and policy framework guiding macroeconomic management, including the medium-term macroeconomic framework and ongoing reform programs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Discussion on recent Bangladesh Economic Review data"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 4–7",
+        "topic": "Chapter 2: National Income and Price Trends: sector-wise growth of GDP, savings and investment; consumer price index and inflation; wage trends, labor force, employment, overseas employment, and remittances.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Data reading exercises",
+          "Class discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 8–10",
+        "topic": "Chapter 3: Fiscal Policy and Public Finance Management: government receipts and tax management, revenue collection, public expenditure and the Annual Development Programme, budget balance and financing, and public debt management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Case-based discussion",
+          "Budget document review"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 11–14",
+        "topic": "Chapter 4: Monetary Management and Financial Market Development: monetary policy, money and credit situation, the banking and non-banking financial sector, interest rate movements, financing of agriculture, industry and SMEs, and capital market development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussion",
+          "Guided reading assignments"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 15–19",
+        "topic": "Chapter 5: The External Sector: world trade scenario, export and import policy, tariff structure, Bangladesh's position in the WTO and regional trade arrangements, balance of payments, exchange rate policy, and foreign exchange reserves.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussion",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 20–21",
+        "topic": "Chapter 6: Agriculture, Industry and State-Owned Enterprises: management of food grain production and agricultural credit; growth and performance of the manufacturing sector and SMEs; the production, financial performance, and reform of state-owned enterprises.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Sector case studies",
+          "Group presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 22–23",
+        "topic": "Chapter 7: Power, Energy, Transport, Communication and Human Development: power generation and transmission, transport and communication infrastructure, and human development outlays covering education, health, women and children's affairs, and social welfare.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Documentary screening",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 24–26",
+        "topic": "Chapter 8: Poverty Alleviation, Private Sector Development and Environment: poverty trends and reduction strategies, employment generation programs, a private-investment-friendly environment, privatization and public-private partnership, and environmental and climate change challenges facing Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Thematic assignments",
+          "Policy debate"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 27–28",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture",
+          "Open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Islam, Nurul. (2003). Making of a nation, Bangladesh: An economist's tale. Dhaka, Bangladesh: University Press Limited.",
+      "Khan, Akbar Ali. (1996). Discovery of Bangladesh. Dhaka, Bangladesh: University Press Limited.",
+      "Mahmud, Wahiduddin (Ed.). (n.d.). Bangladesh's development experience: Some selected issues. Dhaka, Bangladesh: University Press Limited.",
+      "Ministry of Finance, Government of Bangladesh. (Latest edition). Bangladesh economic review. Dhaka, Bangladesh: Finance Division.",
+      "Sen, Binayak, & Ali, Zaidi. (Eds.). (n.d.). Bangladesh development studies (Journal, current issues). Dhaka, Bangladesh: Bangladesh Institute of Development Studies (BIDS).",
+      "Sobhan, Rehman. (2016). Untranquil recollections: Nation building in post-liberation Bangladesh. New Delhi, India: SAGE Publications.",
+      "অর্থ মন্ত্রণালয়, গণপ্রজাতন্ত্রী বাংলাদেশ সরকার। (২০২৫)। বাংলাদেশ অর্থনৈতিক সমীক্ষা. ঢাকা: অর্থ বিভাগ।",
+      "ইসলাম, রিজওয়ানুল। (২০১৫)। উন্নয়ন ভাবনায় কর্মসংস্থান ও শ্রমবাজার. ঢাকা: ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "ইসলাম, রিজওয়ানুল। (২০২৩)। উন্নয়নের অর্থনীতি. ঢাকা: ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "উল্লাহ, মাহবুব। (২০০৩)। বাংলাদেশ অর্থনীতি. ঢাকা: বাংলাদেশ পাবলিশার্স।",
+      "খান, আকবর আলী। (২০২০)। দারিদ্র্যের অর্থনীতি: অতীত, বর্তমান ও ভবিষ্যৎ. ঢাকা: প্রথমা প্রকাশন।"
+    ]
+  },
+  {
+    "id": "political-science-8221960",
+    "departmentId": "political-science",
+    "yearId": "2",
+    "code": "8221960",
+    "title": "Viva-voce (Political Science)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-voce is a comprehensive oral examination designed to evaluate students' overall academic achievement, analytical competence, critical thinking, and communication skills acquired throughout the Political Science program. Conducted after the completion of written examinations, the course provides students with an opportunity to demonstrate their understanding of political theories, governance systems, constitutional frameworks, international relations, and contemporary public affairs. The examination assesses students' ability to integrate insights across different subfields of the discipline, analyze complex governance and policy issues, and articulate political arguments effectively in academic and professional settings.",
+    "objectives": [
+      "Evaluate students' core knowledge of political theories, state systems, public administration, and global politics through oral examination.",
+      "Assess students' ability to apply political concepts and frameworks to examine real-world governance challenges and contemporary issues.",
+      "Develop articulate oral argumentation, critical presentation, and persuasive interpersonal communication skills.",
+      "Evaluate students' critical thinking, analytical reasoning, and evidence-based debate capabilities.",
+      "Assess students' civic awareness, ethical grounding, objectivity, and professional demeanor.",
+      "Prepare students for competitive civil service examinations, policy and research careers, higher studies, and civic leadership roles."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate comprehensive understanding of foundational political theories, ideologies, institutions, and comparative political systems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze contemporary socio-political, economic, and governance issues using disciplinary frameworks and empirical evidence.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Articulate coherent, structured, and evidence-based political arguments through effective oral communication.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Critically interpret case studies, geopolitical shifts, policy debates, and constitutional processes.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Exhibit ethical reasoning, democratic values, intellectual integrity, and objective evaluation of diverse viewpoints.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Demonstrate readiness for career tracks in public administration, policy analysis, diplomacy, research, and lifelong intellectual engagement.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "political-science-8221171",
+    "departmentId": "political-science",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "political-science-8226601",
+    "departmentId": "political-science",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "political-science-8226602",
+    "departmentId": "political-science",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

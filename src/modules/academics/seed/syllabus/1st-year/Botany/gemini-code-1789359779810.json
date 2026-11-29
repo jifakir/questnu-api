@@ -1,0 +1,1399 @@
+[
+  {
+    "id": "botany-213001",
+    "departmentId": "botany",
+    "yearId": "1",
+    "code": "213001",
+    "title": "Microbiology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course offers a comprehensive overview of microbial organisms, emphasizing their structure, function, and evolutionary relationships, particularly in the context of disease and its management.",
+      "Students will explore fundamental topics such as microbial cell structure and function, development, systematics, and evolution.",
+      "Students also will gain a solid foundation in microbiology, equipping them with the theoretical knowledge and practical expertise needed for advanced research, academic progression, and employment in microbiology, biotechnology, food science, pharmaceuticals, and public health sectors."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Describe the history, scope, and fundamental principles of microbiology, including the origin and characteristics of life and significance of microbes",
+        "mappedPlos": ["PLO-1", "PLO-2"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Classify microorganisms and explain their structural and functional diversity using modern taxonomic frameworks",
+        "mappedPlos": ["PLO-1", "PLO-5", "PLO-10"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze the structure, reproduction, and roles of viruses, viroids, prions, archaea, bacteria, and actinomycetes in natural and applied settings",
+        "mappedPlos": ["PLO-2", "PLO-3", "PLO-6"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Investigate microbial growth, nutrition, environmental factors affecting microbes, and their biotechnological applications in agriculture, industry, and health sectors",
+        "mappedPlos": ["PLO-3", "PLO-5", "PLO-7"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Explain the interactions of microbes with plants and humans, including symbiotic relationships and microbial pathogenesis in major diseases",
+        "mappedPlos": ["PLO-6", "PLO-8"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Discuss applications of microbiology in food, fermentation, probiotics, and waste management, demonstrating awareness of sustainability and environmental impacts",
+        "mappedPlos": ["PLO-7", "PLO-11", "PLO-12"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction: A brief historical background and scope of Microbiology.",
+        "hours": null,
+        "teachingStrategies": ["Lecture"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Living organisms: Introduction to Living Organisms, Characteristics of Living Organisms, Origin of Life, spontaneous generation, biogenesis and germ theory of infectious diseases, Applications and Significance.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "group discussions"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "3",
+        "topic": "Position of microorganisms in the Living world: Introduction to Microorganisms, Diversity of Microorganisms, Classification and Taxonomy, Five-kingdom concept, three domain concept, prokaryotic versus eukaryotic cells, Role of Microorganisms in the Biosphere.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "4",
+        "topic": "Prions, Viroids, Rickettsia and Mycoplasma: Discovery, Structure, general characteristics and importance, Comparative Features and Significance.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Viruses: Introduction to Viruses, Discovery, nature, structure of RNA virus (TMV) and DNA virus (T2 phage), multiplication of viruses, transmission of plant viruses, importance of viruses, virus diseases of important plants, Applications of viruses in biotechnology and gene therapy",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "practical"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Archaea: Structure, Diversity, General characteristics, Structure and Morphology, Types and Ecological Groups of Archaea and importance, Ecological and Environmental Roles, Industrial and Biotechnological Applications",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "7",
+        "topic": "Bacteria: Prokaryotic nature, size, shape and arrangement of bacterial cell; chemical composition of flagella, pili, capsule, cell wall, cell membrane, nucleoid, cytoplasm, endospore; classification of bacteria on the basis of flagella, multiplication of bacteria (binary fission), importance of bacteria",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "practical"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "8",
+        "topic": "Actinomycetes: Introduction to Actinomycetes, general characteristics, Morphology and Physiology, Diversity, and Role and Importance of Actinomycetes, Biotechnological Applications",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "9",
+        "topic": "Growth and nutrition of microorganisms: Introduction to Microbial Growth, Generation time, Measurement of Microbial Growth, phases of growth curve, essential elements of microbial growth, Nutritional Types of Microorganisms, Culture Media, Environmental Factors Affecting Growth",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group discussions", "Assignment"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "10",
+        "topic": "Microbial association: Introduction to Microbial Associations, Types of Microbial Associations, positive and negative interaction, commensalism, synargism, antagonism and symbiosis, Microbial Associations with Plants (Nitrogen fixation by bacteria in root nodules, Mycorrhizal associations with fungi, Endophytes and their roles)",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "11",
+        "topic": "Bacterial and viral diseases: Major human bacterial and viral diseases e.g. typhoid, SARS-Covid, Dengue, Zika, dysenteries, tetanus, tuberculosis, pneumonia, AIDS and polio",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Assignments"],
+        "clos": ["CLO6"]
+      },
+      {
+        "unit": "12",
+        "topic": "Food and industrials microbiology: Introduction and scope of Food Microbiology, Pasteurization of milk, Microbial spoilage, Single cell protein, Fermented foods, Probiotics foods, Treatment and disposal of waste water, biogas production",
+        "hours": null,
+        "teachingStrategies": ["Lectures", "Assignments"],
+        "clos": ["CLO7"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Dubey, R. C., & Maheshwari, D. K. (1999). A textbook of microbiology. S. Chand and Co. Ltd.",
+      "Frobisher, M., Hinsdill, R. D., Crabtree, K. T., & Goodheart, C. R. (1974). Fundamentals of microbiology (9th ed.). W. B. Saunders Co.",
+      "Madigan, M. T., Bender, K. S., Buckley, D. H., Sattley, W. M., & Stahl, D. A. (2021). Brock biology of microorganisms (16th ed.). Pearson.",
+      "Pelczar, M. J., Chan, E. C. S., & Krieg, N. R. (1993). Microbiology: Concepts and applications. McGraw-Hill.",
+      "Prescott, L. M., Harley, J. P., & Klein, D. A. (2005). Microbiology (6th ed.). McGraw-Hill.",
+      "Tortora, G. J., Funke, B. R., & Case, C. L. (1997). Microbiology (6th ed.). Addison-Wesley Longman, Inc.",
+      "ইসলাম, এম. রফিকুল., সাহা, মিহির, লাল., বাসার, এম. এ. (২০১১). অণুজীব বিজ্ঞান, হাসান বুক হাউজ.",
+      "দুবে, আর. সি. এবং মহেশ্বরী, ডি. কে. (১৯৯৯)। মাইক্রোবায়োলজি। চাঁদ এন্ড কোং লিঃ।"
+    ]
+  },
+  {
+    "id": "botany-213003",
+    "departmentId": "botany",
+    "yearId": "1",
+    "code": "213003",
+    "title": "Mycology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The objective of this course is to provide students with a comprehensive understanding of fungi, including their taxonomy, morphology, physiology, ecology, and economic importance.",
+      "It aims to explore the diversity of fungal species and their roles in natural and human-influenced environments.",
+      "Students will study the life cycles, reproductive strategies, and structural features of major fungal groups, as well as their interactions with plants, animals, and other microorganisms.",
+      "The course also focuses on the medical, agricultural, and industrial significance of fungi, highlighting their roles as pathogens, decomposers, and producers of valuable bioactive compounds.",
+      "Through both theoretical and practical approaches, students will develop skills in the identification, isolation, and cultivation of fungi, preparing them for advanced studies and careers in microbiology, plant pathology, biotechnology, and related fields."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will demonstrate a thorough understanding of the classification systems and identification techniques used to categorize fungi within the mycological kingdom.",
+        "mappedPlos": ["PLO-2"]
+      },
+      {
+        "id": "CLO2",
+        "text": "They will be able to apply theoretical knowledge and practical skills to accurately identify major fungal groups based on their morphological, anatomical, and reproductive characteristics.",
+        "mappedPlos": ["PLO-2", "PLO-3", "PLO-10"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Additionally, students will gain insight into the diverse applications of fungi, including their ecological roles, industrial uses, and significance in medicine, agriculture, and biotechnology.",
+        "mappedPlos": ["PLO-6", "PLO-7"]
+      },
+      {
+        "id": "CLO4",
+        "text": "This comprehensive understanding will equip students to appreciate both the scientific and practical importance of fungi.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Furthermore, they will be able to evaluate the environmental and economic advantages of using fungal biofertilizers as eco-friendly alternatives to chemical fertilizers.",
+        "mappedPlos": ["PLO-3"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Mycology: Definition, history, scope, importance, fungal morphology and structure",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Discussion"],
+        "clos": ["CLO1", "CLO4"]
+      },
+      {
+        "unit": "2",
+        "topic": "Myxomycetes (Slime Molds): Habit, habitat, structure, reproduction, importance, applications",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO1", "CLO4"]
+      },
+      {
+        "unit": "3",
+        "topic": "Fungi: General characteristics, cell wall chemistry, morphology, growth, nutrition, ecology, economy",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO4"]
+      },
+      {
+        "unit": "4",
+        "topic": "Classification of Fungi: Taxonomy frameworks, major fungal groups, molecular taxonomy tools (PCR)",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Demonstration"],
+        "clos": ["CLO1", "CLO2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Fungal Classes: Chytridiomycetes (Olpidium, Synchytrium)",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Slide Show", "Assignment"],
+        "clos": ["CLO1", "CLO2"]
+      },
+      {
+        "unit": "6",
+        "topic": "Fungal Classes: Oomycetes (Saprolegnia, Phytophthora, Albugo)",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO1", "CLO2"]
+      },
+      {
+        "unit": "7",
+        "topic": "Fungal Classes: Zygomycetes (Absidia, Rhizopus, Choanephora)",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO1", "CLO2"]
+      },
+      {
+        "unit": "8",
+        "topic": "General characteristics of the following fungal classes and study of the somatic and reproductive features of the genera mentioned against each class: Fungal Classes: Ascomycetes (Ascobolus, Saccharomyces, Aspergillus, Penicillium, Erysiphe, Claviceps, Neurospora), Basidiomycetes (Puccinia, Ustilago, Agaricus, Polyporus), Deuteromycetes (Candida, Alternaria, Cercospora, Fusarium, Macrophomina, Colletotrichum. Trichoderma)",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO1", "CLO2"]
+      },
+      {
+        "unit": "9",
+        "topic": "Role of Fungi: Fungi as Decomposers (Saprophytic fungi and their ecological impact); a) Fungi in Symbiotic Relationships (mycorrhizae as plant symbionts, Fungal endophytes and plant health); b) Fungi as Pathogens (plant parasites); c) Fungi in Medicine (Production of antibiotics); d) Fungi in Agriculture (poisonous and edible mushrooms, Biological control agents, Biofertilizers); e) Fungi in Industry and Biotechnology (bread and brewer industry and producers of important metabolites); f) Harmful Effects of Fungi (food spoilage, mycotoxins)",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Case Studies", "Discussion"],
+        "clos": ["CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "10",
+        "topic": "Lichens: Habitat, morphology, reproduction, classification, importance",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO1", "CLO4"]
+      },
+      {
+        "unit": "11",
+        "topic": "Laboratory Techniques: Fungal culture, identification",
+        "hours": null,
+        "teachingStrategies": ["Practical Lab Sessions"],
+        "clos": ["CLO2", "CLO3"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ainsworth, G. C. (1996). A general purpose classification of fungi. In Bibliography of systematic mycology (pp. 1-4). Commonwealth Mycological Institute.",
+      "Alexopoulos, C. J., Mims, C. W., & Blackwell, M. (1996). Introductory mycology (4th ed.). Wiley Eastern Ltd.",
+      "Hawker, L. E. (1967). Fungi. Hutchinson University Library, Cambridge University Press.",
+      "Kendrick, B. (2000). The fifth kingdom (3rd ed.). Focus Publishing.",
+      "Mehrotra, R. S., & Aneja, K. R. (1990). An introduction to mycology (2nd ed.). New Age International Publishers.",
+      "Moore-Landecker, E. (1982). Fundamentals of the fungi. Prentice-Hall, Inc.",
+      "Webster, J. (1980). Introduction to fungi. Cambridge University Press."
+    ]
+  },
+  {
+    "id": "botany-213005",
+    "departmentId": "botany",
+    "yearId": "1",
+    "code": "213005",
+    "title": "Phycology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The objective of this course is to provide students with a comprehensive understanding of phycology the study of algae by exploring their classification, morphology, physiology, ecology, and economic importance.",
+      "The course aims to familiarize students with the diversity of algal groups, including cyanobacteria, green algae, brown algae, red algae, and diatoms, and their evolutionary relationships.",
+      "Emphasis is placed on the structural and reproductive features of major algal divisions, their ecological roles in aquatic and terrestrial ecosystems, and their contribution to global oxygen production and nutrient cycling.",
+      "Additionally, the course highlights the industrial and commercial applications of algae, such as their use in biofuel production, pharmaceuticals, food, and wastewater treatment.",
+      "Through theoretical and practical approaches, students will develop the skills necessary to identify algal species and understand their significance in both natural and applied contexts."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Describe the classification, morphology, and life cycles of major algal groups",
+        "mappedPlos": ["PLO1", "PLO2", "PLO4", "PLO12"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the ecological roles and evolutionary significance of algae in aquatic and terrestrial ecosystems",
+        "mappedPlos": ["PLO1", "PLO2", "PLO4", "PLO6", "PLO7", "PLO8", "PLO12"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Identify common algal species using morphological and microscopic techniques",
+        "mappedPlos": ["PLO1", "PLO2", "PLO4", "PLO5", "PLO10", "PLO12"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Understand the economic importance and industrial applications of algae, including bio-fertilizers, biofuels, and pharmaceuticals",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3", "PLO4", "PLO6", "PLO7", "PLO8", "PLO9", "PLO11", "PLO12"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Perform basic laboratory techniques such as algal sample collection, culturing, slide preparation, and microscopic observation",
+        "mappedPlos": ["PLO1", "PLO2", "PLO4", "PLO5", "PLO9", "PLO10", "PLO11", "PLO12"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze the role of algae in environmental processes like nutrient cycling and wastewater treatment",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3", "PLO4", "PLO5", "PLO6", "PLO7", "PLO10", "PLO11", "PLO12"]
+      },
+      {
+        "id": "CLO7",
+        "text": "Apply field and laboratory techniques for collection, identification, and preservation of algal samples",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3", "PLO4", "PLO5", "PLO7", "PLO9", "PLO10", "PLO11", "PLO12"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction: Introduction to Phycology, Definition, history and scope of Phycology, General Characteristics of Algae, Ecology of Algae, Economic Importance of Algae",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Visual Aids", "Discussion"],
+        "clos": ["CLO1", "CLO2"]
+      },
+      {
+        "unit": "2",
+        "topic": "Algal Habitat: Aquatic (fresh, brackish and marine water) terrestrial and sub-aerial",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Case studies", "Group Discussion"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Classification of algae: Bases of classification (pigments, reserve foods, chloroplasts and flagella) classification up to Class according to F.E. Fritsch (1946) and R.R. Lee (1989), R.E Lee (2008). General characteristics of the different groups of algae",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Charts", "Multimedia"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "4",
+        "topic": "Pigment and Reserve Food: Pigments and reserve food materials in major divisions of Algae. Plastid: Types of chloroplasts of algae and their distribution.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Diagrams", "Concept mapping"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "5",
+        "topic": "Morphology: Range of vegetative structure of algae",
+        "hours": null,
+        "teachingStrategies": ["Visual aids", "Group discussion"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "6",
+        "topic": "Reproduction: Vegetative, asexual and sexual reproduction and perennation in algae",
+        "hours": null,
+        "teachingStrategies": ["Lecture with illustrations", "Comparison", "charts"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "7",
+        "topic": "Classification of Algae: General characteristics, classification up to order and reproduction of the following classes and the study of life history of the genera mentioned against each class: i. Cyanophyceae: Oscillatoria, Nostoc and Gloeotrichia; ii. Chlorophyceae: Chlamydomonas, Chlorella, Volvox, Oedogonium and Fritschiella; iii. Charophyceae: Chara; iv. Euglenophyceae: Euglena; v. Bacillariophyceae: Navicula and Chaetoceros; vi. Phaeophyceae: Ectocarpus and Sargassum; vii. Rhodophyceae: Polysiphonia and Gelidium; viii. Cryptophyceae: Cryptomonas; ix. Xanthophyceae: Vaucheria.",
+        "hours": null,
+        "teachingStrategies": ["Visual aids", "Microscopy", "Group activity"],
+        "clos": ["CLO1", "CLO3"]
+      },
+      {
+        "unit": "8",
+        "topic": "Growth pattern and nutrition in algae.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group task", "Research-based discussion"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "9",
+        "topic": "Marine algae: Definition and scope, Historical development of marine phycology, Commercial Cultivation of Seaweeds (Traditional and recent methods). Mariculture of Porphyra, Laminaria, Undaria, Gracilaria etc.), Utilization of Seaweeds, species used as food and fodder, application to soil as a fertilizer or manure, medicinal uses, source for iodine, Marine algae in carbon sequestration and climate regulation, Industrial application of seaweeds, Environmental Significance",
+        "hours": null,
+        "teachingStrategies": ["Case studies", "Videos", "Guest lecture (optional)"],
+        "clos": ["CLO4", "CLO6"]
+      },
+      {
+        "unit": "10",
+        "topic": "Origin and evolutionary trends in algae.",
+        "hours": null,
+        "teachingStrategies": ["Comparative charting", "Literature review"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "11",
+        "topic": "Phytoplankton: Definition and general characteristics, floating mechanisms, classification, ecological and biological importance, general composition of fresh and marine water phytoplankton.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Simulation tools"],
+        "clos": ["CLO2", "CLO6"]
+      },
+      {
+        "unit": "12",
+        "topic": "Importance: Ecological Importance of Algae, Economic Importance of Algae (Algae as food; e.g., Spirulina, Chlorella, seaweeds), Industrial Applications of Algae (agar, alginate, carrageenan) Environmental Applications, Future Prospects and Innovations, Pharmaceutical and cosmetic applications, Algae in biofuel production and bioremediation",
+        "hours": null,
+        "teachingStrategies": ["Case studies", "Info graphic preparation"],
+        "clos": ["CLO4", "CLO6"]
+      },
+      {
+        "unit": "13",
+        "topic": "Field and Laboratory Techniques: Methods of sampling and preservation, Microscopy and staining",
+        "hours": null,
+        "teachingStrategies": ["Field visit", "Hands-on microscopy", "Practical lab"],
+        "clos": ["CLO3", "CLO5", "CLO7"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bold, H.C., & Wynne, M.J. (1978). Introduction to the Algae. Prentice Hall, India.",
+      "Chapman, V.J., & Chapman, D.J. (1973). The Algae. Macmillan, London.",
+      "Fritsch, F.E. (1946). The Structure and Reproduction in Algae (Vols. 1 & 2). Cambridge University Press.",
+      "Lee, R.R. (1989). Phycology. Cambridge University Press, UK.",
+      "Prescott, G.W. (1968). The Algae: A Review. Thomas Nelson, London.",
+      "Round, F.E. (1973). The Biology of Algae. St. Martin's Press, New York.",
+      "Round, F.E. (1981). The Ecology of Algae. Cambridge University Press, UK.",
+      "Smith, G.W. (1950). The Freshwater Algae of the United States. McGraw Hill Book Co. Inc., New York.",
+      "Van den Hoek, C., Mann, D.G., & Jahns, H.M. (1996). Algae: An Introduction to Phycology. Cambridge University Press.",
+      "রায়, শ্যামল কুমার,, পাল, নিশীথ, কুমার, পাশা, মোস্তফা, কামাল. (১৯৯৫) অপুষ্পক উদ্ভিদবিজ্ঞান (১ম), বাংলা একাডেমী, ঢাকা।"
+    ]
+  },
+  {
+    "id": "botany-213006",
+    "departmentId": "botany",
+    "yearId": "1",
+    "code": "213006",
+    "title": "Practical -1: Microbiology, Mycology, Phycology and Viva-Voce",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": "6 hours",
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "This course provides an overview of microbial, mycological and phycological diversity by studying anatomical and distinguishing features.",
+      "Students will also learn relevant laboratory skills such as specimen collection, preservation, identification and labeling."
+    ],
+    "outcomes": [
+      {
+        "id": "1",
+        "text": "Proficiency in microscope handling and slide preparation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "2",
+        "text": "Competence in lab safety, sterilization, and aseptic techniques.",
+        "mappedPlos": []
+      },
+      {
+        "id": "3",
+        "text": "Skills in experimental design, data collection, analysis, and reporting.",
+        "mappedPlos": []
+      },
+      {
+        "id": "4",
+        "text": "Ability to interpret scientific results and present findings clearly.",
+        "mappedPlos": []
+      },
+      {
+        "id": "5",
+        "text": "Development of scientific drawing and documentation techniques.",
+        "mappedPlos": []
+      },
+      {
+        "id": "6",
+        "text": "Identify anatomical and functional characteristics of virus, bacteria, algae and fungi representative",
+        "mappedPlos": []
+      },
+      {
+        "id": "7",
+        "text": "Demonstrate proficiency in performing dissection and specimen mounting.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Microbiology",
+        "topic": "1. Handling and use of bright field compound microscope. 2. Microscopic observation of curd and nodule bacteria. 3. Staining and observation of bacteria by simple staining and Gram staining technique. 4. Observation of bacterial and actinomycetous colonies. 5. Demonstration of bacterial colonies by potato culture technique. 6. Study of viral plant disease symptoms e.g. tobacco mosaic and bean mosaic, Acalyphya mosaic etc. 7. Demonstration of microbial products e.g. Yoghurt, cheese and antibiotic.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Mycology",
+        "topic": "1. Techniques for preparing temporary slides of fungal specimens for microscopic examination. 2. Preparation of lactophenol and cotton blue. 3. Laboratory study of the following fungi: Synchytrium, Albugo, Rhizopus, Mucor, Saccharomyces, Aspergillus, Penicillium, Ascobolus, Puccinia, Agaricus, Fusarium, Alternaria, Collectotrichum, Cercospora, Polyporus. 4. Study of lichen (crustose, foliose and fruticose). 5. Demonstration of fungal products e.g. bread, alcohol, citric acid and yeast grain.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Phycology",
+        "topic": "1. Preparation of fixatives used in algal preservation. 2. Collection and preservation of algae from various habitats. 3. Study of the genera covered in the theory with emphasis on both vegetative and reproductive structures. 4. Study of planktonic, benthic, terrestrial, sub-aerial, epiphytic, epizoic, marine and brackish water algae. 5. Local excursion.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Viva and Presentation",
+        "topic": "Viva and Presentation: 25 Marks",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Specimen 'A' will be a pure / potato culture of bacteria (6.0 marks)",
+        "Specimen 'B' will be curd / nodule (6.0 marks)",
+        "Comment on C, D, E and F (4.0 marks): C will be bacterial or actinomycetous colony or slide; D & E will be microbial products e.g. antibiotics, cheese, curd, root nodule; F will viral plant disease symptoms e.g. tobacco mosaic, bean mosaic, Acalypha mosaic etc.",
+        "Specimen 'G' and 'H' Will be fungal specimens or fungal culture (12.0 marks)",
+        "Specimen I, J, K and L will be samples of fungi and fungal products (bread, alcohol, citric acid and yeast grain) (4.0 marks)",
+        "Specimen 'M' will be a mixture of algae of different classes (Spirogyra and Hydrodictyon must not be given and students must have to present three genera from three different classes) (18.0 marks)",
+        "Specimen N and O will be algal specimens or algal slides (3.0 marks)",
+        "Excursion including submission of field note book, report and Collection (Mycology & Phycology) (15.0 marks)",
+        "Practical Note Book (Microbiology, Mycology & Phycology) (7.0 marks)",
+        "Viva-Voce and Presentation (25.0 marks)"
+      ],
+      "exam": {
+        "format": "Experiment, Excursion, Notebook, Viva-Voce and Presentation",
+        "experimentMarks": 68,
+        "vivaMarks": 25,
+        "total": 100
+      }
+    },
+    "books": []
+  },
+  {
+    "id": "botany-212807",
+    "departmentId": "botany",
+    "yearId": "1",
+    "code": "212807",
+    "title": "Chemistry-I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to impart and enhance students' fundamental knowledge of key concepts in Physical, Organic, and Inorganic Chemistry.",
+      "It aims to develop and expand their understanding of topics such As the states of matter, atomic structure, radiochemistry, chemical bonding, liquids and solutions, chemical equilibrium, pH, and both aliphatic and aromatic hydrocarbons."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "explain the historical background, fundamental concept, and scope and aim of concepts of physical, Organic and inorganic chemistry.",
+        "mappedPlos": ["A1", "B1"]
+      },
+      {
+        "id": "CLO2",
+        "text": "clarify the state of matter, structure of atom, radiochemistry",
+        "mappedPlos": ["A2"]
+      },
+      {
+        "id": "CLO3",
+        "text": "explain about the chemical bonding, Liquid and Solution",
+        "mappedPlos": ["A1", "B1", "D2"]
+      },
+      {
+        "id": "CLO4",
+        "text": "explain the chemical equilibrium, pH, aliphatic and aromatic hydrocarbons",
+        "mappedPlos": ["A1", "A3", "B1"]
+      },
+      {
+        "id": "CLO5",
+        "text": "explain the chemical equilibrium, pH, aliphatic and aromatic hydrocarbons, bonding, synthesis, nomenclature and properties.",
+        "mappedPlos": ["A2", "A3"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "State of Matter in Chemistry: Nature and classification of matter. Classical states of solid, liquid, gas and Liquid crystals, state of aggregation of matter. Changes of state of matter. Intermolecular and intermolecular force and their role for the determination of state of matter. Modern state as plasma. Avogadro's number with application, Concept of mole: calculation and importance. Stoichiometry.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["1", "2", "3"]
+      },
+      {
+        "unit": "2",
+        "topic": "Structure of atom: Fundamental particles of atoms, Nucleus and discovery of nucleus, atomic model of Rutherford, Bohr atom model: postulates, limitations and success, Spectrum of atomic hydrogen, Dual nature of electron, Heisenberg uncertainty principle, Quantum numbers, atomic orbitals, Aufbau principle, Pauli exclusion principle, Hund's rule of maximum multiplicity, electronic configuration of atoms.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["3", "4", "5"]
+      },
+      {
+        "unit": "3",
+        "topic": "Radiochemistry: Atomic number and mass number, atomic mass unit, atomic nucleus, Isotopes, Nuclear stability, natural and artificial radioactivity, half-life and average life of radioelements, radioactive decay, nuclear reactions.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["3", "4", "5"]
+      },
+      {
+        "unit": "4",
+        "topic": "Periodic table: Periodic law, Periodic table, Periodic properties of the elements such as ionization energies, Electron affinity, Electro negativity, Atomic/ionic radius along a period and down a group, Diagonal relationship.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["2", "3", "4"]
+      },
+      {
+        "unit": "6",
+        "topic": "Chemical Reactions: Physical change and Chemical change, Methods of bringing about chemical reaction, Redox reactions, oxidizing and reducing agents, oxidation state and oxidation number, redox half reactions, rules for balancing redox reactions, acid base reactions.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["2", "3", "4"]
+      },
+      {
+        "unit": "7",
+        "topic": "Gaseous State: Vapor and gas, measurable properties of gases, determination of gas pressure, the gas laws: derivation, molecular explanation and practical applications, effusion, diffusion, osmosis, ideal and real gases, ideal gas equation with applications, kinetic theory of gas, deviation from ideal behavior, Van der Walls equation, critical constants. Dalton's law of partial pressure.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["1", "3"]
+      },
+      {
+        "unit": "8",
+        "topic": "Solutions: Liquids and their characteristics, evaporation, Liquids and vapor measurement pressure, dependence of vapor pressure on temperature variation, boiling, distillation, Types of solution, solubility and solubility curve, units of concentration for solution, raoult's law, ideal and non-ideal solutions. Henry's law. a brief treatment of colligative properties.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["4", "5"]
+      },
+      {
+        "unit": "9",
+        "topic": "Chemical Equilibrium: Equilibrium in chemical reactions. Stoichiometry, law of mass action, concentration versus time curves, equilibrium law and equilibrium constant: Kp, Kc, and Kx, effects of temperature, pressure and concentration changes of equilibrium, principle and applications of Le Chatelier and Braun, reaction quotient, extent of reaction, thermodynamic equilibrium constant.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["1", "6"]
+      },
+      {
+        "unit": "10",
+        "topic": "pH and Buffer: Ostwald dilution law, solubility product with principle and applications, common ion effect, ionic product of water (Kw), pH with applications, buffer solution, buffer mechanism, Henderson-Hasselbach equation. Acid-base titrations, Acid-base indicators. Theories of acids and bases, conjugate acids and bases, neutralization reactions, acid-base strength, Salts: Classification and their applications, neutralization reactions.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["1", "2"]
+      },
+      {
+        "unit": "11",
+        "topic": "Aliphatic hydrocarbons: Organic compounds, homologous series, the causes of diversity of organic compounds, Hydrocarbons: classifications and IUPAC nomenclature. Formation of carbolations, carbanion, free radicals and their stabilities. Sources, properties, general methods of preparation of following hydrocarbons: Alkane, Alkene and Alkynes. Classification of organic compounds based on their functional groups.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["5", "6"]
+      },
+      {
+        "unit": "12",
+        "topic": "Aromatic hydrocarbons: Definition and classification, nucleus and side chain, Structure, preparation and uses of benzene. Aromaticity, Electrophilic aromatic substitution reactions with reference to nitration, halogenation, sulphonation and alkylation. Orientation of substituents in benzene ring, activating and deactivating group.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["5", "6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bahl, B. S., & Bahl, A. (2024). Text- Book of Organic Chemistry. S. Chand & Company Ltd Ram Nagar, New Delhi-11005S",
+      "English, J., H.G Cassidy & Baird, R. I. (1949). Principles of Organic Chemistry: An Introductory Text in Organic Chemistry. MeGraw Hill.",
+      "Finar, I. L. (1973). Organic Chemistry, Vol. I. Pearson Education India.",
+      "Griffin, R. W. (2024). Modern Organic Chemistry. McGraw Hill.",
+      "Morrison, R.T. & Boyd, R. N. (1992). Organic Chemistry. Benjamin-Cummings Pub Co",
+      "Muny, J. Mc. (2010). Organic Chemistry. Thomson Broks-Coole.",
+      "Roberts, J. D., & Caserio, M. C. (1977). Basic Principles of Organic Chemistry. W. A. Benjamin, Inc., Menlo Park, CA.",
+      "Skoog, D. A., & West, M. D. (2022). Fundamentals of analytical chemistry. Publisher, Cengage Learning.",
+      "Solomons, T. W. G. (2008). Fundamental of Organic Chemistry. Wiley"
+    ]
+  },
+  {
+    "id": "botany-212808",
+    "departmentId": "botany",
+    "yearId": "1",
+    "code": "212808",
+    "title": "Chemistry-I Practical",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "To gain a fundamental knowledge on laboratory safety policy, some inorganic salts and radical analysis, preparation of solution with standardization, titration and precipitation."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Discuss about the general laboratory safety policy, rules and regulations and chemical management process.",
+        "mappedPlos": ["A1", "B1", "D1", "D2"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the applications of apparatus and reagents in various experiments, different laboratory glassware and chemicals.",
+        "mappedPlos": ["B1", "D1", "D2"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Prepare stander solution and pH- neutralization curves",
+        "mappedPlos": ["A4", "B1", "C3", "D1", "D2"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Qualitative analysis of mixtures of inorganic salts consisting of up to five different radicals",
+        "mappedPlos": ["A4", "B1", "C3", "D1", "D2"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Safety: Introduction of chemical, equipment's and safety in the laboratory.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Experimental", "Assignment"],
+        "clos": ["1-5"]
+      },
+      {
+        "unit": "2",
+        "topic": "Preparation: Preparation of FeSO4.7H2O Mohr's salt and potash alum.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Experimental", "Assignment"],
+        "clos": ["1-5"]
+      },
+      {
+        "unit": "3",
+        "topic": "Separation and identification: Separation and identification of four radicals from a mixture of anions and cations The cations are Pb2+, Cu2+, Cd2+, Al3+, Fe2+, Fe3+, Co2+, Ni2+, Zn2+, Ca2+, Ba2+, Na+, K+, and NH4+, the anions are NO3-, CO32-, S2-, SO42-, Cl-, Br- and I-.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Experimental", "Assignment"],
+        "clos": ["1-5"]
+      },
+      {
+        "unit": "4",
+        "topic": "Standardization: Standardization of NaOH solution using standard oxalic acid solution.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Experimental", "Assignment"],
+        "clos": ["1-5"]
+      },
+      {
+        "unit": "5",
+        "topic": "Determination: Determination of Fe2+ using standard permanganate solution.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Experimental", "Assignment"],
+        "clos": ["1-5"]
+      },
+      {
+        "unit": "6",
+        "topic": "Iodometric method: Iodometric determination of copper (II) using standard Na2SO3 solution.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Experimental", "Assignment"],
+        "clos": ["1-5"]
+      },
+      {
+        "unit": "7",
+        "topic": "Gravimetric Method: Gravimetric determination of nickel as Ni (HDMG)2 complex.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Experimental", "Assignment"],
+        "clos": ["1-5"]
+      },
+      {
+        "unit": "8",
+        "topic": "pH-Neutralization Curves: Determination of the pH-neutralization curves of a strong acid by a strong base.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Experimental", "Assignment"],
+        "clos": ["1-5"]
+      }
+    ],
+    "labDetails": {
+      "instructions": [],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": 50
+      }
+    },
+    "books": [
+      "Alexeyev, V. (2024). Qualitative Analysis. Mir Publishers.",
+      "Braun, D. R. (2024). Introduction to Chemical Analysis. McGraw Hill International,",
+      "Christian, G. D. (2023). Analytical chemistry. John Wiley & Sons.",
+      "Fifield, F. W., & Kealey, D. (2000). Principles & practice of analytical chemistry. Wiley.",
+      "Skoog, D. A., & West, M. D. (2022). Fundamental of analytical chemistry. Publisher, Cengage Learning.",
+      "Vogel, A. I. (2017). A Text-Book of Macro and Semimicro Qualitative Inorganic Analysis. Longmans, Green and Co. Ltd.",
+      "Welcher, F. J., & Hahn, R. B. (2024). Semimicro Qualitative Analysis. D. Van Nostrand Co. Inc.",
+      "Wulfsberg, G. (1987). Principles of Descriptive Inorganic Chemistry. University Science Books, Mill Valley."
+    ]
+  },
+  {
+    "id": "botany-213107",
+    "departmentId": "botany",
+    "yearId": "1",
+    "code": "213107",
+    "title": "Zoology -I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is an introduction to basic concepts in biology through study of the major lineages of invertebrate with emphasis on the ontogeny, structure, and function of organ systems.",
+      "The students will be able to understand the living organisms with a focus on the animal kingdom and their direct impact on our economy."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Fundamental Knowledge: Explain the scope, levels of biological organization, and foundational zoological concepts with emphasis on animal diversity and phylogeny.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Biodiversity & Taxonomy: Identify and classify major animal phyla and economically significant species using morphological, ecological, and systematic criteria, with focus on Bangladesh's fauna.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Practical Research Skills: Apply field and laboratory techniques to study animal anatomy, life cycles, and biodiversity, including calculations of diversity indices for local ecosystems.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Applied Zoology: Analyze the role of zoology in agriculture, fisheries, and public health, proposing context-specific solutions for Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Ethics & Communication: Present scientific findings on animal systems through structured reports or presentations, adhering to ethical guidelines in wildlife research and conservation.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Group-A: General Zoology - 1",
+        "topic": "Introduction to Zoology: Definition and scope of zoology. Foundation of animal life: Level of organization (protoplasmic, cellular, tissue, organ, organ system, organism, species, individual, population, community, fauna, biota, ecosystem, biosphere, biodiversity. Cells: Cell and cell theory, structure and functions of cell organelles. Gametogenesis: Spermatogenesis and oogenesis; placentation. Classification of animals: Animal kingdoms; classification up to phyla based on organization, symmetry, coelom and phylogeny; different taxa, Linnean hierarchy and nomenclature.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "Group-A: General Zoology - 2",
+        "topic": "Biodiversity: Concept, types, components, importance and values, bioresources - threats and conservation importance, estimation and calculation process of biodiversity, faunal diversity in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignments and tutorial sessions"],
+        "clos": ["CLO2", "CLO3"]
+      },
+      {
+        "unit": "Group-A: General Zoology - 3",
+        "topic": "Methods of Studying Animals: Survey of aquatic and terrestrial animals; Methods of animal collection, transportation, preservation, identification, description, tagging",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignments"],
+        "clos": ["CLO3", "CLO5"]
+      },
+      {
+        "unit": "Group-A: General Zoology - 4",
+        "topic": "Systematics: Identifying characteristics, life cycle, habitats, and economic importance of and a. Zooplankton: Radiolarians, foraminiferans, dinoflagellates, cnidarians, and crustaceans b. Parasitic and vector insects: Fleas, lice, mites, ticks, mosquitoes, and various flies c. Aquatic Insects: Trichoptera, Ephemeroptera, True bugs, Odonata, Plecoptera, Beetles, Caddisflies, Non-biting midges, Coleoptera, Diptera, Dragonflies and damselflies, Mayflies, Stoneflies",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Lab demo and Field visit"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "Group B: Type Study - 1",
+        "topic": "Short study: Diagnostic characteristics and economic importance of the following non-chordates with examples Apicomplexa, Ciliophor, Porifera, Cnidaria, Ctenophora, Platyhelminthes, Gastrotricha, Nematomorpha, Rotifera, Trypanosoma, Leishmania, Amoeba, Monocystis, Nosema, Spongilla, Adamsia, Fasciola, Schistosoma, Convoluta, Diphyllobothrium, Ancylostoma, Enterobius, Wuchereria, Loa, Trichuris, Loligo, Octopus, Mytillus, Sepia, Tubifex, Limulus, Eupagurus, Squilla, moths & butterflies, termite, bugs and bees",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignments"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "Group B: Type Study - 2",
+        "topic": "Descriptive study: Systematic position, habitats, external morphology, organ systems such as digestion, movement, circulation, respiration, excretion, nervous, and reproduction and development; food and feeding habits- a. Phylum Sarcomastigophora: Euglena; b. Phylum Ciliophora: Paramecium; c. Phylum Porifera: Scypha; d. Phylum Cnidaria: Obelia; e. Phylum Nematoda: Ascaris; f. Phylum Platyhelminthes: Taenia; g. Phylum Mollusca: Pila; h. Phylum Arthropoda: Prawn; i. Phylum Echinodermata: Astropecten; j. Phylum Hemichordata: Balanoglossus.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "tutorial sessions"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "Group B: Type Study - 3",
+        "topic": "Applied Zoology: a. Introduction to the major fields of Applied Zoology: Entomology, Fisheries, Wildlife Biology, Parasitology and others. b. Agricultural Pests: Major Pests of Rice, Jute, Sugarcane & stored grain. c. Integrated Fish Farming: Types; Poultry, Livestock and Paddy-cum-Fish Culture. d. Poultry farming: g of poultry farming, diseases of poultry and their control, economic importance of poultry and their impacts on socio-economic condition of Bangladesh.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignments and Field visit"],
+        "clos": ["CLO4", "CLO5"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Campbell, N., & Reece, J. (2005). Biology, 7th edn. 2005, Pearson",
+      "Gaston, K. J., & Spicer, J. I. (2013). Biodiversity: An Introduction (2nd ed). John Wiley and Sons Inc., New York.",
+      "Hickman, C.P., Keen, S. L., Eisenhour, D.J., Larson, A. and I'Anson, H. (2023). Integrated Principles of Zoology. 19th edition. McGraw-Hill Co. Inc., New York, USA.",
+      "Nigam, H. C. (2013): Biology of Non-chordates. Vishal Publishing Co., India",
+      "Parker, T. J. & Haswell, W. A. (2005): Text Book of Zoology, Vol. I, Macmillan",
+      "Ruppert, E. E., Fox, R. S., and Barnes, R. D. (2006). Invertebrate Zoology (8th ed.). Holt Saunders International edition",
+      "Singla, M., Kaur, A., Sitre, S. R., and Gupta, A. (2023). Applied Zoology and Animal Biotechnology. 1st edition. AG Publishing House, India.",
+      "উদ্দিন, মোঃ. না. (২০০৪), স্নাতক প্রাণিবিজ্ঞান, (প্রোটোজোয়া এবং নন-কর্ডাটা), নিসর্গ প্রকাশনী-বাংলা বাজার, ঢাকা",
+      "দত্ত, স্ব. কু. এবং অন্যান্য (২০০৪) প্রাণিবৈচিত্র-প্রথম খন্ড-অম্লেদন্ডী প্রাণীমসি ব্রাদার্স-বাংলা বাজার, ঢাকা।",
+      "হোসেন, আ. এবং অন্যান্য (২০০৩), প্রাণিবিজ্ঞান পরিচিতিয়সি ব্রাদার্স, বাংলাবাজার, ঢাকা"
+    ]
+  },
+  {
+    "id": "botany-213108",
+    "departmentId": "botany",
+    "yearId": "1",
+    "code": "213108",
+    "title": "Zoology Practical-I",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [],
+    "outcomes": [],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Study of museum specimens: Representative of all major non-chordate phyla (Sycon, Spongilla, Spongia, Physalia, Metridium, Adamsia, Ascaris, Fasciola, Taenia, Nereis, Arenicola, Pheretima, Hirudo, Sipunculus, Lingula, prawn, Chiton, Pila, Unio, Nautilus, Sepia, Loligo, Octopus, Eupagurus, Limulus, millipedes, centipedes, Palaemon, Antedon, Asterias, Echinus, Holothuria)",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "2",
+        "topic": "Study of permanent slides: Whole mount, body parts and various cells and invertebrate tissues (at least 10 slides to be studied): a. Whole animals representatives of protozoans, rotifers and arthropods; b. Mouth parts of arthropods; c. Parasites nematodes and platyhelminths; d. Different larval forms of invertebrates; e. Histological slides of invertebrates.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "3",
+        "topic": "Preparation and study of whole mounts of different non-chordates.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "4",
+        "topic": "External morphology and dissection of various organ systems of earthworm, cockroach, prawn, Pila and Lamellidens: a. Digestive system of prawn, Pila and Lamellidens; b. Nervous system of cockroach, grasshopper, prawn, Pila and Lamellidens.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "5",
+        "topic": "Temporary mounting: a. Brain of earthworm; b. Salivary gland of cockroach; c. Statocyst of prawn.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "6",
+        "topic": "Study the appendages of prawn.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "7",
+        "topic": "Animal physiology: a. Estimation of blood pressure and pulse rate; b. Determination of blood group.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "8",
+        "topic": "Class records.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "1. Major dissection (dissection 8 + display 2 + drawing and labeling 3) = 13 marks.",
+        "2. Temporary mount (staining, mounting and display 3 + drawing and labeling 2) = 5 marks.",
+        "3. Spotting of museum specimens 8 items (identification and classification 1 + diagnostic characteristics 1) = 16 marks [Invertebrate specimens (4 items): 2x4=8 marks; Whole mount slides (mouth parts, parasites, larvae) (2 items): 2x2=4 marks; Histological slides (2 items): 2x2=4 marks].",
+        "4. Appendages (detachment, placement and drawing on a Course sheet 3, labeling 2, displaying 1) = 6 marks.",
+        "5. Class records = 10 marks."
+      ],
+      "exam": {
+        "format": "Dissection, Temporary mount, Spotting, Appendages, Class records",
+        "experimentMarks": 40,
+        "vivaMarks": null,
+        "total": 50
+      }
+    },
+    "books": []
+  },
+  {
+    "id": "botany-219901",
+    "departmentId": "botany",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh; Language, Culture, and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity.",
+      "By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation.",
+      "The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities.",
+      "Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures"],
+        "clos": ["CLO 1,2"]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "reading", "assignments"],
+        "clos": ["CLO 1,2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions"],
+        "clos": ["CLO 2,3"]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussion"],
+        "clos": ["CLO 2,3"]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "thematic assignments"],
+        "clos": ["CLO 2,3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions", "thematic assignments"],
+        "clos": ["CLO 1", "CLO 3-4"]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions"],
+        "clos": ["CLO 4"]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture; From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "documentary screening", "thematic assignments"],
+        "clos": ["CLO 1-4"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. Dhaka: University Press Limited.",
+      "Ahmed, R. (1981). The Bengal muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. New York, NY: Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath. (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "botany-219903",
+    "departmentId": "botany",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work.",
+      "Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information and Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education Information Processing Cycle. Classification of Computers The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": ["Classroom lectures and Lab"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation. Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border. Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border. Layout: Page setup, print.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook). Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Presentation Application Window: Toolbars. Different presentation view modes. Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDoS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software, Ethics in the digital world.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam- Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages. Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application. Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, basic AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML. Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Practical Demos", "Assignments", "Discussions"],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "botany-219904",
+    "departmentId": "botany",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work.",
+      "It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO 2"]
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO 2", "CLO 3"]
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic; Formatting the slides & using different tools; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO 3"]
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Use of email; Access information from the internet, use a search engine; Use of virtual drive for collaboration; Google Meet",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO6"]
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": ["Lab", "Hands-on", "Group Work", "Discussion"],
+        "clos": ["CLO7"]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving.",
+        "The lab exam is individual. Students must answer two out of seven questions.",
+        "Marks distribution: Experiment (20 marks, 10 for each) for practical tasks, Viva-Voce (5 marks) for oral assessment. Total: 25 marks."
+      ],
+      "exam": {
+        "format": "Practical tasks (answer two out of seven questions) and Viva-Voce",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

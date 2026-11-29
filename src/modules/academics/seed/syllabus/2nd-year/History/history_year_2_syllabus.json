@@ -1,0 +1,1957 @@
+[
+  {
+    "id": "history-8221551",
+    "departmentId": "history",
+    "yearId": "2",
+    "code": "8221551",
+    "title": "History of Bengal, 1204-1757",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course examines the political, administrative, religious and cultural history of Bengal from the establishment of Muslim rule in 1204 to the Battle of Plassey in 1757. It begins with the sources of the history of medieval Bengal. Then it traces the Muslim conquest and expansion, the rise and development of the independent Sultanate under the Ilyas Shahi and Husain Shahi dynasties, the Afghan rule of the Sur and Karrani dynasties, the Mughal conquest and the resistance of the Bara Bhuiyans, the expansion of Mughal rule under Mir Jumla and Shaista Khan, and the emergence of the Nawabi administration under Murshid Quli Khan, Alivardi Khan and Sirajuddaula.\n\nThe course also studies the administration and land revenue systems of the Sultani, Mughal and Nawabi periods, and the religious and cultural life of Bengal under the Sultans, the Mughals and the Nawabs, including Sufism and the Vaishnava movement of Chaitanya. It closes with the causes, results and impact of the Battle of Plassey in 1757. Through the study of historical sources, students will develop critical and analytical perspectives on the medieval history of Bengal.",
+    "objectives": [
+      "The objective of this course is to give students a coherent account of the political history of Bengal from the establishment of Muslim rule in 1204 to the Battle of Plassey in 1757.",
+      "It aims to introduce the administration and land revenue systems of the Sultani, Mughal and Nawabi periods, and the religious and cultural life of medieval Bengal.",
+      "It also aims to train students to use the sources of the history of medieval Bengal and to judge the causes and consequences of major historical events, particularly the Battle of Plassey."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Describe the major political developments in Bengal from 1204 to 1757 under the Sultanate, the Mughals and the Nawabs. (Understand)",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the administration and land revenue systems of Bengal under the Sultani, Mughal and Nawabi periods. (Understand)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze the religious and cultural life of medieval Bengal, including Sufism and the Vaishnava (Bhakti) movement of Chaitanya. (Analyze)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Interpret the sources of the history of medieval Bengal and compare historical interpretations. (Analyze)",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate the causes, results and impact of the Battle of Plassey and the decline of the Nawabi state, and present the argument in written or oral form. (Evaluate)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–3",
+        "topic": "1. Sources of the history of medieval Bengal: (a) Persian chronicles: Tabaqat-i-Nasiri, Riyaz-us-Salatin, Baharistan-i-Ghaybi; (b) accounts of foreign travellers: Ibn Battuta, Ma Huan and the European travellers; (c) coins and inscriptions; (d) Bengali literary sources; (e) limitations of the sources.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Guided reading of extracts from chronicles and travellers' accounts",
+          "Study of coins and inscriptions through images",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 4–7",
+        "topic": "2. First phase of Muslim conquest and expansion in Bengal (1204-1322 A.D.): (a) Bakhtiar Khalji; (b) Ghiyasuddin Iwaz Khalji; (c) Mughisuddin Tughril Khan; (d) Sultan Shamsuddin Firuz Shah; (e) Circumstances leading to the independence of Bengal up to Sultan Shamsuddin Ilyas Shah.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Map work on the routes of conquest",
+          "Timeline exercise",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 8–11",
+        "topic": "3. Second phase of expansion and independent Sultanate: (a) Ilyas Shah, his origin, consolidation of power, estimation; (b) Raja Ganesh; (c) Alauddin Husain Shah: his origin, conquests, character and achievements; (d) Nusrat Shah; (e) achievements of the Ilyas Shahi and Husain Shahi periods.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group discussion on the achievements of the Ilyas Shahi and Husain Shahi rulers",
+          "Image-based session on Sultanate monuments"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 12–15",
+        "topic": "4. Afghan rule in Bengal (1538-1576): Sher Shah, the Sur and Karrani dynasties; Mughal occupation of Bengal by Akbar and the Battle of Rajmahal; Bengal's resistance to Mughal expansion; the Bara Bhuiyans: Islam Khan. [Note: Topic 3 ends with Nusrat Shah (d. 1532), while the Battle of Rajmahal (1576) was fought against Daud Khan Karrani. The Afghan period between them was missing, so it is added here. \"Glories of Ilyas Shahi and Husain Shahi periods\" belongs to the Sultanate and is moved to topic 3 as item (e).]",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Map work on the territories of the Bara Bhuiyans",
+          "Reading from Baharistan-i-Ghaybi",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 16–18",
+        "topic": "5. Expansion under the Mughals: Mir Jumla; Shaista Khan: his conquests, achievements.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Comparative discussion of Mir Jumla and Shaista Khan",
+          "Map work on the conquest of Chittagong"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 19–20",
+        "topic": "6. Murshid Quli Khan as Dewan (1700-17): Revenue reforms; and as Subahdar (1717-1727).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case study of the revenue reforms of Murshid Quli Khan",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 21",
+        "topic": "7. Alivardi Khan: capture of power, Maratha raids.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Map work on the Maratha raids",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 22–23",
+        "topic": "8. Nawab Siraj-ud-Daulah: Battle of Plassey, its causes, results and impact.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Structured debate on the causes of the Battle of Plassey",
+          "Reading of contemporary accounts"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 24–25",
+        "topic": "9. Administration and land revenue system under the Sultani, Mughal and Nawabi periods.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Comparative table of the Sultani, Mughal and Nawabi systems",
+          "Group work"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 26–28",
+        "topic": "10. Religious and cultural life under the Sultans, the Mughals and the Nawabs (Sufism, Bhaktibad, Chaitanya and Vaishnavism). [Note: Kabir and Nanak belonged to North India and the Punjab, not to Bengal. The Bhakti movement in Bengal was led by Sri Chaitanya (1486-1534) during the Husain Shahi period, so he replaces them. The Mughal and Nawabi periods are added so that the topic covers the whole course period, 1204-1757.]",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Image-based session on architecture",
+          "Reading of selected literary texts",
+          "Visit to a heritage site or museum where possible"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chaudhury, S. (2000). The prelude to empire: Plassey revolution of 1757. Manohar.",
+      "Datta, K. K. (1939). Alivardi Khan and his times. University of Calcutta.",
+      "Eaton, R. M. (1993). The rise of Islam and the Bengal frontier, 1204–1760. University of California Press.",
+      "Islam, S. (Ed.). (2003). Banglapedia: National encyclopedia of Bangladesh. Asiatic Society of Bangladesh.",
+      "Karim, A. (1985). Social history of the Muslims in Bengal: Down to A.D. 1538 (2nd ed.). Baitush Sharaf Islamic Research Institute.",
+      "Marshall, P. J. (1987). Bengal: The British bridgehead, Eastern India 1740–1828. Cambridge University Press.",
+      "Raychaudhuri, T. (1953). Bengal under Akbar and Jahangir: An introductory study in social history. A. Mukherjee.",
+      "Roy, A. (1983). The Islamic syncretistic tradition in Bengal. Princeton University Press.",
+      "Roy, A. C. (1963). Bengal under the Mughals. University of Dacca.",
+      "Sarkar, J. N. (1948). The history of Bengal (Vol. 2: Muslim Period, 1200–1757). University of Dhaka.",
+      "Tarafdar, M. R. (1965). Husain Shahi Bengal, 1494–1538 A.D. Asiatic Society of Pakistan.",
+      "Ibn Battuta. (1929). Travels in Asia and Africa, 1325–1354 (H. A. R. Gibb, Trans.). George Routledge & Sons.",
+      "Minhaj-i-Siraj. (1881). Tabakat-i-Nasiri (H. G. Raverty, Trans.; Vols. 1–2).",
+      "Mirza Nathan. (1936). Baharistan-i-Ghaybi (M. I. Borah, Trans.; Vols. 1–2). Government of Assam.",
+      "Salim, G. H. (1902). Riyazu-s-salatin: A history of Bengal (A. Salam, Trans.). Asiatic Society.",
+      "করিম, আবদুল (১৯৯৪)। বাংলার ইতিহাস: মুঘল আমল। ঢাকা। বাংলা একাডেমি।",
+      "করিম, আবদুল (২০১৩)। বাংলার ইতিহাস: সুলতানি আমল। ঢাকা। জাতীয় সাহিত্য প্রকাশ।",
+      "খান, আকবর আলি (২০১৯)। বাংলায় ইসলাম প্রচারে সাফল্য: একটি ঐতিহাসিক বিশ্লেষণ। ঢাকা। প্রথমা প্রকাশন।",
+      "খান, মো. আখির (২০০৫)। বাংলার ইতিহাস। ঢাকা। বাংলা একাডেমি।",
+      "তরফদার, মমতাজুর রহমান (১৯৯৫)। হোসেন শাহী বাংলা (অনূদিত)। ঢাকা। বাংলা একাডেমি।",
+      "মুখোপাধ্যায়, সুখময় (১৯৮৮)। বাংলায় মুসলিম অধিকারের আদিপর্ব। কলকাতা। আনন্দ পাবলিশার্স।",
+      "মুখোপাধ্যায়, সুখময় (২০১৮)। বাংলার ইতিহাসের দুশো বছর: স্বাধীন সুলতানদের আমল। ঢাকা। দিব্যপ্রকাশ।",
+      "রহিম, এ. এফ. এম. (১৯৮২)। বাংলার সামাজিক ও সাংস্কৃতিক ইতিহাস (১ম-২য় খণ্ড)। ঢাকা। বাংলা একাডেমি।",
+      "রহিম, এ. এফ. এম., চৌধুরী, আবদুল মমিন, ইসলাম, সিরাজুল, ও মাহমুদ, এ. (সম্পা.) (২০১১)। বাংলাদেশের ইতিহাস। ঢাকা। বাংলা একাডেমি।",
+      "হোসেন, আশফাক (২০০৮)। বাংলাদেশের ইতিহাসের রূপরেখা। ঢাকা। বাংলা একাডেমি।"
+    ]
+  },
+  {
+    "id": "history-8221553",
+    "departmentId": "history",
+    "yearId": "2",
+    "code": "8221553",
+    "title": "History of South Asia, 1526-1857",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive understanding of the political, administrative, socio-economic, and cultural history of South Asia from the establishment of the Mughal Empire in 1526 to the Great Revolt of 1857. It examines the sources of Mughal history, the emergence and expansion of the Mughal Empire under Babur, Humayun, Akbar, Jahangir, Shah Jahan, and Aurangzeb, and analyzes the administrative and cultural achievements of the Mughal period. The course also explores the decline of the Mughal Empire, the arrival of European trading companies, Anglo-French rivalry, the rise of British power in Bengal and India, British administrative and revenue policies, constitutional developments, and the causes and significance of the Revolt of 1857. The course aims to develop students' analytical, research, and communication skills through the study of historical sources and interpretations.",
+    "objectives": [
+      "The objective of this course is to give students a coherent account of the political history of South Asia from the foundation of the Mughal Empire in 1526 to the Great Revolt of 1857.",
+      "It aims to introduce the administration, society, economy and culture of the Mughal period, and to explain how the decline of the Mughal Empire and the arrival of the European trading companies led to the rise of British power.",
+      "It also aims to help students assess the impact of the East India Company's administrative, revenue and constitutional policies, and to train them to use historical sources and interpretations."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Describe the establishment and expansion of the Mughal Empire from Babur to Aurangzeb, including the Mughal-Afghan conflicts and the rule of Sher Shah. (Understand)",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the administration, social and economic conditions, literature, art and architecture of the Mughal period, using the sources of Mughal history. (Analyze)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate the causes of the downfall of the Mughal Empire and the emergence of European and British dominance in South Asia. (Evaluate)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess the impact of British administrative, judicial, revenue and constitutional reforms on South Asian society between 1765 and 1857. (Evaluate)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Critically examine the causes, nature and results of the Great Revolt of 1857, and present the argument in written or oral form. (Evaluate)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–2",
+        "topic": "1. Sources of Mughal History OR Sources of Mughal History: (a) royal memoirs: Baburnama and Tuzuk-i-Jahangiri; (b) court chronicles: Akbarnama and Ain-i-Akbari of Abul Fazl, Muntakhab-ut-Tawarikh of Badauni; (c) accounts of European travellers: Bernier, Tavernier and Manucci; (d) administrative documents, coins and inscriptions; (e) a brief note on the records of the East India Company.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Guided reading of extracts from Baburnama, Ain-i-Akbari and travellers' accounts",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3–10",
+        "topic": "2. Conditions of the sub-continent on the eve of the Mughal conquest: the Lodi Sultanate, the Rajput states and the regional kingdoms. 3. Mughal and Afghan Rule: (a) Mughal-Afghan conflicts; (b) Babur: battles of Panipat and the foundation of Mughal rule; (c) Humayun: his difficulties on accession and Mughal-Afghan conflicts for supremacy, defeat of Humayun; (d) Sher Shah: founder of the second Afghan empire and his reforms; (e) Akbar: conquest, land revenue systems, religious policy, Rajput policy, Mansabdari system; (f) Jahangir: influence of Nur Jahan, rebellion of Khurram and Mahabat Khan; (g) Shah Jahan: Deccan and Central Asian policy, administration, zenith of Mughal empire; (h) Aurangzeb: Deccan and religious policy; rise of the Marathas under Shivaji.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Map work on Mughal territorial expansion",
+          "Timeline exercise",
+          "Comparative discussion of Akbar and Aurangzeb"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 11–13",
+        "topic": "4. Central and provincial administration, social and economic condition, literature, art and architecture under the Mughals.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Image-based session on Mughal art and architecture",
+          "Study of the Mansabdari and revenue systems through documents",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 14–17",
+        "topic": "5. Causes of the downfall of the Mughal Empire; the Marathas and the Third Battle of Panipat, 1761. 6. The coming of the European trading companies. 7. Anglo-French rivalry in the Deccan: causes of French failure and English success. 8. Anglo-French rivalry in Bengal: a brief overview only (the Battle of Plassey is covered in History of Bengal, 1204-1757).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion of interpretations of Mughal decline",
+          "Map work on the European trading posts",
+          "Structured debate on Anglo-French rivalry"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18–19",
+        "topic": "9. The Rise of English power in Bengal. 10. Clive's second Governorship of Bengal 1765-67. 11. Warren Hastings (1772-85): administrative and judicial reforms and policy of expansion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case study of the Diwani and the reforms of Warren Hastings",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 20–22",
+        "topic": "12. Experiments on land revenue system 1765-1793. 13. Administrative reforms of Cornwallis, 1786-93. 14. Mysore under Haider Ali and Tipu Sultan. 15. Lord Wellesley, 1798-1805. 16. Lord Hastings and establishment of British Paramountcy in India; the Anglo-Maratha wars.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Comparative table of the land revenue experiments",
+          "Map work on British expansion",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 23–25",
+        "topic": "17. William Bentinck, 1828-35. 18. Lord Dalhousie, 1848-56. 19. Constitutional development: Regulating Act and the Charter Acts. 20. Impact of East India Company's rule on administrative and agrarian structure, traditional industries, judiciary and education.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Document review of the Regulating Act and the Charter Acts",
+          "Group discussion on the impact of Company rule"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 26–28",
+        "topic": "21. The Great Revolt (Sepoy Mutiny) of 1857: its causes, nature and results.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion of competing interpretations of 1857",
+          "Reading of contemporary accounts",
+          "Course review"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Alam, M. (1986). The crisis of empire in Mughal North India: Awadh and the Punjab, 1707–48. Oxford University Press.",
+      "Ali, M. A. (1966). The Mughal nobility under Aurangzeb. Asia Publishing House.",
+      "Asher, C. B. (1992). Architecture of Mughal India. Cambridge University Press.",
+      "Bandyopadhyay, S. (2004). From Plassey to partition: A history of modern India. Orient Longman.",
+      "Bayly, C. A. (1988). Indian society and the making of the British Empire. Cambridge University Press.",
+      "Gordon, S. (1993). The Marathas, 1600–1818. Cambridge University Press.",
+      "Habib, I. (1963). The agrarian system of Mughal India (1556–1707). Asia Publishing House.",
+      "Ikram, S. M. (1964). History of Muslim civilization in India and Pakistan. Institute of Islamic Culture.",
+      "Mahajan, V. D. (1991). Modern Indian history. S. Chand & Company.",
+      "Majumdar, R. C. (1963). The Sepoy Mutiny and the Revolt of 1857. Firma K. L. Mukhopadhyay.",
+      "Majumdar, R. C. (Ed.). (1974). The history and culture of the Indian people (Vol. 8, The Mughal Empire). Bharatiya Vidya Bhavan.",
+      "Majumdar, R. C., Raychaudhuri, H. C., & Datta, K. (1978). An advanced history of India. Macmillan.",
+      "Metcalf, B. D., & Metcalf, T. R. (2006). A concise history of modern India (2nd ed.). Cambridge University Press.",
+      "Muir, R. (1934). The making of British India. Manchester University Press.",
+      "Mukherjee, R. (1984). Awadh in revolt, 1857–1858: A study of popular resistance. Oxford University Press.",
+      "Prasad, I. (1965). A short history of Muslim rule in India: From the advent of Islam to the death of Aurangzeb (Rev. ed.). Indian Press.",
+      "Richards, J. F. (1993). The Mughal Empire. Cambridge University Press.",
+      "Roberts, P. E. (1952). History of British India. Oxford University Press.",
+      "Sarkar, J. N. (1958). Fall of the Mughal Empire (Vols. 1–4). M. C. Sarkar & Sons.",
+      "Sarkar, J. N., & Datta, K. K. (1967). A textbook of modern Indian history. New Central Book Agency.",
+      "Sharma, S. R. (1940). The religious policy of the Mughal emperors. Asia Publishing House.",
+      "Singh, G. N. (1967). Constitutional history of India (1740–1947). Atlantic Publishers.",
+      "Spear, P. (1965). The Oxford history of modern India, 1740–1947. Oxford University Press.",
+      "Stokes, E. (1986). The peasant armed: The Indian revolt of 1857 (C. A. Bayly, Ed.). Clarendon Press.",
+      "Tripathi, R. P. (1956). Some aspects of Muslim administration. Central Book Depot.",
+      "Tripathi, R. P. (1960). Rise and fall of the Mughal Empire. Central Book Depot.",
+      "Abul Fazl. (1873–1896). The Ain-i-Akbari (H. Blochmann & H. S. Jarrett, Trans.; Vols. 1–3). Asiatic Society of Bengal.",
+      "Abul Fazl. (1902–1939). The Akbarnama (H. Beveridge, Trans.; Vols. 1–3). Asiatic Society.",
+      "Babur. (1922). The Babur-nama in English (Memoirs of Babur) (A. S. Beveridge, Trans.). Luzac & Co.",
+      "Bernier, F. (1891). Travels in the Mogul Empire, A.D. 1656–1668. Archibald Constable and Company.",
+      "Jahangir. (1909–1914). The Tuzuk-i-Jahangiri, or Memoirs of Jahangir (A. Rogers, Trans.; H. Beveridge, Ed.; Vols. 1–2). Royal Asiatic Society.",
+      "আলী, এস. ওয়াজেদ। (১৯৬৮)। আকবরের রাষ্ট্রশাসন। বাংলা একাডেমি।",
+      "আলীম, এ. কে. এম. আবদুল। (১৯৯৬)। ভারতের মুসলিম রাজত্বের ইতিহাস। বাংলা একাডেমি।",
+      "করিম, আবদুল। (১৯৯১)। ভারতীয় উপমহাদেশে মুসলিম শাসন। বাংলা একাডেমি।",
+      "করিম, আবদুল। (২০১৫)। ভারতীয় উপমহাদেশে মুসলিম শাসন। জাতীয় সাহিত্য প্রকাশ।",
+      "চট্টোপাধ্যায়, প্রভাত কুমার। (১৯৮৩)। ভারতের ইতিহাস। পশ্চিমবঙ্গ রাজ্য পুস্তক পর্ষদ।",
+      "চট্টোপাধ্যায়, প্রভাত কুমার। (১৯৮৭)। আধুনিক ভারত (১ম-২য় খণ্ড)। পশ্চিমবঙ্গ রাজ্য পুস্তক পর্ষদ।",
+      "চট্টোপাধ্যায়, সরল। (১৯৮৫)। ভারতের স্বাধীনতা সংগ্রামের ক্রমবিকাশ। প্রগ্রেসিভ পাবলিশার্স।",
+      "চৌধুরী, তৌফিক (২০০১)। মধ্য যুগের ভারত (মুঘল আমল)। বাংলা একাডেমি।",
+      "মল্লিক, সুশোভন কুমার। (১৯৮৯)। আধুনিক ভারতের দেড়শ বছর (১৭০৭-১৮৫৭)। প্রগ্রেসিভ পাবলিশার্স।",
+      "রহিম, আবদুর। (১৯৭৮)। বাংলার মুসলমানদের ইতিহাস। বাংলা একাডেমি।",
+      "রায়, অতুল চন্দ্র (১৯৮৮)। ভারতের ইতিহাস। পশ্চিমবঙ্গ রাজ্য পুস্তক পর্ষদ।",
+      "সেন, কালীকিঙ্কর দত্ত। (১৯৮৬)। আধুনিক ভারত। পশ্চিমবঙ্গ রাজ্য পুস্তক পর্ষদ।"
+    ]
+  },
+  {
+    "id": "history-8221555",
+    "departmentId": "history",
+    "yearId": "2",
+    "code": "8221555",
+    "title": "History of Ancient Civilization",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the origin and development of human civilization from the prehistoric period to the rise of the classical civilizations of the ancient world. It examines the evolution of early humans, the Neolithic and Urban Revolutions, and the emergence of the first civilizations in Egypt, Mesopotamia, Persia, Phoenicia, Hebrew society, China, Greece, and Rome. The course explores the political institutions, socio-economic structures, religions, philosophies, scientific achievements, legal systems, literature, arts, and cultural legacies of these civilizations. It enables students to understand the foundations of world civilization and their enduring influence on contemporary societies.",
+    "objectives": [
+      "This course enables students to examine the genesis and evolution of human civilization from prehistory through the classical era, explaining the underlying factors that drove their emergence.",
+      "Students analyze the socio-political, economic, and religious frameworks of major ancient societies while critically evaluating their lasting contributions to law, philosophy, governance, and science.",
+      "Furthermore, the course cultivates comparative perspectives, equipping learners to apply historical interpretation to interrogate patterns of institutional continuity and societal transformation across time."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Describe the origin of civilization and the major stages of human evolution from the Paleolithic to the Neolithic Age. (Understand)",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the factors and theories regarding the genesis of civilization and the significance of the Urban Revolution. (Analyze/Understand)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze the political, socio-economic, religious, and cultural characteristics of major ancient civilizations, including Egypt, Mesopotamia, Persia, Phoenicia, Hebrew, China, Greece, and Rome. (Analyze)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Compare major ancient civilizations to evaluate their contributions, cultural legacies (law, governance, philosophy, arts, and sciences), and enduring impact on contemporary society. (Analyze/Evaluate)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Communicate historical interpretations through applying historical perspectives to explain continuity and change in human civilization. (Apply/Analyze)",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–4",
+        "topic": "1. Prologue of Civilization: (a) The Stone Age, Paleolithic Age and Evolution of Man: Java Man, Peking Man, Neanderthal Man, Cro-Magnon Man, their achievements in the later Paleolithic Age (30,000 - 10,000 B.C.), Mesolithic Age. (b) Neolithic Age and Neolithic Revolution: characteristics and significance of Neolithic Revolution. 2. The Genesis of Civilization: factors responsible for growth; various theories.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Use of Visual Media",
+          "Small Group Discussions",
+          "Brainstorming",
+          "Q/A Sessions"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 5–7",
+        "topic": "3. Urban Revolution: (a) Background, criteria and social, economic and political importance of Urban Revolution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Conceptual Lectures",
+          "Media Tools",
+          "Collaborative Think-Pair-Share",
+          "Brainstorming",
+          "Q/A Sessions"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 8–11",
+        "topic": "4. Egyptian Civilization: conditions for the growth of civilization, Egypt was 'the Gift of the Nile', socio-economic condition, religion, intellectual achievements, writing, science, art and architecture.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Archaeological Media Tools",
+          "Primary Source/Inscriptional Analysis",
+          "Group Discussions",
+          "Q/A Sessions"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 12–15",
+        "topic": "5. Mesopotamian Civilization: (a) the Sumarian civilization: system of law (Code of Dungi), religion, intellectual achievements, system of writing (Cuneiform), literature, art and science. (b) The Babylonian civilization: system of law (Code of Hammurabi), religion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Thematic Lectures",
+          "Primary Legal Text Analysis (Comparative Study of Sumerian & Babylonian Law)",
+          "Media Demonstrations",
+          "Structured Group Brainstorming"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 16–19",
+        "topic": "6. Persian Civilization: system of government, Zoroastrianism, a revealed religion, Mithraism, Manicheism, Gnosticism, the combined influence of the several off-shoots of Zoroastrianism, art and architecture.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Media Tools",
+          "Thematic Group Discussions on Religious Synthesis",
+          "Q/A Sessions"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 20–23",
+        "topic": "7. Phoenician Civilization: economy, religion and the alphabet. 8. Hebrew Civilization: origin of the Hebrews, their gradual expansion and settlement.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Map Work on Phoenician Trade Routes",
+          "Comparison of Early Alphabets through Visual Media",
+          "Guided Classroom Discussions"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 24–28",
+        "topic": "9. Classical Ancient Civilizations (China, Greece, and Rome): socio-political systems, philosophical foundations, legal codifications, and cross-cultural legacies in contemporary institutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Student Panel Discussions",
+          "Debate Sessions (e.g., Athenian Democracy vs. Roman Republicanism & Legalism)",
+          "Synthesis Workshops"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Briant, P. (2002). From Cyrus to Alexander: A history of the Persian Empire. Eisenbrauns.",
+      "Burns, E. M., & Ralph, P. L. (1974). World civilizations (5th ed.). W. W. Norton & Company.",
+      "Burns, E. M., Lerner, R. E., & Meacham, S. (1991). Western civilizations: Their history and their culture (10th ed.). W. W. Norton & Company.",
+      "Bury, J. B., & Meiggs, R. (1975). A history of Greece to the death of Alexander the Great (4th ed.). Macmillan.",
+      "Cary, M., & Scullard, H. H. (1975). A history of Rome down to the reign of Constantine (3rd ed.). Macmillan.",
+      "Childe, V. G. (1942). What happened in history. Penguin Books.",
+      "Childe, V. G. (1950). The urban revolution. Town Planning Review, 21(1), 3–17.",
+      "Childe, V. G. (1951). Man makes himself (Rev. ed.). Mentor Books.",
+      "Davis, H. A. (1968). An outline history of the world. Oxford University Press.",
+      "Ebrey, P. B. (1996). The Cambridge illustrated history of China. Cambridge University Press.",
+      "Kramer, S. N. (1963). The Sumerians: Their history, culture, and character. University of Chicago Press.",
+      "Roux, G. (1992). Ancient Iraq (3rd ed.). Penguin Books.",
+      "Shaw, I. (Ed.). (2000). The Oxford history of ancient Egypt. Oxford University Press.",
+      "Starr, C. G. (1974). A history of the ancient world. Oxford University Press.",
+      "Swain, J. E. (1953). A history of world civilization. McGraw-Hill Book Company.",
+      "Toynbee, A. J. (1947). A study of history: Abridgement of Volumes I–VI (D. C. Somervell, Ed.). Oxford University Press.",
+      "Trigger, B. G. (2003). Understanding early civilizations: A comparative study. Cambridge University Press.",
+      "Wallbank, T. W., Taylor, A. M., & Bailkey, N. M. (1986). Civilization: Past and present (Vol. 1, 7th ed.). Scott, Foresman and Company.",
+      "আমজাদ, এ. এম. (আবুল মোমেন)। (২০১৩)। সভ্যতার ইতিহাস: প্রাচীন যুগ। ঢাকা। মাওলা ব্রাদার্স।",
+      "চক্রবর্তী, রতন লাল (২০১৬)। সভ্যতার পটভূমি। ঢাকা। দিব্য প্রকাশ।",
+      "বেগম, নুরুন্নাহার। (২০১৪)। মানুষের ইতিহাস: প্রাচীন যুগ। ঢাকা। জাতীয় সাহিত্য প্রকাশ।",
+      "রহমান, এফ. এম. শামসুর (২০১৫)। প্রাচীন পৃথিবী। ঢাকা। বাংলা একাডেমি।",
+      "শাহনাওয়াজ, এ. কে. এম. (আবু খালেদ মোহাম্মদ)। (২০১৭)। বিশ্ব সভ্যতা: প্রাচীন যুগ। ঢাকা। মাওলা ব্রাদার্স।",
+      "হোসেন, আবু মোহাম্মদ দেলোয়ার, ও সিকদার, মোহাম্মদ আব্দুল কুদ্দুস। (২০১৮)। সভ্যতার ইতিহাস: প্রাচীন ও মধ্যযুগ। ঢাকা। দিব্য প্রকাশ।",
+      "হোসেন, সৈয়দ আনোয়ার (২০০৯)। প্রাচীন চীন সভ্যতা। ঢাকা। বাংলা একাডেমি।"
+    ]
+  },
+  {
+    "id": "history-8221557",
+    "departmentId": "history",
+    "yearId": "2",
+    "code": "8221557",
+    "title": "History of Europe, 1453-1815",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course examines the major political, social, economic, intellectual, and cultural transformations in Europe from the fall of Constantinople (1453) to the defeat of Napoleon (1815). It explores the transition from the medieval to the modern world through the Renaissance, Reformation, geographical discoveries, the rise of nation-states, mercantilism, enlightened absolutism, and the French Revolution. The course also analyzes the emergence of modern European political institutions, international relations, and the foundations of contemporary Europe. Through critical examination of historical sources and historiographical debates, students will develop analytical and research skills to understand Europe's transformation and its global impact.",
+    "objectives": [
+      "The objective of this course is to give students a coherent account of the transformation of Europe from the fall of Constantinople in 1453 to the defeat of Napoleon in 1815.",
+      "It aims to introduce the Renaissance, the Reformation and the geographical discoveries, the rise of nation-states and absolutism, mercantilism and enlightened despotism, and the major European wars of the period.",
+      "It also aims to help students assess the French Revolution and the Napoleonic era, and to train them to use historical sources and interpretations."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the transition from medieval to modern Europe through the Renaissance, the Reformation and the geographical discoveries. (Understand)",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the rise of the European nation-states and the causes and results of the major European wars from the sixteenth to the eighteenth century. (Analyze)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate absolutism, mercantilism and enlightened despotism and their impact on European society and politics. (Evaluate)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess the causes, course and significance of the French Revolution and the Napoleonic era in the development of modern Europe. (Evaluate)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Interpret historical sources and interpretations relating to early modern European history, and present arguments in written or oral form. (Analyze)",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO5"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–2",
+        "topic": "1. Transition from Medieval to Modern Period; the Ottoman conquest of Constantinople (1453) and its impact on Europe. [Note: The course begins in 1453 with the fall of Constantinople, but the Ottoman Empire was not mentioned anywhere in the content. It is added here inside topic 1, so no new topic is created.] 2. Renaissance: definition, Italian Renaissance and characteristics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Image-based session on Renaissance art",
+          "Map work on the Ottoman advance",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 3–4",
+        "topic": "3. Reformation and Counter-Reformation movements, and the results of the religious movements.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Reading of extracts from Reformation texts",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5–6",
+        "topic": "4. Geographical discoveries: causes, main discoveries and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Map work on the routes of discovery",
+          "Q/A session"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 7–9",
+        "topic": "5. Charles V and Philip II. 6. Dutch War of Independence. 7. Foundation of the Bourbon Dynasty in France and Henry IV.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Map work on the Habsburg dominions and the Netherlands",
+          "Group discussion on the rise of nation-states"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 10–12",
+        "topic": "8. Cardinal Richelieu. 9. Thirty Years' War: causes, results and significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case study of the Peace of Westphalia",
+          "Map work on the Thirty Years' War"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 13–15",
+        "topic": "10. Internal and foreign policies of Louis XIV. 11. Mercantilism: development of industries, trade & commerce.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Document and data exercise on the mercantilism of Colbert",
+          "Group discussion on absolutism"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 16–18",
+        "topic": "12. Peter the Great. 13. Enlightened Despots: Frederick II (the Great), Maria Theresa, Joseph II and Catherine II.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Comparative table of the enlightened despots",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 19–22",
+        "topic": "14. Austrian War of Succession: causes and results. 15. Seven Years' War: causes and results. 16. Partition of Poland.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Structured debate on the balance of power",
+          "Map work on the partitions of Poland"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 23–26",
+        "topic": "17. France on the eve of the Revolution of 1789: political, social, economic conditions and the writings of the intellectuals. 18. The works of the National Constituent Assembly (1789-1791). 19. Reign of Terror (1793-94). 20. The Directory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Reading of the Declaration of the Rights of Man and of the Citizen",
+          "Timeline exercise",
+          "Group presentation"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 27–28",
+        "topic": "21. Napoleon: reforms, Continental system, downfall.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Map work on Napoleonic Europe",
+          "Discussion of interpretations of Napoleon",
+          "Course review"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Burns, E. M. (1963). Western civilizations: Their history and their culture (7th ed.). W. W. Norton & Company.",
+      "Cameron, E. (1991). The European Reformation. Clarendon Press.",
+      "Doyle, W. (1989). The Oxford history of the French Revolution. Oxford University Press.",
+      "Ergang, R. R. (1954). Europe from the Renaissance to Waterloo. D. C. Heath and Company.",
+      "Green, V. H. H. (1952). Renaissance and Reformation. Edward Arnold.",
+      "Hayes, C. J. H. (1953). Modern Europe to 1870. Macmillan.",
+      "Imber, C. (2002). The Ottoman Empire, 1300–1650: The structure of power. Palgrave.",
+      "Koenigsberger, H. G., Mosse, G. L., & Bowler, G. Q. (1989). Europe in the sixteenth century (2nd ed.). Longman.",
+      "Lefebvre, G. (1962–1964). The French Revolution (Vols. 1–2). Columbia University Press.",
+      "Merriman, J. (1996). A history of modern Europe: From the Renaissance to the present. W. W. Norton & Company.",
+      "Parker, G. (1984). The Thirty Years' War. Routledge & Kegan Paul.",
+      "Riker, T. W. (1955). A history of modern Europe. Rinehart & Company.",
+      "Wakeman, H. O. (1937). The Ascendancy of France, 1598–1715. Methuen.",
+      "Wallbank, T. W., & Taylor, A. M. (1970). Civilizations: Past and Present (Vol. 2). Scott, Foresman and Company.",
+      "আলমগীর, মোঃ শাহ। (২০২০)। ইউরোপের ইতিহাস ১৭৮৯-১৯৪৫। ঢাকা। সুজন পাবলিকেশন্স।",
+      "কালাম, আবুল। (১৯৮৭)। ফরাসী বিপ্লবের ইতিহাস। ঢাকা। বাংলা একাডেমি।",
+      "কালাম, আবুল। (১৯৭৪)। ফরাসী বিপ্লবের পটভূমি। ঢাকা। বাংলা একাডেমি।",
+      "চক্রবর্তী, সুভাষ রঞ্জন। (১৯৮৬)। ইউরোপের ইতিহাস। কালকাতা পশ্চিমবঙ্গ। রাজ্য পুস্তক পর্ষদ।",
+      "মুখার্জী, রীলা। (২০০৪)। রূপান্তরিত ইউরোপ (৯০০-১৮০০)। প্রগ্রেসিভ পাবলিশার্স (কলকাতা)।"
+    ]
+  },
+  {
+    "id": "history-8221565",
+    "departmentId": "history",
+    "yearId": "2",
+    "code": "8221565",
+    "title": "Bangla Language and Literature",
+    "titleBn": "বাংলা ভাষা ও সাহিত্য",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "এই কোর্সে বাংলা সাহিত্যের উৎস থেকে শুরু করে আধুনিক কাল পর্যন্ত একটি বিশদ ঐতিহাসিক পর্যালোচনা তুলে ধরা হয়েছে। এতে বাংলা সাহিত্যের ইতিহাস রচনার সমস্যা ও পদ্ধতি, সাহিত্য বিকাশের যুগ বিভাগ এবং প্রাচীন, মধ্য ও আধুনিক সাহিত্য ঐতিহ্যের বৈশিষ্ট্যসমূহ বিশ্লেষণ করা হয়। কোর্সটিতে চর্যাপদ, মঙ্গলকাব্য, বৈষ্ণব সাহিত্য, জীবনী ও অনুবাদ সাহিত্য, আরাকান সাহিত্য, মর্সিয়া, লোকসাহিত্য এবং পুঁথি সাহিত্যের মতো প্রধান প্রধান ধারাগুলো আলোচনা করা হয়েছে। পাশাপাশি রাজা রামমোহন রায়, ঈশ্বরচন্দ্র বিদ্যাসাগর, মাইকেল মধুসূদন দত্ত, বঙ্কিমচন্দ্র চট্টোপাধ্যায়, রবীন্দ্রনাথ ঠাকুর, কাজী নজরুল ইসলাম এবং বেগম রোকেয়াসহ বিশিষ্ট সাহিত্যিক ও সমাজ সংস্কারকদের অবদান পর্যালোচনা করা হয়। ঐতিহাসিক ও সমালোচনামূলক দৃষ্টিকোণ থেকে আর্থ-সামাজিক ও রাজনৈতিক প্রেক্ষাপটে বাংলা সাহিত্যের বিবর্তন উপলব্ধি করতে এই কোর্সটি শিক্ষার্থীদের সক্ষম করে তোলে।",
+    "objectives": [
+      "বাংলাদেশের নাগরিক হিসেবে স্ব-ভাষা ও সাহিত্য সম্পর্কে জ্ঞাত হওয়া একজন স্নাতক (পাস) কোর্সের শিক্ষার্থীর জন্য অতি গুরুত্বপূর্ণ। বাংলা ভাষার উৎপত্তি সম্পর্কে প্রভাবশালী ভাষা-ইতিহাসবিদদের মতামতের ভিত্তিতে এ ভাষার ইতিহাস জানতে পারবে শিক্ষার্থীরা। বাংলা সাহিত্যের সমৃদ্ধ ইতিহাস সম্পর্কে শিক্ষার্থীরা ধারণা লাভ করবে। প্রয়োগিক ক্ষেত্রে বাংলা ভাষার বিভিন্ন দিক জানা ও অনুশীলনে উদ্দিষ্ট ক্যারিয়ার গঠনে সহায়ক ভূমিকা পালন করবে। বাংলা সাহিত্যের প্রাচীন, মধ্য ও আধুনিক যুগের কবিদের রচনা সম্পর্কে তারা ধারণা লাভ করতে পারবে কোর্সের নির্বাচিত কবিকুল সম্পর্কে পঠনের মাধ্যমে। নির্বাচিত গদ্যলেখক ও নাট্যকারদের সম্পর্কে পাঠের মাধ্যমে বাংলা গদ্যের বিকাশ ও নাটকের বিষয় ও আঙ্গিকের বিবর্তন সম্পর্কে শিক্ষার্থীরা জানতে পারবে।",
+      "সার্বিকভাবে বাংলা ভাষা ও সাহিত্য কোর্সের পাঠ ও চর্চার মাধ্যমে স্নাতক (পাস) কোর্সের শিক্ষার্থীদের মধ্যে জ্ঞানস্পৃহা, কর্মদক্ষতা ও সৃজনশীলতার প্রকাশ ঘটানো সম্ভব বিধায় কোর্সটির প্রয়োজনীয়তা অপরিহার্য।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "শিক্ষার্থীরা বাংলা ভাষার উৎপত্তি ও বাংলা সাহিত্যের ইতিহাস সম্পর্কে সুস্পষ্ট ধারণা লাভ করতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "প্রয়োগিক তথা কর্মক্ষেত্রে বাংলা ভাষার ব্যবহারের বিভিন্ন দিক সম্পর্কে জ্ঞাত হতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "বাংলা সাহিত্যের গুরুত্বপূর্ণ কবি, গদ্যকার ও নাট্যকারদের জীবন, সাহিত্যকর্ম ও রচনাবৈশিষ্ট্য জানবার মাধ্যমে শিক্ষার্থীরা ঋদ্ধ হবে এবং এর অনুসরণের মাধ্যমে সৃজনশীলতার প্রকাশে অনুপ্রাণিত হতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "বাংলা ভাষা ও সাহিত্যের ইতিহাস ভাষার প্রয়োগ এবং সৃজনশীলতার চর্চার মাধ্যমে নিজেকে পরিশীলিত করে একইসঙ্গে ক্যারিয়ার গঠনে তা কাজে লাগাতে সক্ষম হতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "কোর্সের পঠনের মাধ্যমে শিক্ষার্থীর নিজস্ব ভাষা ও সাহিত্যের সমৃদ্ধ ভাণ্ডারকে তারা আবিষ্কার করতে পারবে।",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–5",
+        "topic": "ক-বিভাগ: বাংলা ভাষা ও সাহিত্যের ইতিহাস এবং প্রায়োগিক বাংলা — ১। বাংলা ভাষা ও সাহিত্যের ইতিহাস (উৎপত্তি বিষয়ক বিভিন্ন মত); ২। বাংলা সাহিত্যের ইতিহাস (যুগবিভাগ, বৈশিষ্ট্য ও প্রধান ধারাসমূহের পরিচয়); ৩। বাংলা সাহিত্যে অন্ধকার যুগ; ৪। চর্যাপদ, মঙ্গল কাব্য, কৃষ্ণ কৃর্তন কাব্য; ৫। আরকান সাহিত্য",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলীয় আলোচনা",
+          "মাল্টিমিডিয়া প্রেজেন্টেশন",
+          "ব্রেইনস্টর্মিং সেশন",
+          "প্রশ্নোত্তর পর্ব"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 6–8",
+        "topic": "ক-বিভাগ: বাংলা ভাষা ও সাহিত্যের ইতিহাস এবং প্রায়োগিক বাংলা — ৬। সাধু, চলিত ও আঞ্চলিক ভাষার বৈশিষ্ট্য ও পার্থক্য; ৭। পত্ররচনা : দাপ্তরিকপত্র, ব্যবসায়-সংক্রান্তপত্র, আবেদনপত্র ও মানপত্র; ৮। প্রমিত বাংলা বানানের নিয়ম (বাংলা একাডেমি)",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "হ্যান্ডস-অন প্র্যাকটিস সেশন",
+          "দলীয় কাজ",
+          "তুলনামূলক বিশ্লেষণ",
+          "ব্রেইনস্টর্মিং সেশন",
+          "প্রশ্নোত্তর পর্ব"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 9–12",
+        "topic": "ক-বিভাগ: বাংলা ভাষা ও সাহিত্যের ইতিহাস এবং প্রায়োগিক বাংলা — ৯। অনুবাদ : ইংরেজি থেকে বাংলা; ১০। প্রতিবেদন লিখন; ১১। প্রুফ রিডিং",
+        "hours": null,
+        "teachingStrategies": [
+          "ইন্টারেক্টিভ ওয়ার্কশপ",
+          "পেয়ার ওয়ার্ক (জোড়ায় কাজ)",
+          "বাস্তব নমুনা বিশ্লেষণ",
+          "এডিটিং ও প্রুফ রিডিং ডেমো"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 13–17",
+        "topic": "খ-বিভাগ: নির্বাচিত সাহিত্যিক-পরিচিতি (ইতিহাসের ধারায় বাংলা সাহিত্যের প্রাচীন, মধ্য ও আধুনিক যুগের সাহিত্য এবং বিভিন্ন ভাবধারায় কবি-কাব্য ও আধুনিক যুগের নির্বাচিত কবি, গদ্যলেখক ও নাট্যকারদের সম্পর্কে ধারণা প্রদান।) — নির্বাচিত কবি: লুইপা, কাহ্নপা, বড়ু চণ্ডীদাস, বিদ্যাপতি, শাহ মুহম্মদ সগীর, চণ্ডীদাস, বিজয় গুপ্ত, মুকুন্দরাম চক্রবর্তী",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "নির্বাচিত কবিতার চরণ বিশ্লেষণ",
+          "অডিও-ভিজ্যুয়াল উপকরণ",
+          "ইন্টারেক্টিভ আলোচনা ও প্রশ্নোত্তর পর্ব"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18–20",
+        "topic": "খ-বিভাগ: নির্বাচিত সাহিত্যিক-পরিচিতি — নির্বাচিত কবি: মাইকেল মধুসূদন দত্ত, কায়কোবাদ, রবীন্দ্রনাথ ঠাকুর, কাজী নজরুল ইসলাম, জসীমউদ্‌দীন, জীবনানন্দ দাশ, ফররুখ আহমদ",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলীয় প্রেজেন্টেশন",
+          "আবৃত্তি ও পাঠ পর্যালোচনা",
+          "ইন্টারেক্টিভ প্রশ্নোত্তর"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 21–22",
+        "topic": "খ-বিভাগ: নির্বাচিত সাহিত্যিক-পরিচিতি — নির্বাচিত গদ্যলেখক: ঈশ্বরচন্দ্র বিদ্যাসাগর, বঙ্কিমচন্দ্র চট্টোপাধ্যায়, মীর মশাররফ হোসেন, রবীন্দ্রনাথ ঠাকুর, প্রমথ চৌধুরী, রোকেয়া সাখাওয়াত হোসেন, কাজী আবদুল ওদুদ",
+        "hours": null,
+        "teachingStrategies": [
+          "সেমিনার-স্টাইল লেকচার",
+          "প্যানেল আলোচনা",
+          "গদ্যরীতি ও দৃষ্টিভঙ্গি তুলনামূলক বিশ্লেষণ",
+          "ইন্টারেক্টিভ প্রশ্নোত্তর"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 23–28",
+        "topic": "খ-বিভাগ: নির্বাচিত সাহিত্যিক-পরিচিতি — নির্বাচিত নাট্যকার: মাইকেল মধুসূদন দত্ত, দীনবন্ধু মিত্র, রবীন্দ্রনাথ ঠাকুর, মুনীর চৌধুরী, নুরুল মোমেন, সেলিম আল দীন",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "নাটকীয় দৃশ্য পাঠ/রোল-প্লে (Role-play)",
+          "নাটকের ভিডিও ক্লিপ প্রদর্শন ও পর্যালোচনা",
+          "ইন্টারেক্টিভ আলোচনা"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "আনিসুজ্জামান (২০১৪)। মুসলিম মানস ও বাংলা সাহিত্য। ঢাকা। চারুলিপি।",
+      "আহমাদ, ওয়াকিল (২০২৪)। বাংলা রোমান্টিক প্রণয়োপাখ্যান। ঢাকা। খান ব্রাদার্স এন্ড কোম্পানি।",
+      "ইকবাল, শহীদ (২০১৪)। বাংলাদেশের সাহিত্যের ইতিহাস। ঢাকা। আহমদ পাবলিশিং হাউজ।",
+      "কামাল, বেগম আখতার (২০০৫)। কবিতার নান্দনিকতা: প্রাচীন ও মধ্যযুগ। ঢাকা। প্যাপিরাস।",
+      "ঘোষ, বিশ্বজিৎ (২০০৯)। বাংলাদেশের সাহিত্য। ঢাকা। আজকাল প্রকাশনী।",
+      "জয়নুদ্দীন, মোহাম্মদ (১৯৯৮)। মুনীর চৌধুরীর সাহিত্যকর্ম। ঢাকা। বাংলা একাডেমী।",
+      "বিশ্বাস, সুকুমার (১৯৯৮)। বাংলাদেশের নাট্যচর্চা ও নাটকের ধারা। ঢাকা। বাংলা একাডেমি।",
+      "ভট্টাচার্য, আশুতোষ (১৯৬১)। বাংলা নাট্যসাহিত্যের ইতিহাস। কলকাতা। এ মুখার্জী এন্ড কোং প্রাঃ লিমিটেড।",
+      "শরীফ, আহমদ (২০০৫)। বাঙালী ও বাঙলা সাহিত্য ১ম খণ্ড ও ২য় খণ্ড। ঢাকা। নিউ এজ পাবলিকেশন্স।",
+      "রহমান, লুৎফর (২০১২)। বাংলা নাটক ও সেলিম আল দীনের নাটক। ঢাকা। নান্দনিক।",
+      "হক, মুহম্মদ এনামুল (২০১৩)। মুসলিম বাংলা সাহিত্য। ঢাকা। মাওলা ব্রাদার্স।",
+      "হাই, মুহম্মদ আবদুল ও পাশা, আনোয়ার [সম্পা.] (১৪১৪ বঙ্গাব্দ)। চর্যাগীতিকা। ঢাকা। স্টুডেন্ট ওয়েজ।",
+      "ক্ষেত্রগুপ্ত (২০০১)। প্রাচীন কাব্য : সৌন্দর্য জিজ্ঞাসা ও নবমূল্যায়ন। কলকাতা। পুস্তক বিপণি।",
+      "পাদ্দার, অরবিন্দ (১৯৯৯)। মানবধর্ম ও বাংলা কাব্যে মধ্যযুগ। কলকাতা। পুস্তক বিপণি।"
+    ]
+  },
+  {
+    "id": "history-8221763",
+    "departmentId": "history",
+    "yearId": "2",
+    "code": "8221763",
+    "title": "Fundamentals of Philosophy",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the fundamental concepts, methods, and major branches of philosophy, including epistemology, metaphysics, cosmology, philosophical anthropology, axiology, and philosophy of religion. It explores different theories of knowledge, truth, reality, values, and human existence while examining the relationship between philosophy, science, religion, and common sense. The course develops students' critical thinking, logical reasoning, ethical awareness, and analytical skills, enabling them to understand philosophical ideas and apply them to historical inquiry, interpretation, and contemporary issues.",
+    "objectives": [
+      "CO1. Understand the origin, nature, scope, methods, and major branches of philosophy.",
+      "CO2. Explain the principal theories of knowledge, truth, reality, evolution, and human existence.",
+      "CO3. Develop critical and logical reasoning to analyse philosophical arguments and diverse worldviews.",
+      "CO4. Apply philosophical concepts and ethical principles to historical interpretation and contemporary social issues.",
+      "CO5. Strengthen communication, independent learning, and reflective thinking through philosophical inquiry."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, scope, methods, and branches of philosophy and their relevance to human knowledge and civilization.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Compare and evaluate different philosophical theories of knowledge, truth, reality, evolution, values, and religion using logical reasoning.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyse philosophical problems critically and construct reasoned arguments based on evidence and rational inquiry.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply philosophical ideas and ethical principles to historical interpretation, cultural understanding, and contemporary societal issues.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate effective communication, independent learning, and respect for ethical and intellectual diversity in philosophical discussions and academic writing.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–4",
+        "topic": "1. Meaning and Nature: Origin, nature and scope of philosophy; Objective and functions of philosophy; utility of philosophy; Methods of Philosophy: authoritarianism, dialectic, dogmatism, criticism and analysis; Philosophy and other pursuits: science, religion and common sense.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming",
+          "Q/A Session"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5–10",
+        "topic": "2. Epistemology: Sources of knowledge: rationalism, empiricism, critical theory of Kant, intuitionism. The nature and object of knowledge: idealism and realism. The problem of the possibility of knowledge: scepticism and reactions to scepticism. Agnosticism and phenomenalism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming",
+          "Q/A Session"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 11–15",
+        "topic": "3. Theories of truth: Correspondence, coherence and pragmatic theories. 4. Origin and Nature of the earth: Creation and Evalution; Theories of evolution: mechanical, teleological, creative and emergent.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming",
+          "Q/A Session"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 16–23",
+        "topic": "5. Cosmology: Concepts of matter, space and time; The nature of life: mechanism, vitalism and the concept of emergence. 6. Ontology: Theories of reality: idealism and materialism; monism, dualism and pluralism. 7. Philosophical Anthropology: Mind-body problem; Freedom of will; Immortality of the soul. 8. Axiology: The problem of value: types of value, subjectivity and objectivity of value.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming",
+          "Q/A Session"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 24–28",
+        "topic": "9. Philosophy of Religion: The idea of God: Religious and philosophical, God and the world, Arguments for and against God's existence; Problem of evil.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming",
+          "Q/A Session"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bunnin, N., & Tsui-James, E. P. (Eds.). (2003). The Blackwell companion to philosophy (2nd ed.). Blackwell Publishing.",
+      "Edwards, P., & Pap, A. (Eds.). (1963). A modern introduction to philosophy. Free Press of Glencoe.",
+      "Hawking, S. (1995). A brief history of time. Bantam Books.",
+      "Hirst, R. J. (Ed.). (1970). Philosophy. Routledge & Kegan Paul.",
+      "Honer, S. M., & Hunt, T. C. (1982). Invitation to philosophy. Wadsworth.",
+      "Hospers, J. (1975). An introduction to philosophical analysis. Allied Publishers.",
+      "Kirilenko, G., & Korshunova, L. (1985). What is philosophy? Progress Publishers.",
+      "Joad, C. E. M. (1953). Introduction to modern philosophy. Clarendon Press.",
+      "Matin, A. (2006). An outline of philosophy. Adhuna Publishers.",
+      "Morton, A. (2004). Philosophy in practice (2nd ed.). Blackwell Publishing.",
+      "Patrick, G. T. W. (1968). Introduction to philosophy. George Allen & Unwin.",
+      "Pritchard, D. (Ed.). (2016). What is this thing called philosophy? Routledge.",
+      "Saunders, C., et al. (2007). Doing philosophy: A practical guide for students. Continuum International Publishing Group.",
+      "Taylor, A. E. (1961). Elements of metaphysics. University Paperbacks.",
+      "Titus, H. H. (1968). Issues in philosophy. Eurasia Publishing House.",
+      "Warburton, N. (1999). Philosophy: The basics. Routledge.",
+      "Westphal, J. (1998). Philosophical propositions: An introduction to philosophy. Routledge.",
+      "ইসলাম, আমিনুল (২০১১)। জগৎ জীবন দর্শন। ঢাকা। মাওলা ব্রাদার্স।",
+      "ইসলাম, আমিনুল (২০০৯)। দর্শন ভাবনা, সমস্যা ও সম্ভাবনা। ঢাকা। অ্যাডর্ন পাবলিকেশন।",
+      "খান, গালিব আহসান (২০০৪)। দর্শনের প্রয়োজনীয়তা। ঢাকা। প্যাপিরাস।",
+      "দেব, গোবিন্দচন্দ্র (১৯৬৬)। তত্ত্ববিদ্যা সার। ঢাকা। কেন্দ্রীয় বাংলা উন্নয়ন বোর্ড।",
+      "বারী, মুহম্মদ আবদুল (১৯৮৮)। দর্শনের কথা। ঢাকা। হাসান বুক হাউস।",
+      "মতীন, আবদুল ও প্রদীপ রায় (অনুদিত) (২০১৫)। দর্শনের রূপরেখা। ঢাকা। অবসর।",
+      "রহমান, এম. মতিউর ও আবদুল হাই ঢালী (২০১৫)। দর্শনের মূলনীতি। ৫ম সংস্করণ। ঢাকা। অবসর।"
+    ]
+  },
+  {
+    "id": "history-8221560",
+    "departmentId": "history",
+    "yearId": "2",
+    "code": "8221560",
+    "title": "Viva-voce (History)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-voce is a comprehensive oral examination designed to evaluate students' overall academic achievement, historical knowledge, communication skills, critical thinking ability, and professional competence acquired during the Second year History program. Conducted after the completion of written examinations, this course provides students with an opportunity to demonstrate their understanding of core areas covered during the year, including the history of medieval Bengal, the history of South Asia under Mughal and early British rule, ancient civilizations, European history from 1453 to 1815, alongside allied disciplines such as Bangla language and literature and fundamentals of philosophy.\n\nThe examination also assesses students' ability to explain historical and socio-cultural concepts clearly, analyze primary and secondary historical sources, evaluate historiographical arguments critically, and demonstrate ethical values, confidence, and readiness for higher studies and professional life.",
+    "objectives": [
+      "Evaluate students' knowledge of major areas of History and allied subjects through oral examination.",
+      "Assess students' understanding of medieval Bengal developments, Mughal administration and decline, ancient civilizational transformations, European modern transitions, philosophical concepts, and linguistic-literary heritage.",
+      "Develop students' communication skills, confidence, and ability to present historical arguments effectively.",
+      "Evaluate students' analytical thinking and ability to relate historical frameworks to contemporary societal issues.",
+      "Assess students' professional attitude, ethical values, and problem-solving ability.",
+      "Prepare students for higher education, research, professional interviews, and career development related to History and the humanities."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate comprehensive knowledge of fundamental historical events, periods, civilizations, and texts in History and allied disciplines. (C2 Understand / C3 Apply)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and analyze major themes related to medieval Bengal, Mughal rule, ancient civilizations, and European transformations. (C2 Understand / C4 Analyze)",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Communicate historical ideas, arguments, and source interpretations clearly and confidently through effective oral presentation. (C3 Apply / C4 Analyze)",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze historical and contemporary issues using source criticism, ethical values, and academic approaches. (C4 Analyze / C5 Evaluate)",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate critical thinking, professional ethics, leadership qualities, and decision-making skills. (C3 Apply / C5 Evaluate)",
+        "mappedPlos": [
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Show readiness for higher studies, research, professional development, and lifelong learning in historical analysis and related fields. (C3 Apply / C6 Create)",
+        "mappedPlos": [
+          "PLO4",
+          "PLO6",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "history-8221171",
+    "departmentId": "history",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "history-8226601",
+    "departmentId": "history",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "history-8226602",
+    "departmentId": "history",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

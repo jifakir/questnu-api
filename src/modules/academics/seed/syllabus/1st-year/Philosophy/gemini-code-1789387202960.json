@@ -1,0 +1,1819 @@
+[
+  {
+    "id": "philosophy-211701",
+    "departmentId": "philosophy",
+    "yearId": "1",
+    "code": "211701",
+    "title": "Problems of Philosophy",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Generally, philosophy means love of wisdom. It arises out of wonder, curiosity and the desire to know and understand our lives as well as the universe. So, Philosophy is a study that seeks to understand the mysteries of existence and reality. The areas of philosophy can be divided into three basic branches i.e., epistemology, Metaphysics and axiology. This course is designed to cover the fundamental problems of these three basic areas of philosophy.\nCreation and evolution, theories of knowledge, theories of truth, theories of reality, freedom of will, problem of God, problem of values etc. are the key components of this course.",
+    "objectives": [
+      "To acquire knowledge about the fundamental problems or questions asked by philosophers about life and the world;",
+      "To know the ways in which they might begin to answer these questions,",
+      "To recognize the different branches of philosophy which originate from these basic questions,",
+      "To develop the analytical thinking for a deeper understanding of difficult or abstract concepts, new and interesting interpretations of ideas, and rich conversations with others;",
+      "To develop ability to write clearly, read closely with a critical eye."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Basic Understanding: Learners will be able to identify and explain the central problems of philosophy such as knowledge, reality, mind-body problem, free will, existence of God, and personal identity.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analytical Thinking Learners will be able to analyze philosophical arguments critically and distinguish between sound reasoning and fallacies.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 5"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Comparative Perspectives Learners will be able to compare and contrast different philosophical perspectives (e.g., Rationalism vs. Empiricism, Dualism vs. Materialism) on core philosophical issues.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Application & Communication Learners will be able to apply philosophical reasoning to real-life ethical, metaphysical, and epistemological questions and communicate their views effectively in both written and oral form.",
+        "mappedPlos": [
+          "PLO 3"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Group A - One",
+        "topic": "Introducing Philosophy: i. Origin, definition, nature, scope, and value of philosophy; ii. Methods of philosophy: authoritarianism, dialectic, criticism, and analysis; iii. Philosophy's Relationship with Other Disciplines: a. Philosophy and Science (Explores the philosophy of science, which investigates the nature of scientific knowledge, methods, and truth. Relation of philosophy to science, religion and common sense), b. Metaphysics questions the nature of reality studied by physics (e.g., space-time, causality), c. Philosophy and Psychology (Investigates the philosophy of mind and its overlap with psychology, focusing on consciousness, free will, and the mind-body problem. Explores how philosophical theories inform psychological research on cognition and behavior), d. Philosophy and Politics (Focuses on political philosophy and its relationship with political science and governance. Topics include justice, authority, liberty, and the social contract, with thinkers like Plato, Hobbes, and Rawls), e. Philosophy and Religion (Explores the philosophy of religion, examining the existence of God, the nature of faith, and the problem of evil. Investigate how philosophical inquiry critiques and supports religious doctrines).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Group A - Two",
+        "topic": "Epistemology or Theory of knowledge: Defines epistemology as the study of knowledge and justified belief and explores the tripartite definition (knowledge as justified true belief, or JTB). Discusses why epistemology matters in everyday life (e.g., evaluating news, forming beliefs). Key Concepts: Knowledge vs. belief, Justification, truth, and the JTB model, Epistemic responsibility (e.g., avoiding misinformation). Sources of Knowledge: i. Examines how we acquire knowledge, focusing on perception, reason, testimony, and memory. ii. Introduces authoritarianism, rationalism (knowledge through reason) vs. empiricism (knowledge through experience) debates, using thinkers like Descartes (rationalist) and Locke (empiricist). Nature of knowledge: i. Rationalism, ii. Realism and Idealism. Theories of the extent of knowledge: Agnosticism and Skepticism. Theories of the validity of knowledge: correspondence, coherence, and pragmatic theories of truth.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Group B - One",
+        "topic": "Metaphysics or Ontology: Nature of reality: i. Materialism: Carvaka materialism, mechanical materialism and dialectical materialism; ii. Idealism: Indian Idealism, subjective idealism of Berkeley, objective idealism of Plato and Hegel; iii. Number of reality: Monism (Shankara's advaita, Spinoza's substance), Dualism (Shamkhya and Descartes' dualism) and Pluralism; iv. Theories of the freedom of the will: determinism, indeterminism, self-determinism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Group B - Two",
+        "topic": "Theories of reality: idealism and materialism, monism, dualism, and pluralism. Problem of the mind-body relation. The problem of value, types of value. Freedom of will and immortality of the soul.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Group B - Three",
+        "topic": "Theories of the Origin of Life: i. Creation and evolution; ii. Theories of special creation; iii. Theories of evolution: mechanical, teleological, creative and emergent; Eastern views on creation and evolution. Philosophy of Mind. Theories of mind-body relationship: interactionism, parallelism, epiphenomenalism and occasionalism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chatterjee, S. C. (1964). The Problems of Philosophy, The University of Calcutta.",
+      "Hospers, J. (1975). An Introduction to Philosophical Analysis, New Delhi: Allied Publishers.",
+      "Nagel, T. (1987). What Does It All Mean? Oxford University Press.",
+      "Plato. (1993). The Republic, Translated with an introduction by Desmond Lee, second edition, Penguin Books.",
+      "Patrick, G. T. W. (1968). Introduction to Philosophy, New York: George Allen and Unwin.",
+      "Taylor, A. E. (1961). Elements of Metaphysics, London University Coursebacks.",
+      "Westphal, Jonathan. (1998). Philosophical Propositions: An Introduction to Philosophy.",
+      "ইসলাম, আমিনুল. (২০০২) জগৎ জীবন দর্শন, ২য় সংস্করণ, ঢাকা।",
+      "দেব, গোবিন্দচন্দ্র (১৯৭৫) তত্ত্ববিদ্যা সার, ঢাকা: বাংলা একাডেমী।",
+      "ফারুক, গোলাম. (২০০২) প্লেটো: দর্শন ও রাষ্ট্রচিন্তা, ঢাকা: অবসর।",
+      "রায়, তারকচন্দ্র (১২৬২) পাশ্চাত্য দর্শনের ইতিহাস: প্রাচীন ও মধ্যযুগ, প্রথম খন্ড, গ্রীক দর্শন ও মধ্যযুগের দর্শন, কলিকাতা: কলিকাতা বিশ্ববিদ্যালয়।",
+      "হালিম, আবদুল. (১৯৭৫) গ্রীক দর্শন: প্রজ্ঞা ও প্রসার, ঢাকা: বাংলা একাডেমী।"
+    ]
+  },
+  {
+    "id": "philosophy-211703",
+    "departmentId": "philosophy",
+    "yearId": "1",
+    "code": "211703",
+    "title": "History of Western Philosophy: Ancient and Medieval",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "The Pre-Socratic philosophers were the founding forefathers of western philosophy. They raised many perial about the nature and origin of the world. Socrates gave philosophy a new direction based on rationalistic approach. Plato tined wentic line of thought and also added his own theories to philosophy and ancient philosophy ends with the systematic philosophy of Aristotle.\nMedieval philosophy is not really a continuation of ancient player a Sport fices it Medieval philosophy prioritizes pr a philosophy based on religion. Social, historical and religious backgrounds of the Middle age are one of the components of this course. Besides, philosophical thoughts and ideas of some major philosophers of this period have come under the purview of discussion in this.",
+    "objectives": [
+      "To know about some major ancient Greek philosophers",
+      "To develop insights into the interpretative power of the ancient philosophical texts.",
+      "To understand how philosophy has survived and developed as a discipline over the time facing challenges posed by sciences and social changes.",
+      "To develop knowledge of social and cultural context out of which the philosophy has emerged.",
+      "To understand the limitations of medieval philosophy as well as its transition to a new philosophical era based on rational approaches."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Recognize some basic philosophical terms and concepts which they can apply and relate to their subsequent philosophical studies;",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret, synthesize and criticize open mindedly the different philosophical ideas;",
+        "mappedPlos": [
+          "PLO 5"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze the philosophy of particular philosophers of the Ancient and Middle Ages and make comparisons and contrast between and among philosophical views.",
+        "mappedPlos": [
+          "PLO 2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "One",
+        "topic": "Introduction to Ancient Philosophy: Overview of Western philosophy's origins in Ancient Greece. Introduces the shift from myth to rational inquiry, the Pre-Socratics, and the scope of ancient philosophical questions (e.g., What is the universe made of? What is a good life?). Key Concepts: Cosmology, rational inquiry, the problem of change vs. permanence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Two",
+        "topic": "The Sophists and Socrates: Explores the Sophists' focus on rhetoric and relativism, contrasted with Socrates' emphasis on universal truths and the Socratic Method. Introduces Socratic questioning and its impact on ethics and epistemology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Three",
+        "topic": "Plato and the Theory of Forms: Examines Plato's philosophy, focusing on his Theory of Forms, epistemology (divided line, allegory of the cave), and political philosophy (the ideal state). Connects to your interest in epistemology via Plato's view of knowledge as recollection. Key Concepts: Theory of Forms, allegory of the cave, philosopher-king, knowledge vs. opinion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Four",
+        "topic": "Aristotle's Philosophy: Introduces Aristotle's rejection of Plato's Forms, focusing on his metaphysics (substance, causation), epistemology (empiricism), and ethics (virtue ethics). Emphasizes Aristotle's practical approach and influence on later thought. Key Concepts: Four causes, hylomorphism, virtue ethics, the golden mean.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Five",
+        "topic": "Hellenistic Philosophy: Surveys post-Aristotelian schools: Epicureanism, Stoicism, and Skepticism. Focuses on practical ethics (e.g., Epicurean pleasure, Stoic virtue) and epistemological skepticism (Pyrrho's suspension of judgment). Key Concepts: Ataraxia, Stoic logos, Pyrrhonian skepticism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Six",
+        "topic": "Transition to Medieval Philosophy: Explores the shift from ancient to medieval philosophy, focusing on the integration of Greek philosophy with Christian theology. Introduces Neo-Platonism and its influence on early Christian thought. Key Concepts: Neo-Platonism, the One, synthesis of philosophy and theology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Seven",
+        "topic": "Augustine and Early Christian Philosophy: Examines Augustine's synthesis of Neo-Platonism and Christianity, focusing on his views on free will, evil, and epistemology (divine illumination). Connects to your interest in epistemology via Augustine's theory of knowledge. Key Concepts: Free will, theodicy, divine illumination, faith and reason.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Eight",
+        "topic": "Thomas Aquinas and Scholasticism: Explores Aquinas' synthesis of Aristotelian philosophy and Christian theology, focusing on his proofs for God's existence, natural law, and epistemology. Concludes with Scholasticism's legacy in medieval thought. Key Concepts: Five Ways, natural law, faith and reason, Scholastic method.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Allan, D. J. (1970). The Philosophy of Aristotle, Oxford University Press.",
+      "Armstrong, A. H. (1959). An Introduction to Ancient Philosophy, London, Clarendom Press.",
+      "Burnet J. (1960). Greek Philosophy: Thales to Plato, London: Macmillan.",
+      "Copleston F. (1962). A History of Philosophy, Vol. I, New York: Image Books.",
+      "Furley D. (Ed.). (2003). From Aristotle to Augustine: Routledge History of Philosophy (V.2), London and New York: Routledge.",
+      "Guthrie W.K.C. (1969). A History of Greek Philosophy, Cambridge: The University Press. London and New York: Routledge",
+      "McKeon R. (1947). Introduction to Aristotle, New York: Modern Library.",
+      "Russell B. (1965). History of Western Philosophy, London: George Allen and Unwin.",
+      "Stace W.T. (1962). A Critical History of Greek Philosophy, London: Macmillan.",
+      "Taylor A.E. (Ed.). (1963). Aristotle, London: Prentice Hall.",
+      "ইসলাম, আমিনুল. (২০০৯), পাশ্চাত্য দর্শনের ইতিহাস: থেলিস থেকে হিউম, ১ম খণ্ড, ঢাকা: মাওলা ব্রাদার্স।",
+      "ইসলাম, আমিনুল, (২০১৪), পাশ্চাত্য দর্শন: প্রাচীন ও মধ্যযুগ, ঢাকা: মাওলা ব্রাদার্স।",
+      "ফারুক, গোলাম. (২০০২), প্লেটো: দর্শন ও রাষ্ট্রচিন্তা, ঢাকা: অবসর।",
+      "রায়, তারকচন্দ্র. (১৩৬২) পাশ্চাত্য দর্শনের ইতিহাস: প্রাচীন ও মধ্যযুগ, প্রথম খণ্ড, গ্রীক দর্শন ও মধ্যযুগের দর্শন, কলকাতা: কলকাতা বিশ্ববিদ্যালয়।",
+      "হালিম, আবদুল. (১৯৭৫), গ্রীক দর্শন: প্রজ্ঞা ও প্রসার, ঢাকা: বাংলা একাডেমী।",
+      "হালিম, আবদুল. (২০১০) পাশ্চাত্য দর্শনের ইতিহাস: মধ্যযুগ, ঢাকা: বাংলা একাডেমী।"
+    ]
+  },
+  {
+    "id": "philosophy-211705",
+    "departmentId": "philosophy",
+    "yearId": "1",
+    "code": "211705",
+    "title": "General Ethics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Ethics is a branch of philosophy which study human conducts and evaluate them in terms of ethical standard and moral values. The question of what is right\", \"what is wrong\", \"what is good\", \"what is bad', are the core concern of ethics. This course is concerned with the fundamental ethical questions related to human life and it is designed to provide students basic knowledge on morality, values and ethical behavior.",
+    "objectives": [
+      "To acquire basic knowledge on moral values and ethical standards:",
+      "To develop awareness of virtues and vices, moral and immoral actions;",
+      "To provide knowledge about the ethical standards of action;",
+      "To develop fellow feeling among the students through moral motivation:",
+      "To develop eagerness to be a good citizen through moral motivation."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Define and explain key ethical concepts, distinctions (e.g., right and wrong, good and evil), and major ethical theories (e.g., utilitarianism, deontology, virtue ethics).",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze and evaluate moral arguments and ethical dilemmas using logical reasoning.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 5"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Compare and contrast normative ethical theories and their applications in real-life situations.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply ethical reasoning to contemporary moral and social issues (e.g., justice, equality, environment, human rights).",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Demonstrate ethical awareness and personal responsibility in decision-making.",
+        "mappedPlos": [
+          "PLO 5",
+          "PLO 6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Group A - 1",
+        "topic": "Introduction to Ethics and Moral Philosophy: Definition and Scope: Ethics is a branch of philosophy that examines what is good, right, and virtuous. Differentiating between ethics (objective principles) and morality (personal convictions). Basic Ethical Ideas: Virtues: Being kind, honest, or fair; Rules: Why do we follow rules (e.g., \"don't lie\"); Consequences: How actions affect others (e.g., helping vs. harming); Ethics vs. Morality: Understanding ethics as a system for thinking about right and wrong, and morality as personal or cultural beliefs. Examples in Daily Life: Discussing simple scenarios like sharing, telling the truth, or helping others to illustrate ethical choices.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Group A - 2",
+        "topic": "Basic Ethical Concepts: Subject Matter: i. Exploring core ideas like fairness, honesty, kindness, and responsibility. ii. Understanding moral dilemmas through simple scenarios (e.g., Should you tell the truth if it hurts someone's feelings?). iii. Analyzing simple moral dilemmas, such as: i. should you return extra change given by mistake at a shop? ii. Is it okay to copy a friend's homework? iii. How should you respond to someone being unkind? Heinz Dilemma, Trolley's Dilemma, Dilemma of Sophie's Choice. iv. Moral action: voluntary, non-voluntary, and involuntary actions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Group A - 3",
+        "topic": "Pattern of Ethics: Normative ethics, meta-ethics, Bio-ethics, practical ethics, environmental ethics",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Group A - 4",
+        "topic": "Postulates of Ethics: Postulate 1: Existence of Moral Values - Plato's idea of the \"Good\" as an objective reality. Modern debates on moral realism (moral values exist independently) vs. moral relativism (values depend on culture or individual). Postulate 2: Human Agency and Moral Responsibility - Free will in Kant's deontology: Moral responsibility requires the ability to choose freely. Determinism debates (e.g., Hume): Are actions predetermined or freely chosen?",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Group A - 5",
+        "topic": "Introduction to Moral Progression: Understanding moral progress as the improvement in moral values, practices, or understanding over time, at the individual or societal levels. Introducing moral progress in Western philosophy, such as Enlightenment ideas of advancing moral norms or utilitarianism's focus on increasing happiness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Group A - 6",
+        "topic": "Introduction to Moral Relativism: Types of moral relativism: i. Descriptive Relativism, ii. Normative Relativism, iii. Metaethical Relativism. Arguments For and Against Moral Relativism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Group A - 7",
+        "topic": "Theories of punishment: Definition of Punishment: Understanding punishment as a deliberate imposition of harm or penalty for a perceived wrong, typically by an authority (e.g., parents, schools, or legal systems). Subject matter: Why do we punish? Is punishment fair? Can it be morally justified? Introducing philosophical perspectives on punishment, such as retribution, deterrence, and rehabilitation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Group A - 8",
+        "topic": "Normative Ethical Theories: a. Agent-Based Ethical Theories: i. Ethics that evaluates actions based on the moral character, intentions, or motivations of the agent (e.g., acting out of compassion or integrity); ii. Hume's emphasis on moral sentiments (e.g., sympathy) and contemporary agent-based theories (e.g., Michael Slote's ethics of care); iii. Virtue Ethics: Focus on moral character and virtues, drawing from philosophers like Plato, Aristotle, or Confucius. Emphasis on living a good life through virtuous behavior. b. Duty-Based Ethical Theories: Ethics based on following moral rules or duties, regardless of outcomes (e.g., \"do not lie\"). Kant's categorical imperative (act according to rules that can be universalized, e.g., \"always tell the truth\"). c. Deontology and Teleology: Deontology: Duty-based ethics, particularly Kant's categorical imperative, which emphasizes universal moral rules; Utilitarianism/Consequentialism / Teleology: Outcome-based ethics, focusing on maximizing overall happiness or good consequences, as proposed by Bentham and Mill. d. Comparing Agent-Based, Virtue, and Duty-Based Ethics: Similarities: All focus on the moral agent (character, virtues, or duties) rather than just outcomes. Differences: Agent-Based emphasizes intentions/motivations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Albert, E.M. (ed). (1984). Great Traditions in Ethics, California: Wadsworth.",
+      "Frankena, W.K. (1995). Ethics, New Delhi: Prentice-Hall.",
+      "Lillie, W. (1966). An Introduction to Ethics, London, Methuen and Co.",
+      "Mabbott, J.D. (1966). An Introduction to Ethics, London: Hutchinson.",
+      "Mappes, T.A. (ed.). (1987). Social Ethics, New York: McGraw-Hill.",
+      "Roston, Holmes. (1988). Environmental Ethics: Duties to and Values in the Natural World, Philadelphia, Temple University Press.",
+      "Taylor, P.W. (1975). Principles of Ethics: An Introduction, California: Wadsworth.",
+      "খানম, রাশিদা আখতার (২০০২) নীতিবিদ্যা: তত্ত্ব ও বিশ্লেষণ, ঢাকা: জাতীয় সাহিত্য প্রকাশ।",
+      "খানম, রাশিদা আখতার (২০০৯) পরিবেশ নীতিবিদ্যা ঢাকা: জাতীয় সাহিত্য প্রকাশ।",
+      "খালেক, এ.এস.এম. আবদুল (২০০৩), প্রায়োগিক নীতিবিদ্যা, ঢাকা: অনন্যা প্রকাশনী।",
+      "বারী, মুহম্মদ আবদুল (১৯৯৫), নীতিবিদ্যা, ২য় সংস্করণ, ঢাকা: প্রজ্ঞালোক।",
+      "ঢালী, আবদুল হাই (১৯৯৪) নীতিবিদ্যা: আদর্শনিষ্ঠ ও পরানীতিবিদ্যা, ঢাকা: পুথিঘর লিমিটেড।"
+    ]
+  },
+  {
+    "id": "philosophy-211707",
+    "departmentId": "philosophy",
+    "yearId": "1",
+    "code": "211707",
+    "title": "Psychology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Psychology is a science of experience and behavior. It tells us how the mind works and behaves. It can predict the behavior of an individual, and control it to a certain extent by putting him under proper conditions. It seeks to discover the laws of mind and laws of behavior. Behavior is the expression of experience. Thus, Psychology is concerned with experience and behavior of the individual in relation to the environment.",
+    "objectives": [
+      "To know the major issues and theories of psychology-",
+      "To understand the key role that psychology plays in our everyday lives.",
+      "To acquire better insight about individual's behavior.",
+      "To understand the scientific methods and their application to psychology.",
+      "To gain a more accurate and comprehensive understanding of human behavior and mental life in general."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, branches, and methods of psychology.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Identify and describe major psychological theories related to behavior, learning, perception, memory, and emotion.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze the relationship between psychological and philosophical approaches to understanding the mind and behavior.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply psychological insights to philosophical problems such as consciousness, identity, motivation, and ethics.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Develop critical thinking, observation, and reflection skills to understand human nature and social behavior.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Key Terms: Psychology, Behavior, Mental Processes, Yoga, Cognition, Emotion, Culture. Definition of Psychology: Understanding psychology as the scientific study of behavior and mental processes (e.g., thoughts, emotions, actions). Scope of Psychology: Exploring areas like cognition, emotion, personality, development, and social behavior.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Historical and Cultural Foundations of Psychology: Early psychology: Wundt's experimental psychology and structuralism. Key schools: Behaviorism (Pavlov, Skinner), psychoanalysis (Freud), and humanism (Rogers, Maslow). Examples: Meditation as a tool for mental health (Indian) vs. Pavlov's conditioning experiments (Western).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Biological Bases of Behavior: Brain and Nervous System: Basic structure and function of the brain, neurons, and neurotransmitters in influencing behavior and emotions. Role of the brain (e.g., amygdala for emotions, prefrontal cortex for decision-making) and genetics in behavior. Examples: How stress affects the brain; how pranayama (breathing exercises) calms the nervous system. Applications: Understanding mood changes or concentration difficulties in daily life.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Sensation and Perception: Sensation: How we receive sensory information (e.g., seeing, hearing, touching). Perception: How we interpret sensory information to understand the world. Indian Perspective: Role of mindfulness (dhyana) in sharpening sensory awareness. Western Perspective: Theories of perception (e.g., Gestalt principles) and sensory thresholds. Examples: Mistaking a rope for a snake in dim light (perception error); using meditation to focus attention. Applications: Recognizing how distractions affect studying or how cultural symbols shape perception.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Learning and Memory: Learning: How behavior changes through experience. Classical conditioning (Pavlov): Learning through association (e.g., feeling hungry at the sound of a lunch bell). Operant conditioning (Skinner): Learning through rewards and punishments. Memory: Processes of encoding, storing, and retrieving information. Models of memory (e.g., short-term vs. long-term memory). Examples: Memorizing for exams; learning to avoid touching a hot stove. Applications: Improving study habits or managing forgetfulness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Emotion and Motivation: Emotion: Understanding feelings like happiness, anger, or fear and their impact on behavior. Motivation: Forces that drive behavior (e.g., hunger, achievement, social approval). Theories of emotion (e.g., James-Lange, Cannon-Bard). Maslow's hierarchy of needs (e.g., basic needs to self-actualization). Examples: Feeling nervous before a speech; striving for good grades. Applications: Managing stress or motivating oneself for goals.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Personality and Individual Differences: Personality: Consistent patterns of behavior, thoughts, and emotions. Indian Perspective: Gunas (sattva, rajas, tamas) in Bhagavad Gita as influencing personality traits. Western Perspective: Trait theories (e.g., Big Five: openness, conscientiousness, extraversion, agreeableness, neuroticism); Psychoanalytic theory (Freud): Role of unconscious in personality. Examples: Why some people are shy while others are outgoing; how sattva promotes calm behavior. Applications: Understanding personal strengths or appreciating differences in others.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Psychology: Social Influences: How others affect behavior (e.g., peer pressure, conformity). Indian Perspective: Role of family, community, and collectivism in shaping behavior. Western Perspective: Social influence: Conformity (Asch), obedience (Milgram); Attitudes and persuasion: How beliefs change through social interaction. Examples: Following group norms in school; respecting elders in Indian culture. Applications: Navigating peer pressure or promoting teamwork.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Applied Psychology: Every day and Cultural Contexts: Everyday Applications: Managing stress through meditation or time management; Improving relationships through empathy and communication.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Media tools",
+          "Interactive brainstorming and Q/A session"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Andrews, T.G. (ed). (1948). Methods of Psychology, New York: Wiley.",
+      "Fraisse, P. (1963). The Psychology of Time, London: Eyre and Spottiswoode.",
+      "Guilford, J.P. (1959). Personality, New York: McGraw-Hill Book Co.",
+      "Guthrie, E.R. (1952). The Psychology of Learning, New York: Harper and Row.",
+      "Hilgard, E. R. (1979). Introduction to Psychology, New York: Harcourt, Brace and Co.",
+      "Hull, C.L. (1966). Principles of Behavior: An Introduction to Behavior Theory, New York: Appleton Century Crofts.",
+      "Morgan, C. T. and R. A. King. (1966). Introduction to Psychology, New York: McGraw-Hill Book Co.",
+      "উদ্দীন, আফসার (১৯৯৯). সাধারণ মনোবিজ্ঞান, রাজশাহী: রাজশাহী বিশ্ববিদ্যালয়",
+      "সরকার, নীহার রঞ্জন (২০১০), মনোবিজ্ঞান ও জীবন, ১২তম সংস্করণ, ঢাকা: জ্ঞানকোষ প্রকাশনী",
+      "রওশন আলী, মোহাম্মদ (১৯৯২). আধুনিক মনোবিজ্ঞান, ঢাকা: মল্লিক ব্রাদার্স"
+    ]
+  },
+  {
+    "id": "philosophy-212009",
+    "departmentId": "philosophy",
+    "yearId": "1",
+    "code": "212009",
+    "title": "Introducing Sociology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed to provide foundational knowledge of sociology as a social science.",
+      "It will explain key concept, principles and perspectives in sociology.",
+      "It will highlight various structural issues like major social institutions, inequality, social classes, population and urbanization.",
+      "Besides this, the course helps the students to develop sociological thinking to understand society and human behavior."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will be demonstrating knowledge about preliminary ideas of sociology.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "They will be informed about the contributions of sociologists.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "They will apply several procedures of scientific social research.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "They will explain various terms of culture and cultural diversity in society.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Students will get knowledge about different types and evolution of society.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will know both about social institutions and various factors which contribute to social stratification and mobility within society.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "They will recognize different social problems of Bangladesh.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "They will be able to analyze the influences of social forces on individual behavior and social change which happens globally.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Definition, Scope and Development of Sociology: Definition of Sociology, Nature and scope of Sociology, Emergence of Sociology, Importance of Sociology as a science, Value freeness of sociology, relation with other scientific subjects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Founding thinkers and major theoretical perspectives: Auguste Comte, Karl Marx, Herbert Spencer, Emile Durkheim, Max Weber, Functionalist, conflict and Interactionist perspectives.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Major Methods and Techniques of Sociology: Social research, Qualitative and Quantitative techniques, Survey method, Comparative Method, historical method, Scientific method, Case study, FGD, Interviews, Observation, and Experiments. Ethics in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Fieldwork",
+          "Group presentation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Culture, Society and Civilization: Meaning and characteristics of culture, elements of culture and cultural change, Cultural lag, civilization, culture and civilization, community, organization and group.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Evolution and different types of society: Hunting and food gathering society, Horticultural society, Agricultural Society, Industrial society, Primitive communism, Slavery, Feudal, Capital, Socialism, Different types of capitalism, Socialism and modern communism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Social Institutions: Marriage and family, education, religion, economy and state. Characteristics and functions of each institution. Changing nature of institutions in modern society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Social problems and Inequality: Nature of social problems, Population problem, poverty, unemployment, crime and deviance, corruption, drug addiction, over-urbanization. Social inequality and forms of stratification: caste, class race and gender. Theories of inequality and social mobility.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Interaction and Social Change: Social interaction and exchange, socialization, Causes of Social Change, theories of Social Change, technology and Social Change, globalization and its impact. Postmodern and postindustrial society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Giddens, A. (2009). Sociology (6th ed.). The Polity Press.",
+      "Goldthorpe, J. E. (1985). An introduction to sociology. Cambridge University Press.",
+      "Haralambos, M., & Holborn, M. (2013). Sociology: Themes and perspectives. Harper Collins publications.",
+      "Ritzer, G., & Murphy, W. W. (2019). Introduction to sociology. SAGE publications.",
+      "Schaefer, R. T. (2012). Sociology: A brief introduction (10th ed.). McGraw-Hill.",
+      "Stolley, K. S. (2005). The basics of sociology (1st ed.). Greenwood Press.",
+      "Turner, B. S. (1999). Classical sociology (91st ed). Sage Publications.",
+      "ড. সেন, র. (১৯৯৭) বাংলাদেশের সামাজিক স্তরবিন্যাস, (২য় সংস্করণ), ঢাকা, বাংলাদেশ: নিউ এজ পাবলিকেশনস।",
+      "ড. সেন, র. এবং নাথ, বি.কু., ২০০৫. প্রারম্ভিক সমাজবিজ্ঞান, (২য় সংস্করণ), ঢাকা, বাংলাদেশ: নিউ এজ।"
+    ]
+  },
+  {
+    "id": "philosophy-212109",
+    "departmentId": "philosophy",
+    "yearId": "1",
+    "code": "212109",
+    "title": "Introduction to Social Work (Allied Course)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Introductory social work is an allied course for the registered students of respective disciplines. The focal objective of this course is to spread basic knowledge of social work education along with the concept, methods, relationship of social work with other disciplines, practice in different settings and social work as a profession. The course also covers industrial revolution, the philosophical foundations of social work, the development of professional education and its relationship with various religious creeds. Ethical principles and values are also discussed in this course.",
+    "objectives": [
+      "To familiarize students about historical development and associated disciplines of social work;",
+      "To help students able to understand the social work profession and industrial revolution;",
+      "To attain knowledge about major social problems and intervention of social work;",
+      "To introduce students about social work methods, types and practice in different settings;",
+      "To introduce students to research and social research in social work arenas;",
+      "Introduce students to religious and philosophical foundations of social work."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Know about the related concepts and associated disciplines of social work;",
+        "mappedPlos": [
+          "PLO4",
+          "PLO9",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Elucidate the international growth and development of social work profession;",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO10",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate major social problems and social services in Bangladesh;",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Understand the Industrial revolution and its challenges;",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Know about social work types, methods of social work and social research;",
+        "mappedPlos": [
+          "PLO5",
+          "PLO6",
+          "PLO8",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Understanding of social philosophy, religions and social work.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO8",
+          "PLO9",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Concepts Relevant to Social Work Practice: Social Work, Social Welfare, Social Value, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Climate Justice, Field Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Class Lectures",
+          "PP Presentations",
+          "Content Analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Associated Disciplines and Their Relations with Social Work: Sociology, Psychology, Economics, Political Science, Law, Journalism, Medical and Public Health, Anthropology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson Plans",
+          "Lectures",
+          "Handouts",
+          "Paraphrasing"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "a. International Growth and Development of Social Work: UK and USA. b. Social Welfare Practices and Movements in Undivided India and Bangladesh: Traditional Welfare Activities and Charity, Social Reformers and their Movements. c. Evolution of Social Work Education in the Sub-continent and Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Exhibition of Audio-Visual Recordings",
+          "PP Presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Social Work Profession: Profession, Occupation, Social Work as a Profession, Values and Professional Code of Ethics of Social Work, NASW.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Seminar Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Social Problems and Social Services in Bangladesh: Major Social Problems and Intervention of Social Work, Social Work Practice in Govt. Organizations (USS, RSS) and NGOs, Probation and Parole.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Content Analysis",
+          "Visit And Demonstration"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Industrial Revolution (IR): Renaissance, Globalization, Industrialization, Urbanization, Impacts of IR on Society, Facing 4th IR challenges with Communication skill, Analytical Ability, Problem Solving Ability, Digital Literacy and Adaptability; Skills of Social Work, 5th Industrial Revolution and Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Audio-Visual Recordings",
+          "Visit And Demonstration",
+          "symposium"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Types and Methods of Social Work: Types, Green Social Work, Basic and Auxiliary Methods; Concept, Elements, Principles, Significance of Social Work Methods in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Content Analysis",
+          "Seminar presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Research: Research, Research as a Scientific Method, Social Research, Methods, Techniques and Tools of Social Research, Sampling and Its Types, Research Proposal, Importance of Social Research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Reading",
+          "Assignments",
+          "Content Analysis"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Welfare State, Contribution of Major Religions on Social Work and Humanity, Philosophical, Religions and Humanitarian Basis of Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "PP presentations",
+          "Workshop etc. according to pedagogy"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: NASW Press.",
+      "Friedlander, W.A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Houssian, M.N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka: Bangladesh, Anwari publication.",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: USA, Allyn and Bacon.",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey: USA, Prentice Hall.",
+      "ইসলাম, ড. মো. নুরুল (২০১৪)। সমাজকর্ম পরিচিতি, ঢাকা: বাংলাদেশ, তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, মো. শহিদুল (২০০৮)। সমাজকর্ম, ঢাকা: বাংলাদেশ, গ্রন্থ কুটির।",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি প্লেটো থেকে মার্ক (২য় সংস্করণ), ঢাকা: বাংলাদেশ, আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন, ঢাকা: বাংলাদেশ, জ্ঞানকোষ প্রকাশনী।",
+      "রহমান, হাবিবুর, দাস, তুলসী, ইসলাম, মো. ফখরুল ও ইসলাম, মো. রেজাউল (অনূদিত) (১৯৯৭)। সমাজকর্ম অনুশীলন, ঢাকা: বাংলাদেশ, গতিধারা।"
+    ]
+  },
+  {
+    "id": "philosophy-211909",
+    "departmentId": "philosophy",
+    "yearId": "1",
+    "code": "211909",
+    "title": "Introduction to Political Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To absorb the basic concepts of political organization and their composition, functions and institutional structures;",
+      "To identify various forms of government and organs of the state;",
+      "To identify and explain the central principles, institutions, procedures, and decision-making processes of the political system;",
+      "To evaluate the basic strengths and weaknesses of the political systems of the Western World;",
+      "To give knowledge about the theoretical and practical role of state, their governmental organs and the relationship among legislatures, executives and judiciaries."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "understand the basic concept of political organizations, relations and functions of institutional structure;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "think critically why countries choose different mechanisms and institutions for governing and why these choices are important;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Develop a sound knowledge about the major concepts, and tools of political science and the relationships among organs of the government and their application in different countries.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introducing Political Science, Definition, Scope, Nature, State and Society, State and Government, Theories of the Origin of State. Fundamental Concepts: Sovereignty, Law, Liberty, Rights, Nation, Nationalism, and Internationalism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Constitution: Definition, Necessity, Methods of Establishing Constitution, Characteristics of a Good Constitution, supremacy of the Constitution, amendment process.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Forms of Government: Democracy and Dictatorship, Parliamentary and Presidential, and Unitary and Federal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Organs of State: Legislature-Its Importance and Functions, Unicameral and Bi-cameral Legislature, Decline of the Power of the Legislature; Executive - Its Importance and Functions, Growing Power of the Executive, Cabinet Dictatorship; Judiciary Its Importance and Functions, Independence of Judiciary, Judicial Review.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Separation of Powers, Representation: Proportional and Majoritarian Representation, and Consociationalism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Political party: Origin and development of Political parties, Coalition Politics, Functions of Pressure Groups, Difference between Political Parties and Pressure Groups, Bureaucracy and Pressure Groups.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Public Opinion: Its Meaning, and Significance State and Civil Society, Governance, Good Governance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Arend L. (1977). Democracy in Plural Societies: A Comparative Exploration, New Haven, Yale University Press.",
+      "Arend L. (2008). Thinking about Democracy: Power Sharing and Majority Rule in Theory and Practice, Abingdon, Routledge.",
+      "Joseph M. C. (2003). Political Institutions, Oxford, Oxford University Press.",
+      "March J. G., Olsen J. P. (1989). Rediscovering Institutions: The Organizational Basis of Politics, New York, Free Press.",
+      "Harold J. L. (1967). A Grammar of Politics, New York, HarperCollins Publishers Ltd, 5th edition.",
+      "Islam, M. (2005). Constitutional law of Bangladesh, BILIA, Dhaka.",
+      "আহমেদ, এমাজউদ্দিন (১৯৯৪), গণতন্ত্রের ভবিষ্যৎ, বাংলা একাডেমি, ঢাকা।",
+      "নাথ, বিপুল রঞ্জন (১৯৯৭), রাজনৈতিক তত্ত্ব ও সংগঠন, বুক সোসাইটি, ঢাকা।",
+      "ভূইয়া, মোঃ আবদুল ওদুদ (১৯৯৫) রাষ্ট্রীয় সংগঠন, আজিজিয়া বুক ডিপো, ঢাকা।"
+    ]
+  },
+  {
+    "id": "philosophy-219901",
+    "departmentId": "philosophy",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture, and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity.",
+      "By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation.",
+      "The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities.",
+      "Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism in the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "reading",
+          "assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion; From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman, and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture; From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation; Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & H. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge: The Adivasis of Bangladesh. University Press Limited.",
+      "Bose, S. (2011). Dead reckoning: Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengali frontier, 1204-1760. University of California Press.",
+      "Gilmour, D. (2019). The British in India: Three centuries of ambition and experience. Penguin.",
+      "Habib, I. (1982). The Cambridge economic history of India. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. I. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. University Press Limited.",
+      "Hashmi, T. (2021). Fifty years of Bangladesh, 1971-2021: Crises of culture, development, governance, and identity. Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Bangladesh Asiatic Society.",
+      "Husain, I. (2014). Karl Marx on India. Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). University Press Limited. (Original work published 1980)",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The emergence of Bangladesh: A history of East Pakistan. Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "philosophy-219903",
+    "departmentId": "philosophy",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work.",
+      "Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information, Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT, Career opportunities in ICT education, Information Processing Cycle. Classification of Computers, The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices, Communication devices; Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit; Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software; Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera; Distinguish between Open Source and Proprietary Software.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures",
+          "Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation. Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout; Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border; Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment; Page Design: watermark, page border; Layout: Page setup, print.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook). Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (e.g., Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes. Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video, hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDOS Attack, Key Management, Digital Signature and Certifications, Security, Data privacy, Vulnerability, Threat and Risk. Malware, Social Engineering, Hacking, Plagiarism, Phishing, Software Piracy, Worms and Viruses, Spam, Adware, Spyware, Antivirus Software. Ethics in the digital world.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam-Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages. Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet, Transferring Information from the Internet to a Different Application. Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML. Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Practical Demos",
+          "Assignments",
+          "Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "philosophy-219904",
+    "departmentId": "philosophy",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work.",
+      "It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic; Formatting the slides & using different tools; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Use of email; Access information from the internet, use a search engine; Use of virtual drive for collaboration; Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab",
+          "Hands-on",
+          "Group Work",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO 7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press."
+    ]
+  }
+]

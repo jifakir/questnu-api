@@ -1,0 +1,2105 @@
+[
+  {
+    "id": "bangla-8221051",
+    "departmentId": "bangla",
+    "yearId": "2",
+    "code": "8221051",
+    "title": "History of Bangla Literature (650-1800)",
+    "titleBn": "বাংলা সাহিত্যের ইতিহাস (৬৫০-১৮০০)",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "বাংলা সাহিত্যের ইতিহাস–১ (History of Bangla Literature–I) কোর্সটি বাংলা সাহিত্যের উৎপত্তি, বিকাশ ও ঐতিহাসিক ধারাবাহিকতা সম্পর্কে শিক্ষার্থীদের সুস্পষ্ট ধারণা প্রদানের উদ্দেশ্যে প্রণীত। এই কোর্সে বাংলা সাহিত্যের প্রাচীন ও মধ্যযুগের সাহিত্যিক বৈশিষ্ট্য, প্রধান সাহিত্যধারা, প্রতিনিধি সাহিত্যিক, সাহিত্যকর্ম এবং সংশ্লিষ্ট সামাজিক, সাংস্কৃতিক ও ঐতিহাসিক প্রেক্ষাপট সম্পর্কে আলোচনা করা হবে।",
+    "objectives": [
+      "বাংলা সাহিত্যের সামগ্রিক ইতিহাস সম্পর্কে জ্ঞাত হওয়া বাংলা সাহিত্যের একজন শিক্ষার্থীর জন্য খুবই গুরুত্বপূর্ণ।",
+      "প্রাচীন ও মধ্যযুগের বাংলা সাহিত্যের যুগলক্ষণ, বিবিধ প্রবণতা ও বৈচিত্র্য এই সাহিত্যের ক্রমবিকাশের চিহ্নবাহী।",
+      "প্রাচীন ও মধ্যযুগের সাহিত্য ও সাহিত্যিক, স্থান-কাল-সমাজ-সংস্কৃতি এবং বিশেষত বাঙালির সৃজনশীলতা ও মননশীলতা সম্পর্কে শিক্ষার্থীবৃন্দ এই কোর্সের পাঠের মাধ্যমে জানতে পারবে।",
+      "প্রাচীন ও মধ্যযুগের বাংলা সাহিত্যের ইতিহাস, ঐতিহ্য ও উৎকর্ষ সম্পর্কে জ্ঞাত হয়ে তারা আধুনিক যুগের সাহিত্যের রূপান্তর ও উৎকর্ষের ধরন অনুধাবন করতে সক্ষম হবে।",
+      "আজকের বাংলা সাহিত্যের ভিত্তি গঠিত হয়েছিল প্রাচীন ও মধ্যযুগের সাহিত্যে, এই ইতিহাস জেনেই এর পরবর্তী তথা বর্তমান রূপ সম্পর্কে শিক্ষার্থীরা জানতে পারবে।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "শিক্ষার্থীরা বাংলা সাহিত্যের ইতিহাস, যুগবিভাগ, বৈশিষ্ট্য, প্রভৃতি সম্পর্কে পরিচ্ছন্ন ধারণা লাভ করবে।",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "বাংলা সাহিত্যের প্রাচীন যুগের সাহিত্য, সাহিত্যের বিষয় আঙ্গিকগত বৈশিষ্ট্য ও সাহিত্যিক সম্পর্কে জানতে পারবে।",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-4"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "বাংলা সাহিত্যের মধ্যযুগের বিভিন্ন সাহিত্যের ধারা ও সাহিত্যিক সম্পর্কে জানতে পারবে।",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-4",
+          "PLO-5",
+          "PLO-7",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "বাংলা সাহিত্যের ইতিহাসের ক্রমবিকাশ তথা রূপ-রূপান্তর বিষয়ে শিক্ষার্থীরা জ্ঞাত হতে পারবে।",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-7",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "বাংলা সাহিত্যের বিবিধ নিদর্শন সম্পর্কে জ্ঞাত হয়ে এই সাহিত্যের ঐতিহ্য, বর্তমান ও ভবিষ্যৎ সম্পর্কে ধারণা পাবে।",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–4",
+        "topic": "বাংলা সাহিত্যের যুগবিভাগ বিষয়ক সাধারণ আলোচনা; প্রাচীন যুগের আর্থ-সামাজিক, রাজনৈতিক ও সাংস্কৃতিক পরিচয়; চর্যাপদ আবিষ্কার-পূর্ব বাংলা সাহিত্যের ইতিহাস; চর্যাপদের আবিষ্কার-ইতিহাস ও রচনাকাল; চর্যাপদে প্রতিফলিত প্রাচীন বাংলার সমাজ-পরিচয়",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-4",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 5–8",
+        "topic": "চর্যাপদের ভাষা ও সাহিত্যমূল্য; বাংলা সাহিত্যের মধ্যযুগের আর্থ-সামাজিক; রাজনৈতিক-সাংস্কৃতিক পরিচয় অন্ধকার যুগ বিষয়ক বিতর্ক; মধ্যযুগের বাংলা সাহিত্যের বিভিন্ন ধারার প্রাথমিক পরিচয়",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 9–14",
+        "topic": "শ্রীকৃষ্ণকীর্তন ও পদাবলি (বৈষ্ণব, বাউল, শাক্ত) সাহিত্যের রচনাকাল, বিষয় ও পদকর্তাদের পরিচয় চণ্ডীদাস সমস্যা; মঙ্গলকাব্যের (মনসা, চণ্ডী, অন্নদা, ধর্মমঙ্গল) রচনাকাল, বিষয় ও পদকর্তাদের পরিচয়",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 15–19",
+        "topic": "রোমান্সমূলক প্রণয়োপাখ্যান রচনার পটভূমি, পৃষ্ঠপোষক, কাব্যের বিষয়বস্তু ও কবিদের পরিচয়, অনুবাদ সাহিত্যের পটভূমি, পৃষ্ঠপোষক, রামায়ণ-মহাভারত অনুবাদের ধারা, কবি ও কাব্যের পরিচয়",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "কর্মশালা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 20–24",
+        "topic": "ময়মনসিংহ গীতিকা সংগ্রহের ইতিহাস, পৃষ্ঠপোষক, সংগ্রাহক, রচয়িতা ও পালাসমূহের পরিচয়; নাথ সাহিত্যের পরিচয়; জীবনী সাহিত্যের পরিচয়",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 25–28",
+        "topic": "দোভাষী পুঁথি সাহিত্যের পটভূমি ও পরিচয়; কবিওয়ালা ও শায়েরদের মধ্যে সম্পর্ক ও পার্থক্য; মর্সিয়া সাহিত্যের পরিচয়; লোকসাহিত্যের পরিচয়",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "কর্মশালা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "আনিসুজ্জামান (২০০৮)। বাংলা সাহিত্যের ইতিহাস-১ম খণ্ড (সম্পাদিত)। ঢাকা : বাংলা একাডেমি।",
+      "আহমদ, ওয়াকিল (১৯৭৪)। বাংলা সাহিত্যের পুরাবৃত্ত , ঢাকা : খান ব্রাদার্স অ্যান্ড কোম্পানি।",
+      "আহমদ, ওয়াকিল (২০১২)। বাংলা রোমান্টিক প্রণয়োপাখ্যান। ঢাকা: খান ব্রাদার্স অ্যান্ড কোম্পানি।",
+      "কবির, হুমায়ুন (২০১৬)। বাংলার কাব্য। ঢাকা : বিশ্বসাহিত্য কেন্দ্র।",
+      "কামাল, বেগম আকতার (২০০৫)। কবিতার নান্দনিকতা : প্রাচীন ও মধ্যযুগ। ঢাকা: কথাপ্রকাশ।",
+      "পোদ্দার, অরবিন্দ (১৯৯৪)। মানবধর্ম ও বাংলা কাব্যে মধ্যযুগ। কলকাতা : পুস্তক বিপণি।",
+      "বন্দ্যোপাধ্যায়, অসিতকুমার (১৯৫৯)। বাংলা সাহিত্যের ইতিবৃত্ত-প্রথম খণ্ড। কলকাতা : মডার্ণ বুক এজেন্সী।",
+      "ভট্টাচার্য, আশুতোষ (২০১৫)। বাংলা মঙ্গলকাব্যের ইতিহাস। কলকাতা : এ মুখার্জী অ্যান্ড কোং।",
+      "মুখোপাধ্যায়, সুখময় (২০০৬)। পুরাতন বাংলা সাহিত্যের তথ্য ও কালক্রম। ঢাকা : খান ব্রাদার্স অ্যান্ড কোম্পানি।",
+      "রহমান, সাঈদ-উর (২০০১)। সামন্তযুগে বাঙালি সংস্কৃতি : কয়েকটি প্রসঙ্গ। ঢাকা : মৌলী প্রকাশনী।",
+      "শরীফ, আহমদ (১৯৯৯, ২০০৩)। বাঙালি ও বাংলা সাহিত্য- প্রথম ও দ্বিতীয় খণ্ড। ঢাকা : নিউ এজ।",
+      "শহীদুল্লাহ, ড. মুহম্মদ (২০০৯)। বাংলা সাহিত্যের কথা-১ম খণ্ড। ঢাকা : মাওলা ব্রাদার্স।",
+      "সেন, সুকুমার (২০১৫)। বাঙ্গালা সাহিত্যের ইতিহাস-১ম ও ২য় খণ্ড। কলকাতা : আনন্দ পাবলিশার্স।",
+      "হক, সৈয়দ আজিজুল (সম্পাদিত) (১৯৯৯)। ময়মনসিংহ গীতিকা। ঢাকা : মাওলা ব্রাদার্স।",
+      "হাই, মুহম্মদ আব্দুল ও পাশা, আনোয়ার (১৪১৪ বঙ্গাব্দ) (সম্পাদিত)। চর্যাগীতিকা। ঢাকা : স্টুডেন্ট ওয়েজ।",
+      "হাই, মুহম্মদ আব্দুল ও শরীফ, আহমদ (২০০৮)। মধ্যযুগের বাংলা গীতিকবিতা (সম্পাদিত)। ঢাকা : মাওলা ব্রাদার্স।",
+      "হালদার, গোপাল (২০০৫)। বাংলা সাহিত্যের রূপরেখা (অখণ্ড)। ঢাকা : শুভ প্রকাশন।"
+    ]
+  },
+  {
+    "id": "bangla-8221053",
+    "departmentId": "bangla",
+    "yearId": "2",
+    "code": "8221053",
+    "title": "Poetry of Medieval Period",
+    "titleBn": "মধ্যযুগের কবিতা",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "মধ্যযুগের কবিতা (Poetry of Medieval Period) কোর্সটি বাংলা সাহিত্যের মধ্যযুগের দুটি গুরুত্বপূর্ণ কাব্যধারা—মঙ্গলকাব্য এবং রোমান্সমূলক প্রণয়োপাখ্যান সম্পর্কে শিক্ষার্থীদের সুস্পষ্ট ও গভীর ধারণা প্রদানের উদ্দেশ্যে প্রণীত। এই কোর্সে মধ্যযুগের বাংলা কবিতার বিকাশ, বিষয়বৈচিত্র্য, রচনার পটভূমি, সাহিত্যিক বৈশিষ্ট্য, দার্শনিক তাৎপর্য এবং শিল্পমূল্য বিশ্লেষণ করা হবে।",
+    "objectives": [
+      "মধ্যযুগের বাংলা সাহিত্যের গুরুত্বপূর্ণ দুটি ধারা মঙ্গলকাব্য ও রোমান্সমূলক প্রণয়োপাখ্যান।",
+      "ভারতবর্ষীয় সনাতন ধর্মের দেবতাকুল ও ইসলামের সুফি দর্শনের মর্মকথাকে অবলম্বন করে এই কাব্যধারার বিকাশ।",
+      "প্রাচীন ও মধ্যযুগের সাহিত্য মূলত ধর্মনির্ভর। সাহিত্যের ভিত্তিতে কোনো আদর্শ থাকলেও তা কীভাবে যথার্থ সাহিত্যরস সৃষ্টি করতে পারে, এই সত্যতা মেলে এই দুই ধারার পাঠ্য সাহিত্যে।",
+      "মধ্যযুগের সাহিত্যের বৈচিত্র্য, গুরুত্বপূর্ণ দুটি ধারার পরিচয় এবং বিশেষ আদর্শ উদ্দিষ্টকে কেন্দ্রে রেখে রচিত সাহিত্যের ধরন ও উৎকর্ষ অনুধাবনের জন্য এই কোর্সের গুরুত্ব অপরিসীম।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "শিক্ষার্থীরা মধ্যযুগের বাংলা সাহিত্যের গুরুত্বপূর্ণ দুটি ধারা সম্পর্কে গভীরভাবে জানতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "মঙ্গলকাব্যের রচনার পটভূমি, ধরন, গঠন ও শিল্পমূল্য সম্পর্কে জ্ঞাত হবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "রোমান্সমূলক প্রণয়োপাখ্যান রচনার পটভূমি, ধরন, দর্শন, গঠন ও শিল্পমূল্য সম্পর্কে জানতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "দুই কাব্যধারার প্রতিনিধিত্বশীল পাঁচটি কাব্য পাঠের মাধ্যমে দুই ধর্ম, দর্শন তথা সংস্কৃতির ধরন, গভীরতা ও বৈচিত্র্য সম্পর্কে অবহিত হতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "তুলনামূলক পাঠের মাধ্যমে সাহিত্যের বিশ্লেষণ ও সাহিত্যের পূর্বাপর সম্পর্কে ধারণা লাভ করবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5"
+        ]
+      }
+    ],
+    "prescribedTexts": [
+      "ক. মঙ্গলকাব্য: পদ্মাপুরাণ : বিজয় গুপ্ত; কালকেতু উপাখ্যান : (মুহম্মদ আবদুল হাই ও আনোয়ার পাশা সম্পাদিত); মানসিংহ ভবানন্দ উপাখ্যান : (মুহম্মদ আবদুল হাই ও আনোয়ার পাশা সম্পাদিত)",
+      "খ. রোমান্সমূলক প্রণয়োপাখ্যান: পদ্মাবতী : (সৈয়দ আলী আহসান সম্পাদিত); লায়লী মজনু : (আহমদ শরীফ সম্পাদিত)"
+    ],
+    "outline": [
+      {
+        "unit": "Weeks 1–4",
+        "topic": "মধ্যযুগের বাংলা সাহিত্যের ধারায় মঙ্গলকাব্য ও রোমান্সমূলক প্রণয়োপাখ্যানের বিশিষ্টতা বিষয়ক আলোচনা; মঙ্গলকাব্যের রচনা-পটভূমি, বৈচিত্র্য, গঠন ও কবিদের পরিচয়; রোমান্সমূলক প্রণয়োপাখ্যানসমূহের রচনা-পটভূমি, বৈচিত্র্য, গঠন ও কবিদের পরিচয়",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 5–9",
+        "topic": "কবি বিজয়গুপ্তের পরিচয় ও রচনাবৈশিষ্ট্য, পদ্মাপুরাণ কাব্যের রচনা-পটভূমি, বিষয়বস্তু, চরিত্র, রচনাকাল, ভাষা ও সাহিত্যমূল্য",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Weeks 10–14",
+        "topic": "কবি মুকুন্দরাম চক্রবর্তীর কবি পরিচিতি ও রচনাবৈশিষ্ট্য, চণ্ডীমঙ্গল কাব্যের রচনা-পটভূমি, বিষয়, চরিত্র, রচনাকাল, ভাষা ও সাহিত্যমূল্য",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 15–18",
+        "topic": "কবি ভারতচন্দ্র রায়গুণাকরের পরিচয় ও রচনাবৈশিষ্ট্য অন্নদামঙ্গল কাব্যের রচনা-পটভূমি, বিষয়, চরিত্র, রচনাকাল, ভাষা, গঠন ও সাহিত্যমূল্য",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 19–23",
+        "topic": "কবি আলাওলের পরিচয় ও রচনাবৈশিষ্ট্য, পদ্মাবতী কাব্যের রচনা-পটভূমি, বিষয়, চরিত্র, রচনাকাল, ভাষা, গঠন ও সাহিত্যমূল্য",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 24–28",
+        "topic": "দৌলত উজির বাহরাম খাঁ-র কবি পরিচয় ও রচনাবৈশিষ্ট্য, লায়লী মজনু কাব্যের রচনা-পটভূমি, বিষয়, চরিত্র, রচনাকাল, ভাষা, গঠন ও সাহিত্যমূল্য",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "আলাওল (২০১৬)। পদ্মাবতী। সৈয়দ আলী আহসান সম্পাদিত। ঢাকা : আহমদ পাবলিশিং হাউস।",
+      "আহমদ, ওয়াকিল (২০১২)। বাংলা রোমান্টিক প্রণয়োপাখ্যান। ঢাকা : খান ব্রাদার্স অ্যান্ড কোম্পানি।",
+      "খাঁ, দৌলত উজির বাহরাম (২০১৯)। লায়লী-মজনু। আহমদ শরীফ সম্পাদিত। ঢাকা : মাওলা ব্রাদার্স।",
+      "গুপ্ত, ক্ষেত্র (২০০১)। প্রাচীন কাব্য : সৌন্দর্যজিজ্ঞাসা ও নবমূল্যায়ন। কলকাতা : পুস্তক বিপণি।",
+      "গুপ্ত, ক্ষেত্র (১৯৬৪)। কবি মুকুন্দরাম। কলকাতা : গ্রন্থ-নিলয়।",
+      "গুপ্ত, বিজয় (১৯৬২)। পদ্মাপুরাণ। জয়ন্তকুমার দাশগুপ্ত সম্পাদিত। কলকাতা : কলিকাতা বিশ্ববিদ্যালয়।",
+      "চক্রবর্তী, মুকুন্দরাম (১৪০৭ বঙ্গাব্দ)। কালকেতু উপাখ্যান। মুহম্মদ আব্দুল হাই ও আনোয়ার পাশা সম্পাদিত। ঢাকা : স্টুডেন্ট ওয়েজ।",
+      "তরফদার, মমতাজুর রহমান (২০০৯)। বাংলা রোমান্টিক কাব্যের অবধী হিন্দী-পটভূমি। ঢাকা : জাতীয় সাহিত্য প্রকাশ।",
+      "পোদ্দার, অরবিন্দ (১৯৯৪)। মানবধর্ম ও বাংলা কাব্যে মধ্যযুগ। কলকাতা : পুস্তক বিপণি।",
+      "বেপারী, নীলকান্ত (২০০১)। কবি বিজয়গুপ্ত : জীবন ও সাহিত্যকর্ম। ঢাকা : বাংলা একাডেমি।",
+      "ভট্টাচার্য, আশুতোষ (২০১৫)। বাংলা মঙ্গলকাব্যের ইতিহাস। কলকাতা : এ মুখার্জী অ্যান্ড কোং।",
+      "ভারতচন্দ্র (২০১৭)। মানসিংহ-ভবানন্দ উপাখ্যান। মুহম্মদ আব্দুল হাই ও আনোয়ার পাশা সম্পাদিত। ঢাকা : স্টুডেন্ট ওয়েজ।",
+      "শরীফ, আহমদ (১৯৯৯ ও ২০০৩)। বাঙালি ও বাংলা সাহিত্য প্রথম ও দ্বিতীয় খণ্ড। ঢাকা : নিউ এজ।",
+      "সরকার, শিপ্রা (১৪০০ বঙ্গাব্দ)। সাহিত্যের সমাজতত্ত্ব : প্রসঙ্গ মুকুন্দরামের চণ্ডীমঙ্গল কাব্য। ঢাকা : বাংলা একাডেমি।"
+    ]
+  },
+  {
+    "id": "bangla-8221055",
+    "departmentId": "bangla",
+    "yearId": "2",
+    "code": "8221055",
+    "title": "Literary Forms, Literary Principles (Theory of Rasa), Ornamentation and Rhythm",
+    "titleBn": "সাহিত্যের রূপতত্ত্ব, রসতত্ত্ব, অলংকার ও ছন্দ",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "কোর্সের বিবরণ: এ কোর্সটি বাংলা সাহিত্যের রূপতত্ত্ব, রসতত্ত্ব, অলংকার ও ছন্দ সম্পর্কে শিক্ষার্থীদের সুস্পষ্ট ও গভীর ধারণা প্রদানের উদ্দেশ্যে প্রণীত। এই কোর্সে সাহিত্যের রূপগত বিভাজন, ভারতীয় কাব্যতত্ত্ব ও রসবাদ, অলংকার শাস্ত্র এবং বাংলা ছন্দের নিয়মাবলি ও বিশ্লেষণ পদ্ধতি পাঠ করা হবে।",
+    "objectives": [
+      "এ কোর্স অধ্যয়নের মাধ্যমে শিক্ষার্থীরা ভারতীয় রসতত্ত্বের বিভিন্ন ধারা সম্পর্কে সম্যক ধারণা লাভ করতে পারবে এবং সাহিত্য-বিশ্লেষণের বিবিধ উপায়-উপকরণের সঙ্গে পরিচিত হবে।",
+      "তাদের পঠিত বিষয়ের রূপগত বিভাজন এবং এর বৈশিষ্ট্য ও এর মাধ্যমে সুস্পষ্ট হবে।",
+      "তারা কাব্যের ছন্দ ও অলংকার শনাক্তকরণ ও বিশ্লেষণে সক্ষম হবে। কাব্যপাঠ সম্পর্কে এ সব জ্ঞান শিক্ষার্থীদের ঋদ্ধ করবে।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "সাহিত্যের রূপগত বিভাজন, বৈশিষ্ট্য সম্পর্কে জানার পাশাপাশি সাহিত্যের বিভিন্ন আঙ্গিকের মধ্যকার পার্থক্য নির্ণয় করতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "সাহিত্য-বিশ্লেষণের নানা পদ্ধতি সম্পর্কে জানতে পারবে; যা মৌলিক সাহিত্য রচনায় সহায়তা করবে।",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "ভারতীয় সাহিত্যতত্ত্ব বা অলংকারশাস্ত্রের বিভিন্ন ধারা সম্পর্কে সম্যক ধারণা লাভ করতে পারবে। কাব্যের অলংকার ও ছন্দ শনাক্তকরণ ও বিশ্লেষণে সক্ষম হবে।",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "ভারতীয় রসতত্ত্ব তথা কাব্যতত্ত্ব ও পরবর্তী সময়ে পাশ্চাত্য সাহিত্যতত্ত্বের প্রাসঙ্গিকগত ধারণার আলোকে সাহিত্যের রূপ, রস, ছন্দ ও অলংকারের তুলনামূলক মূল্যায়ন করতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "কাব্যের ছন্দ ও অলংকার বিশ্লেষণে সক্ষম হবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1–4",
+        "topic": "রূপতত্ত্ব: কবিতা; উপন্যাস; ছোটগল্প; নাটক ও প্রবন্ধ।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "5–9",
+        "topic": "রসতত্ত্ব: রসবাদ; ধ্বনিবাদ; অলংকারবাদ; রীতিবাদ; বক্রোক্তিবাদ।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "10–14",
+        "topic": "কাব্যনির্মাণকৌশল: স্থায়ীভাব, বিভাব, অনুভাব, সঞ্চারীভাব; অলৌকিক মায়ার জগৎ; গুণ; বাচ্য; ঔচিত্য।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "15–18",
+        "topic": "অলংকার: অলংকারের সংজ্ঞার্থ ও প্রয়োজনীয়তা; শব্দালংকার: অনুপ্রাস, যমক, শ্লেষ, বক্রোক্তি, পুনরুক্তবদাভাস; অর্থালংকার।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "19–23",
+        "topic": "অর্থালংকার: উপমা, উৎপ্রেক্ষা, রূপক, প্রতীক, চিত্রকল্প, সমাসোক্তি, অন্যাসক্ত, অতিশয়োক্তি, ভ্রান্তিমান, সন্দেহ, নিশ্চয়, বিরোধাভাস, বিষম, বিশেষোক্তি, ব্যাজস্তুতি, স্বভাবোক্তি।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "24–28",
+        "topic": "ছন্দ: ধ্বনি, মাত্রা ও অক্ষর; চরণ; পংক্তি, স্তবক, পর্ব; বাংলা ছন্দ: স্বরবৃত্ত, মাত্রাবৃত্ত, অক্ষরবৃত্ত; বাংলা ছন্দের বিকাশধারা ও বৈচিত্র্য, ছন্দ-বিশ্লেষণ।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "কর্মশালা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "ঘোষ, অজিতকুমার (১৯৮৬)। নাটকের কথা। কলকাতা: সাহিত্যলোক।",
+      "গুপ্ত, অতুলচন্দ্র (১৯৪১)। কাব্যজিজ্ঞাসা। কলকাতা: বিশ্বভারতী গ্রন্থন বিভাগ।",
+      "গুপ্ত, অভিনব (১৯৮৮)। ধ্বন্যালোক ও লোচন। কলকাতা।",
+      "কাদির, আব্দুল (১৯৭৯)। ছন্দ-সমীক্ষণ। ঢাকা: শিখা প্রকাশনী।",
+      "সৈয়দ, আব্দুল মান্নান (১৯৮৫)। ছন্দ। ঢাকা: বাংলা একাডেমী।",
+      "চট্টোপাধ্যায়, কুন্তল (২০১২)। সাহিত্যের রূপ-রীতি ও অন্যান্য প্রসঙ্গ। কলকাতা: রত্নাবলী।",
+      "রায়, জীবেন্দ্র সিংহ (১৯৮৬)। কাব্যতত্ত্ব। কলকাতা: দে’জ পাবলিশিং।",
+      "রায়, জীবেন্দ্র সিংহ (২০১৩)। বাঙলা ছন্দ। কলকাতা: জিজ্ঞাসা পাবলিকেশন।",
+      "রায়, জীবেন্দ্র সিংহ। বাঙলা অলংকার। কলকাতা: জিজ্ঞাসা পাবলিকেশন।",
+      "ভট্টাচার্য, দেবীপদ (২০১৮)। উপন্যাসের কথা। কলকাতা: দে’জ পাবলিশিং।",
+      "গঙ্গোপাধ্যায়, নারায়ণ (১৩৬৩/১৯৫৬)। সাহিত্যে ছোটগল্প। কলকাতা: মিত্র ও ঘোষ পাবলিশার্স প্রাইভেট লিমিটেড।",
+      "চক্রবর্তী, শ্যামাপদ (১৯৫৬)। অলংকার-চন্দ্রিকা। কলকাতা: ইন্ডিয়ান অ্যাসোসিয়েটেড পাবলিশিং কোং প্রাইভেট লিমিটেড।",
+      "বিশ্বাস, নরেন (২০০০)। অলংকার। ঢাকা: অনন্যা।",
+      "দাস, শ্রীশচন্দ্র (২০১০)। সাহিত্য সন্দর্শন। ঢাকা: সুচয়নী পাবলিশার্স।"
+    ]
+  },
+  {
+    "id": "bangla-8221057",
+    "departmentId": "bangla",
+    "yearId": "2",
+    "code": "8221057",
+    "title": "Modern Bangla Drama",
+    "titleBn": "আধুনিক বাংলা নাটক",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "আধুনিক বাংলা নাটক (Modern Bangla Drama) কোর্সটি বাংলা নাট্যসাহিত্যের বিকাশ, বৈচিত্র্য ও শিল্পরূপ সম্পর্কে শিক্ষার্থীদের ধারণা প্রদানের উদ্দেশ্যে প্রণীত। এই কোর্সে মাইকেল মধুসূদন দত্তের ‘একেই কি বলে সভ্যতা?’, দীনবন্ধু মিত্রের ‘নীল দর্পণ’, রবীন্দ্রনাথ ঠাকুরের ‘বিসর্জন’ এবং সাঈদ আহমদের ‘মাইলপোস্ট’ নাটক পাঠ ও বিশ্লেষণ করা হবে। নির্বাচিত নাটকগুলোর মাধ্যমে শিক্ষার্থীরা প্রহসন, সামাজিক নাটক, ট্র্যাজেডি ও অ্যাবসার্ডধর্মী নাটকের বৈশিষ্ট্য, বিষয়বস্তু, নাট্যকৌশল এবং সামাজিক-সাংস্কৃতিক প্রেক্ষাপট সম্পর্কে জ্ঞান অর্জন করবে। পাশাপাশি বাংলা নাটকের বিবর্তন, নাট্যকারদের সৃজনশীলতা এবং নাট্যসাহিত্যের শিল্পমূল্য অনুধাবন করতে সক্ষম হবে।",
+    "objectives": [
+      "বাংলা সাহিত্যের চার জন গুরুত্বপূর্ণ নাট্যকারের প্রতিনিধিত্বস্থানীয় চারটি নাটক এই কোর্সের পাঠ্য বিষয়। এসব নাট্যগ্রন্থ বাংলা সাহিত্যের শিক্ষার্থীদের পাঠ করা জরুরি।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "বাংলা সাহিত্যের নির্বাচিত চারটি নাটক অধ্যয়নের মাধ্যমে আধুনিক বাংলা নাটকের বৈচিত্র্য, বিকাশধারা ও বৈশিষ্ট্য অনুধাবন করতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "উনিশ ও বিশ শতকের সামাজিক ও রাজনৈতিক ঘটনাপ্রবাহের সঙ্গে নাটকের সম্পর্কসূত্র অনুসন্ধান করতে পারবে এবং ইতিহাসের সঙ্গে এর যোগসূত্র উপলব্ধি করতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "মাইকেল মধুসূদন দত্তের প্রহসনের মাধ্যমে আধুনিক বাংলা নাটকের বৈশিষ্ট্য, নাট্যরীতি ও সমকালীন সমাজবাস্তবতা সম্পর্কে জ্ঞান অর্জন করতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "দীনবন্ধু মিত্রের নীল দর্পণ নাটকের মাধ্যমে ঔপনিবেশিক সমাজব্যবস্থা, নীলচাষিদের ওপর নির্যাতন এবং সামাজিক বাস্তবতার প্রতিফলন বিশ্লেষণ করতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "রবীন্দ্রনাথ ঠাকুরের বিসর্জন নাটকের মাধ্যমে ট্র্যাজেডির স্বরূপ, নাট্যকৌশল ও মানবিক মূল্যবোধের গুরুত্ব অনুধাবন করতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "সাঈদ আহমদের মাইলপোস্ট নাটকের মাধ্যমে অ্যাবসার্ডধর্মী নাটকের বৈশিষ্ট্য ও আধুনিক নাট্যপ্রকরণ সম্পর্কে ধারণা লাভ করতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "নির্বাচিত নাটকগুলোর বিষয়, আঙ্গিক, ভাষাশৈলী ও নাট্যপ্রকরণ বিশ্লেষণের মাধ্যমে বাংলা নাট্যসাহিত্যের বিভিন্ন দিক মূল্যায়ন করতে পারবে।",
+        "mappedPlos": [
+          "PLO4"
+        ]
+      }
+    ],
+    "prescribedTexts": [
+      "ক. মাইকেল মধুসূদন দত্ত: ‘একেই কি বলে সভ্যতা?’",
+      "খ. দীনবন্ধু মিত্র: ‘নীল দর্পণ’",
+      "গ. রবীন্দ্রনাথ ঠাকুর: ‘বিসর্জন’",
+      "ঘ. সাঈদ আহমদ: ‘মাইলপোস্ট’"
+    ],
+    "outline": [
+      {
+        "unit": "Weeks 1–4",
+        "topic": "মাইকেল মধুসূদন দত্তের নাট্য বৈশিষ্ট্যের সাধারণ আলোচনা, একেই কি বলে সভ্যতা? নাটক রচনার পরিপ্রেক্ষিতে।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5–8",
+        "topic": "একেই কি বলে সভ্যতা? নাটকের বিষয়বস্তু, বাংলা নাটকে মাইকেল মধুসূদন দত্তের অবদান এবং নাটকের প্রাকরণিক বৈশিষ্ট্য।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "কুইজ প্রতিযোগিতা"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 9–14",
+        "topic": "দীনবন্ধু মিত্র রচিত নীল-দর্পণ নাটক রচনার পরিপ্রেক্ষিতে। নীল-দর্পণ নাটকের সর্গভিত্তিক পাঠ বিশ্লেষণ।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15–18",
+        "topic": "দীনবন্ধু মিত্র রচিত নীল-দর্পণ নাটকের বিষয়-বস্তু, চরিত্র বিশ্লেষণ ও শিল্পমূল্য পর্যালোচনা।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 19–23",
+        "topic": "রবীন্দ্রনাথ রচিত বিসর্জন নাটকের বিষয়বস্তু, ট্র্যাজেডির স্বরূপ, বিভিন্ন চরিত্র বিশ্লেষণ ও শিল্পমূল্য পর্যালোচনা।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা ও অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 24–28",
+        "topic": "অ্যাবসার্ডবাদ, অ্যাবসার্ড নাটকের সংজ্ঞার্থ ও বৈশিষ্ট্য, সাঈদ আহমদ রচিত মাইলপোস্ট নাটকে অ্যাবসার্ডধর্মিতার স্বরূপ, বিষয়বস্তু, চরিত্র বিশ্লেষণ ও শিল্পমূল্য বিচার।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "কর্মশালা"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "আলম, এ কে এম খায়রুল আলম (১৯৯০)। দীনবন্ধু মিত্রের সাহিত্যকর্ম। ঢাকা: বাংলা একাডেমি।",
+      "আহমেদ, সৈয়দ জামিল (১৯৯৫)। হাজার বছর: বাংলাদেশের নাটক ও নাট্যকলা। ঢাকা: বাংলাদেশ শিল্পকলা একাডেমি।",
+      "ক্ষেত্রগুপ্ত (১৯৬২)। নাট্যকার মধুসূদন। কলকাতা: মুখার্জী অ্যান্ড কোং।",
+      "ঘোষ, অজিতকুমার (২০২৬ সংস্করণ)। বাংলা নাটকের ইতিহাস। ঢাকা: নবযুগ প্রকাশন।",
+      "চৌধুরী, কবীর (১৯৯৫, ২য় সং)। অ্যাবসার্ড নাটক। ঢাকা: বাংলা একাডেমি।",
+      "দত্ত, উৎপল (১৯৯৩)। আশার ছলনে ভুলি। কলকাতা: পশ্চিমবঙ্গ নাট্য একাডেমি।",
+      "দাস, মিহির কুমার (১৯৪৮)। দীনবন্ধু মিত্র : কবি ও নাট্যকার। কলকাতা: বুকল্যান্ড।",
+      "ভট্টাচার্য, আশুতোষ (১৯৫৫ , ১ম প্রকাশ)। বাংলা নাট্য সাহিত্যের ইতিহাস। কলকাতা: মুখার্জী অ্যান্ড কোং।",
+      "মুরশিদ, গোলাম (১৯৮৪)। সমাজ সংস্কার আন্দোলন ও বাংলা নাটক। ঢাকা: বাংলা একাডেমি।",
+      "সিকদার, অশ্রুকুমার (২০০৩)। রবীন্দ্রনাট্য : রূপান্তর ও ঐক্য। কলকাতা : আনন্দ পাবলিশার্স।",
+      "সেন, অশোক (১৩৬৪)। রবীন্দ্র নাট্য-পরিক্রমা। কলকাতা: এ মুখার্জী অ্যান্ড প্রাইভেট লিমিটেড।",
+      "সেনগুপ্ত, সুবোধ (১৩৬৬)। মধুসূদন : কবি ও নাট্যকার। কলকাতা : মুখার্জী অ্যান্ড কোং।"
+    ]
+  },
+  {
+    "id": "bangla-8222059",
+    "departmentId": "bangla",
+    "yearId": "2",
+    "code": "8222059",
+    "title": "Sociology of Bangladesh",
+    "titleBn": "বাংলাদেশের সমাজবিজ্ঞান",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Sociology of Bangladesh offers a comprehensive exploration of the structural foundations, cultural diversity, and dynamic transformations of Bangladeshi society. Designed to bridge academic theory with everyday reality, the course examines how ecological factors, colonial legacies, and the 1971 Liberation War have shaped the nation's social institutions. Students will critically analyze rural and urban class structures, changing family dynamics, economic shifts driven by the RMG sector and remittances, and the rich tapestry of ethnic coexistence. Through the lens of foundational sociological theories, the curriculum addresses contemporary challenges—including gender inequality, poverty, and climate change vulnerability—empowering students to collaborate effectively and relate sociological insights to national development and real-world issues.",
+    "objectives": [
+      "Develop an understanding of the major features, concepts, and characteristics of Bangladeshi society, including its social, cultural, economic, and political conditions.",
+      "Explain the historical development of Bangladesh society, including the impacts of ecological factors, colonial experiences, the Language Movement, and the Liberation War.",
+      "Understand the structure and functions of major social institutions, including family, culture, education, economy, politics, and governance systems in Bangladesh.",
+      "Analyze contemporary social issues of Bangladesh, including inequality, poverty, gender issues, migration, urbanization, and climate change vulnerability from a sociological perspective.",
+      "Apply basic sociological concepts and theories to understand social problems and social transformation processes in Bangladeshi society.",
+      "Develop awareness of cultural diversity, ethnic coexistence, and changing patterns of identity within Bangladesh.",
+      "Relate sociological knowledge to everyday life, national development, and real-world social challenges.",
+      "Develop collaborative learning skills through discussion, case studies, presentations, and analysis of social issues in Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Appreciate the importance of cultural diversity and ethnic coexistence in Bangladesh.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze several changing social issues of Bangladesh from a sociological perspective.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Explain the basic concepts, institutions, and characteristics of the society of Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply fundamental sociological theories to be informed about social problems in Bangladesh.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 3",
+          "PLO 7",
+          "PLO 8"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Illustrate the historical evolution, social background, family system, economy, and political system of Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Collaborate with peers on sociological ideas effectively for Bangladeshi society.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4",
+          "PLO 8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–3",
+        "topic": "Chapter 1: Sociological Background and Historical Context: The physical and environmental factors shaping village society; Impact of British Colonialism, the internal colonialism of the Pakistan era, the Language Movement, and the Liberation War.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Timeline Mapping",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Weeks 4–6",
+        "topic": "Chapter 2: Population Dynamics and Ethnicity: Population composition including age-sex ratios, marital status, literacy rates, and labor force distribution; Patterns of fertility, mortality, migration, and national population control policies; Cultural profile and societal roles of different ethnic groups in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demographic Data Analysis",
+          "Case Studies on Migration",
+          "Documentary Screening"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 7–10",
+        "topic": "Chapter 3: Socialization, Family, Culture, and Identity: Evolution and changing structures of marriage, divorce, family configurations, and kinship ties; Nature of socialization, religious beliefs, rituals, language groups, and local cultural patterns; Dilemmas of cultural identity, modernization, globalization of culture, and cultural dependency.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflective Essays",
+          "Small Group Debates",
+          "Peer-to-Peer Dialogue"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 5",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "Weeks 11–13",
+        "topic": "Chapter 4: Macroeconomic Structure and Industrialization: Overview of farm and non-farm economic activities and the complexities of agrarian transformation; Industrial growth patterns, the expansion of the working class/underclass, and the role of the informal economy; Global workforce migration and its role in fostering a remittance-reliant economy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture-Discussion",
+          "Economic Report Reviews",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Weeks 14–17",
+        "topic": "Chapter 5: Rural Society and Urbanization: Land tenure mechanisms and rural class stratifications; Power Dynamics: Traditional rural community systems, conflict resolution bodies, and social hierarchies (Samaj, Salish, and Patron-Client networks); Dynamics and challenges surrounding rural-to-urban domestic migration.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-Playing (Salish system)",
+          "Guest Speaker Lectures",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "Weeks 18–20",
+        "topic": "Chapter 6: Social Inequality, Class Structure, and Poverty: Dimensions of systemic social, income, gender, ethnic, and status inequalities; Middle Class & Poverty: The growth, socio-economic nature, and traits of the emerging middle class alongside historical and current poverty trends.",
+        "hours": null,
+        "teachingStrategies": [
+          "Critical Literature Review",
+          "Comparative Analysis",
+          "Student Presentations"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Weeks 21–23",
+        "topic": "Chapter 7: Politics, State, and Governance: Structural nature of the state, civil bureaucracy, and political parties; Prevailing political culture, institutional governance issues, and the structural setup of local government bodies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar Presentations",
+          "Case Studies on Governance",
+          "Group Brainstorming"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Weeks 24–28",
+        "topic": "Chapter 8: Crime, Education, and Social Control: Prevailing patterns of crime, penal frameworks, correctional philosophies, policing styles, and civil society's role in crime prevention; Primary, secondary, and higher education systems; institutional expansion, enrollment/dropout patterns, and curriculum updates; Class variations in education access, social mobility channels, educational policies, systemic barriers, and comprehensive course synthesis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Panel Discussions",
+          "Policy Critique Workshops",
+          "Collaborative Projects"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4",
+          "CLO 6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chowdhury, A. (1982). Agrarian social relations and rural development in Bangladesh. Oxford & IBH Publishing.",
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2002). Bangladesh at the threshold of the twenty-first century. Asiatic Society of Bangladesh.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Rahman, A. (1986). Bangladesher krishi kathamo [Agricultural structure of Bangladesh]. University Press Limited.",
+      "Siddiqui, K. (2000). Jagatpur. University Press Limited."
+    ]
+  },
+  {
+    "id": "bangla-8222159",
+    "departmentId": "bangla",
+    "yearId": "2",
+    "code": "8222159",
+    "title": "Social Work Practice",
+    "titleBn": "সমাজকর্ম অনুশীলন",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an introductory and comprehensive understanding of Social Work as a knowledge-based, value-oriented and practice-focused discipline. It introduces students to the fundamental concepts, principles, values, ethics, historical development and contemporary fields of Social Work practice in Bangladesh and global context. The course highlights Social Work as an emerging profession in Bangladesh and examines its applications in hospitals, government social welfare programs, NGOs, community settings, probation and correctional services. It also explores major social problems and social services, basic Social Work methods and skills, social research, climate justice, sustainable development, and the implications of the Fourth and Fifth Industrial Revolutions and Artificial Intelligence for Social Work. Through field-based learning, students will develop basic communication, analytical, problem-solving, digital, AI-assisted and employability skills relevant to contemporary society and public and private service sectors.",
+    "objectives": [
+      "Introduce students to the fundamental concepts, principles, values, ethics, scope and contemporary relevance of Social Work;",
+      "Provide students with a brief understanding of the historical emergence and development of Social Work in Bangladesh and the global context, and its evolution as an emerging profession;",
+      "Familiarize students with major fields of Social Work practice in Bangladesh, including hospitals, government social welfare services, NGOs, community settings, probation and correctional services;",
+      "Develop students' ability to understand and respond to contemporary social problems through basic Social Work methods, communication, helping, advocacy, networking, problem-solving, climate justice and sustainable development perspectives;",
+      "Develop awareness of the implications of the Fourth and Fifth Industrial Revolutions, Artificial Intelligence and digital transformation for Social Work practice, professional development and employment;",
+      "Develop students' basic research, field-based and employability skills through evidence-based learning, responsible use of AI tools, field observation, teamwork, communication, analytical reasoning and reflective practice."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, principles, values, ethics, scope, and historical foundations of Social Work, Social Welfare, and related social development practices.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Describe and analyze the emergence, development, and contemporary practice of Social Work in Bangladesh and the global context.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze major social problems, social services, Social Work interventions, basic methods, research approaches, and emerging social risks from individual, community, and societal perspectives.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 3",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply basic Social Work knowledge, communication, helping, advocacy, networking, and problem-solving skills to contemporary social issues and field-based situations.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4",
+          "PLO 8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate and develop personal digital, AI-assisted, analytical, communication, teamwork, adaptability, and employability skills to respond effectively to the challenges of the Fourth and Fifth Industrial Revolutions.",
+        "mappedPlos": [
+          "PLO 3",
+          "PLO 4",
+          "PLO 7",
+          "PLO 8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Develop evidence-informed and socially responsible responses to social problems, climate vulnerability, social inequality, and sustainable development challenges through Social Work perspectives.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7",
+          "PLO 8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-3",
+        "topic": "Chapter 1: Basic concepts and Issues relating to Social Work: Social Work, Social Welfare, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Relevancy to social work with allied disciplines.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "short case analysis",
+          "classroom discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "4-6",
+        "topic": "Chapter 2: Social Work: Global and Bangladesh Perspective: Origin and evolution of Social Work; major stages of development in the UK and USA, social reform, reformers and humanitarian movements in undivided India; Development of Social Work in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "timeline activity",
+          "visual presentation",
+          "comparative discussion",
+          "documentary/video-based learning"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "7-8",
+        "topic": "Chapter 3: Social Work Profession and Its Practice: Profession, occupation, characteristics of a profession; Social Work as an emerging profession in Bangladesh: problem and prospects, probation, parole and correctional services, counselling and positive parenting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "practitioner interaction",
+          "role play",
+          "field-based examples",
+          "problem-based learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "9-10",
+        "topic": "Chapter 4: Social Problems and Social Services in Bangladesh: Concept, characteristics, major social problems in Bangladesh and its interventions, social policy and planning for social problem mitigation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "case analysis",
+          "group discussion",
+          "service-mapping exercise"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "11-13",
+        "topic": "Chapter 5: Social Work Methods and Skills: Types, methods and practicing skills in Social Work; rapport building, advocacy, networking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "role play",
+          "simulation",
+          "peer learning",
+          "skills practice"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "14-16",
+        "topic": "Chapter 6: Industrial Transformation and Emerging Technologies: Renaissance, Industrial Revolution, globalization; 4th IR and emerging social risks; AI and Social Work; digital literacy, analytical ability; communication; problem-solving; adaptability; ethical use of AI; 5th IR and need of human-centered technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "AI-assisted learning",
+          "digital tools demonstration",
+          "scenario analysis",
+          "group problem-solving"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "17-19",
+        "topic": "Chapter 7: Climate Justice and Sustainable Development: Climate change and justice; migration and livelihood insecurity; community resilience; Sustainable Development Goals (SDGs), Social Work responses to climate-related problems, Green Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "community mapping",
+          "SDG activity",
+          "problem-solving exercise",
+          "field observation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "20-22",
+        "topic": "Chapter 8: Social Research and AI Tools: Social Research: types, methods, techniques and tools; sampling, qualitative and quantitative data; research proposal; ethics in research; basic use of AI tools in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Mini research exercise",
+          "questionnaire design",
+          "sampling exercise",
+          "data interpretation",
+          "AI/digital demonstration"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "23-25",
+        "topic": "Chapter 9: Social Work Practice and Field-Based Learning: Social Work practice in hospital, GO and NGOs, field work, report writing; presentation and teamwork.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field visit (mandatory)",
+          "observation",
+          "structured field notes",
+          "interview with practitioner/service provider",
+          "reflective report"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "26-28",
+        "topic": "Chapter 10: Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Practice of Welfare State in Bangladesh, Religions and Humanitarian Basis of Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "short case analysis",
+          "classroom discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: NASW Press.",
+      "Dominelli, L. (2012). Green social work: From environmental crises to environmental justice. Polity Press.",
+      "Friedlander, W.A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Houssian, M.N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka: Bangladesh, Anwari publication.",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: USA, Allyn and Bacon.",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey: USA, Prentice Hall.",
+      "ইসলাম, ড. মোঃ নূরুল (২০১৪)। সমাজকর্ম পরিচিতি। তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, মোঃ শহীদুল এবং হাসান, মোঃ খালিদ (২০২৫)। সমাজকর্ম পরিচিতি। মাইলস্টোন পাবলিকেশন্স।",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি: প্লেটো থেকে মার্ক্স (২য় সংস্করণ)। আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন। জ্ঞানকোষ প্রকাশনী।",
+      "রহমান, হাবিবুর; দাস, তুলসী; ইসলাম, মোঃ ফখরুল এবং ইসলাম, মোঃ রেজাউল (অনূদিত) (১৯৯৭)। সমাজকর্ম অনুশীলন। গতিধারা।"
+    ]
+  },
+  {
+    "id": "bangla-8221959",
+    "departmentId": "bangla",
+    "yearId": "2",
+    "code": "8221959",
+    "title": "Political Organization and the Political System of UK and USA",
+    "titleBn": "রাষ্ট্রীয় সংগঠন এবং যুক্তরাজ্য ও যুক্তরাষ্ট্রের রাজনৈতিক ব্যবস্থা",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "The course provides a concise understanding of political organization, constitutional principles, forms of government, and major organs of government. It examines democracy, dictatorship, parliamentary, presidential, unitary, and federal systems, along with the separation of powers, political parties, pressure groups, and public opinion. Special emphasis is placed on the political systems of the United Kingdom and the United States, including their constitutions, legislatures, executives, judiciaries, electoral systems, and party structures, enabling students to develop a comparative understanding of their institutional frameworks and functioning.",
+    "objectives": [
+      "Develop a fundamental understanding of the concepts, significance, classification, and principles of constitutions and constitutional systems.",
+      "Explain and analyze different forms of government, including democracy, dictatorship, parliamentary, presidential, unitary, and federal systems.",
+      "Understand the theory of separation of powers and analyze the roles and functions of major organs of government, including the legislature, executive, judiciary, and electorate.",
+      "Develop knowledge of political behavior by examining the roles of political parties, pressure groups, and public opinion in political systems.",
+      "Analyze the constitutional structures, institutions, and operational mechanisms of the British political system, including the monarchy, Parliament, Prime Minister, Cabinet, and party system.",
+      "Analyze the constitutional framework and institutional features of the American political system, including checks and balances, the President, Congress, judiciary, and political parties.",
+      "Develop comparative analysis, critical thinking, communication, and teamwork skills through discussions, debates, presentations, and comparative studies of political systems."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the meaning, significance, classification, methods of establishing constitutions, and the requisites of a good constitution.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and analyze the major forms of government, including democracy, dictatorship, parliamentary, presidential, unitary, and federal systems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze the meaning, significance, and working of the theory of separation of powers and the roles of the major organs of government.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain and analyze political behavior with reference to political parties, pressure groups, and public opinion.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze the nature, features, sources, and functioning of the British political system, including conventions, monarchy, Parliament, the Prime Minister, Cabinet, and party system.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze the nature and features of the American political system, including the Constitution, checks and balances, President, Congress, Judiciary, and political parties.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Demonstrate critical thinking, comparative analysis, effective communication, and teamwork through discussion, debate, presentations, and comparative study of the political systems of the UK and USA.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–4",
+        "topic": "Constitution: Meaning and significance, Classification, Methods of Establishing Constitution, Requisites of a good Constitution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "group discussion",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5–8",
+        "topic": "Forms of Government: The Concept of Traditional and Modern Forms, Democracy, Dictatorship, Parliamentary, Presidential, Unitary and Federal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "comparative discussion",
+          "group work",
+          "case study"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Weeks 9–11",
+        "topic": "Theory of Separation of Power: Meaning, Significance and Working.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "conceptual discussion",
+          "diagrammatic presentation",
+          "case analysis"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 12–15",
+        "topic": "Organs of Government: Legislature, Executive, Judiciary and Electorate.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "institutional analysis",
+          "group discussion",
+          "case study"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Weeks 16–18",
+        "topic": "Political Behavior: Political Parties, Pressure Groups and Public Opinion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "group discussion",
+          "debate",
+          "role play",
+          "case study"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Weeks 19–23",
+        "topic": "British Political System: Nature, Features and Sources of the Constitution, Conventions, Monarchy, Parliament, The Prime Minister and the Cabinet, Party System.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "institutional analysis",
+          "case study",
+          "group discussion",
+          "debate"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Weeks 24–28",
+        "topic": "American Political System: Nature and Features of the Constitution, The System of Checks and Balances, The President and Congress, Judiciary and Political Parties.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "constitutional analysis",
+          "case study",
+          "group discussion",
+          "comparative learning"
+        ],
+        "clos": [
+          "CLO6",
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "MacIver, R. M. (1960). The web of government (7th ed.). Macmillan.",
+      "Strong, C. F. (1952). Modern political constitutions: An introduction to the comparative study of their history and existing form (4th ed.). Sidgwick & Jackson.",
+      "Wheare, K. C. (1963). Federal government (4th ed.). Oxford University Press.",
+      "Wheare, K. C. (1966). Modern constitutions (2nd ed.). Oxford University Press.",
+      "Willoughby, W. F. (1936). The government of modern states (2nd rev. ed.). D. Appleton-Century Company.",
+      "রহমান, ম. ম. (1991). রাষ্ট্রীয় সংগঠনের রূপরেখা. রাজশাহী বুকস প্যাভিলিয়ন.",
+      "ভূঁইয়া, ও. (n.d.). রাষ্ট্রবিজ্ঞান.",
+      "নাথ, বিপুল রঞ্জন. (n.d.). রাষ্ট্রীয় সংগঠন.",
+      "ঘোষ, নির্মল কান্তি. (n.d.). আধুনিক রাষ্ট্রবিজ্ঞানের ভূমিকা."
+    ]
+  },
+  {
+    "id": "bangla-8221060",
+    "departmentId": "bangla",
+    "yearId": "2",
+    "code": "8221060",
+    "title": "Viva-voce (Bangla)",
+    "titleBn": "মৌখিক পরীক্ষা (বাংলা)",
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "মৌখিক পরীক্ষা (Viva-voce) কোর্সটি শিক্ষার্থীদের বাংলা ভাষা, সাহিত্য, সাহিত্য-ইতিহাস, সংস্কৃতি ও সংশ্লিষ্ট বিষয়সমূহে অর্জিত সামগ্রিক জ্ঞান, যোগাযোগ দক্ষতা, আত্মবিশ্বাস এবং বিশ্লেষণ ক্ষমতা মূল্যায়নের উদ্দেশ্যে প্রণীত। এই কোর্সের মাধ্যমে শিক্ষার্থীরা তাদের একাডেমিক জীবনে অর্জিত জ্ঞান মৌখিক পরীক্ষার মাধ্যমে উপস্থাপনের সুযোগ পাবে। এই মৌখিক পরীক্ষায় শিক্ষার্থীদের বাংলা ভাষা ও সাহিত্যের বিভিন্ন শাখা, সাহিত্যিক ধারণা, সাহিত্যকর্মের বিশ্লেষণ, সাহিত্য আন্দোলন, ঐতিহাসিক ও সাংস্কৃতিক প্রেক্ষাপট সম্পর্কে আলোচনা করার সক্ষমতা মূল্যায়ন করা হবে। পাশাপাশি শিক্ষার্থীদের সমালোচনামূলক চিন্তা, যুক্তিপূর্ণ বক্তব্য উপস্থাপন এবং পেশাগত যোগাযোগ দক্ষতাও যাচাই করা হবে।",
+    "objectives": [
+      "বাংলা ভাষা, সাহিত্য, সাহিত্য-ইতিহাস ও সংস্কৃতি সম্পর্কে শিক্ষার্থীদের জ্ঞান মূল্যায়ন করা।",
+      "বাংলা সাহিত্যের বিভিন্ন যুগ, ধারা, সাহিত্যিক, সাহিত্যকর্ম ও সাহিত্যতাত্ত্বিক ধারণা ব্যাখ্যা করার সক্ষমতা যাচাই করা।",
+      "শিক্ষার্থীদের আত্মবিশ্বাস ও কার্যকর মৌখিক যোগাযোগ দক্ষতা উন্নয়ন করা।",
+      "মৌখিক আলোচনার মাধ্যমে শিক্ষার্থীদের বিশ্লেষণী ও সমালোচনামূলক চিন্তার ক্ষমতা মূল্যায়ন করা।",
+      "বাংলা ভাষা ও সাহিত্য সম্পর্কিত সামাজিক, ঐতিহাসিক, সাংস্কৃতিক ও নান্দনিক প্রেক্ষাপট সম্পর্কে শিক্ষার্থীদের উপলব্ধি যাচাই করা।",
+      "উচ্চশিক্ষা, গবেষণা, শিক্ষকতা ও অন্যান্য পেশাগত ক্ষেত্রে শিক্ষার্থীদের প্রস্তুত করা।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "বাংলা ভাষা ও সাহিত্যের গুরুত্বপূর্ণ ধারণা, পরিভাষা, সাহিত্যধারা, যুগবিভাগ, সাহিত্যিক ও উল্লেখযোগ্য সাহিত্যকর্ম সম্পর্কে জ্ঞান প্রদর্শন করতে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "বাংলা ভাষা ও সাহিত্যের প্রাচীন, মধ্যযুগ, আধুনিক ও সমকালীন ধারার বিকাশ ও বৈশিষ্ট্য ব্যাখ্যা করতে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "সাহিত্যিক জ্ঞান ও সমালোচনামূলক দৃষ্টিভঙ্গি প্রয়োগ করে বিভিন্ন সাহিত্যকর্ম, বিষয় ও সাহিত্যিক ধারণা বিশ্লেষণ করতে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "মৌখিক আলোচনা, উপস্থাপনা ও একাডেমিক কথোপকথনের মাধ্যমে স্পষ্ট ও কার্যকরভাবে নিজের বক্তব্য প্রকাশ করতে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "বাংলা ভাষা ও সাহিত্য অধ্যয়নের সঙ্গে সম্পর্কিত সামাজিক, ঐতিহাসিক, সাংস্কৃতিক ও জাতীয় প্রেক্ষাপট সম্পর্কে সচেতনতা প্রদর্শন করতে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "উচ্চশিক্ষা ও পেশাগত পরিবেশের জন্য আত্মবিশ্বাস, পেশাগত আচরণ, একাডেমিক সততা ও জীবনব্যাপী শিক্ষার মনোভাব অর্জন করতে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "bangla-8221171",
+    "departmentId": "bangla",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "bangla-8226601",
+    "departmentId": "bangla",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "bangla-8226602",
+    "departmentId": "bangla",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

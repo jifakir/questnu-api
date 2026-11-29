@@ -1,0 +1,1627 @@
+[
+  {
+    "id": "social-work-212101",
+    "departmentId": "social-work",
+    "yearId": "1",
+    "code": "212101",
+    "title": "Induction to Social Work",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Induction of social work is a preliminary course for the registered students of BSS in social work. The focal objective of this course is to spread basic knowledge of social work education along with the concept, methods, relationship of social work with other disciplines, paradigm, practice in different settings and social work as a profession.",
+    "objectives": [
+      "To familiarize students about historical development and associated disciplines of social work;",
+      "To acquire preliminary ideas about major role and interventions in social work practice;",
+      "To help students able to understand professionalism, knowledge, skill and value base of social work;",
+      "To introduce students about social work methods, social work practice in different settings;",
+      "To help students able to understand the professional organization of social work education;",
+      "To introduce students about traditional and modern social work."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Know about the related concepts and disciplines of social work;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Elucidate the history of Social Work and Industrial Revolution;",
+        "mappedPlos": [
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate knowledge base, skill base and value base of social work;",
+        "mappedPlos": [
+          "PLO4",
+          "PLO7",
+          "PLO9",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Define the role, fields of social work practice and professional organization of the world;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate the prospects and challenges of social work as a profession in Asia-Pacific region and Bangladesh;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Understanding of social thoughts and philosophy.",
+        "mappedPlos": [
+          "PLO4"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Concepts Relevant to Social Work Practice: Social Welfare, Social Work, Social Problem, Social Reform, Social Security, Social Service, Social Justice, Social Business, Relation Between Social Work and Social Welfare.",
+        "hours": null,
+        "teachingStrategies": [
+          "Class Lectures",
+          "PP Presentations According to Pedagogy."
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Types and Associated Disciplines of Social Work: Sociology, Psychology, Economics, Political Science, Law, Journalism, Medical, Public Health, Social Administration, Anthropology, Misconception between Social Work and Sociology, Types of Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson Plans",
+          "Lectures",
+          "Handouts",
+          "Paraphrasing"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Roles of Social Work: Functionalist and Marxist Perspectives, Social Worker, Rapporteur, Educator, Facilitator, Organizer, Supervisor, Motivator, Change Agent, Mediator, Case Manager, Researcher.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Exhibition of Audio-Visual Recordings",
+          "Visit"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Knowledge, Skill and Value Base of Social Work: a. Knowledge Base; Generalist Knowledge and Specific Field-oriented Knowledge, b. Skill Base; Concept, Types and Application of Skill, Skill Development; Concept and Methods of Skill Development; Case Recording, Supervision, Consultation, c. Value Base; Value and Professional Code of Ethics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson Plans",
+          "Class Lectures",
+          "PP Presentations."
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Social Work Practice in Different Settings: Medical, Counseling and Psychiatric, Autism and Epileptic Healthcare, Correctional Services, Criminal Justice System (Police and Court), Disability, Geriatric Welfare, Restorative Justice etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Seminar Presentation",
+          "Rewrite",
+          "Group Discussion."
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Professionalization of Social Work: Definition, Characteristics and Relation between Profession and Occupation, Traditional and Modern Social Work, Prospects and Challenges of Social Work as a Profession in Asia-Pacific Region and Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Content Analysis",
+          "According To Pedagogy."
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Professional Organization of Social Work Education: Background, Functions and Roles, NASW, CSWE, IFSW, IASSW.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Audio-Visual Recordings",
+          "Visit And Demonstration etc."
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: USA, NASW Press.",
+      "Friedlander, W. A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Midgley, J. (1997). Social Welfare in Global Context. New Delhi: India, Sage Publication.",
+      "Morales, A. and Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: Allyn and Bacon.",
+      "Skidmore, R. A. And others. (1993). Introduction to social work. New Jersey: Prentice Hall.",
+      "ইসলাম, ড. মো. নুরুল (২০১৪)। সমাজকর্ম পরিচিতি, ঢাকা: বাংলাদেশ, তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, নুরুল আ.স.ম. এবং রহমান, মোহাম্মদ হাবিবুর (১৯৭৭)। সমাজকল্যাণ নীতি ও কর্মসূচি ঢাকা: বাংলাদেশ, বইপত্র।",
+      "সরকার, আবদুল হাকিম (২০০২)। ব্যক্তি নির্দেশিকা, ২য় সংস্করণ, ঢাকা: বাংলাদেশ, ইমা প্রকাশনী।",
+      "হোসেন, মো. আবুল, এবং রহমান, মো. আতিকুর (২০২৩)। সমাজকর্ম পরিচিতি, গাজীপুর: বাংলাদেশ, জাতীয় বিশ্ববিদালয়।"
+    ]
+  },
+  {
+    "id": "social-work-212103",
+    "departmentId": "social-work",
+    "yearId": "1",
+    "code": "212103",
+    "title": "Bangladesh Studies: Society, Governance and Politics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "The course covers a wide range of topics related to Bangladesh's historical, social, cultural, and heritage background, economy, and politics. Major areas of concentration are 1. Historical roots of Bangladesh, 2. Politics and governance of Bangladesh, 3. Art, literature and heritage, 4. Folklore and folk culture of Bangladesh, 5. Ethnicity and race, 6. The constitution of Bangladesh, foreign aid and assistant, 7. Foreign policy, 8. Roadmap towards to be a developed Bangladesh.",
+    "objectives": [
+      "To help the students learn about origin and anthropological identity, socio-economic history of Bangladesh;",
+      "To encompasses thinking on society, culture and heritage of Bangladesh;",
+      "To introduce newly ideas about Mangal Shobhajatra, Pohela Boishakh, religious festival;",
+      "To update about folklore, folk culture, politics and governance of Bangladesh;",
+      "To learn about the constitution, foreign aid and assistant, foreign policy;",
+      "To know the roadmap towards the development of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Illustrate the anthropological Identity and socio-economic history of Bangladesh;",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain basic sociological concepts like society, tribal community and culture;",
+        "mappedPlos": [
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Show historical explanations of art, literature and heritage, religious festival;",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Comprehend the welfare nature of the constitution of Bangladesh;",
+        "mappedPlos": [
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Interpret the foreign policy, foreign aid and assistant of Bangladesh;",
+        "mappedPlos": [
+          "PLO7",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Evaluate the prospect and challenges of upcoming Bangladesh.",
+        "mappedPlos": [
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "People of Bangladesh: Origin and Anthropological Identity, Renaissance of Bengal and Contribution of Noted Personalities; Raja Rammohon Roy, Henry Luies Vivian Derozio, Iswar Chandra Vidyasagar, Begum Rokeya.",
+        "hours": null,
+        "teachingStrategies": [
+          "Class Lectures",
+          "PP Presentations",
+          "Content Analysis According to Pedagogy."
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Society and Tribal Community of Bangladesh: Ethnicity and Race, Racism, Ethnic Cleansing, Origin of Tribal Communities, Chakma, Marma, Santal, Tripura, Garo etc., Hill Tracks Peace and Sovereignty, Unrest and its Mitigating Steps.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson Plans",
+          "Lectures",
+          "Handouts",
+          "Paraphrasing"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "a. Culture of Bangladesh: Concept, Cultural Conflict, Civilization, Ancient towns (Inhabited Place) of Bengal, Pahela Boishakh, Religious Festival. b. Folklore and Folk Culture of Bangladesh: Concepts and Origin, Folk Songs and Verse, Conflicts between Folk and Modern Culture.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Exhibition of Audio-Visual Recordings"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Art, Literature and Heritage: History and Origin, Language, Literature and Charyapada, Archaeological Heritage, Heritage Sites and UNESCO Recognized World Heritage Site in Bangladesh, Seven Wonders of World Heritage.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson Plans",
+          "Class Lectures",
+          "PP Presentations"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Constitution and Politics of Bangladesh: Its Inception and Preamble, Fundamental Rights, Human Right and Welfare Perspective, Politics and Governance of Bangladesh; Pattern and Trend, Land System and Local Government, Democracy and Polity, Geo-Politics and Data Colony.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Content Analysis",
+          "Group Study"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Foreign Aid and Investment: Sources and Difficulties of Foreign Aid to Bangladesh, BIDA, Foreign Direct Investment, Incentives for Attracting Foreign Investors, Problems and Prospect of Foreign Investment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Handouts",
+          "Lectures",
+          "Audio-Visual",
+          "Paraphrasing"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Foreign Policy: Definition, Objectives, Role of Foreign Policy, Constitutional Provisions Foreign Policy, UN Peace Keeping Mission.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Visit And Demonstration"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Roadmap towards Developed Bangladesh: RMG Sustainability and Challenges, Remittance and Development, Lather Industry, Agro-Business, Blue Economy, Hydropower of Bangladesh from Himalaya to Bay of Bengal, Prospects and Challenges of Upcoming Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Audio-Visual",
+          "Group Work",
+          "According To Pedagogy."
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Giddens, A. (1994). Sociology. Cambridge: USA, Polity Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R.1.(Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Maciver, R. M. & Page, C. H. (2001). Society: An introductory Analysis. New Delhi: India, Macmillan.",
+      "আহমেদ, ওয়াকিল (১৯৮৩)। উনিশ শতকে বাঙালী মুসলমানের চিন্তা-চেতানার ধারা (প্রথম খণ্ড), ঢাকা: বাংলাদেশ, বাংলা একাডেমী।",
+      "ইসলাম, ড. মো. নুরুল (২০১৪)। বাংলাদেশ স্টাডিস: ইতিহাস সংস্কৃতি ও ঐতিহ্য,ঢাকা: বাংলাদেশ, তাসমিয়া পাবলিকেশন্স।",
+      "উমর, বদরুদ্দিন (১৯৯৮)। চিরস্থায়ী বন্দোবস্তে বাঙলাদেশের কৃষক, ঢাকা: বাংলাদেশ, মাওলা ব্রাদার্স।",
+      "ঘোষ, বিনয় (১৯৬১)। বাংলার সামাজিক ইতিহাসের ধারা, ঢাকা: বাংলাদেশ, বুক ক্লাব।",
+      "শহীদুল্লাহ, মো. (২০১৮)। বাংলাদেশ বিষয়াবলী: ইতিহাস, সংস্কৃতি ও ঐতিহ্য, ঢাকা: বাংলাদেশ, গ্রন্থ কুটির।",
+      "সেন, রংগলাল (১৯৯৭)। সমাজকাঠামো, পুঁজিবাদ ও সমাজতন্ত্র, ঢাকা, বাংলাদেশ, নিউ এজ পাবলিকেশন।"
+    ]
+  },
+  {
+    "id": "social-work-212105",
+    "departmentId": "social-work",
+    "yearId": "1",
+    "code": "212105",
+    "title": "History and Philosophy of Social Welfare",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is intended for first-year students to introduce them to the history and evolution of social work. The course also covers the philosophical foundations of social work, the development of professional education and its relationship with various religious creeds. Ethical principles and values are also discussed in this course.",
+    "objectives": [
+      "Learn about conceptual and theoretical perspective of social welfare;",
+      "Help students gain historical and professional experience of social work both domestically and internationally;",
+      "Make students aware of the role of major religions in the advancement of social work;",
+      "Explain how social work is related to industrial revolution;",
+      "Introduce students to the growth and development of social work education in Bangladesh;",
+      "Introduce students to social ideas and the philosophical foundations of social work."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the conceptual framework and theoretical perspective of social welfare;",
+        "mappedPlos": [
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Be aware of the international growth and development of social work profession;",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the role of industrial revolution in the process of social work professionalization;",
+        "mappedPlos": [
+          "PLO2",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Be able to understand about social work education and social welfare practices;",
+        "mappedPlos": [
+          "PLO2",
+          "PLO7",
+          "PLO8",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate the role of world religions in social work development and humanity practice;",
+        "mappedPlos": [
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Understanding of social thoughts and philosophy.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO10",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Conceptual and Theoretical Perspective of Social Welfare: Concept, Roles and Models of Social Welfare.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "PP Presentations",
+          "Content Analysis",
+          "According"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Historical Background of Social Work in United Kingdom: Early Charities in England, Poor Laws, COS, Settlement Movement, Poor Law Commission of 1905, Beverage Report 1942 and the Social Security Programs in England.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson Plans",
+          "Lectures",
+          "Handouts",
+          "Paraphrasing"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "International Growth and Development of Social Work Profession: USA, Canada and Australia.",
+        "hours": null,
+        "teachingStrategies": [
+          "Handouts",
+          "Lectures",
+          "Exhibition of Audio-Visual Recordings"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Industrial Revolution (IR): Concept, Renaissance, Impact of 1st, 2nd, and 3rd IR on Society, Industrialization and the Spread of Social Work Profession, Facing 4th IR challenges with Communication skill, Analytical Ability, Problem Solving Ability, Digital Literacy and Adaptability, 5th Industrial Revolution and Social Work Intervention.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson Plans",
+          "Class Lectures",
+          "PP Presentations"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Social Welfare Practices in Undivided India: During Ancient and Medieval Period in Undivided India, Traditional Welfare Activities and Charity; Bayt-al-mal, Zakat, Sadaqa, Fitra, Waqf, Debutter, Dharmagola, Saraikhana, Longorkhana.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Seminar Presentation",
+          "Group Discussion."
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Social Work Education and Value: Evolution of Social Work Education and Value in the World in Particular of Sub-continent, Growth and Trends of Social Work Education in Bangladesh, Indigenization of Social Work Skills, Knowledge and Practice; Challenges and Sustainable Solution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Content Analysis",
+          "Group Study"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Social Work and Comparative World Religion: Concepts, Comparative World Religion, Contribution of Major Religions (Islam, Hinduism, Christianity and Buddhism) on Social Work and Humanity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Handouts",
+          "Lectures",
+          "Audio-Visual",
+          "Paraphrasing"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Thoughts and Philosophy: History, Social Philosophy, Utopian Thought, Individualism, Liberalism, Capitalism, Socialism, Welfare State, Ideal State, Roman Thoughts, Greek Social Thoughts (Socrates, Plato, Aristotle).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Audio-Visual Recordings",
+          "Visit And Demonstration"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Friedlander, W. A. (1977). An Introduction to Social Welfare. New York: USA, Prentice Hall.",
+      "Hossain, M. N. & Allauddin M. (1970). Introduction to Social Work Method. Dhaka: Bangladesh, Anwari Publication.",
+      "Midgley, J. (1997). Social Welfare in Global Context. New Delhi: India, Sage Publication.",
+      "Morales, A. T. & Shafor, B. W. (1992). Social Work - A Profession of Many Faces. Singapore City: Singapore, Allyn & Becon.",
+      "Skidemor, Rex A and others (1993). Introduction social work. New Jersy: USA, Prentice Hall.",
+      "ইসলাম, মো. ফকরুল (২০০৫)। বাংলাদেশে সমাজকর্ম-শিক্ষা, অনুশীলন ও প্রয়োগ কৌশল। ঢাকা: বাংলাদেশ, গতিধারা",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি প্লেটো থেকে মার্ক (২য় সংস্করণ), ঢাকা: বাংলাদেশ, আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন, ঢাকা: বংলাদেশ, জ্ঞানকোষ প্রকাশনী।",
+      "শওকতুজ্জামান, সৈয়দ (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন, ঢাকা: বাংলাদেশ, রোহেল পাবলিকেশন্স।"
+    ]
+  },
+  {
+    "id": "social-work-212107",
+    "departmentId": "social-work",
+    "yearId": "1",
+    "code": "212107",
+    "title": "Social Problem Analysis and Interventions",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to help students gain a deeper understanding of social issues in developing countries such as Bangladesh. The course also emphases on studying social issues from various theoretical viewpoints. Students will gain an understanding of the role of various actors in alleviating social issues and how to use their knowledge and skills in social work. By taking this course, students will gain an in-depth understanding of social work interventions, as well as the context and process of various interventions for a specific group of people in a given community. They will also gain insights into different interventions and how they can be used to address social issues in social work practices.",
+    "objectives": [
+      "Assist students with an understanding of the various social work interventions;",
+      "Provide context, techniques and procedures;",
+      "Afford an understanding of the significance of the social work interventions;",
+      "Support students to know about role of social actors in mitigating social problems;",
+      "Offer students with practical social work interventions;",
+      "Learn about different social work intervention techniques Learn about different practice settings."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Learn about social problem and how they relate to each other;",
+        "mappedPlos": [
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze social problem from various theoretical perspectives;",
+        "mappedPlos": [
+          "PLO5",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Elucidate the root causes and effects of social issues;",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO8",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Learn about role of social actors in combating social problems;",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Understand how interventions work for target people;",
+        "mappedPlos": [
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply social work interventions to address disaster vulnerability, head-to-reach patient, violence and sexual abuse.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Elementary Issues Relating to Social Problems: Meaning, Characteristics and Causes of Social Problems, Limitation and Social Problem, Cultural Lag and Conflict, Value Conflict and Dilemma, Class Conflict, Deviant Behavior and Labeling, Unequal Distribution of Repapers and Opportunities.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "PP Presentations",
+          "Content Analysis",
+          "According to Pedagogy."
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Major Social Problems in Bangladesh: Poverty, Population Explosion (Malthusian Thought), Illiteracy, Unemployment, Malnutrition, Role-Status Conflict, Crime and Juvenile Delinquency, Youth Gangs, Cybercrime.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson Plans",
+          "Lectures",
+          "Handouts",
+          "Paraphrasing",
+          "Rewrite."
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Major Social Evils in Bangladesh: Corruption, Beggary, Dowry, Violence against Women, Immoral Trafficking, Plagiarism, Child Labor, Drug Addiction, HIV/AIDS, Pornography and Prostitution, Causes, Consequences and Remedial Measures of Social Problems and Evils.",
+        "hours": null,
+        "teachingStrategies": [
+          "Handouts",
+          "Lectures",
+          "Exhibition of Audio-Visual Recordings"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Role of Social Actors in Mitigating Social Problems and Evils: Law, Family, Religion, Political Activists and Lobbyists, Entrepreneurs, Academics and Social Researchers, Columnist and Other Helping Professionals, Role of Social Action, Community and State in Combating Social Problems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson Plans",
+          "Class Lectures",
+          "PP Presentations",
+          "Rewrite"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Social Problems and Social Work: Use of Social Work Knowledge, Skills and Perspectives in Dealing with Social Problems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Seminar Presentation",
+          "Group Discussion."
+        ],
+        "clos": [
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Intervention: Purpose, Levels of Intervention (Individual, Group and Community), Types of Social Work Intervention and it's role for Combating Social Problems; a. Counseling, b. Advocacy, c. Motivation, d. Arbitration, e. Negotiation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Content Analysis",
+          "Group Study"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Phases of Social Work Intervention: Engagement, Assessment, Planning, Implementation, Evaluation, Prognosis, Termination and Follow-Up.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Audio-Visual",
+          "Paraphrasing Handouts"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Work Interventions in Different Practice Settings: Family, School, Industry, Youth and Child Welfare, Disaster Vulnerability, Distorted Development, Hard-to-Reach Patient, Sexual Abuse, Elderly Care and Healthcare.",
+        "hours": null,
+        "teachingStrategies": [
+          "Handouts",
+          "Lectures",
+          "Audio-Visual Recordings",
+          "Visit And Demonstration"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1999). Bottom Up: NGO Sector in Bangladesh. Dhaka: Bangladesh, CDL.",
+      "Weinberg, M. S., Rubington, E., & Hammersmith, S. K. (1981). The Solution of Social Problems: Five Perspectives. London: UK, Oxford University Press.",
+      "Zastrow, C. (1996). Social Problems:Issues and Solution. Chicago: USA, Western Hall.",
+      "আলাউদ্দিন, মোহাম্মদ (২০০৪)। সামাজিক গবেষণা বৈজ্ঞানিক জ্ঞান অন্বেষণ পদ্ধতি, ঢাকা: বাংলাদেশ, বাংলা একাডেমি।",
+      "ইসলাম, ড. মো. নুরুল (২০১৫)। সামাজিক সমস্যা ও বিশ্লেষণ কৌশল, ঢাকা: বাংলাদেশ, তাসমিয়া পাবলিকেশন্স।",
+      "হুদা, আবু ইব্রাহিম মহা. নূরুল (২০১৭)। সামাজিক সমস্যা Social Problem, ঢাকা: বাংলাদেশ, বিএসএস পাবলিকেশন্স",
+      "রহমান, এ.এস.এম. আতীকুর এবং আলী, এম. হাসান (২০১২)। সমাজকর্ম অনুশীলনে পরিসংখ্যান, ঢাকা: বাংলাদেশ, প্রফেসর'স প্রকাশনী।"
+    ]
+  },
+  {
+    "id": "social-work-213407",
+    "departmentId": "social-work",
+    "yearId": "1",
+    "code": "213407",
+    "title": "Basic Psychology (Allied Course)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides an introduction to psychology, covering the various approaches, subfields, and methods in the discipline. Students will explore the biological foundations of behavior, sensation and perception, learning, memory, language, and problem-solving. The course also delves into theories of motivation, emotion, personality, and intelligence, providing a broad understanding of psychological concepts and processes. It will offer a foundation for understanding human behavior from both a scientific and practical perspective.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define the key concepts of psychology, including its nature as a science, and explain the different approaches to the study of psychology (neurobiological, behavioral, cognitive, psychoanalytic, and humanistic approaches.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the biological bases of behavior, including the structure and function of the nervous system, neural transmission, and the major divisions of the nervous system",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply principles of sensation and perception to real-world scenarios, understanding sensory thresholds, attention, and depth perception",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Demonstrate an understanding of the learning process, including classical and operant conditioning, and apply these theories to human behavior and cognitive development",
+        "mappedPlos": [
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Psychology: Definition and nature of psychology, Psychology as a science, Approaches to the study of psychology, The subfields of psychology: experimental and physiological psychology, clinical and counseling psychology, industrial, personnel and engineering psychology, school and educational psychology, social psychology, developmental psychology, personality psychology; The methods of psychology: experimental method, observational method, archival research, case history, survey method",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "handouts",
+          "power point presentations",
+          "seminar presentation"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Biological Bases of Behavior: Cells, tissues, organs and systems of the body, Basic units of nervous system: neurons, Divisions of nervous system: the central nervous system, the peripheral nervous system-somatic and autonomic system, Glands: exocrine and endocrine glands; genetic influences of behavior",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "group activity on cosmic timeline",
+          "guided Q&A"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Sensation and Perception: What is sensation? Visual auditory and other senses, The nature of perception, Selectivity in perception, Form perception: figure and ground, contour perceptual organization, Perceptual constancy- size and brightness constancy, Depth perception- monocular and binocular cues to depth perception",
+        "hours": null,
+        "teachingStrategies": [
+          "PPT-based lecture",
+          "discussion",
+          "solar system model interpretation",
+          "visual quiz"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Learning: Definition of learning, Classical conditioning: processes in classical conditioning, Operant conditioning: processes on operant conditioning, Latent learning, Insight learning, Observational learning",
+        "hours": null,
+        "teachingStrategies": [
+          "Diagram demonstration",
+          "3D globe activity",
+          "interactive lecture",
+          "problem-solving"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Memory and Forgetting: Defining memory, Types of memory: sensory memory, short-term memory, long term memory, Memory dysfunction, Improving memory, Why do we forget? interferences, decay, retrieval failure, repression",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson plans",
+          "class lectures",
+          "handouts",
+          "PowerPoint presentations",
+          "seminar presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Motivation: Defining motivation, Classification of motives: biological motives, social motives, Motivational cycle, Activity and stimulation needs, Motivation and behavior",
+        "hours": null,
+        "teachingStrategies": [
+          "Timeline construction",
+          "comparative charting",
+          "calendar workshop",
+          "case-based learning"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Emotion: Defining emotion, Physiological correlates of emotion, The brain and emotions, Primary emotions",
+        "hours": null,
+        "teachingStrategies": [
+          "Case studies (real-life emotional responses)",
+          "video-based observation and analysis of emotions",
+          "role-play to demonstrate theories",
+          "group discussion on emotional experiences",
+          "lecture with multimedia animation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Personality: Defining personality, Determinants of personality, Measuring personality",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "personality test demonstrations",
+          "group discussions",
+          "case study analysis",
+          "self-reflection exercises"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Intelligence and Creativity: Definition of intelligence, Measurement of intelligence, Representative intelligence tests, Creativity and intelligence",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration of IQ tests",
+          "group problem-solving tasks",
+          "creative thinking workshops",
+          "case studies on giftedness",
+          "interactive lectures",
+          "brainstorming sessions"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Crider, A.B., Goethals, G.R., Roberts, D. Kavanaugh, R.D., Solomon, P.R. (1993). Psychology. New York: Harper Collins college publishers.",
+      "Coon. D. and Martini, T. S. (2018). Introduction to Psychology: Gateways to Mind and Behavior. Cengage Learning.",
+      "Feldman, R. S. (2019). Understanding Psychology. New York: McGraw Hill Education.",
+      "Morgan, C.T. (2007). Introduction to Psychology. New York: McGraw-Hill Publishing Company Limited.",
+      "উদ্দিন, আফসার (২০০২)। সাধারণ মনোবিজ্ঞান, রাজশাহী: রাজশাহী বিশ্ববিদ্যালয় প্রকাশন বোর্ড।",
+      "ছিদ্দিক, আবু বক্কর (২০২৩)। সাধারণ ও পরীক্ষণ মনোবিজ্ঞান, ঢাকা: প্রত্যয় পাবলিকেন্স।",
+      "মন্ডল, যোগেন্দ্র কুমার (২০০৮)। সাধারণ মনোবিজ্ঞান, ঢাকা: হাসান বুক হাউস।",
+      "সাইফুদ্দীন, কাজী (২০০৭)। সাধারণ মনোবিজ্ঞান, ঢাকা: আবির পাবলিকেসন্স।",
+      "সরকার, নিহাররঞ্জন (১৯৯০)। মনোবিজ্ঞান ও জীবন, ঢাকা: জ্ঞানকোষ প্রকাশনী।",
+      "হক, মোঃ আমিনুল (২০১৯)। সাধারণ মনোবিজ্ঞান ও পরীক্ষণ, ঢাকা: হাসান বুক হাউস।"
+    ]
+  },
+  {
+    "id": "social-work-212009",
+    "departmentId": "social-work",
+    "yearId": "1",
+    "code": "212009",
+    "title": "Introducing Sociology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed to provide foundational knowledge of sociology as a social science.",
+      "It will explain key concept, principles and perspectives in sociology.",
+      "It will highlight various structural issues like major social institutions, social classes, inequality,, population and urbanization.",
+      "Besides this, the course helps the students to develop sociological thinking to understand society and human behavior."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will be demonstrating knowledge about preliminary ideas of sociology.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "They will be informed about the contributions of sociologists.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "They will apply several procedures of scientific social research.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "They will explain various terms of culture and cultural diversity in society.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Students will get knowledge about different types and evolution of society.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will know both about social institutions and various factors which contribute to social stratification and mobility within society.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "They will recognize different social problems of Bangladesh.",
+        "mappedPlos": [
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "They will be able to analyze the influences of social forces on individual behaviour and social change which happens globally.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Definition, Scope and Development of Sociology: Definition of Sociology, Nature and scope of Sociology, Emergence of Sociology, Importance of Sociology as a science, Value freeness of sociology, relation with other scientific subjects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Founding thinkers and major theoretical perspectives: Auguste Comte, Karl Marx, Herbert Spencer, Emile Durkheim, Max Weber, Functionalist, conflict and Interactionist perspectives.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment and Group discussion"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Major Methods and Techniques of Sociology: Social research, Qualitative and Quantitative techniques, Survey method, Comparative Method, historical method, Scientific method, Case study, FGD, Interviews, Observation, and Experiments. Ethics in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Fieldwork and Group presentation"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Culture, Society and Civilization: Meaning and characteristics of culture, elements of culture and cultural change, Cultural lag, civilization, culture and civilization, community, organization and group.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Evolution and different types of society: Hunting and food gathering society, Horticultural society, Agricultural Society, Industrial society, Primitive communism, Slavery, Feudal, Capital, Socialism, Different types of capitalism, Socialism and modern communism,",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Social Institutions: Marriage and family, education, religion, economy and state. Characteristics and functions of each institution. Changing nature of institutions in modern society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Social problems and Inequality: Nature of social problems, Population problem, poverty, unemployment, crime and deviance, corruption, drug addiction, over-urbanization. Social inequality and forms of stratification: caste, class race and gender. Theories of inequality and Social mobility.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Interaction and Social Change: Social interaction and exchange, socialization, Causes of Social Change, theories of Social Change, technology and Social Change, globalization and its impact. Postmodern and postindustrial society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Giddens, A. (2009). Sociology (6th ed.). Cambridge, UK: The Polity Press.",
+      "Goldthorpe, J. E., & Goldthorpe, J. E. (1985). An introduction to sociology. Cambridge, UK. Cambridge, University Press.",
+      "Halim, S., Amanullah, A.S.M., & Nasir, R.1.(Eds.). (2024). Societyandsociologyin Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Haralambos, M., & Holborn, M. (2013). Sociology: Themes and Perspectives. London, UK: Harper Collins publications.",
+      "Ritzer, G. & Murphy, W. W.(2019). Introduction to sociology. London, UK: SAGE Publications.",
+      "Schaefer, R., T. (2012). Sociology: A Brief Introduction (10th ed.). New York, USA: McGraw-Hill.",
+      "Stolley, K. S. (2005). The Basics of Sociology. (1st ed). Boston, USA: Greenwood Press.",
+      "Turner, B. S. (1999). Classical Sociology. (1st ed). London, UK: Sage Publications.",
+      "সেন, রংগলাল (১৯৯৭)। বাংলাদেশের সামাজিক স্তরবিন্যাস, (২য় সংস্করণ), ঢাকা, বাংলাদেশ: নিউ এজ পাবলিকেশন্স"
+    ]
+  },
+  {
+    "id": "social-work-219903",
+    "departmentId": "social-work",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work. Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education Information Processing Cycle. Classification of Computers The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures and Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border Layout: Page setup, print",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook) Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes Prepare a Presentation: Slide creating, editing, theme, background, inserting pictures, Run slide show, elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDOS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam- Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Practical Demos",
+          "Assignments",
+          "Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "social-work-219904",
+    "departmentId": "social-work",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "Assemble different hardware Install different software Operate the computer - Drive, folder and file management Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic.; Formatting the slides & using different tools.; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "1. Use of email; 2. Access information from the internet, use a search engine.; 3. Use of virtual drive for collaboration; 4. Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab",
+          "Hands-on",
+          "Group Work",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  },
+  {
+    "id": "social-work-219901",
+    "departmentId": "social-work",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture and Identity",
+    "titleBn": "বাংলাদেশের ইতিহাস: ভাষা, সংস্কৃতি ও পরিচয়",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity.",
+      "By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation.",
+      "The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities.",
+      "Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism in the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "reading",
+          "and assignments"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussion"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion; From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and thematic assignments"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions",
+          "and thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture; From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation; Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "and thematic assignments"
+        ],
+        "clos": [
+          "CLO 1-4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy, Dhaka: University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 10. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. New York, NY: Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  }
+]

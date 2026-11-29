@@ -1,0 +1,2090 @@
+[
+  {
+    "id": "sociology-8222051",
+    "departmentId": "sociology",
+    "yearId": "2",
+    "code": "8222051",
+    "title": "Sociology of Gender",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course explores gender as a social construct and examines how it interacts with race, class, and sexuality to drive institutional inequality [CLO1]. Students will apply sociological theories to analyze disparities in media, labor, and politics from local and global perspectives. Using an intersectional lens, students will evaluate empirical data and build critical arguments regarding gender power dynamics.",
+    "objectives": [
+      "Deconstruct the difference between biological sex and socially constructed gender roles across cultures.",
+      "Analyze how gender intersects with race, class, sexuality, and nationality to shape life outcomes.",
+      "Evaluate how social institutions (family, education, media, workplace, state) reproduce gender inequalities.",
+      "Apply sociological paradigms to critique patriarchal power and trace the impact of feminist movements on social change."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Distinguish between sex and gender while explaining the social construction of bodies, queer identities, and intersectionality.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze how institutions like the family, education, and digital media replicate gender stereotypes.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Critically evaluate classical, contemporary, and Southern feminist theories.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess the role of gender in political structures, labor globalization, and South Asian nationalist movements.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze the causes and impacts of gender-based violence, wartime victimization, and reproductive rights violations.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Formulate policy critiques using gender development frameworks (WID/GAD), global treaties, and Bangladesh's Five-Year Plans.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Sociology of Gender, Body, and Identity: Sex vs. gender; corporeal feminism, queer and non-binary identities. Gender as a social construct (\"Doing Gender\"); intersectionality (race, class, caste). Use of Gender Sensitive Language.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Socialization and Reinforcement of Gender Roles: Role of family, mass media, digital culture, educational spaces, and social values in shaping gender norms, Gender Socialization.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with Examples",
+          "Concept Mapping Exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Theoretical Debates on Feminism and Empowerment: Classical frameworks (Liberal, Marxist, Radical); Black feminism and intersectionality. Post-colonial/Southern feminism; Fourth-wave feminism and digital activism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Workshops",
+          "Variable Operationalization Exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Gender, Politics, and the State: Political participation and representation; the patriarchal state vs. state as a reform agent. Nationalism and gender in South Asian context (with focus on 1971 Liberation War).",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Demonstrations",
+          "Scale Development Practice"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Gender-Based Violence and Rights: Structural and interpersonal Violence Against Women (VAW); wartime conflict and sexual violence. Reproductive autonomy and legal remedies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Questionnaire Design Workshops",
+          "Peer Review Sessions"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Paradigms of Gender and Development: Theoretical evolution: WID, WAD, GAD, and Women, Environment & Development (WED). Ecofeminism and Gender Mainstreaming in policies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Studies",
+          "Sampling Problem-Solving"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Gender and Globalization: Feminization of labor; Global Care Chain; glass ceiling and workplace dynamics (e.g., RMG sector). Transnational feminist alliances.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field Simulation Exercises",
+          "FGD Role-Playing",
+          "Case Study Analysis",
+          "Participatory Tool Mapping"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Gender Dynamics and Public Policy in Bangladesh: Situational overview of women in Bangladesh; Five-Year Plans trajectory. CEDAW and Beijing Platform for Action commitments.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on Lab Sessions (SPSS/R)",
+          "Data Analysis Practices"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Akanda, L., & Shamim, I. (1985). Women and violence: A comparative study of rural and urban violence on women in Bangladesh. Women for Women.",
+      "Baksh, R., & Harcourt, W. (Eds.). (2015). The Oxford handbook of transnational feminist movements. Oxford University Press.",
+      "Boserup, E. (2007). Woman's role in economic development. Routledge. (Original work published 1970)",
+      "Butler, J. (2006). Gender trouble: Feminism and the subversion of identity. Routledge.",
+      "Connell, R. (2020). Gender: In world perspective (4th ed.). Polity Press.",
+      "Hooks, b. (2014). Feminist theory: From margin to center. Routledge.",
+      "Hossain, K. T., Habib, S. E., & Imam, M. H. (Eds.). (2003). Women, health and poverty. Department of Sociology, University of Rajshahi.",
+      "Hossain, K. T., Habib, S. E., & Imam, M. H. (Eds.). (2004). Women, gender and discrimination. Department of Sociology, University of Rajshahi.",
+      "West, C., & Zimmerman, D. H. (1987). Doing gender. Gender & Society, 1(2), 125–151. https://doi.org/10.1177/0891243287001002002"
+    ]
+  },
+  {
+    "id": "sociology-8222053",
+    "departmentId": "sociology",
+    "yearId": "2",
+    "code": "8222053",
+    "title": "Rural Sociology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "\"Rural Sociology\" explores the social, economic, political, and cultural structures of rural life. The course examines how agricultural communities change due to modernization, globalization, and urban growth. Students will study land ownership, rural classes, migration, and peasant societies. The curriculum focuses on critical challenges like poverty, food insecurity, climate change, and shifting gender roles in agriculture. By studying development policies and rural social movements, students will understand how local communities adapt to and resist global changes.",
+    "objectives": [
+      "Introduce the foundational concepts, history, and importance of rural and agricultural societies.",
+      "Analyze how rural social classes, power dynamics, and inequalities are formed.",
+      "Evaluate the impacts of technology, globalization, and climate change on rural livelihoods and labor, with a special focus on South Asia and Bangladesh.",
+      "Develop practical skills to design, assess, and propose interventions for modern rural development challenges."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the core concepts, theories, and structures of rural societies and agricultural production systems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Apply classic agricultural sociology theories (such as Chayanovian and Marxist frameworks) to modern rural changes.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Use rapid appraisal methods to map field-level social networks, resource distribution, and community assets.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze how class, caste, gender, and power overlap to cause marginalization and inequality in rural areas.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO6",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Design an evidence-based sustainable development plan or research proposal to support vulnerable rural populations.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Rural Sociology: Define the scope and historical emergence of rural sociology; distinguish the rural-urban continuum.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Agrarian Social Structure & Stratification: Analyze rural class structures, land tenure systems, and traditional power dynamics (e.g., Matabor system, patronage).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with Examples",
+          "Concept Mapping Exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Classical Agrarian Theories: Contrast Chayanov's theory of peasant economy with Marxist views on the differentiation of the peasantry.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Workshops",
+          "Variable Operationalization Exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Gender, Labor & Rural Economy: Identify the gendered division of labor; evaluate the feminization of agriculture and changing non-farm rural economies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Studies",
+          "Gender-Analysis Matrix Exercises"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Technology, Green Revolution & Change: Assess the ecological, structural, and economic consequences of agricultural mechanization and the Green Revolution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Panel Discussions",
+          "Structural Impact Analysis"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Climate Vulnerability & Development Interventions: Evaluate sustainable development programs, microfinance models, and climate-induced migration adaptations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Rapid Rural Appraisal (RRA) Simulation",
+          "Field-Mapping"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Poverty in Rural Society: Nature of rural poverty, vulnerability and rural society. Changing pattern of poverty, migration, non-farm activities and poverty.",
+        "hours": null,
+        "teachingStrategies": [
+          "Vulnerability Assessment Exercises",
+          "Comparative Data Analysis"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Rural Development: Models of rural developments; success and failure of rural development models, local government and rural development, NGOs and rural development, NGO strategies of rural development – examples of Grameen Bank, BRAC and other NGOs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Development Plan Design",
+          "NGO Case Presentations"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chayanov, A. V. (1966). The theory of peasant economy (D. Thorner, B. Kerblay, & R. E. F. Smith, Eds.). American Economic Association.",
+      "Desai, A. R. (Ed.). (1994). Rural sociology in India (5th ed.). Popular Prakashan.",
+      "Jahan, R. (Ed.). (2020). 50 years of Bangladesh: Retrospect and prospect. Routledge.",
+      "Karim, A. K. N. (1979). Dynamics of Bangladesh. Bangladesh Institute of Development Studies.",
+      "Lewis, D. (2011). Bangladesh: Politics, economy and civil society. Cambridge University Press.",
+      "Redfield, R. (1956). Peasant society and culture: An anthropological approach to civilization. University of Chicago Press.",
+      "Shanin, T. (Ed.). (1987). Peasants and peasant societies: Selected readings (2nd ed.). Blackwell.",
+      "Westergaard, K. (1985). State and rural society in Bangladesh: A study in relationship. Curzon Press.",
+      "আমানুল্লাহ, এ এস এম ও ফয়সাল, এম (২০২৬) সমাজবিজ্ঞান পরিচিতি, চৈতন্য পাবলিকেশন।"
+    ]
+  },
+  {
+    "id": "sociology-8222055",
+    "departmentId": "sociology",
+    "yearId": "2",
+    "code": "8222055",
+    "title": "Social Statistics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces sociology students to the fundamental principles, techniques, and applications of quantitative data analysis in social science research. It bridges the gap between sociological theory and empirical reality by equipping students with the statistical tools necessary to describe, analyze, and interpret social phenomena. The curriculum is divided into two primary areas: descriptive statistics and inferential statistics. Students will cover essential topics, including data collection and organization, measures of central tendency and dispersion, probability distributions, hypothesis testing (such as t-tests, Chi-square, and ANOVA), and measures of association (correlation and regression analysis). Through practical examples drawn from contemporary social issues—such as poverty, demography, education, and health—students will learn how to transform raw data into meaningful sociological insights, critically evaluate statistical claims in public policy, and build a strong foundation for conducting independent sociological research.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define and explain fundamental statistical concepts, levels of measurement, data classification, and graphic representations relevant to sociological inquiries.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Compute and interpret measures of central tendency (mean, median, mode) and variability (variance, standard deviation) to summarize raw social data sets.",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Formulate and test statistical hypotheses using parametric and non-parametric tests (e.g., Chi-square, t-tests) to analyze relationships between social variables.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate the strength, direction, and significance of social relationships through correlation and regression models to determine causal patterns in social phenomena.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Select appropriate quantitative methodologies and statistical tools to address specific social problems, policy evaluations, and research questions accurately.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO8",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Fundamentals of Social Statistics: Nature, scope, uses, and abuses of statistics in sociology. Levels of measurement: Nominal, Ordinal, Interval, and Ratio.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Class discussions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Data Presentation Techniques: Frequency distributions and tables. Proportions, percentages, ratios, and rates. Graphical and diagrammatic tools (charts, graphs, tables).",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practical exercises",
+          "Group workshops"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Measures of Central Tendency: Concepts and characteristics of robust averages. Calculating and interpreting Mean, Median, and Mode for grouped and ungrouped data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-solving sessions",
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Measures of Dispersion: Range, variance, and standard deviation. Percentiles, interquartile range, and coefficient of variation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Numerical drill sessions",
+          "Group problem solving"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Probability & The Normal Distribution: Probability basics, permutations, combinations, and binomial probability. Characteristics of the Normal Curve, Z-scores, and area calculations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Mathematical exercises",
+          "Conceptual lectures"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Sampling & Sampling Distributions: Population vs. sample; importance of sampling. Probability vs. non-probability sampling designs. Sampling error, standard error, and sample size determination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with case reviews",
+          "Interactive discussions"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Hypothesis Testing Foundations: Logic of hypothesis testing, types of hypotheses, and steps in testing. One-tailed vs. two-tailed tests, parametric vs. non-parametric frameworks. Basic applications: Student's t-test and Chi-square test.",
+        "hours": null,
+        "teachingStrategies": [
+          "Scenario-based learning",
+          "Statistical exercises"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Association, Correlation, & ANOVA: Measures of association (Pearson's r, Rank-order correlation). Introduction to Linear Regression and Analysis of Variance (ANOVA).",
+        "hours": null,
+        "teachingStrategies": [
+          "Software-driven lectures",
+          "Data analysis drills"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Computer Applications in Statistics: Introduction to data entry and management using software (SPSS/R). Generating descriptive summary metrics, charts, and basic tests digitally.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on computer lab sessions",
+          "Peer-to-peer coding checks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Agresti, A., & Finlay, B. (1997). Statistical methods for the social sciences (3rd ed.). Prentice Hall.",
+      "Blalock, H. M., Jr. (1979). Social statistics (2nd ed.). McGraw-Hill.",
+      "Kirk, R. E. (1990). Statistics: An introduction (4th ed.). Harcourt Brace Jovanovich.",
+      "Levin, J., & Fox, J. A. (2017). Elementary statistics in social research (12th ed.). Pearson.",
+      "Schmidt, M. J. (1979). Understanding and using statistics: Basic concepts. D. C. Heath and Company.",
+      "Walsh, A. (1990). Statistics for the social sciences. Harper & Row."
+    ]
+  },
+  {
+    "id": "sociology-8222057",
+    "departmentId": "sociology",
+    "yearId": "2",
+    "code": "8222057",
+    "title": "Research Methodology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive introduction to the fundamental concepts, principles, and techniques of academic and professional research. Spanning 60 class hours, it balances theoretical foundations with practical applications to equip students with the skills necessary to design, execute, and evaluate research projects. Students will explore the entire research continuum, including problem formulation, literature review, theoretical framework development, research design, qualitative and quantitative data collection methods, statistical data analysis, ethical considerations, and academic report writing. By the end of the course, students will be prepared to conduct independent research and critically assess empirical studies in their field.",
+    "objectives": [
+      "Familiarize students with the scientific method, research paradigms, and the foundational terminology of research methodology.",
+      "Train students to critically review, synthesize, and cite existing literature to identify research gaps.",
+      "Enable students to formulate clear, researchable problems, hypotheses, and objectives.",
+      "Equip students with practical tools for selecting appropriate research designs, sampling techniques, and data collection instruments.",
+      "Develop baseline skills in quantitative and qualitative data analysis using modern software tools.",
+      "Cultivate an understanding of research ethics, plagiarism prevention, and professional report writing standards."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Differentiate between various research paradigms, types of research, and methodologies applicable to their academic discipline.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Conduct a systematic literature review to identify gaps and formulate a precise research problem with testable hypotheses.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Design a rigorous research framework, selecting appropriate sampling techniques, data collection methods, and instruments.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze qualitative and quantitative data using appropriate statistical tests and analytical methods.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate the ethical dimensions of research and apply standard referencing formats (e.g., APA, Harvard) to prevent plagiarism.",
+        "mappedPlos": [
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Produce a well-structured research proposal or final report that aligns with professional and academic publication standards.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Nature of Scientific Research: Logic of science, law, theory, generalization, hypothesis; Data: relationship between data and theory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Concepts: Relations among Concepts, Statements: Association, causality, direction and magnitude of the relationship.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with Examples",
+          "Concept Mapping Exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Hypothesis and Theoretical Model: Operational definition; definitions of data in terms of concepts, variables, indicators.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Workshops",
+          "Variable Operationalization Exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Measurement of Data: Levels of measurement-nominal, ordinal, interval and ratio; attitudinal scales-Lickert, Thurstone, Guttman.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Demonstrations",
+          "Scale Development Practice"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Construction of questionnaire and interview schedules.",
+        "hours": null,
+        "teachingStrategies": [
+          "Questionnaire Design Workshops",
+          "Peer Review Sessions"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Sample and Sampling Techniques: Probability, non-probability sample.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Studies",
+          "Sampling Problem-Solving"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Data Collection Techniques: Survey, participant-observation and qualitative techniques-focus group discussion (FGD), participatory rapid appraisal (PRA), rapid rural appraisal (RRA).",
+        "hours": null,
+        "teachingStrategies": [
+          "Field Simulation Exercises",
+          "FGD Role-Playing",
+          "Case Study Analysis",
+          "Participatory Tool Mapping"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Data Processing, Editing and Analysis: Univariate, bivariate and multivariate analysis of data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on Lab Sessions (SPSS/R)",
+          "Data Analysis Practices"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Hypothesis testing: Classic hypothesis testing procedures.",
+        "hours": null,
+        "teachingStrategies": [
+          "Statistical Problem-Solving",
+          "Analytical Exercises"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Writing of Research Proposal and Research Monograph: Writing a research proposal, budget preparation, use of references, source materials, presentation of research findings.",
+        "hours": null,
+        "teachingStrategies": [
+          "Proposal Writing Workshops",
+          "Student Presentations",
+          "Peer Feedbacks"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Babbie, E. R. (1990). Survey research methods (2nd ed.). Wadsworth Publishing Company.",
+      "Creswell, J. W., & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and mixed methods approaches (5th ed.). SAGE Publications.",
+      "Neuman, W. L. (2014). Social research methods: Qualitative and quantitative approaches (7th ed.). Pearson.",
+      "Kumar, R. (2011). Research Methodology: A Step-by-Step Guide for Beginners (3rd ed.). TJ International Ltd, Padstow, Cornwall."
+    ]
+  },
+  {
+    "id": "sociology-8222259",
+    "departmentId": "sociology",
+    "yearId": "2",
+    "code": "8222259",
+    "title": "Bangladesh Economy",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces the structure, performance, and policy management of the Bangladesh economy, with emphasis on how economic decisions are shaped by, and in turn shape, political and administrative processes. It begins with an overview of macroeconomic trends in growth, savings, and investment before moving into the fiscal, monetary, and external sectors that underpin national economic management. Particular attention is given to the agriculture and industrial sectors, the role of state-owned enterprises, and the ongoing shift toward private sector-led development. The course also examines employment, wages, and poverty trends alongside government efforts in human development and social protection, and closes with a look at infrastructure, environmental challenges, and Bangladesh's climate vulnerability. Rather than treating economics as a technical subject in isolation, the course consistently draws out its political dimensions: budget-making as a political act, regulatory reform as a contest of interests, and development planning as a reflection of governance priorities. By the end, students should be able to follow Bangladesh's economic policy debates with confidence and understand economic performance as part of the larger picture of governance.",
+    "objectives": [
+      "Build a working understanding of Bangladesh's macroeconomic structure, growth performance, and the institutional framework within which economic policy is formulated and implemented.",
+      "Examine the role and performance of the agriculture, industrial, and external sectors in Bangladesh's development, along with the government policies that shape them.",
+      "Assess the fiscal and monetary management practices of Bangladesh, including public revenue and expenditure, taxation, budgetary management, banking, and financial sector reforms.",
+      "Analyze trends in employment, wages, prices, and poverty in Bangladesh, and evaluate the effectiveness of government programs addressing these areas.",
+      "Develop the ability to critically connect Bangladesh's economic performance with questions of governance, public policy, and political decision-making, so that economic issues can be read through a political science lens."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate a clear and working understanding of Bangladesh's macroeconomic performance, national income, savings, and investment trends, and the institutional structure guiding economic policy.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the contribution, performance, and challenges of the agriculture, industrial, and external (trade) sectors to Bangladesh's overall economic development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate the fiscal and monetary management systems of Bangladesh, including public finance, taxation, budgetary practices, banking, and financial sector reforms.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess trends in employment, wages, prices, and poverty in Bangladesh, along with the design and effectiveness of related government programs.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Critically appraise the political economy dimensions of Bangladesh's development policy, linking economic outcomes with governance, planning, and public administration.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Overview of the Bangladesh Economy: growth performance, savings and investment trends, and the institutional and policy framework guiding macroeconomic management, including the medium-term macroeconomic framework and ongoing reform programs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Discussion on recent Bangladesh Economic Review data"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "National Income and Price Trends: sector-wise growth of GDP, savings and investment; consumer price index and inflation; wage trends, labor force, employment, overseas employment, and remittances.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Data reading exercises",
+          "Class discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Fiscal Policy and Public Finance Management: government receipts and tax management, revenue collection, public expenditure and the Annual Development Program, budget balance and financing, and public debt management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Case-based discussion",
+          "Budget document review"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Monetary Management and Financial Market Development: monetary policy, money and credit situation, the banking and non-banking financial sector, interest rate movements, financing of agriculture, industry and SMEs, and capital market development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussion",
+          "Guided reading assignments"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "The External Sector: world trade scenario, export and import policy, tariff structure, Bangladesh's position in the WTO and regional trade arrangements, balance of payments, exchange rate policy, and foreign exchange reserves.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussion",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Agriculture, Industry and State-Owned Enterprises: management of food grain production and agricultural credit; growth and performance of the manufacturing sector and SMEs; the production, financial performance, and reform of state-owned enterprises.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Sector case studies",
+          "Group presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Power, Energy, Transport, Communication and Human Development: power generation and transmission, transport and communication infrastructure, and human development outlays covering education, health, women and children's affairs, and social welfare.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Documentary screening",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Poverty Alleviation, Private Sector Development and Environment: poverty trends and reduction strategies, employment generation programs, a private-investment-friendly environment, privatization and public-private partnership, and environmental and climate change challenges facing Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Thematic assignments",
+          "Policy debate"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bangladesh Bank. (Current issue). Annual report. Dhaka, Bangladesh: Bangladesh Bank.",
+      "Islam, Nurul. (2003). Making of a nation, Bangladesh: An economist's tale. Dhaka, Bangladesh: University Press Limited.",
+      "Islam, S. M. Mujahidul. (Latest edition). Bangladesh economy. Dhaka, Bangladesh: Bangladesh Publishers.",
+      "Khan, Akbar Ali. (1996). Discovery of Bangladesh. Dhaka, Bangladesh: University Press Limited.",
+      "Mahmud, Wahiduddin (Ed.). (n.d.). Bangladesh's development experience: Some selected issues. Dhaka, Bangladesh: University Press Limited.",
+      "Ministry of Finance, Government of Bangladesh. (Latest edition). Bangladesh economic review. Dhaka, Bangladesh: Finance Division.",
+      "Sen, Binayak, & Ali, Zaidi. (Eds.). (n.d.). Bangladesh development studies (Journal, current issues). Dhaka, Bangladesh: Bangladesh Institute of Development Studies (BIDS).",
+      "Sobhan, Rehman. (2016). Untranquil recollections: Nation building in post-liberation Bangladesh. New Delhi, India: SAGE Publications."
+    ]
+  },
+  {
+    "id": "sociology-8222159",
+    "departmentId": "sociology",
+    "yearId": "2",
+    "code": "8222159",
+    "title": "Social Work Practice",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides an introductory and comprehensive understanding of Social Work as a knowledge-based, value-oriented and practice-focused discipline. It introduces students to the fundamental concepts, principles, values, ethics, historical development and contemporary fields of Social Work practice in Bangladesh and the international context. The course highlights Social Work as an emerging profession in Bangladesh and examines its applications in hospitals, government social welfare programs, NGOs, community settings, probation and correctional services. It also explores major social problems and social services, basic Social Work methods and skills, social research, climate justice, sustainable development, and the implications of the Fourth and Fifth Industrial Revolutions and Artificial Intelligence for Social Work. Through field-based learning, students will develop basic communication, analytical, problem-solving, digital, AI-assisted and employability skills relevant to contemporary society and public and private service sectors.",
+    "objectives": [
+      "Introduce students to the fundamental concepts, principles, values, ethics, scope and contemporary relevance of Social Work;",
+      "Provide students with a brief understanding of the historical emergence and development of Social Work in Bangladesh and the international context, and its evolution as an emerging profession;",
+      "Familiarize students with major fields of Social Work practice in Bangladesh, including hospitals, government social welfare services, NGOs, community settings, probation and correctional services;",
+      "Develop students' ability to understand and respond to contemporary social problems through basic Social Work methods, communication, helping, advocacy, networking, problem-solving, climate justice and sustainable development perspectives;",
+      "Develop awareness of the implications of the Fourth and Fifth Industrial Revolutions, Artificial Intelligence and digital transformation for Social Work practice, professional development and employment;",
+      "Develop students' basic research, field-based and employability skills through evidence-based learning, responsible use of AI tools, field observation, teamwork, communication, analytical reasoning and reflective practice."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, principles, values, ethics, scope and historical foundations of Social Work, Social Welfare and related social development practices.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Describe and analyze the emergence, development and contemporary practice of Social Work in Bangladesh and the international context.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze major social problems, social services, Social Work interventions, basic methods, research approaches and emerging social risks from individual, community and societal perspectives.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply basic Social Work knowledge, communication, helping, advocacy, networking and problem-solving skills to contemporary social issues and field-based situations.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate and develop personal digital, AI-assisted, analytical, communication, teamwork, adaptability and employability skills to respond effectively to the challenges of the Fourth and Fifth Industrial Revolutions.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Develop evidence-informed and socially responsible responses to social problems, climate vulnerability, social inequality and sustainable development challenges through Social Work perspectives.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Basic concepts and Issues relating to Social Work: Social Work, Social Welfare, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Relevancy to social work with allied disciplines.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Concept mapping",
+          "Short case analysis",
+          "Classroom discussion",
+          "Real-life examples from Bangladesh"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Social Work: Global and Bangladesh Perspective: Origin and evolution of Social Work; major stages of development in the UK and USA, social reform, reformers and humanitarian movements in undivided India; Development of Social Work in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Timeline activity",
+          "Visual presentation",
+          "Comparative discussion",
+          "Documentary/video-based learning"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Social Work Profession and Its Practice: Profession, occupation, characteristics of a profession; Social Work as an emerging profession in Bangladesh: problem and prospects, probation, parole and correctional services, counselling and positive parenting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "Practitioner interaction",
+          "Role play",
+          "Field-based examples",
+          "Problem-based learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Social Problems and Social Services in Bangladesh: Concept, characteristics, major social problems in Bangladesh and its interventions, social policy and planning for social problem mitigation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Case analysis",
+          "Group discussion",
+          "Service-mapping exercise",
+          "Short presentations"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Social Work Methods and Skills: Types, methods and practicing skills in Social Work; rapport building, advocacy, networking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "Role play",
+          "Simulation",
+          "Peer learning",
+          "Skills practice",
+          "Case exercises"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Industrial Transformation and Emerging Technologies: Renaissance, Industrial Revolution, globalization; 4th IR and emerging social risks; AI and Social Work; digital literacy, analytical ability; communication; problem-solving; adaptability; ethical use of AI; 5th IR and need of human-centered technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "AI-assisted learning",
+          "Digital tools demonstration",
+          "Scenario analysis",
+          "Group problem-solving",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Climate Justice and Sustainable Development: Climate change and justice; migration and livelihood insecurity; community resilience; Sustainable Development Goals (SDGs), Social Work responses to climate-related problems, Green Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "Community mapping",
+          "SDG activity",
+          "Problem-solving exercise",
+          "Field observation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Research and AI Tools: Social Research: types, methods, techniques and tools; sampling, qualitative and quantitative data; research proposal; ethics in research; basic use of AI tools in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Mini research exercise",
+          "Questionnaire design",
+          "Sampling exercise",
+          "Data interpretation",
+          "AI/digital demonstration",
+          "Group assignment"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Social Work Practice and Field-Based Learning: Social Work practice in hospital, GO and NGOs, field work, report writing; presentation and teamwork.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field visit (mandatory)",
+          "Observation",
+          "Structured field notes",
+          "Interview with practitioner/service provider",
+          "Reflective report",
+          "Group presentation",
+          "Viva/field assessment"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Practice of Welfare State in Bangladesh, Religions and Humanitarian Basis of Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Concept mapping",
+          "Short case analysis",
+          "Classroom discussion",
+          "Real-life examples from Bangladesh"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: NASW Press.",
+      "Dominelli, L. (2012). Green social work: From environmental crises to environmental justice. Polity Press.",
+      "Friedlander, W.A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Houssian, M.N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka: Bangladesh, Anwari publication.",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: USA, Allyn and Bacon.",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey: USA, Prentice Hall.",
+      "ইসলাম, ড. মো. নুরুল (২০১৪)। সমাজকর্ম পরিচিতি। তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, মোঃ শহিদুল এবং হাসান, মো. খালিদ। (২০২৫)। সমাজকর্ম পরিচিতি। মাইলস্টোন পাবলিকেশন্স।",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি প্লেটো থেকে মার্ক (২য় সংস্করণ)। আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন। জ্ঞানকোষ প্রকাশনী।",
+      "রহমান, হাবিবুর, দাস, তুলসী, ইসলাম, মো. ফখরুল ও ইসলাম, মো. রেজাউল (অনূদিত) (১৯৯৭)। সমাজকর্ম অনুশীলন। গতিধারা।"
+    ]
+  },
+  {
+    "id": "sociology-8222065",
+    "departmentId": "sociology",
+    "yearId": "2",
+    "code": "8222065",
+    "title": "Social Psychology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces the fundamental concepts, theories, and applications of Social Psychology, focusing on how individuals' thoughts, feelings, and behaviors are influenced by social interactions and cultural contexts. It covers key topics including socialization, social perception, attitudes, group behavior, communication, interpersonal attraction, leadership, and mass communication. Students will examine social psychological processes through theoretical perspectives, research methods, and real-life applications to develop analytical, communication, and problem-solving skills for understanding individual and group behavior in society.",
+    "objectives": [
+      "Introduce core theories, foundational concepts, and empirical research methods of social psychology.",
+      "Examine the mechanisms of socialization, social cognition, and attitude formation and change.",
+      "Analyze group dynamics, interpersonal attraction, leadership styles, and communication processes across diverse settings.",
+      "Investigate mass communication and collective behavior to address social challenges using ethical, evidence-based practices."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, theories, research methods, and processes of social psychology, including socialization, social perception, and attitude formation.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-4",
+          "PLO-5",
+          "PLO-9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze individual and group behavior by applying concepts related to attitudes, group dynamics, communication, and interpersonal attraction in diverse social contexts.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-4",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate leadership, communication, and collective behavior using social psychological theories and empirical evidence to address real-world social issues.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-3",
+          "PLO-4",
+          "PLO-5",
+          "PLO-6",
+          "PLO-7",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply social psychological principles ethically to understand and solve social, organizational and community problems while demonstrating effective communication, critical thinking, and professional responsibility.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-3",
+          "PLO-4",
+          "PLO-6",
+          "PLO-7",
+          "PLO-8",
+          "PLO-9",
+          "PLO-10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction: 1.1 The Science of Social Psychology; 1.2 Historical Development; 1.3 Research methods; 1.4 Fields in social psychology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Multimedia presentations",
+          "Brainstorming",
+          "Class discussion",
+          "Question–answer sessions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Socialization: 2.1 Definition; 2.2 Socialization Process; 2.3 Agents of socialization; 2.4 Culture and socialization.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Case studies",
+          "Group discussions",
+          "Role-play",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Social Perception: 3.1 Process of Perceptual response; 3.2 Perceptual defense; 3.3 Person perception, factors related to person perception.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Video demonstrations",
+          "Case analysis",
+          "Classroom discussion",
+          "Reflective activities"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Attitude: 4.1 Definition; 4.2 Formation of attitude; 4.3 Change of attitude; 4.4 Measurement of attitude - Thurstone scale, Likert scale, Gutman's scale.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Debates",
+          "Attitude measurement exercises",
+          "Group presentations",
+          "Case studies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Group: 5.1 Nature of Groups, types of Groups; 5.2 Methods of studying group processes - Observation, Self-report method.",
+        "hours": null,
+        "teachingStrategies": [
+          "Cooperative learning",
+          "Group activities",
+          "Simulations",
+          "Case discussions",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Communication: 6.1 Communication process, Communication and language, Non-Verbal communication, Culture and thinking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Role-play",
+          "Communication skill exercises",
+          "Video analysis",
+          "Peer learning"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Interpersonal Attraction: 7.1 Classic explanation, Factors of attraction, Measurement of attraction.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case studies",
+          "Role-playing",
+          "Group discussions",
+          "Reflective learning",
+          "Student presentations"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Leadership: 8.1 Definition and Characteristics; 8.2 Styles of leadership; 8.3 Functions of a leader; 8.4 Effectiveness of leadership.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Leadership simulations",
+          "Case studies",
+          "Seminars",
+          "Group projects",
+          "Presentations"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Mass Communication & Collective Behavior: Collective Behavior: Public Opinion, Crowding, Rumour, Propaganda, Prejudice, Personal Space.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Analysis of media content",
+          "Case studies",
+          "Debates",
+          "Problem-based learning",
+          "Group discussions",
+          "Student presentations"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Krech, D., Crutchfield, R.S. & Ballachey, E. L. (1962). Individual in Society. New York: McGraw Hill Publishing Company Limited.",
+      "Lindgren, A.C. (1972). An Introduction to Social Psychology. New York: Wiley and Sons.",
+      "Myers, D.G. (1993). Social Psychology (10th Edition). New York: McGraw Hill Inc.",
+      "Sargent, S.S. & Willamson, R.C. (1996). Social Psychology. New York: Ronald Press.",
+      "ফখরুজ্জামান, মীর ও সাহা, অশোক কুমার (২০১৪)। সমাজ মনোবিজ্ঞান। ঢাকা: মোস্তফা প্রকাশনী।",
+      "বেগম, হামিদা আখতার (১৯৯৬)। আধুনিক সমাজ মনোবিজ্ঞান। ঢাকা: রাফায়েল শাহরিয়ার।",
+      "সরকার, বৈদ্যনাথ (২০২৬)। সমাজ মনোবিজ্ঞান। ঢাকা: প্রত্যয় পাবলিকেশন্স।"
+    ]
+  },
+  {
+    "id": "sociology-8222060",
+    "departmentId": "sociology",
+    "yearId": "2",
+    "code": "8222060",
+    "title": "Viva (Sociology)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": null,
+    "objectives": [],
+    "outcomes": [],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "sociology-8221171",
+    "departmentId": "sociology",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "sociology-8226601",
+    "departmentId": "sociology",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "sociology-8226602",
+    "departmentId": "sociology",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

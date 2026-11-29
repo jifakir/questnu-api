@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "arabic-8221251",
+    "departmentId": "arabic",
+    "yearId": "2",
+    "code": "8221251",
+    "title": "Classic Poetry",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the development, characteristics, and major themes of classical Arabic poetry from the pre-Islamic (Jahiliyyah) period to the Abbasid period. It explores major poetic genres, famous poets, and selected poetic texts while examining their linguistic, stylistic, rhetorical, historical, and cultural significance. Students will analyze classical Arabic poems through literary appreciation, prosody (Arūd), imagery, poetic devices, and comparative approaches. The course also highlights the influence of classical poetry on later Arabic literary traditions and Arab cultural identity.",
+    "objectives": [
+      "Identify and discuss the major poets, genres, and themes of classical Arabic poetry from the Jahiliyyah to the Abbasid period.",
+      "Analyze and evaluate the linguistic, stylistic, and rhetorical features of selected poems, Including prosody (arūd), imagery, and poetic devices.",
+      "Explain the historical, cultural, and social contexts that influenced the development of classical Arabic poetic traditions.",
+      "Interpret and compare classical Arabic poetic texts critically, assess its impact on later Arabic literature and modern cultural identity.",
+      "Study the different themes and characteristics of the poetry of the period as well as the short biography of and poetic works of the prominent poets."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Identify the major poets, genres, and themes of Arabic poetry from the Jahiliyyah to the Abbasid period and discuss their literary significance.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the linguistic, stylistic, and rhetorical features of selected poems, including evaluating prosody ('arūd), imagery, and poetic devices.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the historical, cultural, and social contexts that shaped the development of classical Arabic poetic traditions.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "carry out a comparative study of Arabic poetry in pre-Islamic and Islamic period.",
+        "mappedPlos": [
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Assess the classical Arabic poetry and evaluate its influence on later Arabic literature and modern cultural identity.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [
+      "(i) Imru' al-Qais: Al-Mu'allqah",
+      "(ii) Ka'b Ibn Zuhair: Banat Su'ad",
+      "(iii) Umar Ibn Abi Rabi'ah: Al-Diwan, Al-Quafiat Al-Hamza wa al-Alif al-Liniyyah, P. 33-38",
+      "(iv) Abu Tammam: Diwan Al-Hamasa, Bab al-Hamasa, 1st 106 Verses",
+      "(v) Al-Mutanabbi: Diwan Al-Mutanabbi, praise poems for the Hamdanid ruler Sayf alDawla (على قدر أهل العزم تأتي العزائم)"
+    ],
+    "outline": [
+      {
+        "unit": "Week 1-3",
+        "topic": "Introduction to Poetry: Definition, origins, and classifications of Arabic poetry; Development of early Arabic poetry: Oral tradition and Bedouin culture; Poetic structure and style: Qasidah form, rhyme, and prosody basics; Purposes of poetry in Arab society",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Interactive discussion",
+          "Q&A",
+          "Visual aids (timelines, charts)"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 4-6",
+        "topic": "Pre-Islamic Poetry: Characteristics of pre-Islamic poetry; Al-Mu'allaqat: Overview and cultural significance; Imru' al-Qais study and analysis of his Mu'allaqah; Themes in pre-Islamic poetry: pride, hospitality, love, fate; Comparison with other oral traditions; Short biography and literary works of Mu'allaqat poets.",
+        "hours": null,
+        "teachingStrategies": [
+          "Recitation practice",
+          "Vocabulary drills",
+          "Guided reading",
+          "Interactive analysis of verses",
+          "Small group discussions"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 7-9",
+        "topic": "Early Islamic Period: Mukhadram poets (bridge figures); Genres: Qasidah, Madīḥ, Hija', Fakhr, Rithā', Ghazal, Wasf, Hamāsah; Ka'b ibn Zuhair - Banat Su'ad; Comparison of pre-Islamic and Islamic poetic arts",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided reading",
+          "Comparative analysis of interpretations",
+          "Role-playing scenarios",
+          "Open discussion on selected issues"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 10-13",
+        "topic": "Umayyad poetry: Environment of Umayyad poetry; Love poetry and Ghazal: Umar Ibn Abi Rabi'ah; Fakhr and satire in Umayyad poetry; Poetic arts and characteristics of Umayyad period; Prominent Umayyad poets (biographies)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Interactive discussion",
+          "Q&A",
+          "Visual aids (timelines, charts)"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 13-16",
+        "topic": "Abbasid Poetry (1): Abbasid court culture and poetry; Abbasid genres: panegyric, wine poetry (شعر الخمر), philosophy (الفلسفة); Characteristics of Abbasid poetry: intellectual depth, ornate style",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Interactive discussion",
+          "Q&A",
+          "Visual aids (timelines, charts)"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 17-20",
+        "topic": "Abbasid Poetry (2): Abu Tammam - Diwan al-Hamasa; Al-Mutanabbi Diwan (Sayf al-Dawla poems); Poetic rivalries and literary criticism; Prominent Abbasid poets (biographies)",
+        "hours": null,
+        "teachingStrategies": [
+          "Recitation",
+          "Guided reading",
+          "Interactive analysis of verses",
+          "Small group discussions"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 21-23",
+        "topic": "Abbasid Poetry (3): Comparison of Abbasid and earlier traditions; Poetry as historical documentation and commentary; Poetry's role in shaping identity and memory; Relationship between poetry, power, and patronage",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Group activity: Distinguishing poem types"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 24-26",
+        "topic": "Review and discussion: Selected Poems: text, vocabulary, literal meaning; Explanation of Selected Poems; Poet biographies (review); Student-led discussions: poetry, biography and history",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided reading",
+          "Group activity: Comparison on characteristics of poem among various periods",
+          "Workshop on poem's classification"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 27-28",
+        "topic": "Course Review & Misconceptions: Comprehensive review of all topics; Open forum for Q&A and clarification; Dedicated session on responding critically to various misconceptions about the poem from pre-Islamic period to Abbasid period",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive review session",
+          "Q&A",
+          "Debate/Discussion on misconceptions",
+          "Peer teaching"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Al-Qazi Abi Abdillah al-Husain Bin Ahmad az-Zauzani. (2004). Sharh al-mu'allaqat as-sab'. Dar al-Ma'rifa.",
+      "Al-Zayyat, A. H. (1955). Tarikh al-adab al-arabi. Nahda Misr Press.",
+      "Butrus al-Bustani. (n.d.). Udaba al-'arab fi al-andalus wa 'asr al-inbi'ath. Dar Nazir 'Abbud.",
+      "Butrus al-Bustani. (n.d.). Udaba al-'arab fi al-jahiliyyah wa sadr al-islam. Dar Al-Jeel.",
+      "Faisal, S. (n.d.). Tatawwur al-gazl bain al-jahiliyyah wa al-islam. Matbat Jamit Damishk.",
+      "Farrukh, O. (1981). Tarikh al-adab al-arabi. Dar Al-Ilm Lil-Malayin.",
+      "Ibn Qutaybah. (1958). Al-shi'r wa al-shu'arā. Dar al-Ma'arif.",
+      "Ibn Salam al-Jumahi. (n.d.). Tabaqat fuhul al-shu'ara. Dar al-Ma'arif li al-Tab'at wa al-Nashr.",
+      "Jaudat al-Rakabi. (1960). Fi al-adab al-andalusi. Dar al-Ma'arif.",
+      "Shawqi Daif. (1983). Tarikh al-adab al-'arabi (Vols. 1-3). Dar Al-Ma'aref.",
+      "Wahid Kababa, & Hasan Hamd. (Eds.). (1946). Diwan luzum ma la yalzam. Dar al-Kitab al-'Arabi.",
+      "Zaydan, J. (1911). Tarikh al-adab al-lugah al-arabia. Al-Hilal Press.",
+      "কোরায়শী, গো. সা. (১৯৯১)। আরবী সাহিত্যের সংক্ষিপ্ত ইতিহাস। বাংলা একাডেমি।",
+      "উদ্দিন, আ. ত. ম. মু. (২০১২)। আরবী সাহিত্যের ইতিহাস। ইসলামিক ফাউন্ডেশন বাংলাদেশ।",
+      "সাত্তার, আ. (১৯৯৪)। আধুনিক আরবী কথাসাহিত্যে তিন দ্রষ্টা। বাংলা একাডেমি।",
+      "হোসাইন, সৈ. সা. (২০০৭)। আরবী সাহিত্যের ইতিবৃত্ত। ইসলামিক ফাউন্ডেশন বাংলাদেশ।"
+    ]
+  },
+  {
+    "id": "arabic-8221253",
+    "departmentId": "arabic",
+    "yearId": "2",
+    "code": "8221253",
+    "title": "Communicative Arabic II",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course develops students' practical communication skills in Modern Standard Arabic through real-life conversational situations. It focuses on improving speaking, listening, reading, and writing abilities required for academic, social, and professional interactions. Students practice Arabic communication in different contexts including classrooms, offices, residential environments, shopping places, hospitals, and social situations. The course emphasizes functional vocabulary, dialogue construction, cultural etiquette, and effective interpersonal communication.",
+    "objectives": [
+      "Master Situational Communication: Engage in effective verbal interactions in various real-life environments, such as classrooms (في غرفة الصف), offices (في المكتب), and residential (في غرفة السكن) settings.",
+      "Navigate Commercial Transactions: Demonstrate the ability to communicate needs, ask for prices, and interact with service providers in diverse retail environments, including clothing stores (في دكان الملابس الجاهزة), household appliance shops (في محل الأدوات المنزلية), and grocery stores (في البقالة).",
+      "Describe Daily Routines and Activities: Narrate personal experiences and schedules, specifically focusing on activities during holidays at home (يوم العطلة في المنزل) and nocturnal or spiritual routines (زاهد في جوف الليل).",
+      "Develop Empathy and Social Ethics: Utilize language skills to handle social scenarios with sensitivity, such as providing assistance or describing interactions with people with disabilities (رجل أعمى يعبر الطريق).",
+      "Expand Functional Vocabulary: Acquire and apply specialized vocabulary related to household items, clothing, groceries, and academic tools in contextually appropriate sentences.",
+      "Strengthen Interpersonal Dialogue: Improve the ability to sustain informal conversations between peers and friends, focusing on fluency and correct pronunciation within a dormitory or shared living context."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Situational Interaction: Demonstrate the ability to initiate and sustain basic conversations in various social and professional settings, such as classrooms, offices, and retail environments (grocery stores, clothing shops).",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7",
+          "PLO8",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Descriptive Expression: Describe daily routines, household activities, and weekend plans using appropriate vocabulary and verb conjugations in the present and past tenses.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO7",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Practical Transactional Skills: Execute functional tasks in Arabic, including inquiring about prices, describing household items, and making purchases in different types of shops.",
+        "mappedPlos": [
+          "PLO9",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Narrative Comprehension: Analyze and summarize short Arabic narratives or anecdotes (e.g., the story of the blind man or the ascetic at night) to extract moral lessons and key linguistic structures.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO9",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Interpersonal Communication: Apply social etiquette and appropriate expressions for interacting with friends and colleagues within a dormitory or shared living environment.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO6",
+          "PLO7",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [
+      "Uddin, G. & Azad, A. K. (1992). Al-Arabia lil-Hayat al-Yaomiyyah, Vol-II. Bangladesh Open University."
+    ],
+    "outline": [
+      {
+        "unit": "Week 1-3",
+        "topic": "Unit 1: In the Classroom (في غرفة الصف) - Vocabulary for objects, classroom commands, and academic introductions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Direct Method",
+          "Audio-lingual drills",
+          "Role-play"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 4-6",
+        "topic": "Unit 2: In the Office (في المكتب) - Professional greetings, workplace inquiries, and formal requests.",
+        "hours": null,
+        "teachingStrategies": [
+          "Situational dialogues",
+          "Pair-work"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 7-10",
+        "topic": "Unit 3: Holidays & Home (يوم العطلة في المنزل) - Describing household activities, weekend hobbies, and family time.",
+        "hours": null,
+        "teachingStrategies": [
+          "Narrative building",
+          "Question-Answer sessions"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 11-14",
+        "topic": "Unit 4: Dormitory Life (بين الصديقين في غرفة السكن) - Informal social etiquette and interpersonal communication.",
+        "hours": null,
+        "teachingStrategies": [
+          "Collaborative learning",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 15-18",
+        "topic": "Unit 5: The Ascetic at Midnight (زاهد في جوف الليل) - Reading, spiritual vocabulary, and moral storytelling.",
+        "hours": null,
+        "teachingStrategies": [
+          "Textual Analysis",
+          "Guided reading"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 19-21",
+        "topic": "Unit 6: The Blind Man (رجل أعمى يعبر الطريق) - Ethics of helping others, narrative sequence, and past tense verbs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Storytelling",
+          "Translation (Arabic to English or Bengali)"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 22-24",
+        "topic": "Unit 7: Clothing Store (في دكان الملابس الجاهزة) - Sizes, colors, price negotiation, and preferences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Realia (using clothes)",
+          "Mock-market simulation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 23-25",
+        "topic": "Unit 8: Household Items (في محل الأدوات المنزلية) - Identifying kitchenware and furniture; functional descriptions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Vocabulary games",
+          "Flashcards"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 26-27",
+        "topic": "Unit 9: In the Grocery (في البقالة) - Weights, measures, food items, and finalizing transactions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical demonstration",
+          "Digital resource usage"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 27-28",
+        "topic": "Unit 10: In the Hospital (في المستشفى) - Parts of the body, describing ailments/pain, and medical appointments.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-play (Doctor-Patient)",
+          "Vocabulary mapping"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "سلامة، فوزي أحمد (2023) سلسلة الفائزين لتعليم العربية للمبتدئين. المستوى الأول والثاني والثالث (بت)",
+      "مصطفى ناصف و سليمان مصطفى (1988) كتاب فهم المسموع ، القاهرة معهد البحوث والدراسات العربية.",
+      "مصطفى ناصف و سليمان مصطفى (بت) العربية أصواتها وحروفها لغير الناطقين بها. الرياض عمادة شؤون المكتبات في جامعة الملك سعود",
+      "صيني ، د. محمود إسماعيل (1983). العربية للناشئين. إسلام آباد: الجامعة الإسلامية العالمية",
+      "الدويش، د. راشد وآخرون (بت) العربية للمبتدئين. المدينة : الجامعة الإسلامية بالمدينة المنورة",
+      "د. فوزان الفوزان (2002). العربية بين يديك. الرياض : مؤسسة الوقف الإسلامي",
+      "الرحمن، د. محمد فضل (2021) المحادثات العربية في الحياة اليومية ( عربي - إنكليزي - بنغالية). داكا رياض برোকাশনি.",
+      "المدني، أبو نعمان (2020) كيف تتعلم العربية ( عربي - بنغالية)",
+      "Dr. Mohammad Anwarul Kabir (2012). Get Going Learn Arabic (تعال نتعلم اللغة العربية). F.L.T.C"
+    ]
+  },
+  {
+    "id": "arabic-8221255",
+    "departmentId": "arabic",
+    "yearId": "2",
+    "code": "8221255",
+    "title": "Arabic Grammar (Nahu)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an advanced understanding of Arabic grammatical structures with emphasis on sentence formation, syntactic rules, and grammatical analysis. Students study verbal and nominal sentences, grammatical cases, objects, vocatives, prepositions, and grammatical followers (Al-Tawabi'). The course develops students' ability to apply Arabic grammar accurately in writing and speech and perform I'rab (syntactic analysis) of classical and modern Arabic texts.",
+    "objectives": [
+      "Master Verbal Sentence Dynamics: To identify and correctly apply the rules of the Faa'il (الفاعل) and the various states of Al-Fi'l al-Mudari (الفعل المضارع), specifically focusing on its nominative (الرفع) and accusative (النصب) cases.",
+      "Construct Nominal Sentences: To develop a firm grasp of the Subject (المبتدأ) and Predicate (الخبر) relationship, ensuring proper agreement and grammatical positioning within a nominal sentence.",
+      "Differentiate Among the Five Objects (المفاعيل الخمسة): To distinguish between the various types of objects - Maf'ul Bihi (المفعول به), Maf'ul Mutlaq (المفعول المطلق), Maf'ul Feehi (المفعول فيه), Maf'ul Lahu (المفعول له), and Maf'ul Ma'ahu (المفعول معه) - and understand their specific roles in adding detail to a sentence.",
+      "Navigate the Rules of Vocative and Prepositions: To accurately utilize Al-Munada (المنادى) for calling or addressing, and to master the usage of Huroof al-Jarr (حروف الجر) and their impact on the following nouns.",
+      "Apply Grammatical Followers: To correctly implement the four main followers - Al-Na't (النعت), Al-Badal (البدل), Al-Tawkid (التوكيد), and Al-'Atf (العطف) - to ensure grammatical harmony and clarity in complex descriptions.",
+      "Syntactic Analysis and Application: To equip students with the ability to perform I'rab (الإعراب) on classical and modern Arabic texts, fostering precision in both written and spoken communication."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Analyze Verbal Sentence Components: Demonstrate a technical understanding of the verbal sentence (Al-Jumlah al-Fi'liyyah) by identifying the Doer (الفاعل) and correctly applying the grammatical rules for the Present Tense Verb (الفعل المضارع) in its nominative (Marfu') and accusative (Mansub) states.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Construct Accurate Nominal Sentences: Construct structurally sound nominal sentences (Al-Jumlah al-Ismiyyah) by applying the rules of agreement and positioning between the Subject (المبتدأ) and the Predicate (الخبر).",
+        "mappedPlos": [
+          "PLO1",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Distinguish Between the Five Objects (Al-Mafa'eel): Categorize and differentiate between the Five Objects (المفاعيل الخمسة), including Maf'ul Bihi, Mutlaq, Feehi, Lahu, and Ma'ahu to clarify the intent, time, place, or reason within Arabic discourse.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO6",
+          "PLO7",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Implement Vocatives and Particles: Employ the rules of the Vocative (المنادى) for addressing individuals and master the application of Prepositions (حروف الجر), ensuring the correct declension (Jarr) of subsequent nouns.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply Grammatical Followers (Al-Tawabi'): Integrate the four Grammatical Followers (التوابع) - Adjectives (Na't), Substitutes (Badal), Emphasis (Tawkid), and Conjunctions ('Atf) - to create nuanced, harmonious, and complex sentence structures.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Execute Syntactic Analysis (I'rab): Perform comprehensive Syntactic Analysis (الإعراب) on classical and modern Arabic texts, demonstrating precision in identifying the grammatical role and vowelization of each word in a sentence.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [
+      "الشرتوني رشيد (1924) مبادئ العربية (4) بيروت المطبعة الكاثوليكية",
+      "الجارم ع.، وأمين، م. (بت) النحو الواضح في قواعد اللغة العربية (ط. 1) القاهرة: دار المعارف."
+    ],
+    "outline": [
+      {
+        "unit": "Week 1-3",
+        "topic": "Verbal Sentence Dynamics: The Doer (الفاعل) and Present Tense (المضارع) in Nominative/Accusative states.",
+        "hours": null,
+        "teachingStrategies": [
+          "Deductive method",
+          "Sentence transformation drills"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 4-6",
+        "topic": "Nominal Sentence Structure: Subject (المبتدأ) and Predicate (الخبر) agreement and types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Sentence building exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 7-11",
+        "topic": "The Five Objects (Part I): Maf'ul Bihi (Object), Mutlaq (Absolute), and Feehi (Adverbials).",
+        "hours": null,
+        "teachingStrategies": [
+          "Text-based analysis",
+          "Contrastive learning"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 12-16",
+        "topic": "The Five Objects (Part II): Maf'ul Lahu (Reason) and Maf'ul Ma'ahu (Accompanying).",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussion",
+          "Translation workshops"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 17-20",
+        "topic": "Particles and Address: The Vocative (المنادى) and Prepositions (حروف الجر).",
+        "hours": null,
+        "teachingStrategies": [
+          "Situational role-play",
+          "Audio-lingual drills"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21-24",
+        "topic": "Grammatical Followers (Al-Tawabi'): Na't (Adjective), Badal (Substitute), Tawkid (Emphasis), and Atf (Conjunction).",
+        "hours": null,
+        "teachingStrategies": [
+          "Analytical reading",
+          "Diagramming complex sentences"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 25-28",
+        "topic": "Syntactic Analysis (I'rab): Comprehensive parsing of classical and modern Arabic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Peer-review parsing"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "حسن ع. (2007). النحو الوافي (ط. 3) القاهرة: دار المعارف.",
+      "نعمة، ف. (2024) ملخص قواعد اللغة العربية الرياض: دار الثقافة الإسلامية.",
+      "الحلواني، م. خ. (2000) الواضح في النحو. بيروت: دار المأمون للتراث",
+      "عبد الحميد، م. م. (1424هـ) التحفة السنية بشرح المقدمة الآجرومية الدوحة: دار الأوقاف والشئون الأسلامية",
+      "ওসমান, সিরাজুদ্দীন। (২০০৩)। হেদায়াতুন্নাহু। ঢাকা: ইসলামিয়া কুতুবখানা।",
+      "সাঈদ, সা. আ.। (২০১২) তাইসিরুন্নাহু ঢাকা: নিউ আশরাফিয়া লাইব্রেরি।"
+    ]
+  },
+  {
+    "id": "arabic-8221257",
+    "departmentId": "arabic",
+    "yearId": "2",
+    "code": "8221257",
+    "title": "History of Arabic Literature (750-1258) AD",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course examines the historical development of Arabic literature during the Abbasid period and the emergence of literary traditions in Islamic Spain and North Africa. It explores major literary movements, cultural influences, prose development, poetic innovations, Maqāmah literature, and contributions of prominent writers and poets such as Al-Jāhiz, Ibn al-Muqaffa, Al-Mutanabbī, Abū Nuwās, Al-Harīrī, Ibn Hazm, and Ibn Zaydūn. Students analyze literary works within their social, political, and intellectual contexts and develop critical understanding of Arabic literary evolution.",
+    "objectives": [
+      "Analyze the Abbasid Literary Transformation: To examine the shift from classical desert-based motifs to urban aesthetics, specifically focusing on the 'New Style' (al-Badi) and the revolt against traditional poetic structures.",
+      "Evaluate Cross-Cultural Influences: To investigate the impact of Persian administrative wisdom and the Shu'ubiyya movement on the development of Arabic prose and courtly literature.",
+      "Assess Masterpieces of Abbasid Prose: To provide a deep understanding of the intellectual contributions of Al-Jahiz and Ibn al-Muqaffa, focusing on their roles in shaping the Adab tradition.",
+      "Critique Prominent Poetic Voices: To evaluate the works of era-defining poets - ranging from the lyrical hedonism of Abu Nawas to the philosophical skepticism of Al-Ma'arri and the grand panegyrics of Al-Mutanabbi.",
+      "Explore the Mechanics of Maqama: To introduce the origin and evolution of rhymed prose (Saj'), analyzing how Al-Hamadhani and Al-Hariri utilized linguistic virtuosity for social satire and narrative innovation.",
+      "Distinguish the 'Western' Arabic Identity: To explore the synthesis of a unique cultural identity in the Islamic West (Al-Maghreb and Al-Andalus) and its departure from the Eastern (Mashriq) literary canon.",
+      "Examine Structural Innovations in the West: To study the 'Strophic Revolution,' focusing on how the Muwashshah and Zajal incorporated local dialects and musicality into formal Arabic poetry.",
+      "Analyze Narrative and Travel Genres: To examine the development of the philosophical allegory through Ibn Tufayl's Hayy ibn Yaqdhan and the emergence of the Rihla (travelogue) as a vital prose genre in North Africa.",
+      "Synthesize the Contributions of Western Canon Figures: To appreciate the refined literary and psychological insights of key figures such as Ibn Hazm, Ibn Zaydun, and Ibn Abd Rabbih within the broader context of Islamic civilization."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Analyze the socio-political factors that led to the Abbasid transition and the subsequent 'Revolt against Classicism.'",
+        "mappedPlos": [
+          "PLO1",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Evaluate the impact of Persian culture and the Shu'ubiyya movement on the evolution of Arabic prose and poetry.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Critically appreciate the works of major Abbasid poets (e.g., Al-Mutanabbi, Abu Nawas) and prose writers (Al-Jahiz, Ibn al-Muqaffa).",
+        "mappedPlos": [
+          "PLO1",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Identify the structural and linguistic characteristics of Maqama literature through the works of Al-Hamadhani and Al-Hariri.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Explain the development of unique Western Arabic forms, including Muwashshah, Zajal, and the Rihla genre.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Synthesize the contributions of North African and Andalusian scholars (Ibn Hazm, Ibn Zaydun) to the broader Arabic literary canon.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [
+      "الفاخوري، حنا. تاريخ الأدب العربي (History of Arabic Literature)"
+    ],
+    "outline": [
+      {
+        "unit": "Week 1-4",
+        "topic": "The Abbasid Transition: Revolt against Classicism, Shu'ubiyya Movement, and the 'New Style' (al-Badi).",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative lectures (Old vs. New style)",
+          "Textual analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 5-8",
+        "topic": "Persian Influence & Great Prose: Analysis of Kalila wa Dimna (Ibn al-Muqaffa) and the works of Al-Jahiz.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive seminars",
+          "Group reading of fables"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 9-12",
+        "topic": "The Golden Age Poets (Part I): Bashar ibn Burd, Abu Nawas (The Wine Songs), and Abu Tammam.",
+        "hours": null,
+        "teachingStrategies": [
+          "Recitation and analysis of poetic meters and imagery"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 13-17",
+        "topic": "The Golden Age Poets (Part II): Al-Mutanabbi (The Panegyrics), Al-Buhturi, and Al-Ma'arri (The Philosopher).",
+        "hours": null,
+        "teachingStrategies": [
+          "Debate on Al-Mutanabbi's ego vs. talent",
+          "Lecture on Ma'arri's pessimism"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 18-21",
+        "topic": "Maqama Literature: The Art of Rhymed Prose. Al-Hamadhani's origins and Al-Hariri's linguistic refinement.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-play of Maqama characters",
+          "Analysis of Saj' (rhymed prose)"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 22-24",
+        "topic": "The Western Tradition (Andalus): The Strophic Revolution (Muwashshah/Zajal) and the Rihla (Ibn Jubayr).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual aids (Andalusian music)",
+          "Map-based travelogue study"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 25-28",
+        "topic": "Masters of the West: Ibn Hazm (The Ring of the Dove), Ibn Zaydun, and Ibn Tufayl (Philosophical Allegory).",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study of Hayy ibn Yaqdhan",
+          "Peer-review of Andalusian love poetry"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Al-Fakhouri, H. (1986). Tarikh al-adab al-arabi. Dar Al-Jeel.",
+      "Al-Zayyat, A. H. (1955). Tarikh al-adab al-arabi. Nahda Misr Press.",
+      "Daif, S. (1992). Tarikh al-adab al-arabi al 'asr al-abbasi I & II. Dar Al-Maaref.",
+      "Farrukh, O. (1981). Tarikh al-adab al-arabi. Dar Al-Ilm Lil-Malayin.",
+      "Ibn Hazm, A. M. (1994). The ring of the dove: A treatise on the art and practice of Arab love (A. J. Arberry, Trans.). Luzac Oriental. (Original work published ca. 1022)",
+      "Ibn Tufayl, A. B. (2009). Hayy ibn yaqdhan: A philosophical tale (L. E. Goodman, Trans.). University of Chicago Press. (Original work published ca. 1160)",
+      "Nicholson, R. A. (1907). Literary history of the Arabs. Cambridge University Press.",
+      "Zaydan, J. (1911). Tarikh al-adab al-lugah al-arabia. Al-Hilal Press.",
+      "আবু বকর, এম. (২০১৪)। আরবি সাহিত্যের ইতিবৃত্ত। মিনা বুক হাউস।",
+      "উদ্দিন, আ. ত. ম. মু. (২০১২)। আরবী সাহিত্যের ইতিহাস। ইসলামিক ফাউন্ডেশন বাংলাদেশ।",
+      "কোরায়শী, গো. সা. (১৯৯১)। আরবী সাহিত্যের সংক্ষিপ্ত ইতিহাস। বাংলা একাডেমি।",
+      "হক, মু. এ. (২০১৩)। আরবি সাহিত্যের ইতিহাস। খোশরোজ কিতাব মহল।",
+      "হোসাইন, সৈ, সা. (২০০৭)। আরবী সাহিত্যের ইতিবৃত্ত। ইসলামিক ফাউন্ডেশন বাংলাদেশ।"
+    ]
+  },
+  {
+    "id": "arabic-8221259",
+    "departmentId": "arabic",
+    "yearId": "2",
+    "code": "8221259",
+    "title": "Islamic Ideology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the fundamental principles of Islamic ideology and its social, political, economic, and ethical frameworks. It explores Islamic concepts including Al-'Ubūdiyyah (servitude), Al-Amānah (trusteeship), social justice, governance, education, Islamic economic principles, and the relationship between religion and modern ideologies. Students critically examine contemporary systems such as capitalism, secularism, Marxism, and nationalism from an Islamic perspective while developing an understanding of balanced spiritual and worldly life.",
+    "objectives": [
+      "Analyze the Foundations of Islamic Social Ethics: Explore the Quranic perspective on gender equality, the sanctity of the family unit, and the philosophical concepts of Al-Ubudiyyah (servitude) and Al-Amanah (trusteeship) as drivers of personal and social accountability.",
+      "Evaluate Islamic Governance and Institutional Frameworks: Examine the mechanisms of an Islamic political system, including the duty of Amr bi-al ma'ruf wa nahy an al-munkar, the consultative nature of Majlis Shura, and the integrated philosophy of the Islamic education system.",
+      "Critique Modern Ideologies through an Islamic Lens: Compare and contrast Islamic principles with contemporary 'isms' such as Capitalism, Secularism, Marxism, and Nationalism to understand the distinctiveness of Islamic integrated governance and its rejection of ethnic or materialist superiorities.",
+      "Explain Islamic Economic Justice: Master the core instruments of Islamic finance and fiscal policy, including Zakat, Ushr, and Kharaj, while understanding the significance of wealth circulation and the role of interest-free banking in modern economic development.",
+      "Synthesize the Concept of Balanced Living: Demonstrate how Islamic ideology maintains an equilibrium between the spiritual and the material, the individual and the state, and reason (Aql) and revelation (Wahy) to ensure the collective well-being (Maslahah) of society."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "The Philosophical and Social Foundations of Islam: Describe the core concepts of Al-Ubudiyyah (servitude) and Al-Amanah (trusteeship), and explain how the Quranic framework defines the roles and rights of individuals (men, women, and citizens) to maintain social stability.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "The Islamic Political and Educational Framework: Analyze the mechanisms of Islamic governance, specifically the role of Majlis Shura (consultation) and the duty of Amr bi-al ma'ruf wa nahy an al-munkar, in fostering a just and moral society.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Islam and Modern Political and Philosophical Ideologies: Evaluate the distinctiveness of Islamic ideology by contrasting its principles with modern 'isms' (such as Secularism, Capitalism, Marxism, and Nationalism), particularly regarding the integration of religion and state.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "The Instruments of Islamic Economic Justice: Assess the significance of the Islamic fiscal system (including Zakat, Ushr, and Kharaj) and the role of interest-free banking in preventing wealth hoarding and promoting equitable economic development.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Synthesize the Principle of Balanced Living (Deen and Dunya): Formulate a comprehensive understanding of how Islamic ideology harmonizes the spiritual and material dimensions of life, balancing reason (Aql) with revelation (Wahy) for the collective welfare (Maslahah) of humanity.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO7",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1-3",
+        "topic": "Foundational Philosophy: Al-Ubudiyyah and Al-Amanah; The balance between spiritual and material life (Deen and Dunya).",
+        "hours": null,
+        "teachingStrategies": [
+          "Conceptual lectures",
+          "Guided reflection on stewardship"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 4-5",
+        "topic": "Gender and Social Dynamics: Position of men and women in the Quran; Rights and duties of husbands and wives.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive seminars",
+          "Case studies on marital rights"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 6-8",
+        "topic": "Civic & Health Framework: Rights of citizens; Universal moral values; Prohibition of drugs/intoxication.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions on civic duties",
+          "Guest lecture on social health"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 9-10",
+        "topic": "Political Engine: Amr bi-al ma'ruf wa nahy an al-munkar; The Islamic Education System (Talab al-Ilm).",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative analysis of education models",
+          "Role-play on social reform"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 11-13",
+        "topic": "Institutional Governance: Majlis Shura (Consultation); Islamic perspectives on leadership and executive checks.",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation on Shura vs. Autocracy"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 14-16",
+        "topic": "Comparative Ideologies I: Islam vs. Capitalism and Marxism/Socialism (Wealth ownership & Interest).",
+        "hours": null,
+        "teachingStrategies": [
+          "Critical reading sessions",
+          "Ideology mapping"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 17-18",
+        "topic": "Comparative Ideologies II: Islam vs. Secularism, Rationalism, and Nationalism (Ummah vs. Nation-state).",
+        "hours": null,
+        "teachingStrategies": [
+          "Dialectical lectures (Aql vs. Wahy)",
+          "Group seminars"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 19-21",
+        "topic": "Economic Fundamentals: Meaning, Nature, and Sources of Islamic Economics; The prohibition of Riba (Interest).",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Textual analysis of economic sources"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 22-24",
+        "topic": "Fiscal Instruments: Zakat, Ushr, Sadaqah, Jizyah, and Kharaj; Significance in wealth circulation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Calculation workshops",
+          "Economic flow-charting"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 25-28",
+        "topic": "Modern Finance & Synthesis: Role of Islamic Banks; Murabahah, Mudharabah, and Musharakah; Final Course Synthesis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Industry case studies (Islamic Banking)",
+          "Summary panel discussion"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Abu Yusuf, Y. I. (1979). Kitab al-kharaj (I. Abbas, Ed.). Dar al-Shuruq.",
+      "Abu Zahra, M. (2004). Al-mujtama' al-insani fi zil al-islam. Dar al-Fikr al-Arabi.",
+      "Ahmed, A. S. (2003). Islam under siege: Living dangerously in a post-honor world. Polity Press.",
+      "Al-Ghazali, A. H. (2004). Ihyā' 'ulum al-dīn. Dar al-Ma'rifah.",
+      "Ali, S. A. (1922). The spirit of Islam: A history of the evolution and ideals of Islam, with a life of the Prophet. Christopher's.",
+      "Al-Qaradawi, Y. (1995). Mushkilat al-faqr wa kayfa aalajaha al-islam. Maktabah Wahba.",
+      "Al-Sadr, M. B. (1987). Iqtisādunā. Dar al-Ta'aruf lil-Matbu'at.",
+      "Chapra, M. U. (1992). Islam and the economic challenge. The Islamic Foundation.",
+      "Dehlawi, S. W. (2005). Hujjat Allah al-baligha (S. S. al-Nadwi, Ed.). Dar al-Jeel.",
+      "Kamali, M. H. (2002). Freedom, equality and justice in Islam. International Institute of Islamic Thought (IIIT).",
+      "Qutb, S. (1993). Al-adala al-ijtima'iyya fi al-islam. Dar al-Shuruq.",
+      "Siddiqi, M. N. (2004). Riba, bank interest and the rationale of its prohibition. Islamic Development Bank.",
+      "আল-গাজালি, এ. এইচ. (২০০২)। এহয়াউ উলুমিদ্দিন (এম. এ. রহিম, অনূ.)। খাইরুন প্রকাশনী।",
+      "চাপড়া, এম. ইউ. (২০১৩)। ইসলামি ব্যাংক ও অর্থব্যবস্থার রূপরেখা (আ. ন. ম. রশীদ আহমাদ, অনূ.)। আধুনিক প্রকাশনী।",
+      "মওদুদী, এস. এ. এ. (২০১৪)। ইসলামী রাষ্ট্র ও সংবিধান (আব্দুল মান্নান তালিব, অনূ.)। আধুনিক প্রকাশনী।",
+      "রহীম, এম. এ. (২০১৪)। ইসলামের অর্থনীতি। খায়রুন প্রকাশনী।"
+    ]
+  },
+  {
+    "id": "arabic-8221959",
+    "departmentId": "arabic",
+    "yearId": "2",
+    "code": "8221959",
+    "title": "Political Organization and the Political System of UK and USA",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "The course provides a concise understanding of political organization, constitutional principles, forms of government, and major organs of government. It examines democracy, dictatorship, parliamentary, presidential, unitary, and federal systems, along with the separation of powers, political parties, pressure groups, and public opinion. Special emphasis is placed on the political systems of the United Kingdom and the United States, including their constitutions, legislatures, executives, judiciaries, electoral systems, and party structures, enabling students to develop a comparative understanding of their institutional frameworks and functioning.",
+    "objectives": [
+      "Develop a fundamental understanding of the concepts, significance, classification, and principles of constitutions and constitutional systems.",
+      "Explain and analyze different forms of government, including democracy, dictatorship, parliamentary, presidential, unitary, and federal systems.",
+      "Understand the theory of separation of powers and analyze the roles and functions of major organs of government, including the legislature, executive, judiciary, and electorate.",
+      "Develop knowledge of political behavior by examining the roles of political parties, pressure groups, and public opinion in political systems.",
+      "Analyze the constitutional structures, institutions, and operational mechanisms of the British political system, including the monarchy, Parliament, Prime Minister, Cabinet, and party system.",
+      "Analyze the constitutional framework and institutional features of the American political system, including checks and balances, the President, Congress, judiciary, and political parties.",
+      "Develop comparative analysis, critical thinking, communication, and teamwork skills through discussions, debates, presentations, and comparative studies of political systems."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the meaning, significance, classification, methods of establishing constitutions, and the requisites of a good constitution.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and analyze the major forms of government, including democracy, dictatorship, parliamentary, presidential, unitary, and federal systems.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze the meaning, significance, and working of the theory of separation of powers and the roles of the major organs of government.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain and analyze political behavior with reference to political parties, pressure groups, and public opinion.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze the nature, features, sources, and functioning of the British political system, including conventions, monarchy, Parliament, the Prime Minister, Cabinet, and party system.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO6",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze the nature and features of the American political system, including the Constitution, checks and balances, President, Congress, Judiciary, and political parties.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO6",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Demonstrate critical thinking, comparative analysis, effective communication, and teamwork through discussion, debate, presentations, and comparative study of the political systems of the UK and USA.",
+        "mappedPlos": [
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-4",
+        "topic": "Constitution: Meaning and Classification, significance, Methods of Establishing Constitution, Requisites of a good Constitution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "group discussion",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5-8",
+        "topic": "Forms of Government: The Concept of Traditional and Modern Forms, Democracy, Dictatorship, Parliamentary, Unitary and Presidential, Federal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "comparative discussion",
+          "group work",
+          "case study"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Weeks 9-11",
+        "topic": "Theory of Separation of Power: Meaning, Significance and Working.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "conceptual discussion",
+          "diagrammatic presentation",
+          "case analysis"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 12-15",
+        "topic": "Organs of Government: Executive, Legislature, Judiciary and Electorate.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "institutional analysis",
+          "group discussion",
+          "case study"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Weeks 16-18",
+        "topic": "Political Behavior: Political Parties, Pressure Groups and Public Opinion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "group discussion",
+          "debate",
+          "role play",
+          "case study"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Weeks 19-23",
+        "topic": "British Political System: Nature, Features and Sources of the Constitution, Conventions, Monarchy, Parliament, The Prime Minister and the Cabinet, Party System.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "institutional analysis",
+          "case study",
+          "group discussion",
+          "debate"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Weeks 24-28",
+        "topic": "American Political System: Nature and Features of the Constitution, The System of Checks and Balances, The President and Congress, Judiciary and Political Parties.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "constitutional analysis",
+          "case study",
+          "group discussion",
+          "comparative learning"
+        ],
+        "clos": [
+          "CLO6",
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "MacIver, R. M. (1960). The web of government (7th ed.). Macmillan.",
+      "Strong, C. F. (1952). Modern political constitutions: An introduction to the comparative study of their history and existing form (4th ed.). Sidgwick & Jackson.",
+      "Wheare, K. C. (1963). Federal government (4th ed.). Oxford University Press.",
+      "Wheare, K. C. (1966). Modern constitutions (2nd ed.). Oxford University Press.",
+      "Willoughby, W. F. (1936). The government of modern states (2nd rev. ed.). D. Appleton-Century Company.",
+      "রহমান, ম. ম. (1991). রাষ্ট্রীয় সংগঠনের রূপরেখা, রাজশাহী বুকস প্যাভিলিয়ন।",
+      "ভূঁইয়া, ও. (n.d.). রাষ্ট্রবিজ্ঞান।",
+      "নাথ, বিপুল রঞ্জন. (n.d.). রাষ্ট্রীয় সংগঠন।",
+      "ঘোষ, নির্মল কান্তি. (n.d.). আধুনিক রাষ্ট্রবিজ্ঞানের ভূমিকা।"
+    ]
+  },
+  {
+    "id": "arabic-8221262",
+    "departmentId": "arabic",
+    "yearId": "2",
+    "code": "8221262",
+    "title": "Viva-voce (Arabic)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva Voce is a comprehensive oral examination designed to evaluate students' overall academic achievement, subject knowledge, communication skills, and professional readiness acquired during the Arabic program. Conducted after the completion of written examinations, this course provides students with an opportunity to demonstrate their understanding of Arabic language, literature, grammar, Islamic heritage, culture, and related academic areas. The examination also assesses students' ability to explain Arabic texts, analyze literary works, apply grammatical knowledge, discuss historical and cultural aspects, and communicate effectively in academic and professional settings.",
+    "objectives": [
+      "Evaluate students' knowledge of major areas of Arabic language, literature, grammar, and culture through oral examination.",
+      "Assess students' ability to explain Arabic texts, concepts, theories, and literary contributions.",
+      "Develop effective oral communication, presentation skills, and confidence among students.",
+      "Evaluate students' analytical thinking and ability to answer academic questions related to Arabic studies.",
+      "Assess students' understanding of Arabic literary heritage, Islamic culture, history, and civilization.",
+      "Prepare students for higher studies, research, teaching, translation, and professional opportunities related to Arabic language and literature."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate comprehensive knowledge of Arabic language, literature, grammar, Islamic heritage, and cultural studies.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and analyze important concepts, texts, authors, and literary contributions of Arabic studies.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Communicate academic ideas effectively and confidently through oral presentation.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze and respond critically to questions related to Arabic grammar, poetry, prose, literature, translation, and cultural studies.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate professional attitude, confidence, ethical values, and academic responsibility.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Show readiness for higher education, research, teaching, translation, and career development in Arabic-related fields.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "arabic-8221171",
+    "departmentId": "arabic",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "arabic-8226601",
+    "departmentId": "arabic",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "arabic-8226602",
+    "departmentId": "arabic",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

@@ -1,0 +1,2923 @@
+[
+  {
+    "id": "botany-8223051",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8223051",
+    "title": "Higher Cryptogams",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course delivers a comprehensive exploration of non-vascular and early vascular land plants, focusing on the evolutionary biology, comparative anatomy, systematics, and ecological functions of Bryophytes and Pteridophytes. Students examine key structural adaptations and developmental life cycles across representative lineages, tracing pivotal transitions in terrestrial plant evolution such as the alternation of generations, stelar differentiation, heterospory, and the evolutionary origins of the seed habit. Supported by paleobotanical evidence, modern phylogenetic frameworks, and practical laboratory investigations, the curriculum emphasizes both the pioneering roles of cryptogams in terrestrial ecosystems and their applied significance in bio-fertilization, bioremediation, and soil conservation.",
+    "objectives": [
+      "This course provides a comprehensive structural, evolutionary, and ecological analysis of Bryophytes and Pteridophytes.",
+      "It aims to develop a deep foundational understanding of morphology, complex tissue systems, reproductive lineages, stelar evolution, heterospory, the evolution of the seed habit, and the paleobotanical significance of fossil cryptogams."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Classify the living and fossil lineages of Bryophytes and Pteridophytes by using modern taxonomic and phylogenetic frameworks.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the structural variations, life histories, internal anatomy, and reproductive mechanisms of Bryophytes and Pteridophytes.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-4",
+          "PLO-5",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate core evolutionary milestones, including the alternation of generations, progressive stelar advancement, heterospory, and the origin of seed habits.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-3"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Examine the fossil records of ancient land plants and interpret paleobotanical evidence regarding the origin of early vascular systems.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Appraise the ecological significance, environmental adaptations, and diverse spore dispersal strategies of higher cryptogams in pioneering ecosystems.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Asses and implicate the economic and biotechnological applications of cryptogams, such as biofertilizers (Azolla) and soil conservation systems, demonstrating awareness of sustainability.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-5",
+          "PLO-7",
+          "PLO-12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Part A: 1. Introduction and Classification (Weeks 1-3)",
+        "topic": "General characters and classification of Bryophytes; range of structures in relation to habit, habitat and distribution; alternation of generations in Bryophytes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Multimedia projector",
+          "Participatory question-answer"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Part A: 2. Group Profiles and Phylogeny (Weeks 4-6)",
+        "topic": "Habit, habitat, distribution, external and internal features, growth, reproduction, spore dispersal mechanism, ecology, importance and phylogeny of the following groups: (i) Hepaticeae, (ii) Anthocerotae and (iii) Musci.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia projector",
+          "Visual Slide Analysis",
+          "Laboratory-linked Lectures"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Part A: 3. Type Studies and Life Histories (Weeks 7-10)",
+        "topic": "Life histories, morphology, anatomy, and reproduction timelines of: (a) Sphaerocarpales - Sphaerocarpus, (b) Marchantiales - Riccia and Marchantia, (c) Jungermanniales - Pellia and Porella, (d) Anthocerotales - Anthoceros, (e) Sphagnobrya - Sphagnum.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Multimedia projector",
+          "Illustrative Lectures",
+          "Visual Slide Analysis"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Part A: 4. Fossil Bryophytes and Origins (Weeks 11-12)",
+        "topic": "Geological records of ancient bryophytes; classical theories regarding origin; evolutionary pathways to land plants, Evolution of gametophyte and sporophyte among bryophytes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group Presentations",
+          "Historical Case Studies",
+          "Multimedia projector"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Part A: 5. Ecology, Dispersal and Economy (Weeks 13-14)",
+        "topic": "Spore dispersal mechanisms and anatomy; ecological roles in pioneering ecosystems; structural soil preservation; economic uses of Bryophytes (Household, Horticultural, Pharmaceutical, Construction, Decorative, Ecological Services, and Bioindicator and Bioremediation).",
+        "hours": null,
+        "teachingStrategies": [
+          "Field-based Discussions",
+          "Lectures",
+          "Multimedia projector",
+          "Guided Discovery Inquiry"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Part B: 1. Vascular Cryptogams Introduction (Weeks 15-16)",
+        "topic": "General characters and classification of Pteridophytes; Origin and evolution of Pteridophytes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with Multimedia",
+          "Virtual Specimen Spotting",
+          "Participatory question-answer"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Part B: 2. Stele Evolution Mechanics (Weeks 17-18)",
+        "topic": "Types of stele and their evolution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Multimedia projector",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Part B: 3. Primitive Group Assessments (Weeks 19-21)",
+        "topic": "Morphology, anatomy, reproduction, and economic status of Psilophyta, Lepidophyta (Heterospory vs. Homospory Focus), and Calamophyta.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative Group Lectures",
+          "Multimedia projector",
+          "Macro-photography Analysis"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Part B: 4. Advanced Pterophyta Profiles (Weeks 22-24)",
+        "topic": "Habit, habitat, distribution, external and internal features, reproduction, ecological and economic importance and phylogeny of: 1. Psilophyta: Psilotales; 2. Lepidophyta: Lycopodiales and Selaginellales (with reference to heterospory and seed habit); 3. Calamophyta: Equisetales; 4. Pterophyta: (a) Definition of Eu- and Leptosporangiatae and development of Eu- and Leptosporangiate sporangia, (b) Eusporangiatae: Ophioglossales, (c) Leptosporangiatae: (i) Filicales - Osmundaceae, Polypodiaceae and Parkeriaceae, (ii) Marsileales and (iii) Salviniales.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Multimedia projector",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Part B: 5. Comprehensive Type Studies (Weeks 25-28)",
+        "topic": "Life cycles, vegetative structures, and reproductive organs of: (i) Psilopsida - Psilotum, (ii) Eligulopsida - Lycopodium and Selaginella, (iii) Calamopsida - Equisetum, (iv) Eusporangiopsida - Ophioglossum, (v) Protoleptosporangiopsida - Osmunda, (vi) Leptosporangiopsida - Pteris, Marsilea and Azolla. Spore dispersal mechanisms in Pteridophyta. Economic importance of Pteridophytes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussion",
+          "Lecture with Multimedia"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bapna, K. R., & Kachroo, P. (2000). Hepaticology in India (Vols. 1-2). Himangshu Publications. Udaipur, Delhi.",
+      "Emes, A. J. (1964). Morphology of vascular plants. Tata McGraw-Hill Publishing Co., Ltd. Bombay.",
+      "Parihar, N. S. (1956). An introduction to Embryophyta (Vols. 1-2). Central Book Depot, Allahabad.",
+      "Rashid, A. (1976). An introduction to Pteridophyta. Vikas Publishing House Pvt. Ltd. New Delhi.",
+      "Smith, G. M. (1938). Crytogamic Botany Vol. II. Bryophytes and pteridophytes. Mc Graw Hill Book Company, London.",
+      "Smith, G. M. (1955). Cryptogamic Botany (Vols. 1-2). McGraw-Hill Book Company Inc, London.",
+      "Vashista, P. C. (1993). Botany for Degree students: Pteridophyta. S. Chand and Company Ltd. New Delhi.",
+      "Watson, E. V. (1974). The structure and life of bryophytes. B.I. Publications, Bombay-Calcutta-Delhi-Madras."
+    ]
+  },
+  {
+    "id": "botany-8223053",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8223053",
+    "title": "Gymnosperm and Palaeobotany, Palynology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive overview of the diversity, structural biology, and evolutionary dynamics of seed-bearing and extinct plant lineages, seamlessly integrating Gymnosperms, Palaeobotany, and Palynology. Students will examine the morphology, anatomy, life cycles, and phytogeographic distribution of living gymnosperms with special reference to taxa in Bangladesh - while tracing the structural transitions connecting advanced pteridophytes to modern seed plants. The paleobotanical component investigates fossil types, preservation processes, geological time scales, and benchmark fossil lineages (such as Lepidodendron, Calamites, and Lyginopteris), highlighting the practical application of fossil floras in stratigraphic correlation and fossil fuel exploration. Concurrently, the course explores foundational and applied palynology, covering sporoderm stratification, NPC classification, and microsporogenesis, alongside applied domains such as melissopalynology (honey purity profiling), aeropalynology (allergen monitoring), paleopalynology, and forensic palynology.",
+    "objectives": [
+      "This course introduces the classification, distinguishing characteristics, morphology, anatomy, reproduction, life cycles, and economic importance of gymnosperms, with emphasis on Cycas, Pinus, Ginkgo and Gnetum.",
+      "It also covers the fundamentals of palaeobotany, including fossil types, fossilization processes, the geological time scale, fossil age determination, representative fossil plants, and the significance of fossils in understanding plant evolution and their applications in geology and fuel exploration."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Describe the foundational traits, life cycles, and phytogeographic distribution patterns of living gymnosperms, focusing on key resources within Bangladesh.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Assess the evolutionary transitions and structural affinities linking advanced Pteridophytes to Gymnosperms and primitive Angiosperms.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Interpret paleobotanical indices, fossilization pathways, and the morphological reconstructions of benchmark fossil plant lineages across the Geological Time Scale.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze pollen wall stratification, microsporogenesis phases, and palynomorph morphology by applying the standard NPC classification system.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply palynological metrics in melissopalynology and aeropalynology to map honey purity calendars and forecast seasonal atmospheric allergy risks.",
+        "mappedPlos": [
+          "PLO-5",
+          "PLO-6",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Investigate the role of paleopalynology and pharmacopalynology in stratigraphic microfossil correlation, energy basin monitoring, and forensic crop profiling.",
+        "mappedPlos": [
+          "PLO-4",
+          "PLO-7",
+          "PLO-12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Part A: 1. Introduction and general characteristics (Weeks 1-3)",
+        "topic": "Introduction and general characteristics of Gymnosperms, Classification of Gymnosperms, Classification of Sporne (1965), Coulter and Chamberlain (1917), Economic importance of Gymnosperms, and phytogeography of gymnosperms with emphasis on Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Multimedia projector",
+          "Participatory question-answer",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Part A: 2. Evolutionary Transitions (Weeks 4-5)",
+        "topic": "Evolutionary relationships between pteridophytes, gymnosperms, and advanced angiosperms.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Multimedia projector",
+          "Online resources and Video documentation"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Part A: 3. Characteristics and Evolution of Major Gymnosperm Groups (Weeks 6-9)",
+        "topic": "General Features and Evolution of Groups: Cycadales, Ginkgoales, Coniferales, Cordaitales, and Gnetales. Morphology, anatomy, reproduction, life cycle, and comparative study of Cycas, Pinus, and Gnetum. Primitive, advanced and relative characters of different gymnosperm genera.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Multimedia projector",
+          "Participatory question-answer",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Part A: 4. Palaeobotany & Fossilization (Weeks 10-12)",
+        "topic": "Definition and scope of Palaeobotany, Types of fossils and fossilization process. Fossil types, fossilization processes, Determining the age of fossils. Applied aspects of Paleobotany - exploration of fossil fuels. Outline of different Paleogeological era, period and epoch with mentioning characteristic flora and its events, Gondwana flora of India and application of paleobotany (oil and coal).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Multimedia projector",
+          "Participatory question-answer",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Part A: 5. Fossil Taxa Evaluation and Geological time scale (Weeks 13-14)",
+        "topic": "Study of Fossil Pteridophytes: Lepidodendron and Calamites. Study of Fossil Gymnosperms: Cycadofilicales - Lyginopteris; Bennettitales - Cycadeoidea, Williamsonia. Geological time scale of the earth, Appearance and extinction of life forms in different geological periods. Major Evolutionary Trends in Fossil Records.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Multimedia projector",
+          "Participatory question-answer",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Part B: 1. Palynomorphology Basics (Weeks 15-18)",
+        "topic": "Historical review, fundamentals, branches, scope and application. Palynomorphology, Pollen grain-wall, development, character, morphology (primary, secondary and tertiary characters), sporoderm stratification, NPC-system, evolutionary aspect of pollen and spores, palynotaxonomical aspects, pollen flora.",
+        "hours": null,
+        "teachingStrategies": [
+          "Technical lectures",
+          "microscopic observation",
+          "laboratory exercises",
+          "Multimedia projector"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Part B: 2. Melissopalynology (Weeks 19-21)",
+        "topic": "Bee and bee foraging, Pollen load, Honey pollen analysis, Floral source identification, and apicultural calendar Preparation, Marker pollen, Bee flora - importance and management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case studies",
+          "laboratory analysis",
+          "group activities",
+          "Multimedia projector"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Part B: 3. Aeropalynology & Health (Weeks 22-24)",
+        "topic": "Principles of aeropalynology, pollen productivity and release mechanisms, buoyancy, frequency, dissemination, distribution and dispersion of pollen, pollen as atmospheric pollutants and their impacts, scope and importance, airborne pollen monitoring and sampling techniques, pollen traps, environmental factors influencing pollen dispersion, allergenic pollen forecasting, and public health applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field demonstrations",
+          "laboratory practice",
+          "data interpretation",
+          "Multimedia projector"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Part B: 4. Paleopalynology Exploration (Weeks 25-26)",
+        "topic": "Principles, microfossils, reconstruction of vegetation; relation with archaeology and palaeobotany, tracing of pollen in geological era, scope and importance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Research article review",
+          "data analysis",
+          "problem-based learning",
+          "Multimedia projector"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Part B: 5. Pharmacopalynology and Biogenic palynology (Weeks 27-28)",
+        "topic": "Pollen nutrition and health, allergenic and forensic applications, scope and importance, pollen as biological material, and applications in agriculture, horticulture, and plant improvement.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "group discussion",
+          "literature review",
+          "Multimedia projector"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Arnold, C. A. (1977). An introduction to palaeobotany. Tata McGraw Hill Pub. House Co., New Delhi.",
+      "Biswas, C., & Johri, B. M. (1997). The gymnosperms. Norasa Pub. House, New Delhi.",
+      "Coulter, J. M., & Chamberlain, C. J. (1964). Morphology of gymnosperms. Central Book Depot, Allahabad, India.",
+      "Mukherji, H. (1997). Plant groups. New Central Book Agency, Ltd. Calcutta.",
+      "Parihar, N. S. (1955). An introduction to Embryophyta (Vols. 1-2). Central Book Depot, Allahabad.",
+      "Sharma, O. P. (1980). Gymnosperms: A treatise. Progati Prakashan, Meerut, India.",
+      "Smith, G. M. (1955). Cryptogamic botany (Vol. 2: Bryophyta and Pteridophyta). McGraw Hill Co. London.",
+      "Vashishta, P. C. (1994). Botany for degree students (Vol. 5: Gymnosperms). S. Chand and Co. Ltd. Ramnagar, New Delhi.",
+      "রায়, কুমার, পাল, নিকুঞ্জ কুমার এবং পাশা, মোস্তফা কামাল। (১৯৯৫)। অপুষ্পক উদ্ভিদ বিজ্ঞান (খণ্ড ২)। বাংলা একাডেমি।",
+      "Bhattacharya, K., Majumder, M. R., & Bhattacharya, S. G. (2008). An introduction to palynology. New Central Book Agency, New Delhi, India.",
+      "Erdtman, G. (1952). Pollen morphology and plant taxonomy. Waltham, MA, USA.",
+      "Erdtman, G. (1954). An introduction to pollen analysis. Waltham, MA, USA.",
+      "Faegri, K., & Iversen, J. (1990). A textbook of modern pollen analysis. Copenhagen, Denmark.",
+      "Knox, R. B. (1979). Pollen and allergy. Edward Arnold, London, UK.",
+      "Nair, P. K. K. (1985). Essentials of palynology. Asia Publishing House, New Delhi, India.",
+      "Saxena, M. R. (1993). Palynology: A treatise. Oxford & IBH Publishing, New Delhi, India.",
+      "Shivanna, K. R. (2005). Pollen biology and biotechnology. Oxford & IBH Publishing Company, New Delhi, India.",
+      "Shukla, A. K., Vijoyraghavan, M. R., & Choudhury, B. (1998). Biology of pollen. A.P.H. Publishing Corporation, New Delhi, India.",
+      "পাশা, এম. কে. (২০০৮)। পরাগরেণু বিজ্ঞান। বাংলা একাডেমি, ঢাকা।"
+    ]
+  },
+  {
+    "id": "botany-8223055",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8223055",
+    "title": "Taxonomy of Angiosperms",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the fundamental principles, modern concepts, and practical applications of angiosperm taxonomy and plant diversity. Students will explore the morphology, classification systems, and evolutionary relationships of flowering plants, alongside standard plant naming conventions under the International Code of Nomenclature (ICN). The curriculum covers key diagnostic features and economic importance of major dicotyledonous and monocotyledonous families, modern taxonomic approaches such as chemotaxonomy, cytotaxonomy, and biosystematics and essential hands-on skills in herbarium curation, field specimen collection, and plant identification for biodiversity conservation.",
+    "objectives": [
+      "This course provides an understanding of plant diversity identification, description, nomenclature, classification, affinities, geographical distribution, habit characteristics, and economic importance of flowering plants.",
+      "It covers the principles and modern approaches of taxonomy, taxonomic characters, evolutionary relationships, herbarium and botanical garden development, and the classification and significance of important angiosperm families with emphasis on plant identification, conservation, and sustainable utilization."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Apply the rules, exceptions, and recommendations of the International Code of Nomenclature (ICN) to resolve complex plant naming problems.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Compare major historical and modern plant classification frameworks (Bentham & Hooker, Engler & Prantl, Hutchinson) to trace taxonomic history.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate plant systematically by integrating modern sub-disciplinary tools, including chemotaxonomy, cytotaxonomy, biosystematics, and numerical dendrogram construction.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-4",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Differentiate the diagnostic vegetative, floral, and evolutionary traits of major Magnoliopsida (Dicot) and Liliopsida (Monocot) plant families.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Execute standard herbarium curation procedures, field sampling methods, and systematic plant preservation techniques.",
+        "mappedPlos": [
+          "PLO-5",
+          "PLO-9"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Appraise regional plant resources and national flora distribution profiles to formulate actionable local conservation designs and economic sustainability strategies.",
+        "mappedPlos": [
+          "PLO-6",
+          "PLO-7",
+          "PLO-12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1. Angiosperm Morphology (Weeks 1-3)",
+        "topic": "Morphological concepts and terminology; taxonomic significance of vegetative and reproductive structures; root, stem, and leaf morphology; inflorescence types including cyathium, hypanthodium, verticillaster, and panicle; flower morphology; fruit and seed morphology; and morphological adaptations and applications in plant identification and ecology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Multimedia projector",
+          "Participatory question-answer",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "2. Principles of Taxonomy (Weeks 4-5)",
+        "topic": "Angiosperms: General and key characters. Relationships of Angiosperms: Guiding principles of Angiosperm's relationships; relationships of Angiosperms with other groups and relationships within Angiosperms: molecular phylogeny of Angiosperms. Definition, scope, basic components, principles and units of classification, taxonomic hierarchy, aims and objectives of plant taxonomy. Origin and phylogeny of Magnoliopsida and Liliopsida.",
+        "hours": null,
+        "teachingStrategies": [
+          "Introductory lectures",
+          "structural framework overview"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3. Systems of Classification (Weeks 6-9)",
+        "topic": "Pre-Darwinian and post-Darwinian classification systems; comparison among the contemporary systems of classifications. Natural: Bentham and Hooker (detailed account), Phylogenetic classification: Engler and Prantl's System, Bessey's System, Hutchinson's System, Angiosperm phylogeny group system.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Multimedia projector",
+          "Participatory question-answer"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4. Nomenclature (Weeks 10-12)",
+        "topic": "International Codes of Nomenclature (ICN/ICBN, BAP/IAPT, ICNCP); binomial nomenclature, author citation, valid publication, priority, name conservation and changes; nomenclatural principles, provisions, and taxonomic characters. Taxonomic Characters: Different types and neglected morphological characters.",
+        "hours": null,
+        "teachingStrategies": [
+          "Nomenclatural problem solving",
+          "case-study workshops",
+          "Multimedia projector"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "5. Herbarium Curation (Weeks 13-15)",
+        "topic": "Herbarium and its importance, Functions of herbaria; field collection, specimen preservation, pressing, poisoning, mounting, herbarium techniques, major herbaria, National herbarium of Bangladesh and important herbaria of the world.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical curation demonstrations",
+          "fieldwork",
+          "Multimedia projector"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "6. Advanced Sub-disciplines of Taxonomy (Weeks 16-18)",
+        "topic": "Good and bad characters, exomorphic and endomorphic characters, taxonomic and diagnostic characters, Primary and secondary metabolites, semantides in taxonomy, Chromosomal characters used in taxonomy and their significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Multimedia projector",
+          "Participatory question-answer"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "7. Biosystematics Concepts (Weeks 19-20)",
+        "topic": "Population systematics; ecotypes, ecospecies, and coenospecies; biosystematics categories; principles, analysis, and construction of dendrograms; and experimental approaches to natural population studies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Research paper review",
+          "group case analysis",
+          "Multimedia projector"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "8. Diagnostic Characters and Phylogeny of Angiosperm Families - Magnoliopsida (Dicots) (Weeks 21-25)",
+        "topic": "Vegetative and floral characteristics, floral formula, floral diagrams, classification, and economic importance of selected dicot families: Magnoliaceae, Nymphaeaceae, Tiliaceae, Rubiaceae, Lamiaceae, Euphorbiaceae, Polygonaceae, Acanthaceae, Moraceae, Cucurbitaceae, Asclepiadaceae, Apocynaceae and Asteraceae.",
+        "hours": null,
+        "teachingStrategies": [
+          "Flower dissection",
+          "family description workshops",
+          "specimen observation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "9. Diagnostic Characters and Phylogeny of Angiosperm Families - Liliopsida (Monocots) (Weeks 26-28)",
+        "topic": "Vegetative and floral characteristics, floral formula, floral diagrams, classification, and economic importance of selected monocot families: Typhaceae, Arecaceae, Liliaceae, Poaceae, Cyperaceae and Orchidaceae.",
+        "hours": null,
+        "teachingStrategies": [
+          "Floral formula exercises",
+          "spikelet sorting",
+          "specimen study"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Cronquist, A. (1968). The evolution and classification of flowering plants. Houghton Mifflin Company, Boston, MA, USA.",
+      "Davis, P. H., & Heywood, V. H. (1963). Principles of angiosperm taxonomy. Oliver & Boyd, Edinburgh and London, UK.",
+      "Lawrence, G. H. M. (1951). Taxonomy of vascular plants. The Macmillan Company, New York, NY, USA.",
+      "McNeill, J., Barrie, F. R., Buck, W. R., Demoulin, V., Greuter, W., Hawksworth, D. L., Herendeen, P. S., Knapp, S., Marhold, K., Prado, J., Prud'homme van Reine, W. F., Smith, G. F., Wiersema, J. H., & Turland, N. J. (Eds.). (2012). International Code of Nomenclature for algae, fungi, and plants (Melbourne Code): Adopted by the Eighteenth International Botanical Congress Melbourne, Australia, July 2011. Koeltz Scientific Books, Königstein, Germany.",
+      "Radford, A. E. (1974). Vascular plant systematics. Harper & Row Publishers, New York, NY, USA.",
+      "Sharma, O.P. (2004). Plant Taxonomy. Tata McGraw Hill Publishing Co. Ltd. New Delhi.",
+      "Singh, G. (2004). Plant systematics: Theory and practice (2nd ed.). Oxford & IBH Publishing Company, New Delhi, India.",
+      "Stace, C. A. (1989). Plant taxonomy and biosystematics (2nd ed.). Edward Arnold, London, UK.",
+      "হাসান, এম. এ. এবং এম. কে. আলম. (১৯৯৭), উদ্ভিদ শ্রেণীবিন্যাস তত্ত্ব (৩য় সংস্করণ), হাসান বুক হাউস, ঢাকা।"
+    ]
+  },
+  {
+    "id": "botany-8223056",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8223056",
+    "title": "Practical-II (Higher Cryptogams, Gymnosperm and Palaeobotany, Palynology, Taxonomy of Angiosperms)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 12,
+    "orientation": "Practical",
+    "description": "This practical course provides hands-on laboratory and field-based training in the study, identification, and documentation of higher cryptogams, gymnosperms, fossil plants, palynomorphs, and flowering plants. Students develop essential laboratory competencies - including fresh tissue sectioning, differential staining, temporary and permanent slide mounting, microscopic palynological analysis (using acetolysis and honey pollen tracking), and floral dissection for family- and genus-level identification. Additionally, the course emphasizes core botanical field techniques such as plant collection, archival pressing and chemical poisoning, herbarium curation, and ecological survey reporting, preparing learners for biodiversity monitoring and advanced botanical research.",
+    "objectives": [
+      "This practical course develops skills in the collection, observation, identification, classification, and documentation of higher cryptogams, gymnosperms, fossil plants, pollen, and angiosperms using laboratory and field techniques.",
+      "It emphasizes herbarium preparation, pollen analysis, scientific documentation, field investigation, and taxonomic identification to support botanical research, biodiversity conservation, and professional practice."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Prepare high-quality microscopic slide mounts, performing precise free-hand tissue slicing and selective staining of cryptogamic and gymnosperm structures.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Identify diagnostic anatomical configurations, including stelar networks, coralloid anomalies, anomalous thickness, and fossil casts through visual observation.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Isolate and calculate pollen metrics using microscopic micro-maceration and acetolysis approaches for honey tracking and air-trap studies.",
+        "mappedPlos": [
+          "PLO-4",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Dissect complex angiosperm flower organs, constructing precise floral formulas and diagnostic floral diagrams to track specimens to their family and genus levels.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-3"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate professional technical skills in plant field-pressing, chemical poisoning, standard archival mounting, and herbarium cataloging.",
+        "mappedPlos": [
+          "PLO-5",
+          "PLO-9"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Maintain structured, professional-grade laboratory notebooks, specimen field logs, and excursion portfolios according to formal scientific standards.",
+        "mappedPlos": [
+          "PLO-10",
+          "PLO-12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Part I: Bryophyta (15 Marks)",
+        "topic": "Study, identification, and description of Riccia, Marchantia, Plagiochasma, Dumortiera, Pellia, Porella, Lejeunea, and Anthoceros up to genus; demonstration and recognition of Riccia fluitans, Ricciocarpus natans, Sphagnum, Physcomitrium, Fissidens, and Taxithelium.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory observation",
+          "specimen demonstration",
+          "microscopic study",
+          "guided identification"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Part I: Pteridophyta (15 Marks)",
+        "topic": "The following members are to be studied and identified up to the genus: Lycopodium, Selaginella, Equisetum, Ophioglossum, Osmunda, Lygodium, Nephrodium, Pteris, Marsilea, and Ceratopteris. The following members are to be demonstrated in the practical classes: Psilotum, Isoetes, Salvinia, and Niphobolus.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory microscopic observation",
+          "specimen comparison"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Part I: Gymnosperms & Palaeobotany (8 Marks)",
+        "topic": "Study of museum and fossil specimens: dissection, mounting, description, drawing, and identification of Cycas and Pinus; and examination of representative fossil plants.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory dissection",
+          "museum study",
+          "drawing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Part I: Collections & Practical Notebook (12 Marks)",
+        "topic": "Collection and preservation of bryophyte and pteridophyte specimens (7 Marks). Practical Notebook: Laboratory records, observations, labeled scientific illustrations, and diagrams (5 Marks).",
+        "hours": null,
+        "teachingStrategies": [
+          "Field collection",
+          "specimen preservation",
+          "continuous documentation"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO1",
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Part II: Taxonomy of Angiosperms (25 Marks)",
+        "topic": "Study of vegetative and floral morphology and taxonomic terminology; identification of angiosperm families using taxonomic keys; collection and preparation of herbarium specimens; and field excursion with field notebook and excursion report.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory practical",
+          "herbarium preparation",
+          "field excursion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Part II: Palynology (5 Marks)",
+        "topic": "Pollen collection and permanent slide preparation; pollen morphology and identification; airborne pollen trapping and analysis; and pollen analysis of honey samples.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory practical",
+          "microscopy",
+          "field collection and preservation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Part II: Collections, Field Notebook & Excursion Report, Practical Notebook (20 Marks)",
+        "topic": "Collection of angiosperm specimens (5 Marks). Field notes, observations, ecological notes and excursion report (10 Marks). Practical Notebook: Diagrams and scientific writing (5 Marks).",
+        "hours": null,
+        "teachingStrategies": [
+          "Field survey",
+          "report writing",
+          "continuous documentation"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Practical examination will be carried out in two days with 6 hours duration each under the same Paper code.",
+        "Part I covers Higher Cryptogams, Gymnosperms, and Palaeobotany (50 Marks).",
+        "Part II covers Taxonomy of Angiosperms and Palynology (50 Marks).",
+        "Students must submit properly prepared practical notebooks, herbarium sheets (minimum 10 sheets), field notebooks, and excursion reports."
+      ],
+      "exam": {
+        "format": "Part I (50 Marks): Specimen A & B Bryophyta (12 marks), Specimen C & D Pteridophyta (12 marks), Spotting Bryophyta & Pteridophyta E-H (6 marks), Specimen Gymnosperms (7 marks), Collection (8 marks), Practical Notebook (5 marks). Part II (50 Marks): Family identification (7 marks), Genus identification (8 marks), Spotting C-H (6 marks), Special morphological features I-J (4 marks), Pollen study (5 marks), Collections (5 marks), Field Notebook & Excursion Report (10 marks), Practical Notebook (5 marks).",
+        "experimentMarks": 80,
+        "vivaMarks": 0,
+        "total": 100
+      }
+    },
+    "books": []
+  },
+  {
+    "id": "botany-8223157",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8223157",
+    "title": "Zoology- II (Chordates, Evolutionary and Applied Zoology)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "To provide students with a comprehensive understanding of chordate diversity, comparative anatomy, and evolutionary biology, alongside foundational knowledge in palaeontology, zoogeography, ecology, genetics, and applied zoology. This course aims to develop taxonomic expertise, analytical skills in animal breeding and genetics, and practical awareness of conservation, fisheries, poultry, and pest management relevant to Bangladesh's socio-economic and environmental context.",
+    "objectives": [
+      "To develop a comprehensive understanding of chordate diversity, classification, comparative anatomy, evolutionary relationships, and palaeontological evidence.",
+      "To develop knowledge of zoogeography, marine ecology, biodiversity, natural resources, conservation, and animal adaptations to different environments.",
+      "To develop an understanding of genetic principles, inheritance, mutation, population genetics, animal breeding methods, and modern breeding techniques.",
+      "To apply zoological knowledge to agricultural pest management, fisheries, integrated farming, poultry production, and sustainable resource utilization in the socio-economic context of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Classify chordate taxa (Chondrichthyes to Mammalia) up to the order level by applying diagnostic morphological characteristics, and evaluate the evolutionary significance of transitional groups through palaeontological evidence.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Compare and contrast the organ systems (skeletal, digestive, circulatory, respiratory, excretory, nervous, reproductive, and endocrine) across 9 type study organisms (Ascidia to Cavia) to explain anatomical adaptations to diverse habitats and modes of life.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze zoogeographical regions of the world, marine ecological zonations, and biodiversity concepts to assess conservation challenges and sustainable management of natural resources.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-6",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply principles of Mendelian genetics, multiple alleles, mutations, and chromosomal sex determination to solve inheritance problems and explain animal breeding strategies.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate the principles and practices of applied zoology - including agricultural pest management, integrated fish farming, and poultry farming and propose solutions for enhancing productivity and socio-economic conditions in Bangladesh.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-3",
+          "PLO-5",
+          "PLO-6",
+          "PLO-7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Group - A: Chordates (Weeks 1-14)",
+        "topic": "1. Broad classification of the following up to order with general and diagnostic characteristics of each taxonomic category with examples (preferably local) and affinities: Chondrichthyes, Osteichthyes, Amphibia, Reptilia, Aves and Mammalia. 2. Type study of the following with their systematic position, habitats, distribution, external morphology, anatomy including skeletal, digestive, circulatory, respiratory, excretory, nervous, reproductive and endocrine systems; food & feeding habits and mode of life: a. Urochordata: Ascidia, b. Cephalochordata: Branchiostoma, c. Cephalaspidomorphi: Petromyzon, d. Chondrichthyes: Scoliodon, e. Osteichthyes: Labeo rohita, f. Amphibia: Bufo, g. Reptilia: Hemidactylus, h. Aves: Columba livia, i. Mammalia: Cavia porcellus.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures and Group discussions",
+          "Fossil Timeline Jigsaw",
+          "Virtual Dissection Lab",
+          "Organ System Expert Jigsaw"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Group - B: Palaeontology, Zoogeography, Ecology, Genetics & Animal Breeding and Applied Zoology (Weeks 15-28)",
+        "topic": "Palaeontology: Geological time table; extinction events of Mesozoic reptiles and dinosaurs; palaeontological history of Horse & Man; microfossil types and their structures. Zoogeography: Zoogeographical regions and sub-regions of the world, their boundaries, physical characteristics, climatic conditions, flora and fauna. Ecology: Marine ecology; Zonation and Animal Adaptation to Different Zonations; Concept of Biodiversity; Concept and Classification of Resources; Conservation of Natural Resources; Renewable and Non-Renewable Resources. Animal Genetics: Laws of inheritance, gene interactions and frequency, genotype frequency, Hardy-Weinberg Law, Mutation, genetic drift, Continuous variation, heritability, and repeatability of traits. Animal Breeding: Pedigree, progeny testing; Inbreeding, outbreeding, crossbreeding, and grading up; Selection response, selection index, and breeding value estimation (EBV); Marker-assisted selection and genomic selection in livestock. Applied Zoology: 1. Major Branches: Entomology, Fisheries, Wildlife Biology, Parasitology and others. 2. Agricultural Pests: Major Pests of Rice, Jute, Sugarcane & stored grain. 3. Integrated Fish Farming: Types; Poultry, Livestock and Paddy-cum-Fish Culture. 4. Poultry farming: System of poultry farming, diseases management, economic impacts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignments and tutorial sessions",
+          "Zoogeographical Mapping",
+          "Punnett Square Problem-Solving",
+          "Integrated Farming System Design"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Begon, M., & Townsend, C. R. (2021). Ecology: From individuals to ecosystems (5th ed.). Wiley-Blackwell.",
+      "Benton, M. J. (2014). Vertebrate palaeontology (4th ed.). Wiley-Blackwell.",
+      "Gupta, S. K. (2019). Applied zoology. Narendra Publishing House.",
+      "Hafez, E. S. E., & Hafez, B. (2013). Reproduction in farm animals (7th ed.). Wiley-Blackwell.",
+      "Hickman, C. P., Jr., Keen, S. L., Eisenhour, D. J., Larson, A., & I'Anson, H. (2024). Integrated principles of zoology (19th ed., International student ed.). McGraw Hill.",
+      "Jordan, E. L., & Verma, P. S. (2022). Chordate zoology (14th ed.). S. Chand and Company.",
+      "Kardong, K. V. (2019). Vertebrates: Comparative anatomy, function, evolution (8th ed.). McGraw-Hill Education.",
+      "Klug, W. S., Cummings, M. R., Spencer, C. A., Palladino, M. A., & Killian, D. J. (2021). Concepts of genetics (12th ed.). Pearson.",
+      "Pough, F. H., Janis, C. M., & Heiser, J. B. (2013). Vertebrate life (9th ed.). Pearson."
+    ]
+  },
+  {
+    "id": "botany-8223158",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8223158",
+    "title": "Zoology Practical II (Chordates)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": null,
+    "objectives": [
+      "1. Study of Museum Specimens: Representative of Chordate phyla (at least 35 specimens to be studied).",
+      "2. Study of Permanent Slides: Whole mount, body parts, various cells & tissues and different larvae (at least 20 slides to be studied).",
+      "3. Study of Bones: Comparative study of the skeleton of amphibian, reptile, bird and mammal.",
+      "4. Dissection of Chordate Specimens (Bufo/Carp brain & cranial nerves, Lata fish afferent & efferent blood vessels, Bufo circulatory system).",
+      "5. Temporary mounting of scales and fresh water organisms.",
+      "6. Fresh Water Studies: Identification of plankton and benthic microfauna in fresh water samples."
+    ],
+    "outcomes": [],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1. Museum Specimens",
+        "topic": "Study of Chordate specimens: Ascidia mentula, Scoliodon laticaudus, Labeo rohita, Labeo calbasu, Catla catla, Cirrhinus mrigala, Channa striata, Channa punctata, Channa marulius, Clarias batrachus, Heteropneustes fossilis, Anabas testudineus, Wallago attu, Tenualosa ilisha, Puntius sophore, Mystus vittatus, Pangasius pangasius, Ompok pabda, Mystus aor, Mastacembelus armatus, Chanda nama, Monopterus cuchia, Labeo bata, Bufo melanostictus, Microhyla ornata, Rana tigrina, Naja kaouthia, Naja naja, Ophiophagus hannah, Python molurus, Calotes versicolor, Copsychus saularis, Corvus splendens, Acridotheres tristis, Passer domesticus, Halcyon smyrnensis, Columba livia, Macaca mulatta, Axis axis, Felis chaus, Platanista gangetica.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory observation"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "2. Permanent Slides & Bones",
+        "topic": "Study of Permanent Slides (whole mount, body parts, tissues, larvae) and comparative study of skeleton of amphibian, reptile, bird and mammal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Microscopic observation",
+          "demonstration"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "3. Dissection & Temporary Mounting",
+        "topic": "Dissection of Bufo/Carp brain and cranial nerves; Lata fish afferent and efferent blood vessels; Bufo circulatory system. Temporary mounting of scales and freshwater organisms.",
+        "hours": null,
+        "teachingStrategies": [
+          "Dissection practice",
+          "mounting"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "4. Freshwater Studies",
+        "topic": "Identification of plankton and benthic microfauna in freshwater samples.",
+        "hours": null,
+        "teachingStrategies": [
+          "Sampling",
+          "microscopic examination"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students must maintain practical notebooks containing observations, labeled diagrams, and descriptions.",
+        "Dissection must be neatly demonstrated with appropriate display and labeling."
+      ],
+      "exam": {
+        "format": "Dissection: One chordate item (10 marks: Dissection 5, display 2, drawing & labeling 3); Temporary mounting (8 marks: staining 2, mounting 2, drawing 2, labeling 2); Spotting of museum specimens (18 marks: vertebrate specimens 4 items x 2 = 8, permanent slides 3 items x 2 = 6, bones 2 items x 2 = 4); Freshwater studies (4 marks: 2 species x 2); Practical Class Notebooks (6 marks); Oral Test (4 marks).",
+        "experimentMarks": 40,
+        "vivaMarks": 4,
+        "total": 50
+      }
+    },
+    "books": []
+  },
+  {
+    "id": "botany-8222861",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8222861",
+    "title": "Environmental Chemistry",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 28,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive introduction to the chemical principles governing the natural environment and the impact of anthropogenic activities on earth systems. It encompasses a detailed study of the structural segments of the environment atmosphere, hydrosphere, lithosphere, and biosphere and focuses on the chemical pathways, transport dynamics, and transformations of pollutants. Students will explore the mechanisms behind critical global phenomena, including acid rain, the greenhouse effect, ozone depletion, and bio-magnification. The curriculum emphasizes quantitative water quality metrics (pH, DO, BOD, COD), modern wastewater treatment processes, soil degradation vectors, and the biochemical toxicology of toxic persistent compounds like PCBs and heavy metals. Through theoretical frameworks, case studies, and numerical assessments, this course equips students with the essential analytical tools needed to evaluate environmental degradation and formulate sustainable mitigation strategies.",
+    "objectives": [
+      "Develop a fundamental understanding of the chemical composition, interactions, and structural layers defining environmental segments.",
+      "Analyze the chemical reactions, source identification methods, and transport pathways of hazardous air, water, and soil pollutants.",
+      "Evaluate industrial and municipal water contamination by measuring key water quality parameters and understanding standard purification technologies.",
+      "Explain the biochemical mechanisms of toxicity, bioaccumulation, and environmental hazards associated with heavy metals and persistent organic compounds.",
+      "Apply physical and chemical principles to design sustainable control mechanisms for industrial effluents, urban waste management, and soil remediation.",
+      "Cultivate scientific reasoning, problem-solving abilities, and an ethical foundation required to address domestic and global environmental challenges."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Define and explain the fundamental components of the environment and their systemic interactions.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze the sources, chemical behavior, transport, and environmental consequences of air, water, and soil pollutants.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-6",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Evaluate key water and wastewater quality parameters, including pH, DO, BOD, and COD, and interpret their environmental significance.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-4",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Assess the biochemical toxicity, environmental impacts, and control methods of heavy metals and hazardous compounds such as PCBs.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-6",
+          "PLO-7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "1. Environment: Introduction components of environment, factors affecting environment, environmental management, environment and health, environmental chemistry, segments of environment atmosphere, hydrosphere, lithosphere and biosphere, structure of atmosphere.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-7",
+        "topic": "2. Pollution and Pollutants: Pollution, environmental pollution, pollutant, classification of pollutants, types of pollution. PCBs and their sources and hazards, Detection & estimation of PCBs. Bio-magnification/Biomultification.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study Analysis",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Weeks 8-14",
+        "topic": "3. Air Pollution: Introduction, air quality, major sources of air pollution, gaseous pollutants. Acid rain - how acid rain is formed, adverse effects of acid rain. Greenhouse effect - how the greenhouse effect is produced, consequences of greenhouse effect and global warming. El Niño phenomenon and its effect. Ozone depletion, mechanism of ozone depletion, effects of ozone depletion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Multimedia Presentation",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 15-19",
+        "topic": "4. Water Pollution: Introduction, classification of water pollutants. Physical, chemical and biological characteristics of wastewater. Industrial wastewater treatment, municipal water treatment. Water quality parameters and standards, measurements of important parameters such as pH, DO, BOD, COD and temperature for water quality assessments.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Numerical Exercises",
+          "Laboratory Demonstration"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 20-24",
+        "topic": "5. Soil Pollution: Composition of soil, importance of soil to the biosphere, sources of soil pollution. Effects of soil pollution - synthetic fertilizer and pesticides, effects of industrial effluents, effects of urban wastes, control of soil pollution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study Analysis",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 25-28",
+        "topic": "6. Heavy metals in the Environment: Trace metals, light metals and heavy metals, deadly heavy metals, sources of heavy metals, biochemical effects, toxicity, toxicology, control and treatment of mercury, chromium, arsenic and lead.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem-Based Learning",
+          "Course Revision"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Dara, S. S., & Mishra, D. D. (2006). A textbook of environmental chemistry and pollution control. S. Chand Publishing.",
+      "De, A. K. (2017). Environmental chemistry (8th ed.). New Age International Publishers.",
+      "Manahan, S. E. (2010). Environmental chemistry (9th ed.). CRC Press.",
+      "Sharma, B. K., & Kaur, H. (2018). Environmental chemistry (16th ed.). Goel Publishing House."
+    ]
+  },
+  {
+    "id": "botany-8222859",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8222859",
+    "title": "General Chemistry-II",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides students with a comprehensive understanding of fundamental concepts and principles of general chemistry, including the chemistry of nonmetals and metals, thermodynamics, chemical kinetics, electrochemistry, catalysis, solid-state chemistry, coordination chemistry, aromatic and organic reactions, carbohydrates, amino acids, and polymers. The course emphasizes the understanding of chemical principles, structures, reactions, mechanisms, properties, and applications across inorganic, physical, organic, and coordination chemistry.",
+    "objectives": [
+      "Understand the fundamental properties and chemical behaviour of nonmetals, metals, transition metals, and inner transition metals.",
+      "Explain the principles of thermodynamics, energy changes, chemical kinetics, electrochemistry, and catalysis.",
+      "Describe the structures, properties, and characteristics of crystalline and amorphous solids and coordination compounds.",
+      "Explain aromaticity, heterocyclic compounds, major organic reactions, and their mechanisms and applications.",
+      "Understand the structures, classification, properties, and reactions of carbohydrates, amino acids, and polymers.",
+      "Apply fundamental chemical concepts to explain chemical properties, reactions, mechanisms, and related phenomena."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the general properties, structures, bonding, electronic characteristics, and chemical behaviour of nonmetals, metals, transition metals, and inner transition metals.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and apply fundamental principles of thermodynamics, energy changes in chemical reactions, chemical kinetics, electrochemistry, and catalysis.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Describe the properties and structures of solids and explain fundamental concepts of coordination chemistry, including coordination compounds, ligands, nomenclature, bonding, and stability.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain aromaticity, aromatic electrophilic substitution reactions, heterocyclic compounds, and major organic reactions with their mechanisms and applications.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Describe the definition, classification, structures, properties, and reactions of carbohydrates and amino acids and explain the basic concepts and classifications of polymers.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze chemical concepts, reactions, structures, mechanisms, and properties across inorganic, physical, organic, and coordination chemistry.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Module 1",
+        "topic": "Nonmetals: General properties of nonmetals, ortho and para hydrogen molecules, allotropy of carbon, catenation, halogens and their basic properties, chemistry of noble gases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "interactive discussion",
+          "concept explanation"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Module 2",
+        "topic": "Metals: Metallic bond, electron sea theory of metallic bond, characteristics of metals, band theory of conductivity, conductors, semiconductors and insulators, transition metals and inner transition metals colour and magnetism in transition metal chemistry.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "diagrams",
+          "conceptual problem-solving"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 3",
+        "topic": "Energy changes in chemical Reactions: System and surroundings, open system and closed system, thermodynamics, state functions, the first law of thermodynamics, the concept of internal energy and enthalpy, measurement of enthalpy changes, enthalpy of formation, Hess's law, lattice enthalpy, Born-Haber cycle, second law of thermodynamics, entropy and free energy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "numerical problem-solving",
+          "board work"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 4",
+        "topic": "Rates of chemical Reactions: Reaction rate, rate constant, rate law, order of reactions, first order reaction, half-life, order and molecularity, effect of temperature on the rate of reaction, collision theory and reaction rates, activation energy, Arrhenius equation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "numerical exercises",
+          "graphical explanation"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 5",
+        "topic": "Electrochemistry: Redox reactions, electrolytic and galvanic cells, cell notation, standard reduction potentials, emf of cells, the effect of concentration of cell emf, batteries, corrosion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "cell-diagram demonstration",
+          "problem-solving"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 6",
+        "topic": "Catalysis: Catalyst, homogeneous catalysis, enzyme catalysis, auto catalysis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "discussion",
+          "examples"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Module 7",
+        "topic": "Solids: Properties of solids, crystalline and amorphous solids, distinction between crystalline and amorphous solids, isomorphism, polymorphism and allotropy, crystal lattice unit cell crystal systems, Bragg's law.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "diagrams",
+          "visual demonstration"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 8",
+        "topic": "Coordination Chemistry: Coordination compounds, ligands, coordination number, nomenclature, structures of complex compounds, Werner's primary and secondary valency concept, Sidgwick's electronic concept, valence bond theory, stability of coordination compounds.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "structural representation",
+          "nomenclature exercises"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 9",
+        "topic": "Aromatic Compounds: Aromaticity, aromaticity of benzene, Electrophilic aromatic substitution reactions with reference to nitration, halogenation, sulphonation and alkylation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "structural representation",
+          "reaction mechanism"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Module 10",
+        "topic": "Heterocyclic compounds & Named Reactions: Pyrrole, furan, thiophene, pyridine. Mechanism and application of: Friedel-Crafts reaction, Clemmensen reduction, Wolff-Kishner reduction, Perkin reaction, Claisen reaction, Cannizzaro reaction and Aldol condensation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "reaction mechanism demonstration"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 11",
+        "topic": "Carbohydrates: Definition, classification, structure and reactions of monosaccharides. Polysaccharides - cellulose and starch.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "structural representation",
+          "reaction-based learning"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Module 12",
+        "topic": "Amino Acids: Structures, classification, synthesis, physical and chemical properties of amino acids.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "structural representation",
+          "discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Module 13",
+        "topic": "Organic reactions & Polymers: Brief study on Electrophilic addition, Nucleophilic addition, Elimination reaction, condensation reaction, oxidation, and reduction reactions. Polymer Chemistry: Polymers, classification, homopolymer, heteropolymer, low density and high density polymer, copolymers, studies of some polymers - polyvinylchloride, nylon 66, silk and wool.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "charts",
+          "discussion",
+          "examples"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Cotton, F. A., Wilkinson, G., & Gaus, P. L. (1987). Basic inorganic chemistry. John Wiley & Sons.",
+      "Ebbing, D. D., & Wrighton, M. S. (1996). General chemistry. Houghton Mifflin.",
+      "Finar, I. L. (1973). Organic chemistry: Volume I: The fundamental principles. Longmans.",
+      "Haider, S. Z. (n.d.-a). Introduction to modern inorganic chemistry. Friends International.",
+      "Haider, S. Z. (n.d.-b). Selected topics on advanced inorganic chemistry. Students' Publication.",
+      "Huque, M. M., & Nawab, M. A. (n.d.). Principles of physical chemistry. Students' Publications.",
+      "Madan, R. D. (n.d.). Modern inorganic chemistry. S. Chand & Company Ltd.",
+      "Malik, W. U., Tuli, G. D., & Madan, R. D. (n.d.). Selected topics in inorganic chemistry. S. Chand & Company Ltd.",
+      "Morrison, R. T., & Boyd, R. N. (n.d.). Organic chemistry.",
+      "Silberberg, M. (2009). Chemistry: The molecular nature of matter and change. McGraw-Hill Higher Education."
+    ]
+  },
+  {
+    "id": "botany-8222159",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8222159",
+    "title": "Social Work Practice",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an introductory and comprehensive understanding of Social Work as a knowledge-based, value-oriented and practice-focused discipline. It introduces students to the fundamental concepts, principles, values, ethics, historical development and contemporary fields of Social Work practice in Bangladesh and global context. The course highlights Social Work as an emerging profession in Bangladesh and examines its applications in hospitals, government social welfare programs, NGOs, community settings, probation and correctional services. It also explores major social problems and social services, basic Social Work methods and skills, social research, climate justice, sustainable development, and the implications of the Fourth and Fifth Industrial Revolutions and Artificial Intelligence for Social Work. Through field-based learning, students will develop basic communication, analytical, problem-solving, digital, AI-assisted and employability skills relevant to contemporary society and public and private service sectors.",
+    "objectives": [
+      "Introduce students to the fundamental concepts, principles, values, ethics, scope and contemporary relevance of Social Work;",
+      "Provide students with a brief understanding of the historical emergence and development of Social Work in Bangladesh and the global context, and its evolution as an emerging profession;",
+      "Familiarize students with major fields of Social Work practice in Bangladesh, including hospitals, government social welfare services, NGOs, community settings, probation and correctional services;",
+      "Develop students' ability to understand and respond to contemporary social problems through basic Social Work methods, communication, helping, advocacy, networking, problem-solving, climate justice and sustainable development perspectives;",
+      "Develop awareness of the implications of the Fourth and Fifth Industrial Revolutions, Artificial Intelligence and digital transformation for Social Work practice, professional development and employment;",
+      "Develop students' basic research, field-based and employability skills through evidence-based learning, responsible use of AI tools, field observation, teamwork, communication, analytical reasoning and reflective practice."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, principles, values, ethics, scope, and historical foundations of Social Work, Social Welfare, and related social development practices.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Describe and analyze the emergence, development, and contemporary practice of Social Work in Bangladesh and the global context.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze major social problems, social services, Social Work interventions, basic methods, research approaches, and emerging social risks from individual, community, and societal perspectives.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-3",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply basic Social Work knowledge, communication, helping, advocacy, networking, and problem-solving skills to contemporary social issues and field-based situations.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-4",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate and develop personal digital, AI-assisted, analytical, communication, teamwork, adaptability, and employability skills to respond effectively to the challenges of the Fourth and Fifth Industrial Revolutions.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-4",
+          "PLO-7",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Develop evidence-informed and socially responsible responses to social problems, climate vulnerability, social inequality, and sustainable development challenges through Social Work perspectives.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-4",
+          "PLO-5",
+          "PLO-6",
+          "PLO-7",
+          "PLO-8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter 1 (Weeks 1-3)",
+        "topic": "Basic concepts and Issues relating to Social Work: Social Work, Social Welfare, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Relevancy to social work with allied disciplines.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "short case analysis",
+          "classroom discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Chapter 2 (Weeks 4-6)",
+        "topic": "Social Work: Global and Bangladesh Perspective: Origin and evolution of Social Work; major stages of development in the UK and USA, social reform, reformers and humanitarian movements in undivided India; Development of Social Work in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "timeline activity",
+          "visual presentation",
+          "comparative discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Chapter 3 (Weeks 7-8)",
+        "topic": "Social Work Profession and Its Practice: Profession, occupation, characteristics of a profession; Social Work as an emerging profession in Bangladesh: problem and prospects, probation, parole and correctional services, counselling and positive parenting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "practitioner interaction",
+          "role play",
+          "field-based examples"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Chapter 4 (Weeks 9-10)",
+        "topic": "Social Problems and Social Services in Bangladesh: Concept, characteristics, major social problems in Bangladesh and its interventions, social policy and planning for social problem mitigation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "case analysis",
+          "group discussion",
+          "service-mapping exercise"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Chapter 5 (Weeks 11-13)",
+        "topic": "Social Work Methods and Skills: Types, methods and practicing skills in Social Work; rapport building, advocacy, networking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "role play",
+          "simulation",
+          "peer learning",
+          "skills practice"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Chapter 6 (Weeks 14-16)",
+        "topic": "Industrial Transformation and Emerging Technologies: Renaissance, Industrial Revolution, globalization; 4th IR and emerging social risks; AI and Social Work; digital literacy, analytical ability; communication; problem-solving; adaptability; ethical use of AI; 5th IR and need of human-centered technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "AI-assisted learning",
+          "digital tools demonstration",
+          "scenario analysis"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Chapter 7 (Weeks 17-19)",
+        "topic": "Climate Justice and Sustainable Development: Climate change and justice; migration and livelihood insecurity; community resilience; Sustainable Development Goals (SDGs), Social Work responses to climate-related problems, Green Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "community mapping",
+          "SDG activity",
+          "field observation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Chapter 8 (Weeks 20-22)",
+        "topic": "Social Research and AI Tools: Social Research: types, methods, techniques and tools; sampling, qualitative and quantitative data; research proposal; ethics in research, basic use of AI tools in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Mini research exercise",
+          "questionnaire design",
+          "sampling exercise",
+          "data interpretation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Chapter 9 (Weeks 23-25)",
+        "topic": "Social Work Practice and Field-Based Learning: Social Work practice in hospital, GO and NGOs, field work, report writing; presentation and teamwork.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field visit (mandatory)",
+          "observation",
+          "structured field notes",
+          "interview with practitioner"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Chapter 10 (Weeks 26-28)",
+        "topic": "Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Practice of Welfare State in Bangladesh, Religions and Humanitarian Basis of Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "short case analysis",
+          "classroom discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: NASW Press.",
+      "Dominelli, L. (2012). Green social work: From environmental crises to environmental justice. Polity Press.",
+      "Friedlander, W.A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Houssian, M.N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka: Bangladesh, Anwari publication.",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: USA, Allyn and Bacon.",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey: USA, Prentice Hall.",
+      "ইসলাম, ড. মো. নুরুল (২০১৪)। সমাজকর্ম পরিচিতি। তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, মোঃ শহিদুল এবং হাসান, মো. খালিদ। (২০২৫)। সমাজকর্ম পরিচিতি। মাইলস্টোন পাবলিকেশন্স।",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি প্লেটো থেকে মার্ক (২য় সংস্করণ)। আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন। জ্ঞানকোষ প্রকাশনী।",
+      "রহমান, হাবিবুর, দাস, তুলসী, ইসলাম, মো. ফখরম্নল ও ইসলাম, মো. রেজাউল (অনূদিত) (১৯৯৭)। সমাজকর্ম অনুশীলন। গতিধারা।"
+    ]
+  },
+  {
+    "id": "botany-8222059",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8222059",
+    "title": "Sociology of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course is designed to provide students with a comprehensive and analytical understanding of Bangladeshi society as a historically evolved, culturally diverse and continuously changing social system. It examines the interaction of historical forces, social institutions, family and kinship, religion and culture, population dynamics, rural and urban transformation, agrarian and industrial structures, class and inequality, education, migration, politics, governance, crime and social change. Particular attention is given to the effects of colonialism, the Pakistan period, the Language Movement, the Liberation War, globalization, urbanization, technological transformation and contemporary socioeconomic change. The course aims to enable students to connect sociological concepts and theories with the lived realities of Bangladesh, critically assess social problems and institutions, appreciate cultural and ethnic diversity, and develop evidence-based analytical, communicative, collaborative and research-oriented skills relevant to national development.",
+    "objectives": [
+      "To develop an understanding of the historical, cultural, demographic, social, economic, and institutional foundations of Bangladeshi society.",
+      "To analyze major social structures, institutions, inequalities, and processes of social change in rural and urban Bangladesh from a sociological perspective.",
+      "To apply fundamental sociological concepts and theories to examine contemporary social issues, including poverty, gender inequality, migration, urbanization, education, crime, and environmental vulnerability.",
+      "To develop students abilities in critical thinking, collaborative learning, evidence-based analysis, and effective communication concerning social challenges and national development in Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Appreciate the importance of cultural diversity and ethnic coexistence in Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze several changing social issues of Bangladesh from sociological perspective.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the basic concepts, institutions and characteristics of society of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply fundamental sociological theories to be informed about social problems in Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Illustrate the historical evolution, social background, family system, not only economy but also political system of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO5",
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Collaborate with peers' sociological ideas effectively for Bangladeshi society.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Sociological Background and Historical Context: Physical and environmental factors shaping village society; British colonialism; Pakistan period; Language Movement; Liberation War and its influence on Bangladeshi society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "historical timeline mapping",
+          "group discussions"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 4-7",
+        "topic": "Population and Ethnicity: Population composition; age-sex structure; marital status; literacy; labour force; fertility; mortality and migration; population policies; ethnic diversity and social roles of different ethnic groups.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demographic data analysis",
+          "case studies",
+          "documentary screening"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 8-10",
+        "topic": "Socialization, Family, Culture and Identity: Marriage, divorce, family and kinship; socialization; religious beliefs and rituals; language and cultural patterns; cultural identity; modernization, globalization and cultural change.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflective essays",
+          "small-group debates",
+          "peer dialogue"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Macroeconomic Structure and Industrialization: Farm and non-farm economic activities; agrarian transformation; industrialization; working class and informal economy; labour migration; RMG sector; remittance economy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture-discussion",
+          "report review",
+          "concept mapping"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 15-18",
+        "topic": "Rural Society and Urbanization: Land tenure; rural class structure; Samaj and Salish; patron-client relations; social hierarchy; rural-to-urban migration; urbanization and associated challenges.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-play",
+          "guest lecture",
+          "problem-based learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 19-21",
+        "topic": "Social Inequality, Class Structure and Poverty: Social, economic, gender, ethnic and status inequalities; middle-class formation; poverty trends; social mobility and vulnerability.",
+        "hours": null,
+        "teachingStrategies": [
+          "Critical literature review",
+          "comparative analysis",
+          "student presentations"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-24",
+        "topic": "Politics, State and Governance: Structure and functions of the state; civil bureaucracy; political institutions; political culture; governance; local government and community-level institutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case studies",
+          "seminar presentations",
+          "brainstorming"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 25-28",
+        "topic": "Crime, Education and Social Control: Crime patterns; penal and correctional systems; policing; civil society and crime prevention; education systems; enrolment and dropout; social inequality and mobility; educational policy challenges.",
+        "hours": null,
+        "teachingStrategies": [
+          "Panel discussion",
+          "policy-analysis workshop",
+          "collaborative projects"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chowdhury, A. (1982). Agrarian social relations and rural development in Bangladesh. Oxford & IBH Publishing.",
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2002). Bangladesh at the threshold of the twenty-first century. Asiatic Society of Bangladesh.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Rahman, A. (1986). Bangladesher krishi kathamo [Agricultural structure of Bangladesh]. University Press Limited.",
+      "Siddiqui, K. (2000). Jagatpur. University Press Limited."
+    ]
+  },
+  {
+    "id": "botany-8223257",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8223257",
+    "title": "Geography of Landforms",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the scientific principles of geomorphology, focusing on the origin, evolution, and spatial distribution of landforms and the geomorphic processes that shape the Earth's surface. It examines the interactions between endogenic and exogenic processes, including tectonism, weathering, mass movement, fluvial, aeolian, glacial, periglacial, coastal, and karst processes. The course also explores major geomorphological theories, landscape evolution models, palaeo-geomorphology, and contemporary approaches to geomorphic analysis. Particular emphasis is placed on the geomorphology of Bangladesh, including its physiographic evolution, river systems, deltaic and coastal environments, and geomorphic hazards. Through case studies, maps, diagrams, satellite imagery, and field-based interpretation, students will apply geomorphological concepts to environmental management, hazard assessment, land-use planning, and sustainable development.",
+    "objectives": [
+      "Develop a comprehensive understanding of the fundamental concepts, principles, methods, theories, and approaches of geomorphology and landscape evolution.",
+      "Analyze the processes and interactions of endogenic and exogenic forces, including tectonism, weathering, mass wasting, fluvial, aeolian, glacial, coastal, periglacial, and karst processes, in shaping landforms.",
+      "Interpret and evaluate major geomorphological theories, models, landforms, and geomorphic environments using maps, diagrams, satellite imagery, case studies, and palaeo-geomorphological evidence.",
+      "Apply geomorphological knowledge and analytical techniques to understand Bangladesh's physiography, river and deltaic systems, coastal environments, and geomorphic hazards, with emphasis on environmental management, land-use planning, and sustainable development."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, scope, principles, methods, and evolution of geomorphology, including major geographic features and process, geomorphological theories and geomorphic systems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the role of endogenic and exogenic processes, geomorphological structures, tectonic activities, weathering, and mass wasting in landform development and landscape evolution.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Interpret the geomorphic processes, characteristics, and landforms associated with fluvial, arid, glacial, periglacial, coastal, and karst environments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze major geomorphological theories, models, and approaches, including those of William Morris Davis, Walther Penck, L. C. King, morphoclimatic concepts, and palaeo-geomorphic reconstruction.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Examine the geomorphology of Bangladesh and the relationships among landforms, geomorphic hazards and disasters, human settlements, environmental management, and sustainable development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8",
+          "PLO9",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply geomorphological concepts and techniques, including maps, diagrams, satellite imagery, and geomorphic interpretation, to analyze geographical and environmental problems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Demonstrate teamwork, scientific communication, critical thinking, and problem-solving skills through geomorphic interpretation, field observations, case studies, and collaborative learning activities.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Introduction to Geomorphology: Definition, concepts, scope, nature, methods of geomorphological explanation; form, processes and patterns; applications of geomorphology in environmental studies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture (PPT)",
+          "concept mapping",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-5",
+        "topic": "Development of Geomorphological Thoughts and Modern Approaches: Historical development; Uniformitarianism and Catastrophism; Davisian Cycle of Erosion; Penck's Theory; King's Pediplanation Theory; Slope Development Theory; Morphoclimatic concepts; contemporary geomorphic approaches and impact of climate change on geomorphic processes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "video clip presentation",
+          "timeline activity"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 6-7",
+        "topic": "Palaeo-geomorphology: Principles of palaeo-geomorphic interpretation; methods of landscape reconstruction; applications in understanding past environmental changes and landscape evolution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "geological time scale demonstration",
+          "landscape reconstruction exercise"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 8-10",
+        "topic": "Geomorphological Processes and Landforms: Endogenic Process and landforms; Exogenetic Process and landforms.",
+        "hours": null,
+        "teachingStrategies": [
+          "Diagram demonstration",
+          "multimedia lectures",
+          "case process-based interpretation"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 11-12",
+        "topic": "Geomorphic Environment and its Classification: Characteristics of Geomorphic Environment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Concept mapping",
+          "environmental classification exercise"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 13-15",
+        "topic": "The Humid Geomorphic Environment: Characteristics of humid environments; fluvial processes; origin and evolution of rills, gullies and drainage patterns; channel types; stream erosion, transportation and deposition; stream flow, velocity and discharge.",
+        "hours": null,
+        "teachingStrategies": [
+          "Video demonstration",
+          "problem-solving exercise",
+          "hydrograph interpretation"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 16-17",
+        "topic": "The Arid and Semi-arid Geomorphic Environment: Characteristics of arid and semi-arid environments; wind action and aeolian processes; erosional and depositional aeolian landforms.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "geomorphic map interpretation",
+          "image analysis"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "The Glacial and Periglacial Environment: Characteristics of glacial and periglacial environments; glacial processes and products; erosional and depositional glacial landforms; periglacial processes and features.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "landform identification exercise",
+          "image interpretation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 20-21",
+        "topic": "Karst Topography: Conditions for karst development; karst processes; solution and deposition processes; surface and subsurface karst landforms; caves, sinkholes, limestone pavements and other karst features.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "diagram demonstration",
+          "case study discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 22-24",
+        "topic": "Coastal Geomorphic Environment: Coastal classification and shoreline delineation; coastal geomorphic processes and products; waves, tides, winds and ocean currents; erosional and depositional coastal landforms; coral environments; delta formation, classification, types and structures; coastal landscape evolution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Satellite image interpretation",
+          "coastal case studies",
+          "map analysis"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5",
+          "CLO6",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Weeks 25-28",
+        "topic": "Geomorphology of Bangladesh: Geomorphological evolution of Bangladesh; quaternary geology and sedimentary sequences; physiographic regions; river dynamics; coastal and deltaic geomorphology; geomorphology and human settlement.",
+        "hours": null,
+        "teachingStrategies": [
+          "Bangladesh case studies",
+          "field-based examples",
+          "GIS & RS seminar presentation"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO6",
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bierman, P. R., & Montgomery, D. R. (2020). Key concepts in geomorphology. W. H. Freeman.",
+      "Chorley, R. J., Schumm, S. A., & Sugden, D. E. (1984). Geomorphology. Methuen.",
+      "Christopherson, R. W., & Birkeland, G. H. (2018). Geosystems: An introduction to physical geography (10th ed.). Pearson.",
+      "Embleton, C., & Thornes, J. B. (1979). Process in geomorphology. Edward Arnold.",
+      "Huggett, R. J. (2017). Fundamentals of geomorphology (4th ed.). Routledge.",
+      "Islam, M. S. (2001). Sea level changes in Bangladesh: Last ten thousand years. Asiatic Society of Bangladesh.",
+      "Knighton, D. (1998). Fluvial forms and processes: A new perspective. Arnold.",
+      "Leopold, L. B., Wolman, M. G., & Miller, J. P. (1964). Fluvial processes in geomorphology. W. H. Freeman.",
+      "Schumm, S. A. (1977). The fluvial system. Wiley.",
+      "Singh, S. (2018). Geomorphology (Latest ed.). Prayag Pustak Bhawan.",
+      "Small, R. J. (1978). The study of landforms (2nd ed.). Cambridge University Press.",
+      "Strahler, A. N., & Strahler, A. H. (2013). Introducing physical geography (6th ed.). Wiley.",
+      "Summerfield, M. A. (1991). Global geomorphology. Longman.",
+      "Tarbuck, E. J., Lutgens, F. K., & Tasa, D. (2021). Earth science (15th ed.). Pearson.",
+      "Thornbury, W. D. (1969). Principles of geomorphology (2nd ed.). Wiley."
+    ]
+  },
+  {
+    "id": "botany-8223058",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8223058",
+    "title": "Viva-Voce (Botany)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-Voce (Botany) course is designed as an integrated outcome-based assessment of the knowledge and practical competencies acquired by students during the second year of the B.Sc. (Honours) programme in Botany. The course brings together Higher Cryptogams; Gymnosperm and Palaeobotany, Palynology; Taxonomy of Angiosperms; and Practical-II. Rather than assessing memorisation alone, the viva provides an opportunity to evaluate students' ability to explain botanical concepts, identify representative specimens and structures, apply diagnostic characters, compare plant groups, interpret basic palaeobotanical and palynological features, and communicate scientific ideas accurately.",
+    "objectives": [
+      "To assess students' integrated understanding of major concepts covered in the second-year Botany curriculum.",
+      "To assess knowledge of the morphology, anatomy, reproduction, classification and evolutionary significance of major plant groups.",
+      "To develop and assess the ability to identify representative specimens and structures using diagnostic characters.",
+      "To assess the application of taxonomic principles to the identification and classification of angiosperms.",
+      "To assess students' understanding of basic palaeobotanical and palynological features and their biological significance.",
+      "To assess practical competencies acquired through specimen observation, identification and description.",
+      "To strengthen scientific reasoning and concise communication using appropriate botanical terminology."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Identify and recall the major characteristics, terminology and representative taxa of Higher Cryptogams, Gymnosperms and Angiosperms.",
+        "mappedPlos": [
+          "PLO-1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the morphological, anatomical, reproductive and evolutionary characteristics of major plant groups.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply diagnostic characters and taxonomic principles to identify representative plant specimens and taxa.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Differentiate and analyse major plant groups, reproductive structures, taxonomic characters, fossils and pollen features.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Interpret basic palaeobotanical and palynological features in relation to plant diversity and evolution.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Demonstrate appropriate practical skills in specimen observation, identification and scientific description.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-3"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Communicate botanical knowledge clearly, logically and scientifically during viva voce examination.",
+        "mappedPlos": [
+          "PLO-9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "botany-8221171",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "botany-8226601",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "botany-8226602",
+    "departmentId": "botany",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

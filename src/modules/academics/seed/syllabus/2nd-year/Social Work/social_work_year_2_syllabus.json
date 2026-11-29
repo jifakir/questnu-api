@@ -1,0 +1,2510 @@
+[
+  {
+    "id": "social-work-8222151",
+    "departmentId": "social-work",
+    "yearId": "2",
+    "code": "8222151",
+    "title": "Mental Health and Psychiatric Social Work",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive understanding of mental health, human development, and psychiatric social work practice from biological, psychological, social, cultural, and technological perspectives. It introduces students to the concepts of mental health and wellbeing, human growth and development, biological and psychosocial determinants of behavior, assessment and diagnosis of mental disorders, counseling approaches, evidence-based psychotherapies, psychiatric social work interventions, case management, rehabilitation, and community mental health services. The course further explores mental health promotion, prevention strategies, digital mental health, artificial intelligence (AI), ethical issues, research methods, and contemporary global mental health challenges. Emphasis is placed on developing professional competence, critical thinking, ethical decision-making, evidence-based practice, and culturally responsive social work interventions aligned with Sustainable Development Goals (SDGs) and the evolving demands of the Fourth and Fifth Industrial Revolutions (4IR & 5IR).",
+    "objectives": [
+      "Mental Health and Human Development: Develop a comprehensive understanding of mental health, human development, and the bio-psychosocial determinants of human behavior.",
+      "Mental Disorders and Clinical Assessment: Develop capacity to explain the causes, symptoms, assessment, and diagnosis of common mental disorders using internationally recognized classification systems.",
+      "Counseling and Psychosocial Intervention: Apply counseling skills, evidence-based psychotherapies, and psychiatric social work interventions in diverse practice settings.",
+      "Case Management and Rehabilitation: Analyze psychosocial problems and formulate effective intervention, rehabilitation, and case management plans.",
+      "Community Mental Health and Promotion: Promote community mental health through prevention, advocacy, policy implementation, and mental health promotion strategies.",
+      "Ethics, Technology, and Research in Practice: Evaluate ethical, legal, cultural, technological, and research issues in contemporary psychiatric social work practice, including the responsible use of digital mental health technologies and artificial intelligence while maintaining professional ethics and human rights."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the concepts, principles, theories, and determinants of mental health, human growth and development, bio-psychosocial behavior, and the foundations of psychiatric social work.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO6",
+          "PLO8",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the causes, symptoms, assessment procedures, diagnostic criteria, and risk factors of common mental disorders using DSM-5-TR, ICD-11, Mental Status Examination (MSE), and psychosocial assessment techniques.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply counseling skills, evidence-based psychotherapies, psychiatric social work methods, case management, crisis intervention, rehabilitation, and multidisciplinary teamwork to address mental health problems across diverse",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate community mental health programs, prevention strategies, mental health policies, legal frameworks, social determinants, and social work interventions to improve individual, family, group, and community wellbeing.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Critically evaluate ethical dilemmas, research evidence, digital mental health innovations, artificial intelligence applications, and emerging global mental health challenges to enhance professional competence and lifelong learning.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Design culturally responsive, evidence-based, technology-enabled, and sustainable psychiatric social work interventions that promote social justice, human rights, community resilience, and the achievement of Sustainable Development Goals (SDGs).",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–4",
+        "topic": "Chapter 1: Foundations of Mental Health and Human Development: Concepts of Mental Health and Wellbeing; Human Growth and Development; Bio-Psychosocial Model; Positive Psychology; Resilience; Mental Health in Bangladesh and Global Perspectives.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion",
+          "Reflective Learning",
+          "Case Illustration"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5–7",
+        "topic": "Chapter 2: Biological, Psychological and Social Foundations of Human Behavior: Brain and Nervous System; Glands and Endocrine System; Genetics, DNA and Epigenetics; Nutrition and Mental Health; Family, Culture, Gender, Child Protection; Social Determinants of Mental Health.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Multimedia Presentation",
+          "Collaborative Learning",
+          "Case Analysis"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 8–10",
+        "topic": "Chapter 3: Mental Disorders: Assessment and Diagnosis: DSM-5-TR and ICD-11; Mental Status Examination; Depression; Anxiety Disorders; OCD; PTSD; Bipolar Disorder; Schizophrenia; Autism Spectrum Disorder (ASD); Dementia; Substance Use Disorders; Suicide Risk Assessment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-Based Learning (PBL)",
+          "Clinical Case Analysis",
+          "Simulation",
+          "Case Study"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 11–13",
+        "topic": "Chapter 4: Counseling and Evidence-Based Psychotherapies: Counseling Process; Therapeutic Relationship; Person-Centered Therapy; Cognitive Behavior Therapy; Rational Emotive Behavior Therapy; Solution-Focused Brief Therapy; Motivational Interviewing; Family Therapy; Crisis Intervention; Mental Health First Aid.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role Play",
+          "Counseling Simulation",
+          "Skills Demonstration",
+          "Guided Practice"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 14–16",
+        "topic": "Chapter 5: Psychiatric Social Work Practice and Case Management: Psychiatric Social Work Process and Practice; Psychosocial Assessment; Case Management; Recovery-Oriented Practice; Rehabilitation; Home Visit; Referral System; Multidisciplinary Teamwork; Documentation and Reporting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Conference",
+          "Field-Based Learning",
+          "Practical Exercise",
+          "Reflective Practice"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 17–19",
+        "topic": "Chapter 6: Mental Health Services for Diverse Populations: Child and Adolescent Mental Health; Women's Mental Health; Older Adults; Persons With Disabilities; Refugees and Disaster Survivors; School, Workplace and Family Counseling; Parenting; Substance Abuse Treatment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "Group Presentation",
+          "Community Case Study",
+          "Collaborative Learning"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 20–22",
+        "topic": "Chapter 7: Mental Health Promotion, Prevention and Community Intervention: Mental Health Promotion; Prevention Strategies; Stress Management; Coping and Resilience; Community Awareness; Suicide Prevention, Mental Health Act 2018; Human Rights; Community Mental Health Programs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Project-Based Learning",
+          "Community Mapping",
+          "Awareness Campaign",
+          "Field Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 23–25",
+        "topic": "Chapter 8: Digital Mental Health, Artificial Intelligence and Future Social Work Practice: Tele-Mental Health; AI-Assisted Counseling; Digital Therapeutics; Mental Health Applications; Digital Addiction; Cyberbullying; Ethical AI; Data Privacy; 4IR and 5IR Competencies; Future Trends in Psychiatric Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Technology-Enhanced Learning",
+          "AI Demonstration",
+          "Workshop",
+          "Case Discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26–28",
+        "topic": "Chapter 9: Professional Ethics, Research and Contemporary Mental Health Challenges: Professional Ethics; Cultural Competence; Confidentiality; Evidence-Based Practice; Mental Health Research; Program Evaluation; Climate Anxiety; Pandemic Mental Health; Emerging Global Mental Health Challenges; Future Directions For Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Research Review",
+          "Policy Analysis",
+          "Student Presentation",
+          "Capstone Discussion"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "American Psychiatric Association. (2022). Diagnostic and statistical manual of mental disorders (5th ed., text rev.; DSM-5-TR). American Psychiatric Association Publishing.",
+      "Carson, R. C., Butcher, J. N., & Mineka, S. (1998). Abnormal psychology and modern life (10th ed.). Longman.",
+      "Hurlock, E. B. (1974). Child development (6th ed.). McGraw-Hill.",
+      "Morgan, C. T., King, R. A., Weisz, J. R., & Schopler, J. (1993). Introduction to psychology (8th ed.). Tata McGraw-Hill.",
+      "World Health Organization. (2022). World mental health report: Transforming mental health for all. World Health Organization.",
+      "ইসলাম, এম. এন. (২০২১)। মানসিক স্বাস্থ্য ও মনোবিজ্ঞান। ইউনিভার্সিটি পাবলিকেশনস।",
+      "ইসলাম, ড. মো. নুরুল। (২০০৫)। মানবীয় মনোবিজ্ঞান ও সমাজকর্ম। তাসমিয়া পাবলিকেশন্স।",
+      "কবীর, এম. এইচ. (২০২১)। মানসিক স্বাস্থ্য, পরিবার ও সমাজ। ইউনিভার্সিটি প্রেস লিমিটেড।",
+      "সরকার, নীহার রঞ্জন। (১৯৯১)। মনোবিজ্ঞান ও জীবন (৮ম সংস্করণ)। জ্ঞানকোষ প্রকাশনী।"
+    ]
+  },
+  {
+    "id": "social-work-8222153",
+    "departmentId": "social-work",
+    "yearId": "2",
+    "code": "8222153",
+    "title": "Social Policy Analysis and Planning",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides students with comprehensive knowledge of social policy analysis and development planning from national and global perspectives. It introduces the concepts, theories, models, formulation, implementation, monitoring and evaluation of social policies, emphasizing evidence-based policymaking, strategic planning, governance, social justice, human rights and sustainable development. The course critically examines Bangladesh's policy and planning in relation to global best practices, constitutional provisions, social protection, public administration and national development strategies. It also integrates contemporary issues such as digital governance, Artificial Intelligence (AI), policy innovation, climate resilience, the Fourth and Fifth Industrial Revolutions (4IR & 5IR), and the Sustainable Development Goals (SDGs). Through case studies, policy analysis, planning exercises and policy brief writing, students will develop analytical, professional and leadership competencies for designing inclusive, sustainable and future-oriented social policies and development plans.",
+    "objectives": [
+      "Social Policy and Development Planning: Explain the concepts, principles, theories, and evolution of social policy and development planning.",
+      "Contemporary Social Policies and Planning Frameworks: Analyze contemporary social policies and planning frameworks from national and international perspectives.",
+      "Policy Formulation, Implementation, Governance, and Evaluation: Examine policy formulation, implementation, governance, and evaluation processes using evidence-based approaches.",
+      "Policy Analysis, Strategic Planning, Monitoring, and Evaluation: Develop competencies in policy analysis, strategic planning, monitoring, and evaluation for sustainable social development.",
+      "AI-Supported Policy Practice and Digital Governance: Apply AI-supported analytical tools and digital governance concepts in policy practice.",
+      "Innovative and Inclusive Policy Recommendations: Design innovative and inclusive policy recommendations for addressing emerging social and development challenges in Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the concepts, principles, historical evolution, theories and institutional foundations of social policy, social welfare policy, development planning, governance and sustainable development from Bangladesh and global perspectives.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO6",
+          "PLO8",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze social policy models, welfare systems, constitutional provisions, governance structures and policy implementation frameworks using national and",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Critically analyze policy formulation, strategic planning, evidence-based policymaking, policy implementation processes and AI-supported policy",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate national development plans, financing mechanisms, monitoring and evaluation systems, and apply participatory and strategic planning approaches for promoting inclusive, equitable and sustainable social development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Develop professional competencies to prepare policy briefs, conduct policy analysis, utilize digital technologies and AI tools, and formulate innovative policy recommendations for contemporary social issues.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Design evidence-based, ethical and sustainable social policies and development planning strategies that address emerging challenges related to the SDGs, climate change, digital transformation, social innovation and the Fourth and Fifth Industrial Revolutions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–4",
+        "topic": "Chapter 1: Foundations of Social Policy and Planning: Concepts, Scope, Objectives of Social Policy and Planning; Sustainable Development Goals (SDGs); Historical Evolution of Social Policy in Global and Bangladesh perspective; Public Policy and Civil Society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5–7",
+        "topic": "Chapter 2: Social Welfare Policy and Development: Social Welfare Policy: Concepts, Principles and Functions; Policy Practicing Framework Skills of the Social Workers, Equity, Inclusion and Social Protection; Contemporary Welfare Challenges.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Analysis",
+          "Collaborative Learning",
+          "Policy Discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 8–10",
+        "topic": "Chapter 3: Social Policy Models and Policy Analysis: Classical and Contemporary Policy Models (Bismarck, Titmuss, Developmental and Rights-Based Models); Policy Cycle; Evidence-Based Policy Analysis; Policy Evaluation Methods; Big Data and AI-Supported Policy Analysis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study",
+          "Policy Review",
+          "Problem-Based Learning",
+          "Digital Learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11–13",
+        "topic": "Chapter 4: Policy Practice, Governance and AI for Social Development: Policy Advocacy; Policy Implementation Framework; Stakeholder Engagement; Governance and Accountability; Digital Governance; AI in Policy Formulation and Public Service Delivery.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Simulation",
+          "Policy Debate",
+          "ICT-Based Learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 14–16",
+        "topic": "Chapter 5: Social Policy Formulation and Implementation in Bangladesh: Policy Formulation Process; Agenda Setting; Decision-Making; Policy Implementation and Monitoring; Institutional Framework; Challenges and Reforms in Bangladesh; Comparative Experiences From Developed and Developing Countries.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Illustration",
+          "Field Observation",
+          "Group Presentation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 17–19",
+        "topic": "Chapter 6: Constitution, Social Protection and National Policies: Constitutional Provisions Related to Social Welfare; Social Protection System; National Policies on Education, Health, Woman, Youth, Child Welfare, Ageing, Disability, Policy Coherence and Inclusive Governance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Policy Review",
+          "Seminar",
+          "Document Analysis"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 20–22",
+        "topic": "Chapter 7: Development Planning and Strategic Management: Concepts and Types of Planning; Strategic Planning; Participatory Planning; National Perspective Plan, Five-Year Plans, SDGs Localization; Planning Under the 4th and 5th Industrial Revolutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Planning Exercise",
+          "Case Study",
+          "Collaborative Learning"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 23–25",
+        "topic": "Chapter 8: Development Financing, Monitoring and Evaluation: Development Financing; Public Budgeting; Resource Mobilization; Public-Private Partnership (PPP); Monitoring and Evaluation (M&E); Results-Based Management; Performance Indicators; Transparency and Accountability.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical Exercise",
+          "Budget Analysis",
+          "Case Study",
+          "ICT-Based Learning"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26–28",
+        "topic": "Chapter 9: Innovation Lab: Future Social Policy and Planning: Emerging Social Issues; AI, Automation and Future of Work; Smart Cities; Digital Inclusion; Social Innovation; Policy Design Thinking; Preparation of Policy Briefs and Strategic Recommendations for Sustainable and Inclusive Development in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Policy Lab",
+          "Team Project",
+          "Policy Brief Writing",
+          "Presentation",
+          "Experiential Learning"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Alcock, P., Haux, T., May, M., & Wright, S. (Eds.). (2022). The student's companion to social policy (6th ed.). Wiley-Blackwell.",
+      "Birkland, T. A. (2020). An introduction to the policy process: Theories, concepts, and models of public policy making (5th ed.). Routledge. https://doi.org/10.4324/9780429291208",
+      "Blau, J., & Abramovitz, M. (2007). The dynamics of social welfare policy (2nd ed.). Oxford University Press.",
+      "Hall, A., & Midgley, J. (2004). Social policy for development. Sage Publications. https://doi.org/10.4135/9781446217578",
+      "Midgley, J., Tracy, M. B., & Livermore, M. (Eds.). (2000). The handbook of social policy. Sage Publications.",
+      "Weimer, D. L., & Vining, A. R. (2017). Policy analysis: Concepts and practice (6th ed.). Routledge. https://doi.org/10.4324/9781315442124",
+      "আহমেদ, এ. (২০২০)। সামাজিক পরিকল্পনা ও উন্নয়ন ব্যবস্থাপনা। বন্ধু প্রকাশন।",
+      "ইসলাম, আ. স. ম. নুরুল এবং রহমান, মো. হাবিবুর। (১৯৭৭)। সমাজকল্যাণ নীতি ও কর্মসূচি। বাংলা একাডেমি।",
+      "ইসলাম, ন. (২০১৯)। সমাজকল্যাণ প্রশাসন ও সামাজিক নীতি। ইউনিভার্সিটি পাবলিকেশনস।",
+      "ইসলাম, ড. মো. নুরুল। (২০২৫)। সমাজকল্যাণের নীতি ও কর্মসূচি। তাসমিয়া পাবলিকেশন্স।",
+      "শহীদুল্লাহ, মোঃ এবং হাসান, মো. খালিদ, (২০২৬)। সামাজিক নীতি বিশ্লেষণ ও পরিকল্পনা। গ্রন্থকুটির।",
+      "সরকার, এ. কে. (২০১৮)। বাংলাদেশের পরিকল্পনা ও উন্নয়ন প্রশাসন। বাংলা একাডেমি।"
+    ]
+  },
+  {
+    "id": "social-work-8222155",
+    "departmentId": "social-work",
+    "yearId": "2",
+    "code": "8222155",
+    "title": "Gender Studies and Social Development",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces the fundamental concepts, theories, and contemporary issues of gender studies and social development from both national and global perspectives. It examines gender equality, women's empowerment, feminist theories, gender-based violence, social protection, and inclusive development within the framework of human rights and the Sustainable Development Goals (SDGs). The course critically analyzes Bangladesh's achievements and challenges in gender and social development while exploring international best practices. It also integrates emerging issues such as Artificial Intelligence (AI), digital transformation, the Fourth and Fifth Industrial Revolutions (4IR & 5IR), climate justice, and future employment to prepare students for evidence-based policy analysis, social work practice, leadership, and sustainable development.",
+    "objectives": [
+      "Gender Concepts, Feminist Theories, and Social Development Frameworks: Develop a sound understanding of gender concepts, feminist theories, and social development frameworks.",
+      "Gender Inequality, Women's Empowerment, and Gender-Responsive Policies: Analyze gender inequality, women's empowerment, and gender-responsive policies in Bangladesh and globally.",
+      "Interdisciplinary Analysis of Gender-Related Social Issues: Evaluate gender-related social issues using interdisciplinary theories, development indicators, and empirical evidence.",
+      "Social Work Approaches and Policy Interventions: Apply social work approaches and policy interventions to promote gender equality, social justice, and inclusive development.",
+      "AI Literacy, Digital Competencies, Leadership, and Innovation: Develop AI literacy, digital competencies, leadership, and innovation skills to address emerging gender and development challenges.",
+      "Evidence-Based Recommendations for Sustainable Development: Formulate evidence-based recommendations for sustainable, gender-responsive, and socially inclusive development."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the concepts, principles, theories and dimensions of gender studies, women's empowerment and social development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO6",
+          "PLO8",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze feminist theories, gender perspectives, policies and development approaches in Bangladesh and global contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Critically analyze gender inequality, discrimination, gender-based violence and social development indicators using interdisciplinary approaches.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply gender-responsive social work methods, policy frameworks and development interventions to promote gender equality and inclusive development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Design innovative, AI-supported, technology-enabled and ethical solutions to address emerging gender and development challenges.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Formulate evidence-based policy recommendations and sustainable development strategies for gender-responsive governance and social transformation.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–4",
+        "topic": "Chapter 1: Concepts relating to Gender Studies: Concepts of Sex, Gender, Gender Identity and Expression, Third Gender, Gender Equality and Equity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5–7",
+        "topic": "Chapter 2: Feminist Theories and Gender Perspectives: Evolution of Feminism, Liberal, Radical, Marxist, Socialist, Ecofeminism, Postmodern and Intersectional Feminism, Masculinities, Gender Mainstreaming and Gender Analysis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Debate",
+          "Seminar Presentation",
+          "Case Analysis"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 8–10",
+        "topic": "Chapter 3: Women's Development and Empowerment: Historical Evolution of Women's Development in Bangladesh, National Women's Development Policy, Women's Leadership, Economic Empowerment, Entrepreneurship, Social Business, Financial Inclusion, Digital Inclusion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study",
+          "Group Discussion",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 11–13",
+        "topic": "Chapter 4: Gender Inequality, Violence and Social Protection: Gender Inequality in Education, Health, Employment and Politics; Gender-Based Violence, Cyber Violence, Legal and Policy Responses, Social Protection Mechanisms.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Analysis",
+          "Role Play",
+          "Legal Review",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 14–16",
+        "topic": "Chapter 5: Social Development: Concepts, Theories and Measurement: Concepts and Indicators of Social Development, Social Capital, Human Development, Inclusive Development, Development Theories, PQLI, HDI, Gender Development Index (GDI), Gender Inequality Index (GII), Social Progress Indicators.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Data Interpretation",
+          "Comparative Analysis"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 17–19",
+        "topic": "Chapter 6: Global and Bangladesh Comparative Perspectives on Gender and Social Development: Comparative Social Development Strategies in Bangladesh and Selected Countries, Poverty Reduction, Inclusive Growth, Migration, Policy Lessons for Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study",
+          "Seminar",
+          "Team-Based Learning"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 20–22",
+        "topic": "Chapter 7: Gender, Technology, Artificial Intelligence and Future Society: Gender in the 4th and 5th Industrial Revolutions, AI and Gender Bias, Digital Rights, Digital Skills, AI For Women's Empowerment, Green and Inclusive Development.",
+        "hours": null,
+        "teachingStrategies": [
+          "AI Demonstration",
+          "Project-Based Learning",
+          "Workshop"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 23–25",
+        "topic": "Chapter 8: Social Work Practice for Gender Equality and Social Development: Gender-Responsive Social Work Practice, Advocacy, Counselling, Case Management, Rights-Based and Strength-Based Approaches, Program Planning, Monitoring and Evaluation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field-Based Learning",
+          "Case Study",
+          "Community Project"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 26–28",
+        "topic": "Chapter 9: Policy Innovation, Leadership and Sustainable Gender Development: Evidence-Based Policy Recommendations, Gender Responsive Budgeting, Governance, Leadership, Research and Innovation, Employability Skills, Capstone Project on Gender and Social Development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Capstone Project",
+          "Policy Brief Preparation",
+          "Presentation",
+          "Collaborative Learning"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Hossain, S., & Masuduzzaman. (2006). Gender biswakosh (Encyclopedia of gender) (Vols. 1–2). Mowla Brothers.",
+      "Kabeer, N. (1999). Resources, agency, achievements: Reflections on the measurement of women's empowerment. Development and Change, 30(3), 435–464. https://doi.org/10.1111/1467-7660.00125",
+      "Midgley, J. (2001). Social welfare in global context. Sage Publications.",
+      "Sen, A. (1999). Development as freedom. Oxford University Press.",
+      "United Nations Development Programme. (2024). Human development report 2023/2024. UNDP. https://hdr.undp.org/",
+      "World Bank. (2024). Women, business and the law 2024. World Bank. https://doi.org/10.1596/978-1-4648-2063-0",
+      "আহমেদ, স. (২০২০)। সমাজ উন্নয়ন ও সামাজিক নীতি। বাংলা একাডেমি।",
+      "ইসলাম, ন. (২০২১)। নারী উন্নয়ন ও জেন্ডার স্টাডিজ। ইউনিভার্সিটি প্রেস লিমিটেড।",
+      "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার, মহিলা ও শিশু বিষয়ক মন্ত্রণালয় (২০১১)। জাতীয় নারী উন্নয়ন নীতি ২০১১।",
+      "হাসানউজ্জামান, আ. মা. (সম্পা.) (২০০৮)। বাংলাদেশের নারী: বর্তমান অবস্থা ও উন্নয়ন প্রসঙ্গ। দি ইউনিভার্সিটি প্রেস লিমিটেড।",
+      "হোসেন, স., মাসুদুজ্জামান (২০০৬)। জেন্ডার বিশ্বকোষ (১ম-২য় খণ্ড)। মাওলা ব্রাদার্স।"
+    ]
+  },
+  {
+    "id": "social-work-8222157",
+    "departmentId": "social-work",
+    "yearId": "2",
+    "code": "8222157",
+    "title": "Green Social Work and Climate Justice",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces the concepts, theories, principles, and practice of Green Social Work (GSW) and Climate Justice from local, national, and global perspectives. It critically examines the interrelationships among environmental sustainability, climate change, disaster risk reduction, human rights, and social justice. The course explores ecological paradigms, climate vulnerability, disaster resilience, environmental governance, sustainable development, and community-based climate action with particular emphasis on Bangladesh. It also integrates contemporary issues such as Artificial Intelligence (AI), Geographic Information Systems (GIS), green technologies, the Fourth and Fifth Industrial Revolutions (4IR & 5IR), ESG, green economy, and green employment to prepare students for environmentally responsible, evidence-based, and climate-responsive social work practice, policy advocacy, and sustainable development.",
+    "objectives": [
+      "Green Social Work, Climate Justice, and Sustainability: Explain the concepts, theories, principles, and paradigms of Green Social Work, Climate Justice, and environmental sustainability.",
+      "Climate Change, Vulnerability, and Disaster Risk: Analyze climate change, environmental vulnerability, disaster risks, and their impacts on marginalized communities from Bangladesh and global perspectives.",
+      "Ecological Social Work and Climate Resilience: Apply ecological social work approaches, disaster risk reduction strategies, and climate resilience frameworks in professional social work practice.",
+      "Environmental Governance and Climate Policy: Evaluate environmental governance, climate policies, sustainable development initiatives, and community-based interventions for climate justice.",
+      "AI, Green Innovation, and Climate Adaptation: Develop AI-enabled, green, and innovative solutions for climate adaptation, disaster management, and sustainable livelihoods in the era of the Fourth and Fifth Industrial Revolutions.",
+      "Evidence-Based Policy and Advocacy: Formulate evidence-based policies and advocacy strategies to strengthen Green Social Work, environmental justice, and climate resilience in Bangladesh and beyond."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the concepts, principles, paradigms, ethics and theories of Green Social Work, Climate Justice, ecological sustainability and SDGs.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO6",
+          "PLO8",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze climate change, environmental vulnerability, disaster risks, ecological injustice and climate governance from Bangladesh and global perspectives.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Critically analyze ecological paradigms, environmental policies, disaster risk reduction strategies and sustainable development frameworks using interdisciplinary perspectives.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply Green Social Work methods, community-based interventions, disaster management and policy advocacy to strengthen climate justice and environmental sustainability.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Develop AI-enabled, technology-based and innovative solutions for climate adaptation, environmental governance, green employment and sustainable livelihoods.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Design evidence-based policies, leadership initiatives and collaborative climate actions for strengthening Green Social Work, disaster resilience and sustainable development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–4",
+        "topic": "Chapter 1: Concepts of Green Social Work and Climate Justice: Concept, Evolution and Principles of Green Social Work; Relationship Among Environment, Society and Human Well-Being; Climate Justice and Planetary Sustainability.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion",
+          "Reflective Learning"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5–7",
+        "topic": "Chapter 2: Climate Change, Vulnerability and Social Inequality: Climate Change Science; Environmental Risks; Social Vulnerability; Poverty, Inequality and Climate Injustice; Impacts on Women, Children, and Older Persons, Persons With Disabilities, Migrants and Urban Poor; Bangladesh and Global Perspectives.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Case Study",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 8–10",
+        "topic": "Chapter 3: Green Social Work Paradigms and Climate Justice Frameworks: Ecological, Radical and Clinical Paradigms; Rights-Based, Human Rights and Climate Justice Approaches; Paris Agreement, Global Climate Governance, Environmental Ethics and Sustainable Development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "Debate",
+          "Comparative Analysis",
+          "Policy Review"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 11–13",
+        "topic": "Chapter 4: Disaster Risk Reduction, Climate Resilience and Humanitarian Social Work: Disaster Science, Disaster Risk Reduction, Disaster Preparedness, Response, Rehabilitation and Recovery; Climate-Induced Displacement, Eco-Refugees, Psychosocial Support, Trauma-Informed Practice and Community Resilience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Simulation",
+          "Case Analysis",
+          "Field-Based Learning",
+          "Role Play"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 14–16",
+        "topic": "Chapter 5: Policy, Governance and Sustainable Green Development: Environmental Governance, Climate Policies, Green Economy, Green Garments, Social Forestry and Green Revolution, Corporate Social Responsibility (CSR), Sustainable Livelihoods, Policy Advocacy and Environmental Leadership.",
+        "hours": null,
+        "teachingStrategies": [
+          "Policy Analysis",
+          "Group Discussion",
+          "Community Project"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 17–19",
+        "topic": "Chapter 6: Green Social Work Practice and Community Interventions: Eco-Social Work Models, Participatory Community Development, Ecosystem Restoration, Social Innovation, Program Planning, Monitoring and Evaluation, 3 Zeros and Environmental Sustainability.",
+        "hours": null,
+        "teachingStrategies": [
+          "Community-Based Learning",
+          "Project Work",
+          "Participatory Workshop"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 20–22",
+        "topic": "Chapter 7: Green Skills, AI and Future Social Work Practice: Green Skills, Technologies and Power (Hydropower, Solar Energy), GIS, Climate Data Analytics, Digital Technologies for Disaster Management, Green Employment and Future Professional Competencies.",
+        "hours": null,
+        "teachingStrategies": [
+          "AI Demonstration",
+          "Workshop",
+          "Project-Based Learning"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 23–25",
+        "topic": "Chapter 8: Innovation, Leadership and Sustainable Climate Action: Evidence-Based Policy Recommendations, Climate Advocacy, Interdisciplinary Collaboration, Research and Innovation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Capstone Project",
+          "Policy Brief",
+          "Collaborative Learning"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 26–28",
+        "topic": "Chapter 9: Green Social Work in Bangladesh: Opportunities, Challenges and Best Practices: Environmental Challenges in Bangladesh; Climate Adaptation and Mitigation; Coastal Resilience, River Erosion, Urban Pollution, Green Policy Initiatives, Implementation Challenges, Institutional Capacity and Recommendations for Mainstreaming Green Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative Case Study",
+          "Policy Dialogue",
+          "Seminar Presentation"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Besthorn, F. H. (2013). Radical equalitarian ecological social work: A catalyst for human and planetary well-being. Routledge. https://doi.org/10.4324/9780203072443",
+      "Dominelli, L. (2012). Green social work: From environmental crises to environmental justice. Polity Press.",
+      "Gray, M., Coates, J., & Hetherington, T. (Eds.). (2013). Environmental social work. Routledge. https://doi.org/10.4324/9780203108784",
+      "United Nations Environment Programme. (2024). Global environment outlook 7: Summary for policymakers. United Nations Environment Programme.",
+      "United Nations. (n.d.). Climate justice. United Nations. https://www.un.org/en/climatechange/climate-justice.",
+      "ইসলাম, মোঃ শহিদুল (২০১৫)। জলবায়ু পরিবর্তন: ইস্যু ও দুর্যোগ ব্যবস্থাপনা। জ্ঞান প্রকাশ।",
+      "ইসলাম, ন. (২০২২)। পরিবেশ, জলবায়ু পরিবর্তন ও টেকসই উন্নয়ন। বাংলা একাডেমি।",
+      "দুর্যোগ ব্যবস্থাপনা ও ত্রাণ মন্ত্রণালয় (২০২১)। জাতীয় দুর্যোগ ব্যবস্থাপনা পরিকল্পনা (২০২১-২০২৫)। গণপ্রজাতন্ত্রী বাংলাদেশ সরকার।",
+      "বাংলাদেশ পরিসংখ্যান ব্যুরো (২০২৪)। বাংলাদেশ পরিবেশ ও জলবায়ু পরিসংখ্যান ২০২৪। বাংলাদেশ পরিসংখ্যান ব্যুরো।",
+      "শহীদুল্লাহ, মোঃ, হাসান, মো. খালিদ এবং ধর, ড. অরণিমা। (২০২৬)। সবুজ সমাজকর্ম ও জলবায়ু ন্যায়বিচার। গ্রন্থকুটির।"
+    ]
+  },
+  {
+    "id": "social-work-8221061",
+    "departmentId": "social-work",
+    "yearId": "2",
+    "code": "8221061",
+    "title": "History of Bangla Language and Practical Bangla",
+    "titleBn": "বাংলা ভাষার ইতিহাস ও ব্যবহারিক বাংলা",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "বাংলা ভাষার ইতিহাস ও ব্যবহারিক বাংলা কোর্সে বাংলা ভাষার উৎপত্তি, বিবর্তন, বিভিন্ন ভাষাস্তর, উপভাষা এবং আর্য ও বৈদেশিক ভাষার প্রভাব সম্পর্কে ধারণা প্রদান করা হবে। পাশাপাশি বাংলা বর্ণমালা, প্রমিত বানান, ব্যাকরণ, সন্ধি, সমাস, কারক, বিরামচিহ্ন ও ভাষার প্রয়োগ-অপপ্রয়োগ শেখানো হবে। কোর্সে সাধু ও চলিত রীতি, বাংলা পরিভাষা ও প্রতিবর্ণীকরণের ব্যবহারিক দিক অন্তর্ভুক্ত থাকবে। পত্র, প্রতিবেদন, জীবনবৃত্তান্ত, সার-সংক্ষেপ, প্রবন্ধ ও কার্যবিবরণী রচনার মাধ্যমে শিক্ষার্থীদের লিখন ও যোগাযোগ দক্ষতা উন্নয়ন করা হবে। কোর্সটি ভাষাতাত্ত্বিক জ্ঞান, বিশ্লেষণী চিন্তা, প্রমিত ভাষা প্রয়োগ এবং পেশাগত যোগাযোগ দক্ষতা বিকাশে সহায়তা করবে।",
+    "objectives": [
+      "বাংলা ভাষার উৎপত্তি, ক্রমবিকাশ, বিভিন্ন স্তর, উপভাষা এবং ভাষার ওপর আর্য ও বৈদেশিক প্রভাব সম্পর্কে সুস্পষ্ট জ্ঞান অর্জন করবে।",
+      "বাংলা বর্ণমালা, যুক্তাক্ষর, প্রমিত বানান, ব্যাকরণ, সন্ধি, সমাস, কারক ও বিরামচিহ্ন যথাযথভাবে প্রয়োগ করতে পারবে।",
+      "ভাষার প্রয়োগ ও অপপ্রয়োগ, সাধু ও চলিত রীতি এবং বাংলা পরিভাষা শনাক্ত, বিশ্লেষণ ও প্রাসঙ্গিক ক্ষেত্রে প্রয়োগ করতে পারবে।",
+      "মানসম্মত বাংলা গদ্য রচনা, সম্পাদনা ও পরিমার্জনের মাধ্যমে লিখিত যোগাযোগ ও ভাষাগত দক্ষতা উন্নয়ন করতে পারবে।",
+      "পত্র, প্রতিবেদন, জীবনবৃত্তান্ত, সার-সংক্ষেপ, প্রবন্ধ ও কার্যবিবরণীসহ বিভিন্ন ধরনের একাডেমিক ও পেশাগত লিখন দক্ষতার সঙ্গে সম্পাদন করতে পারবে।",
+      "বাংলা ভাষার জ্ঞান ও ব্যবহারিক দক্ষতা প্রয়োগের মাধ্যমে সমালোচনামূলক চিন্তা, সৃজনশীলতা, যোগাযোগ দক্ষতা ও কর্মসংস্থানযোগ্যতা (Employability) বৃদ্ধি করতে পারবে।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "শিক্ষার্থীরা বাংলা ভাষার ইতিহাস সম্পর্কে পরিচ্ছন্ন ধারণা লাভ করবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO8",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "বাংলা ভাষার ব্যবহারিক বিভিন্ন দিক সম্পর্কে সুস্পষ্ট ধারণা লাভ করবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "বাংলা ভাষা ও ব্যাকরণ অধ্যয়নের বিভিন্ন মাত্রা সম্পর্কে কুশলতা অর্জন করবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "মানসম্মত গদ্য লিখতে ও সম্পাদনা করতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "বাংলা ভাষা বিশ্লেষণ ও চর্চার মাধ্যমে জাতীয় ও আন্তর্জাতিক বাস্তবতা গভীরভাবে উপলব্ধি করার ক্ষমতা লাভ করতে সমর্থ হবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "ব্যবহারিক বাংলা ভাষার দক্ষতামূলক প্রয়োগে সরকারি/বেসরকারি মিডিয়ায় কর্মসংস্থান সন্ধানের যোগ্যতা অর্জন করতে পারবে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–14",
+        "topic": "ক. বাংলা ভাষার ইতিহাস (৫০ নম্বর): ১. ইন্দো-ইউরোপীয় মূল ভাষা থেকে বাংলা ভাষা পর্যন্ত ক্রমধারা। ২. বাংলা ভাষার উৎপত্তিবিষয়ক বিভিন্ন মত। ৩. নব্য ভারতীয় আর্যভাষাসমূহের প্রাচ্য শাখা। ৪. প্রাচীন বাংলা থেকে আধুনিক বাংলা পর্যন্ত বিভিন্ন স্তর। ৫. বাংলা ভাষায় আর্য ও বৈদেশিক প্রভাব। ৬. বাংলা উপভাষা।",
+        "hours": null,
+        "teachingStrategies": [
+          "শ্রেণি পাঠদান",
+          "পারস্পরিক আলোচনা",
+          "অর্পিত কাজ (অ্যাসাইনমেন্ট)",
+          "সেমিনার",
+          "তুলনামূলক আলোচনা",
+          "বিতর্ক",
+          "দলগত পর্যালোচনা ইত্যাদি"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 15–28",
+        "topic": "খ. ব্যবহারিক বাংলা (৫০ নম্বর): যুক্তাক্ষর গঠন ও বর্ণের পরিবর্তিত রূপ, বাংলা বানান সংস্কারের নানা উদ্যোগ, প্রমিত বাংলা বানানের নিয়ম, বাংলা বর্ণমালা ও বানানের কিছু সমস্যা ই (ি), ঈ (ী)-র ব্যবহার, ণ-ত্ব বিধান, ষ-ত্ব বিধান, সন্ধি, স্বরসন্ধি, ব্যঞ্জন সন্ধি, বিসর্গ সন্ধি, সমাস, কারক, বিরাম চিহ্নের ব্যবহার, বাংলা ভাষার প্রয়োগ ও অপপ্রয়োগ, বাংলা পরিভাষা, সাধু ও চলিত রীতি। প্রতিবর্ণীকরণ, পত্রলিখন, প্রতিবেদন রচনা, জীবনবৃত্তান্ত লিখন, সার-সংক্ষেপণ, প্রবন্ধ লিখন ও কার্যবিবরণী লিখন।",
+        "hours": null,
+        "teachingStrategies": [
+          "শ্রেণি পাঠদান",
+          "পারস্পরিক আলোচনা",
+          "অর্পিত কাজ (অ্যাসাইনমেন্ট)",
+          "সেমিনার",
+          "তুলনামূলক আলোচনা",
+          "বিতর্ক",
+          "দলগত পর্যালোচনা ইত্যাদি"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "আজাদ, হুমায়ুন (১৯৯২)। কতো নদী সরোবর বা বাঙলা ভাষার জীবনী। ঢাকা: আগামী প্রকাশনী",
+      "চক্রবর্তী, নীরেন্দ্রনাথ (২০১৪)। বাংলা কী লিখবেন কেন লিখবেন। কলকাতা: আনন্দ পাবলিশার্স",
+      "বাংলা একাডেমি প্রকাশিত: প্রমিত বাংলা বানানের নিয়ম (সর্বশেষ সংস্করণ)",
+      "ভট্টাচার্য, সুভাষ (২০১৫)। তিষ্ঠ ক্ষণকাল। কলকাতা: আনন্দ পাবলিশার্স",
+      "মজুমদার, পরেশচন্দ্র (২০১৫)। বাংলা ভাষা পরিক্রমা (১-২ খণ্ড)। কলকাতা: দে'জ পাবলিশিং",
+      "মামুদ, হায়াৎ (২০১৮)। বাংলা লেখার নিয়মকানুন। ঢাকা: প্রতীক প্রকাশনা সংস্থা",
+      "শরীফ, আহমদ, আনিসুজ্জামান ও অন্যান্য (২০১৬)। বাংলা ভাষার প্রয়োগ ও অপপ্রয়োগ। ঢাকা:",
+      "শহীদুল্লাহ, মুহম্মদ (২০২৩)। বাঙ্গালা ভাষার ইতিবৃত্ত। ঢাকা: মাওলা ব্রাদার্স",
+      "সেন, সুকুমার (২০২৩)। ভাষার ইতিবৃত্ত। কলকাতা: আনন্দ পাবলিশার্স"
+    ]
+  },
+  {
+    "id": "social-work-8222269",
+    "departmentId": "social-work",
+    "yearId": "2",
+    "code": "8222269",
+    "title": "Fundamentals of Economics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides students with a comprehensive introduction to the fundamental principles and concepts of economics. It covers microeconomic aspects, including demand and supply, consumer behavior, production and cost, and market structures such as perfect competition and monopoly. The course also introduces macroeconomic concepts, including national income, GDP, money, inflation, deflation, government revenue and expenditure, and budgeting. It examines international trade, economic growth and development, and contemporary development issues with particular reference to Bangladesh. The course aims to develop students' analytical understanding of economic issues and their implications for society, social welfare, and development.",
+    "objectives": [
+      "Fundamentals of Economics: Introduce students to fundamental economic principles, concepts, and the basic economic problems of resource allocation and decision-making.",
+      "Microeconomic Analysis: Develop understanding of supply and demand, consumer behavior, production theory, cost analysis, and market structures including perfect competition and monopoly.",
+      "Macroeconomic Concepts: Familiarize students with national income accounting, GDP, GNP, money, inflation, deflation, and major macroeconomic issues.",
+      "International Trade: Provide knowledge of domestic and international trade, balance of trade and payments, free trade, protectionism, and theories of absolute and comparative advantage.",
+      "Government Finance and Economic Development: Introduce government revenue and expenditure, taxation, public budgeting, economic growth, development, and contemporary development issues.",
+      "Economic Analysis and Bangladesh Context: Develop students' analytical skills to understand economic decision-making at individual, firm, and national levels, with particular attention to contemporary economic issues and Bangladesh's economic context."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain core economic concepts including scarcity, opportunity cost, and production possibilities.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze market forces using supply-demand models and elasticity concepts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply utility theory to explain consumer choice and calculate consumer surplus.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Differentiate between short-run and long-run production costs and analyze production functions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Compare market structures (perfect competition vs monopoly) and their equilibrium outcomes.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Calculate key macroeconomic indicators (GDP, GNP) and explain national income accounting.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Evaluate arguments for free trade vs protectionism using comparative advantage theory.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Distinguish between economic growth and development, identifying measurement challenges.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Explain monetary concepts (money supply measures, inflation) and their economic impacts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO10",
+        "text": "Analyze government budgets, tax systems, and fiscal policy implications.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–3",
+        "topic": "Chapter 1: Fundamentals of Economics: Definition, Nature and Scope of Economics, Scarcity of Resources, Various forms of Economic Organization, Three Fundamental Problems of Economics, Production Possibility Frontier, Opportunity Cost, Efficiency and Equity, Informal Economics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 4–6",
+        "topic": "Chapter 2: Supply and Demand: Demand and Quantity Demanded, Determinants of Quantity Demanded, Demand Schedule, Demand Curve, Supply and stock, Quantity Supplied, Determinants of Supply, Supply Schedule, Supply Curve, Equilibrium of Supply and Demand, Movement along the Supply and Demand Curve and Shift of Supply and Demand Curve and Its Effects on Equilibrium Price and Quantity. Elasticity of Supply and Demand; Determinants of Elasticity of Demand, Cross Elasticity of Demand.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Problem Solving",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7–8",
+        "topic": "Chapter 3: The Theory of Consumer Behavior: Cardinal and Ordinal Utility Analyses, Total and Marginal Utility; Law of Diminishing Marginal Utility, Equi-Marginal Utility; Consumer Surplus.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Tutorial",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 9–11",
+        "topic": "Chapter 4: Production and Cost: Production Function and Technology; Production with One Variable Input; Production with Two Variable Inputs; Returns to Scale; Costs in the Short-run; Costs in the Long-run, LAC, SAC, LMC, SMC.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Tutorial"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 12–14",
+        "topic": "Chapter 5: Market Analysis: i) Perfect Competition: Definition of Market, Characteristics of Perfect Competition; Average and Marginal Revenue; Short-run equilibrium of a competitive firm, Long run Equilibrium under Perfectly Competitive Market, Causes of Disequilibrium Condition. ii) Monopoly: Characteristics of Monopoly Market, Average and Marginal Revenue; Supply Curve of the Monopolist; Equilibrium Position of a Monopolist. Compare between Perfect Competitive Market and Monopoly Market.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 15–17",
+        "topic": "Chapter 6: Overview of Macro Economics: Objective and Instruments of Macroeconomics, Methods of National Income Accounting, Gross Domestic Product (GDP), Problem of Double Counting, Net Domestic Product, Gross National Product (GNP), From GDP to Disposable Income.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Practical Example",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 18–20",
+        "topic": "Chapter 7: International Trade: Domestic Vs. International Trade-Balance of Trade Vs. Balance of Payment-Trend of Changes in International Trade of Bangladesh. Free Trade Vs. Protection, Absolute Advantage Theory, Comparative Advantage Theory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Weeks 21–22",
+        "topic": "Chapter 8: Growth and Development: Economic Development and Economic Growth, Measurement of Economic Development, Obstacles to Economic Development, Contemporary Concept of Development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "Weeks 23–25",
+        "topic": "Chapter 9: Money: Definition and Functions of Money-Importance of Money in Modern Economy-Different Concepts of Money (M1, M2, M3)-Value of Money. Concept, Causes and Effects of Inflation and Deflation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "Weeks 26–28",
+        "topic": "Chapter 10: Government Revenue and Expenditure: Difference between Public Sector and Private Sector finance, Different Sources of Govt. Revenues, Taxation and Different Kinds of Taxes, Direct and Indirect Taxation, Definition of Revenue Budget, Development Budget, Revenue Budget Vs. Development Budget, Surplus, Deficit and Balanced Budget.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Practical Example",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Case, K. E., & Fair, R. C. (2020). Principles of economics (13th ed.). Pearson. New York, USA.",
+      "Mankiw, N. G. (2021). Principles of economics (9th ed.). Cengage Learning. Boston, USA.",
+      "Parkin, M. (2022). Economics (13th ed.). Pearson. New York, USA.",
+      "Samuelson, P. A., & Nordhaus, W. D. (2021). Economics (20th ed.). McGraw-Hill. New York, USA."
+    ]
+  },
+  {
+    "id": "social-work-8221969",
+    "departmentId": "social-work",
+    "yearId": "2",
+    "code": "8221969",
+    "title": "Fundamentals of Political Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the fundamental concepts, principles, institutions, and processes of political science and political organization. It examines the nature and functions of the state, government, sovereignty, law, liberty, rights, nation, nationalism, and internationalism. The course explores constitutions, forms of government, organs of the state, separation of powers, representation, political parties, and pressure groups. It provides an understanding of political participation, public opinion, civil society, governance, and good governance, with reference to contemporary political systems. The course develops students' analytical understanding of political institutions, decision-making processes, and the relationships among legislative, executive, and judicial organs.",
+    "objectives": [
+      "To develop foundational knowledge of political science, political organization, state, government, sovereignty, law, liberty, rights, nation, nationalism, and internationalism.",
+      "To understand political institutions and structures, including constitutions, forms of government, legislatures, executives, and judiciaries and their respective roles and functions.",
+      "To develop analytical understanding of different political systems, their institutional arrangements, decision-making processes, and mechanisms of political representation.",
+      "To examine the principles of democratic governance, including separation of powers, proportional and majoritarian representation, political parties, coalition politics, and judicial independence.",
+      "To analyze the role of political actors and civic institutions, including pressure groups, bureaucracy, public opinion, civil society, governance, and good governance.",
+      "To develop critical and comparative thinking enabling students to assess the theoretical and practical strengths and limitations of different political systems and understand their implications for society and social development."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the basic concepts of political organizations, relationships, and functions of institutional structures.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Critically assess why countries choose different mechanisms and institutions for governing and evaluate the significance of these choices.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply major political science concepts and tools to analyze the relationships among the organs of government and their real-world applications across different countries.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate competing explanations of democratization, hybrid-regime persistence, and democratic backsliding in Bangladesh, defending a reasoned judgment using appropriate evidence, and communicate structured arguments in written or oral form observing academic integrity.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO7",
+          "PLO10",
+          "PLO11"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–5",
+        "topic": "Unit 1: The Discipline and Core Concepts of Political Analysis: Meaning, nature, and scope of Political Science; politics as activity and discipline. Classical inheritance to modern discipline; is Political Science a science? Behavioral, post-behavioral, institutional, and rational-choice approaches. Power: decision-making, agenda-setting, third face; influence, force, coercion. Authority and Weberian typology (traditional, charismatic, legal-rational). Legitimacy and sources of political obligation; sovereignty (internal/external). Liberty (negative/positive), equality (opportunity/outcome), justice (Rawls). Rights, duties, and citizenship.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided reading",
+          "concept mapping",
+          "structured classroom debate"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 6–11",
+        "topic": "Unit 2: The State, Nation, and Political Ideologies: Definition and elements of the state; distinctions among state, nation, government, civil society. Theories of state origin: divine right, force, social contract, evolutionary. Theories of the state: liberal-pluralist, elite, Marxist, feminist, post-colonial. Nation, nationalism, and imagined communities (Anderson). Liberalism, conservatism, socialism, Marxism, social democracy. Nationalism (civic vs. ethnic), feminism, environmentalism, populism. Ideological landscape of Bangladeshi party politics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "small-group case analysis",
+          "ideology-placement exercise",
+          "manifesto comparison"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 12–16",
+        "topic": "Unit 3: Constitution, Forms, and Institutions of Government: Constitution and constitutionalism; classification of constitutions. Rule of law; separation of powers and checks & balances. Unitary vs. federal; parliamentary, presidential, and semi-presidential forms. Legislature (functions, composition, committees); executive (cabinet, PM). Judiciary (independence, judicial review); bureaucracy and local government. Constitution of Bangladesh: fundamental principles, rights, amendment trajectory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "constitutional article reading",
+          "institutional mapping of Bangladesh"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 17–22",
+        "topic": "Unit 4: Political Processes and Participation: Political culture (Almond & Verba); political socialization and agents. Public opinion and mass media; political participation vs. non-participation. Political parties: origins, typologies, functions, organization, institutionalization. Party systems (Duverger, Sartori); pressure/interest groups. Elections and electoral systems (plurality, PR, mixed); electoral integrity. Civil society, NGOs, social movements; student politics and youth mobilization in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "short field-observation task",
+          "electoral simulation",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 23–28",
+        "topic": "Unit 5: Democracy, Political Change, and Bangladesh in the World: Models of democracy: direct, representative, liberal, deliberative, participatory. Authoritarianism and totalitarianism (Linz); military rule and civil-military relations. Hybrid regimes and competitive authoritarianism; democratic backsliding. Democratization: waves, transition, consolidation, breakdown. Bangladesh trajectory 1971 to present (including July–August 2024 uprising). Bangladesh foreign policy: constitutional mandate, relations with India, China, US, climate diplomacy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "student presentations",
+          "evidence-based argument workshop",
+          "synthesis review"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anderson, B. (2006). Imagined communities: Reflections on the origin and spread of nationalism (Rev. ed.). Verso. (Original work published 1983)",
+      "Hague, R., Harrop, M., & McCormick, J. (2019). Comparative government and politics: An introduction (11th ed.). Red Globe Press.",
+      "Heywood, A. (2019). Politics (5th ed.). Red Globe Press.",
+      "Lasswell, H. D. (1936). Politics: Who gets what, when, how. McGraw-Hill.",
+      "Levitsky, S., & Ziblatt, D. (2018). How democracies die. Crown.",
+      "Migdal, J. S. (1988). Strong societies and weak states: State-society relations and state capabilities in the Third World. Princeton University Press.",
+      "Rawls, J. (1971). A theory of justice. Harvard University Press.",
+      "Riaz, A. (2016). Bangladesh: A political history since independence. I.B. Tauris.",
+      "Roskin, M. G., Cord, R. L., Medeiros, J. A., & Jones, W. S. (2017). Political science: An introduction (14th ed.). Pearson.",
+      "Weber, M. (1946). Politics as a vocation. In H. H. Gerth & C. W. Mills (Eds. & Trans.), From Max Weber: Essays in sociology (pp. 77–128). Oxford University Press."
+    ]
+  },
+  {
+    "id": "social-work-8221064",
+    "departmentId": "social-work",
+    "yearId": "2",
+    "code": "8221064",
+    "title": "Viva-voce (Social Work)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva Voce is designed to comprehensively assess students' conceptual understanding, analytical ability, communication skills, ethical reasoning, professional values, and practical competence acquired throughout the second year of the Bachelor of Social Science (Honors) program in Social Work. The examination covers all major courses of the second year along with contemporary national and global issues related to social work, including poverty, social protection, mental health, gender equality, climate change, migration, digital transformation, child protection, ageing, disability inclusion, humanitarian response, artificial intelligence, sustainable development goals (SDGs), and evidence-based social work practice. The viva also evaluates students' critical thinking, problem-solving ability, leadership potential, and professional readiness.",
+    "objectives": [
+      "Assess the depth of students' understanding of second-year social work courses.",
+      "Evaluate students' analytical and critical thinking abilities regarding social issues.",
+      "Measure professional communication and presentation skills.",
+      "Assess students' ethical reasoning and professional values.",
+      "Examine the application of social work theories, methods, and intervention strategies.",
+      "Evaluate students' awareness of current national and global social work issues.",
+      "Prepare students for higher education, professional practice, and lifelong learning."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate the level of knowledge of concepts, theories, principles and professional terminology.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze social problems and explain them using social work theories.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO9",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze cases using appropriate intervention strategies and professional judgment.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply social work knowledge to contemporary national and global issues.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate ethical reasoning, communication, leadership and reflective practice.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Design innovative and sustainable social work interventions for emerging social issues.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "social-work-8221171",
+    "departmentId": "social-work",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "social-work-8226601",
+    "departmentId": "social-work",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "social-work-8226602",
+    "departmentId": "social-work",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

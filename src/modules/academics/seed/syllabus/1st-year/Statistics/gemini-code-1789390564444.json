@@ -1,0 +1,2089 @@
+[
+  {
+    "id": "statistics-213601",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "213601",
+    "title": "Introduction to Statistics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To be able to understand the nature, characteristics, scope, application and abuse of statistics.",
+      "To make familiar with data, nature of data, how to process and condense the data, sources of data and graphical presentation of data, and to apply appropriate statistical tools and techniques to analyze the data."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understand the nature, characteristics, scope, application and abuse of statistics, and sources of data.",
+        "mappedPlos": [
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Grasp the knowledge of variables, measurement scales, classification and tabulation of data and also the knowledge of frequency distribution.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Comprehend the detail graphical presentation of data,",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Understand different characteristics of statistical data such as measures of location, dispersion, moments, skewness, kurtosis and their properties.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-3",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Understand the relationship between variables such as simple correlation, rank correlation, correlation ratio, simple regression analysis. standard error of estimators of regression coefficients & their properties and fitting of regression lines.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-4",
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Grasp the knowledge of the theory of attributes.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Statistics Its Definition and Scope: History of statistics, its definition, nature and characteristics, Methods of statistics, Scope and application of statistics, Abuse of statistics, Primary and secondary sources of data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Processing of Data: Variables & its types, Measurement scales, Attributes, Classification, Characteristic and basis of classification, Array formation. Tabulation, Different types of tables, Frequency distribution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Presentation of Data: Graphical presentation of data, Details of different types of graphs and charts with their relative merits and demerits, Exploratory data analysis: Stem-and-leaf plot using the right number of stems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Characteristics of Statistical Data: Measures of location, Dispersion, Moments, Related theorems with their proofs, Skewness, Kurtosis and their properties. Box-and-Whisper plots.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Workshop and Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Relationship between Variables: Bivariate data, Scattered diagram, Simple correlation, Rank correlation, Correlation ratio, Simple regression analysis. Standard error of estimators of regression coefficients & their properties. Fitting of regression lines.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Theory of Attributes: Notations, Order of classes and class frequencies, Relation between class frequencies, Consistency of data, Independence of attributes, Association of attributes, Yule's coefficient of association.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Workshop and Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Gupta, S.C., & Kapoor, V.K. (1994). Fundamentals of Mathematical Statistics. Sultan Chand & Sons.",
+      "Hoel, P.G. (1991). Introduction to Mathematical Statistics, 5th Edition. Wiley and Sons",
+      "Islam, M.N. (2015). An introduction to Statistics and Probability (4th ed.). Mullick & Brothers.",
+      "Jalil, M. A., & Ferdous, R. (1999). Basic statistics: Methods and Applications, Robi Publications.",
+      "Mostafa, M.G. (1989). Method of Statistics (4th ed.). Karim press and Publications.",
+      "Shil, R.N., & Debnuth, S.C. (2016). An introduction to the theory of Statistics. Star Publications.",
+      "Simpson, G., & Kafka, F. (1960). Basic Statistics. Oxford & ibh Publishing Co.",
+      "Weiss, N. A., & Weiss, C. A. (2012). Introductory statistics. Pearson Education."
+    ]
+  },
+  {
+    "id": "statistics-213603",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "213603",
+    "title": "Elementary Probability",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To make familiar with the concepts of sets, and acquaint students with necessary skills for solving probability related problems using appropriate laws.",
+      "To understand the notions of random variables.",
+      "To develop ability to find probability distribution of random variables and of their functions.",
+      "To introduce operators like generating functions, expectation, etc. for studying the characteristics of distributions.",
+      "To provide basic probability distributions with possible areas of applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Able to understand basic concepts of set theory.",
+        "mappedPlos": [
+          "PLO-1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Grasp the knowledge of experiments and related concepts.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Comprehend different approaches to defining probability and useful laws of probability to solve problems.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Understand the concept of random variables in discrete and continuous cases with derive the distribution functions (Joint, marginal and conditional) for both cases.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Understand the knowledge of moments and generating functions.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Grasp the knowledge of some fundamental probability distributions.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-4"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Set theory: Sets, type of sets with their operations and applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Experiments and Related Concepts: Random experiment, Sample space, Event space, Union and intersection of events, Different types of events. Multiplication rule, Permutation & Combination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Basic Concepts of Probability: Meaning of probability, Scope of probability, Different approaches of defining probability. Theorem on total probability, Conditional probability, Theorems on multiplicative law of probability. Bayes' theorem and its uses & importance in statistics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Random Variable: Discrete and continuous random variables, probability mass function, probability density function. Function of random variable and its probability distribution, joint distribution, marginal and conditional distribution, independence of random variables, mathematical expectation, expectations of sum and products of random variables, conditional expectation and conditional variance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Workshop and Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Moments and Generating Functions: Moments and moment generating functions, Characteristics function, Cumulants and cumulant generating functions, Relationship between moments and cumulants. Chebyshev inequalities, Law of large number, Central limit theorem.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Fundamental Probability Distributions: Detail study of Bernoulli, Binomial, Poisson, Negative Binomial, Geometric, Rectangular and Exponential distribution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Workshop and Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chung, K. L. (2006). Elementary Probability Theory with Stochastic Process, 4th ed., Springer Verlag, N.Y.",
+      "Feller, W. (2008). An introduction to probability theory and its applications (Vol. 2). John Wiley & Sons.",
+      "Hoq, S. (1996). Probability: An Introduction. Halima Begum.",
+      "Islam, M.N. (2015). An introduction to Statistics and Probability (4th Ed.). Mullick & Brothers, Dhaka.",
+      "Lipschutz, S., and J. Schiller (2011). Introduction to Probability and Statistics. McGraw-Hill, N.Y.",
+      "Roy, M. K., & Roy, D. C. (2014). Fundamentals of Probability & Probability Distributions. Romax Publications",
+      "Shil, R.N., & Debnath, S. C. (2016). An introduction to the theory of Statistics. Star Publications."
+    ]
+  },
+  {
+    "id": "statistics-213605",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "213605",
+    "title": "Linear Algebra",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To be able to apply properties of real vector spaces and subspaces, including linear independence and dependence.",
+      "To perform matrix algebra, determinants, and their properties.",
+      "To find eigenvalues and eigenvectors and use them in applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Able to understand basic concept of vector and vector set, Gram-Schmidt Orthogonalisation process, subset and superset of vectors, related theorems.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Understand and apply properties of real vector spaces and subspaces.",
+        "mappedPlos": [
+          "PLO-1"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Perform matrix algebra, determinants, and understand their properties. Also able to find elementary transformation of matrices, ranks, trace of a matrix, orthogonal matrices, and idempotent matrices.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-4",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Solve systems of linear equations.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-3",
+          "PLO-4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Find quadratic forms, canonical forms, eigenvalues and eigenvectors and apply them in various scenarios.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Vector and Vector Set: Definition of a vector, different types of vectors, length and angle between two vectors, operation with vectors, vector set, linearly dependent and independent set of vectors, Sweep-out method, Orthogonal vectors, Normalization, Gram-Schmidt Orthogonalisation process, subset and superset of vectors, related theorems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Vector spaces: Spanning set of vectors, vector spaces and sub-spaces, their geometric interpretation, rank and basis of vector spaces and sub-spaces, related theorems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Determinants and Matrices: Matrix and vector, square matrix and determinants, product of determinants, different types of determinants, Evaluation of non determinants & their properties and uses in statistics. Various types of matrices, matrix operations, properties of such operations, rank and elementary transformation of matrices, related theorems of ranks, trace of a matrix, its properties with proofs. The usual inverse of matrices and their uses in statistics. Generalized inverses & Kronecker product of matrices and their properties and uses. Orthogonal matrices, idempotent matrices, patterned matrices and their properties. Vector & matrix differentiations and their application in statistics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "System of Linear Equations: Homogeneous and non-homogeneous types of linear equations, consistent and inconsistent, unique solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Workshop and Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Quadratic Forms: Definition with examples, classification of quadratic forms, latent roots and latent vectors of matrices, canonical forms, related theorems of eigen values, eigen vectors and quadratic forms.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anton, H., and Rorres. C., (2005). Elementary Linear Algebra (4th edition), Wiley.",
+      "Ali, M. I. (1984). Matrices and Linear Transformation. Science corner, Dhaka.",
+      "Hadley, G. (1993). Linear Algebra, Narosa, New Delhi.",
+      "Lipschutz, S. & Lipson, M.L. (1981). Linear Algebra (Schaum's Outline Series). McGraw-Hill.",
+      "Rahman, A. (2015). College Linear Algebra. Nahar Book Depot & Publications, Dhaka.",
+      "Rao, C. R., & Mitra, S. K. (1971). Generalized Inverses of Matrices and its Applications, John Wiley & Sons Inc., N.Y.",
+      "Santirarayan. (2007). A Textbook of Matrices. S. Chand & Company Ltd., New Delhi, India."
+    ]
+  },
+  {
+    "id": "statistics-213606",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "213606",
+    "title": "Lab 1: Introduction to Statistics",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "Condensation and tabulation of data. Formation of a frequency distribution from both qualitative and quantitative data. Construction of a bivariate table. Graphical representation of data. Measures of location and dispersion, Calculation of moments, Measures of skewness and kurtosis. Simple correlation coefficient and fitting of regression lines. Computation of the rank correlation coefficient.",
+    "objectives": [],
+    "outcomes": [],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Condensation and tabulation of data. Formation of a frequency distribution from both qualitative and quantitative data. Construction of a bivariate table. Graphical representation of data. Measures of location and dispersion, Calculation of moments, Measures of skewness and kurtosis. Simple correlation coefficient and fitting of regression lines. Computation of the rank correlation coefficient.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Condensation and tabulation of data.",
+        "Formation of a frequency distribution from both qualitative and quantitative data.",
+        "Construction of a bivariate table.",
+        "Graphical representation of data.",
+        "Measures of location and dispersion, Calculation of moments, Measures of skewness and kurtosis.",
+        "Simple correlation coefficient and fitting of regression lines.",
+        "Computation of the rank correlation coefficient."
+      ],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": null
+      }
+    },
+    "books": []
+  },
+  {
+    "id": "statistics-213608",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "213608",
+    "title": "Lab 2: Elementary Probability and Linear Algebra",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "Elementary Probability: Real-life based probability calculation. Fitting of Binomial, Poisson, and Geometric distributions. Probability calculation based on Rectangular and Exponential distributions.\nLinear Algebra: Rank basis, dimension & orthogonal vectors by the Gram-Schmidt orthogonalization process, orthonormal vectors, linear dependence and independence of vectors, etc. Rank of a matrix, transpose, Determinant inversion, Trace, Solutions of simultaneous equations, quadratic form. Latent roots and latent vectors of the matrix.",
+    "objectives": [],
+    "outcomes": [],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Part 1",
+        "topic": "Elementary Probability: Real-life based probability calculation. Fitting of Binomial, Poisson, and Geometric distributions. Probability calculation based on Rectangular and Exponential distributions.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Part 2",
+        "topic": "Linear Algebra: Rank basis, dimension & orthogonal vectors by the Gram-Schmidt orthogonalization process, orthonormal vectors, linear dependence and independence of vectors, etc. Rank of a matrix, transpose, Determinant inversion, Trace, Solutions of simultaneous equations, quadratic form. Latent roots and latent vectors of the matrix.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Real-life based probability calculation.",
+        "Fitting of Binomial, Poisson, and Geometric distributions.",
+        "Probability calculation based on Rectangular and Exponential distributions.",
+        "Rank basis, dimension & orthogonal vectors by the Gram-Schmidt orthogonalization process, orthonormal vectors, linear dependence and independence of vectors, etc.",
+        "Rank of a matrix, transpose, Determinant inversion, Trace, Solutions of simultaneous equations, quadratic form.",
+        "Latent roots and latent vectors of the matrix."
+      ],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": null
+      }
+    },
+    "books": []
+  },
+  {
+    "id": "statistics-213709",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "213709",
+    "title": "Foundations of Mathematics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To give students a clear understanding of essential mathematical concepts and techniques, preparing them for advanced courses in mathematics and allied disciplines."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define and explain basic concepts of relations, functions, and their graphs.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Demonstrate understanding of real and complex numbers and apply their properties in problem-solving.",
+        "mappedPlos": [
+          "PLO-1"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Solve polynomial and related equations using appropriate methods.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-4",
+          "PLO-5",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply formulas of algebraic and geometric series to compute sums and related results.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-4",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Use the principles of two and three-dimensional geometry to solve basic geometrical problems.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-6",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Explain the basic concepts of vector space and apply them to simple problems.",
+        "mappedPlos": [
+          "PLO-4",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Represent and manipulate vectors in two and three dimensions to solve problems in mathematics and other fields.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Relations and Functions: Relations; Order relation; Equivalence relations; Functions; Images and inverse images of sets; Injective, surjective, and bijective functions; Inverse functions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment",
+          "Short presentations by students"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Real Number System: Field and order properties; Prime numbers; Natural numbers; Integers and rational numbers; Absolute value and its properties; Basic inequalities (including inequalities of means and powers); Inequalities of Chebyshev, Cauchy, Weierstrass.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Complex Number System: Field of Complex numbers; De Moivre's theorem and its applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Matrices and Determinants: Notion of matrix; Algebra of matrices; Different types of matrices; Invertible matrices; Determinant function; Properties of determinants; Minors, Cofactors, expansion, and evaluation of determinants. Elementary row and column operations and row-reduced echelon matrices, Invertible matrices, Diagonal, triangular, and Symmetric matrices.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "System of Linear Equations: Linear equations; System of linear equations (homogeneous and non-homogeneous) and their solutions using different methods. Gaussian elimination, Application of matrices and determinants for solving systems of linear equations, Applications of systems of equations in real-life problems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Summation of Finite Series: Arithmetic and geometric series; Method of difference; Successive differences; Summation of trigonometric series.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Theory of Equations: Relations between roots and coefficients; Symmetric functions of roots; Sum of the powers of roots; Synthetic division; Descartes' rule of signs; Multiplicity of roots; Transformation of equation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Two-dimensional Geometry: Transformation of coordinates, Pair of straight lines (homogeneous second-degree equations, General second-degree equations representing pair of straight lines, angle between pair of straight lines, Bisectors of angle between pair of straight lines), General equations of second degree (reduction to standard forms, Identifications, Properties and tracing of conics).",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Three-dimensional Geometry: Three-dimensional coordinates, Distance, Direction cosines and direction ratios, Planes and straight lines.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Vector Geometry: Vectors in plane and space; Algebra of vectors; Rectangular components; Scalar and Vector products; Coplanar vectors; Scalar triple product and vector triple product; Applications of vectors to geometry (vector equations of straight lines and planes, areas and volumes).",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Vector Spaces: Euclidean n-space, Real vector spaces, Subspaces, Linear combination of vectors, Linear dependence of vectors, Basis and dimension, Linear representation of linear transformations, Matrix transformation, Kernel and image, Eigenvalues and Eigenvectors.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6",
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anton, H., & Rorres, C. (2013). Elementary linear algebra with applications (11th ed.). Wiley.",
+      "Barnard, S., & Child, J. M. (1997). Higher algebra (6th ed.). Cambridge University Press.",
+      "Hall, H. S., & Knight, S. R. (1992). Higher algebra (7th ed.). Macmillan.",
+      "Hadley, G., (1993). Linear Algebra, Narosa, New Delhi.",
+      "Lipschutz, S. (1997). Schaum's outline of set theory and related topics (Schaum's Outline Series). McGraw-Hill",
+      "Mohammad, K. (2010). Analytic geometry and vector analysis. Dhaka: Ideal Library.",
+      "Rahman, A. (2015). College Linear Algebra. Nahar Book Depot & Publications, Dhaka.",
+      "Rahman, M. A. (2015). Basic algebra. Dhaka: Nahar Book Depot and Publications.",
+      "Spiegel, M. R. (1974). Vector analysis (Schaum's Outline Series). McGraw-Hill."
+    ]
+  },
+  {
+    "id": "statistics-213711",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "213711",
+    "title": "Calculus I",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To develop the basic ideas of functions and their graphs.",
+      "To learning the basic properties of limit and continuity and analyzing them both mathematically and graphically.",
+      "Also to understand the ideas and applications in solving real-life-oriented problems of differentiation and integration."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Identify and graph various types of functions, including polynomial, rational, exponential, logarithmic, trigonometric, and hyperbolic functions, and describe their key properties.",
+        "mappedPlos": [
+          "PLO-1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the concepts of limits and continuity, and apply relevant theorems to compute limits.",
+        "mappedPlos": [
+          "PLO-1"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply techniques of differentiation, including rules and theorems (e.g., Leibniz's rule), to solve problems related to rates of change and approximations in mathematical and real-life contexts.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze functions using derivative-based tools, such as the Mean Value Theorem, to determine maximum and minimum values, and concavity, to solve optimization and curve analysis problems.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-4",
+          "PLO-5",
+          "PLO-6",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply techniques of integration (definite and indefinite) and related theorems to solve problems involving area, volume, arc length, and surface area.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply approximation techniques using Taylor polynomials and series to estimate function values and analyze convergence.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-4"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Evaluate series expansions and perform differentiation and integration of series to solve complex calculus problems.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-7",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Functions and Their Graphs: Polynomial and rational functions; logarithmic and exponential functions; trigonometric functions and their inverses; hyperbolic functions and their inverses; combinations of such functions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Limit and Continuity: Definitions and basic theorems on limit and continuity; Limit at infinity and infinite limits; Computation of limits.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Differentiation: Tangent lines and rates of change; Definition of derivative; One-sided derivatives; Rules of differentiation; Successive differentiation; Leibnitz's theorem; Related rates; Linear approximations and differentials.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment",
+          "Tutorial"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Applications of Differentiation: Mean value theorem; Maximum and minimum values of functions; Concavity and points of inflection; Optimization problems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Integration: Antiderivatives and indefinite integrals; Techniques of integration; Definite integration using antiderivatives; Fundamental theorems of calculus; Basic properties of integration; Integration by reduction.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Applications of Integration: Arc length; Plane areas; Surfaces of revolution; Volumes of solids of revolution; Volumes by cylindrical shells; Volumes by cross sections.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Approximation and Series: Taylor polynomials and series; Convergence of series; Taylor's series; Taylor's theorem and remainders; Differentiation and integration of series.",
+        "hours": null,
+        "teachingStrategies": [
+          "Whiteboard-based lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6",
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anton, H., Bivens, I. C., & Davis, S. (2016). Calculus: Early transcendentals (11th ed.). Wiley.",
+      "Das, B. C., & Mukherjee, B. N. (1938). Integral calculus. Kolkata: U. N. Dhur & Sons Pvt. Ltd.",
+      "Das, B. C., & Mukherjee, B. N. (1949). Differential calculus. Kolkata: U. N. Dhur & Sons Pvt. Ltd.",
+      "Matin, M. A., & Chakraboty, B. (1994). Differential calculus. Dhaka: Standard Publications.",
+      "Mohammad, K., Bhattacharjee, P. K., & Latif, M. A. (1968). Differential calculus (1st ed.). Chittagong: S. Tripaty.",
+      "Mohammad, K., & Bhattacharjee, P. K. (1987). Integral calculus (6th ed.). Chittagong: H. Bhattacharjee.",
+      "Stewart, J. (2015). Calculus: Early transcendentals (8th ed.). Cengage Learning.",
+      "Swokowski, E. W. (1988). Calculus with analytic geometry (6th ed.). Brooks/Cole.",
+      "Thomas, G. B., & Finney, R. L. (1996). Calculus and analytic geometry (9th ed.). Addison-Wesley."
+    ]
+  },
+  {
+    "id": "statistics-212209",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "212209",
+    "title": "Principles of Economics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course provides students with fundamental economic principles covering microeconomic and macroeconomic concepts, including supply and demand analysis, consumer behavior, production theory, market structures (perfect competition and monopoly), national income accounting, international trade, money and inflation, and government finance. Students will develop analytical skills to understand economic decision-making at individual, firm, and national levels, while examining contemporary economic issues and Bangladesh's economic context."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain core economic concepts including scarcity, opportunity cost, and production possibilities",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze market forces using supply-demand models and elasticity concepts",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply utility theory to explain consumer choice and calculate consumer surplus",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Differentiate between short-run and long-run production costs and analyze production functions",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Compare market structures (perfect competition vs monopoly) and their equilibrium outcomes",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Calculate key macroeconomic indicators (GDP, GNP) and explain national income accounting",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Evaluate arguments for free trade vs protectionism using comparative advantage theory",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO8",
+        "text": "Distinguish between economic growth and development, identifying measurement challenges",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO9",
+        "text": "Explain monetary concepts (money supply measures, inflation) and their economic impacts",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO10",
+        "text": "Analyze government budgets, tax systems, and fiscal policy implications",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Fundamentals of Economics: Definition, Nature and Scope of Economics, Scarcity of Resources, Various forms of Economic Organization, Three Fundamental Problems of Economics, Production Possibility Frontier, Opportunity Cost, Efficiency and Equity, Informal Economics,",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Supply and Demand: Demand and Quantity Demanded, Determinants of Quantity Demanded, Demand Schedule, Demand Curve, Supply and stock, Quantity Supplied, Determinants of Supply, Supply Schedule, Supply Curve, Equilibrium of Supply and Demand, Movement along the Supply and Demand Curve and Shift of Supply and Demand Curve and Its Effects on Equilibrium Price and Quantity. Elasticity of Supply and Demand; Determinants of Elasticity of Demand, Cross Elasticity of Demand.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Problem Solving and Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "The Theory of Consumer Behavior: Cardinal and Ordinal Utility Analyses, Total and Marginal Utility; Law of Diminishing Marginal Utility, Equi-Marginal Utility; Consumer Surplus.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Tutorial and Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Production and Cost: Production Function and Technology; Production with One Variable Input; Production with Two Variable Inputs; Returns to Scale; Costs in the Short-run; Costs in the Long-run, LAC, SAC, LMC, SMC.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion and Tutorial"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Market Analysis: i) Perfect Competition: Definition of Market, Characteristics of Perfect Competition; Average and Marginal Revenue; Short-run equilibrium of a competitive firm, Long run Equilibrium under Perfectly Competitive Market, Causes of Disequilibrium Condition. ii) Monopoly: Characteristics of Monopoly Market, Average and Marginal Revenue; Supply Curve of the Monopolist; Equilibrium Position of a Monopolist. Compare between Perfect Competitive Market and Monopoly Market.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Group Discussion and Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Overview of Macro Economics: Objective and Instruments of Macroeconomics, Methods of National Income Accounting, Gross Domestic Product (GDP), Problem of Double Counting, Net Domestic Product, Gross National Product (GNP), From GDP to Disposable Income.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Practical Example and Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "International Trade: Domestic Vs. International Trade-Balance of Trade Vs. Balance of Payment-Trend of Changes in International Trade of Bangladesh. Free Trade Vs. Protection, Absolute Advantage Theory, Comparative Advantage Theory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion and Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Growth and Development: Economic Development and Economic Growth, Measurement of Economic Development, Obstacles to Economic Development, Contemporary Concept of Development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Money: Definition and Functions of Money-Importance of Money in Modern Economy-Different Concepts of Money (M1, M2, M3)-Value of Money. Concept, Causes and Effects of Inflation and Deflation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Government Revenue and Expenditure: Difference between Public Sector and Private Sector finance, Different Sources of Govt. Revenues, Taxation and Different Kinds of Taxes, Direct and Indirect Taxation, Definition of Revenue Budget, Development Budget, Revenue Budget Vs. Development Budget, Surplus, Deficit and Balanced Budget.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Practical Example and Assignment"
+        ],
+        "clos": [
+          "CLO10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Case, K. E., & Fair, R. C. (2020). Principles of economics (13th ed.). Pearson.",
+      "Mankiw, N. G. (2021). Principles of economics (9th ed.). Cengage Learning.",
+      "Parkin, M. (2022). Economics (13th ed.). Pearson.",
+      "Samuelson, P. A., & Nordhaus, W. D. (2021). Economics (20th ed.). McGraw-Hill."
+    ]
+  },
+  {
+    "id": "statistics-212211",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "212211",
+    "title": "Bangladesh Agricultural Economics",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course aims to provide graduate students with a comprehensive insight of agricultural economics in the context of Bangladesh, covering fundamental concepts, the structure of traditional and modern agriculture, and the sector's contributions to economic development through product, factor, and market linkages. It examines different farming systems (subsistence, commercial, cooperative, and sharecropping), agricultural finance mechanisms, land reform policies, and marketing systems, including challenges such as market imperfections. Additionally, the course critically evaluates government interventions like price support and input subsidies, equipping students with analytical skills to assess agricultural policies and their socio-economic impacts, ultimately preparing them for careers in agricultural policy, rural development, and agribusiness."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define and explain the fundamental concepts of agricultural economics, including its subject matter and justification as a specialized field of study.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the structural characteristics of traditional agriculture and evaluate development processes within traditional farming systems.",
+        "mappedPlos": [
+          "PLO-1"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Assess agriculture's contributions to economic development through product, factor, and market dimensions, and examine the impact of agricultural mechanization.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Differentiate between various farming systems (commercial, cooperative, collective, sharecropping, subsistence, capitalist) and analyze their socio-economic implications.",
+        "mappedPlos": [
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate the importance of agricultural finance, compare institutional and non-institutional credit sources, and analyze rural money markets considering gestation periods for different crops.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-3"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Examine land reform concepts, objectives, and implementation challenges, and conduct comparative policy analysis of land reforms in Bangladesh.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Analyze agricultural marketing systems, market imperfections, and value chain management while developing strategies to reduce producer-consumer gaps.",
+        "mappedPlos": [
+          "PLO-1"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Critically assess government interventions (price supports, subsidies, sustainability policies) and evaluate their effectiveness in Bangladesh's agricultural sector.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Synthesize course knowledge to formulate policy recommendations for enhancing agricultural productivity, marketing efficiency, and rural development.",
+        "mappedPlos": [
+          "PLO-1"
+        ]
+      },
+      {
+        "id": "CLO10",
+        "text": "Apply theoretical concepts to analyze real-world agricultural economic challenges through case studies and research projects.",
+        "mappedPlos": [
+          "PLO-1"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction: Definition of Agricultural Economics, subject matter of agriculture economics, need for a separate study.",
+        "hours": null,
+        "teachingStrategies": [
+          "Knowledge Sharing and Lecture"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Structure and Characteristics of Traditional Agriculture: Basic features of traditional agriculture, development in traditional agriculture.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Contribution of Agriculture to Economic Development: Product contribution; factor contribution, market contribution and their relative importance; Importance of agriculture for industrial development; role of mechanization of agriculture mode of production.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Field Work",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Types of Farming: Commercial, cooperative and collective farming; share cropping, subsistence farming Vs. Capitalist farming;",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Agricultural Finance: Importance of agricultural credit, sources of agricultural credit, institutional and non-institutional; functions of rural money markets: proper management of financing considering gestation gaps for different variety of agriculture product.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Field Work",
+          "Problem Solving",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Land Reform: Definition, objectives of land reform, features of past and modern land reform, difficulties of implementing land reform; tenancy arrangement practices and prospect in rural economy; comparative analyses of land reform policies in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6",
+          "CLO10"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Marketing: Role of agricultural marketing, marketing functions and market structure, market intelligence, imperfections of agricultural marketing in Bangladesh and LDCs; Value chain in agriculture sector; proper management of value chain and the strategies of gap manage between peasant and consumer.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7",
+          "CLO9",
+          "CLO10"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Role of Government: Rationale for government intervention in agriculture, protections of farmer's income, price support and input subsidy, price policy in agriculture sector in Bangladesh; government role for sustainability issues in rural Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Field Work",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO8",
+          "CLO10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barkat, A., Zaman, S., & Raihan, S. (2001). Political economy of khas land in Bangladesh. Association for Land Reform and Development (ALRD).",
+      "Ghatak, S., & Ingersent, K. (1984). Agriculture and economic development. Wheatsheaf Books.",
+      "Hill, B., & Ingersent, K. (1982). Economic analysis of agriculture (2nd ed.). Heinemann Educational.",
+      "Mellor, J. W. (1966). The economics of agricultural development. Cornell University Press.",
+      "Southworth, H. M., & Johnston, B. F. (Eds.). (1967). Agricultural development and economic growth. Cornell University Press."
+    ]
+  },
+  {
+    "id": "statistics-219901",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity. By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation. The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities. Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal, Bengal Under Muslim Rulers: Society, Culture, and Religion, Role of the Sufis in Preaching Islam and Impacts of Sufism in the Bengali Society, Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757)and the Beginning of British Colonialism, Bengal Renaissance, Reforms in Hindu Society, New Forms in Bengali Literature and Culture, The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "reading",
+          "assignments"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905), Hindu-Muslim Disagreements, Formation of the All India Muslim League (AIML), Muslim Shahitya Samaj, Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society, Growth of Religion-based Identity, Politics of Hindutva and the Two-Nation Theory, Spread of Communalism in Society, The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement, Political, Economic, and Cultural Aspects, Growth of Vernacular Nationalism, Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussion"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion, From Ancient Times to the Present, The Role of the Bengali Language in Shaping Identity, The Language Movement of 1952 and Its Long-term Impact on National Consciousness, The Influence of Religion on Bengali Identity, The Impact of Socio-political Movements on Identity Formation, The Liberation War of 1971, Contemporary Debates on Bengali Identity, The Role of Youth in Redefining Identity, The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and thematic assignments"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan, Six (6) Points Movement, Uprising of 1969, The 1970 General Elections, The Non-Cooperation Movement and the Declaration of Independence, The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman, The Liberation War of 1971, Genocide and Resistance, The Role of the Mukti Bahini, Post-independence Challenges, Nation-building, Political Instability, Mass Uprisings and Democratic Movements, The Anti-Autocracy Movement of the 1980s, The 1990s Movement for Democracy and Afterwards, The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh, Historical Presence, Cultural Practices, Land Rights and Cultural Assimilation, Contributions and Sacrifices, Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture, From Ancient Traditions to Modern Expressions, The Role of Literature, Music, and Art in Shaping Bengali Identity, Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons, The Impact of Globalization on Bengali Culture, The Revival of Traditional Arts, The Role of Youth in Cultural Innovation Urbanization, Environmental Changes, The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1-4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. The University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "statistics-219903",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work. Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information, Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education, Information Processing Cycle. Classification of Computers, The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices, Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit, Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software, Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures and Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation, Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border, Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border, Layout: Page setup, print",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook), Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide Layout, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes, Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDOS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software, Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam-Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application, Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML. Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Practical Demos",
+          "Assignments",
+          "Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "statistics-219904",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "Assemble different hardware, Install different software, Operate the computer - Drive, folder and file management, Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: Prepare a grade sheet, Prepare a family expenditure, Prepare a business expenditure report, Prepare payroll management, with a report, Create graphs on the given data, Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic., Formatting the slides & using different tools., Apply animation and transition, Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Use of email, Access information from the internet, use a search engine., Use of virtual drive for collaboration, Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Data Collection and Visualization (Excel), Simple Prediction (Excel), Pattern recognition (Teachable Machine), Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation, Proposal writing, Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab, Hands-on",
+          "Group Work",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Assemble different hardware, install different software, operate the computer - Drive, folder and file management, maintenance.",
+        "Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document; Print documents with different paper and printers.",
+        "Prepare a grade sheet, prepare a family expenditure, prepare a business expenditure report, prepare payroll management with a report, create graphs on the given data, print Excel files.",
+        "Prepare an academic presentation on a specific topic, format slides using different tools, apply animation and transition, print PPT files in different modes.",
+        "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "Use of email, access information from the internet, use a search engine, use of virtual drive for collaboration, Google Meet.",
+        "Data Collection and Visualization (Excel), Simple Prediction (Excel), Pattern recognition (Teachable Machine), Classification (Teachable Machine).",
+        "Free lancing: Marketplace exploration and portfolio creation, proposal writing, payment simulation.",
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving.",
+        "The lab exam is individual. Students must answer two out of seven questions."
+      ],
+      "exam": {
+        "format": "Individual exam: Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  },
+  {
+    "id": "statistics-213607",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "213607",
+    "title": "Fundamentals of Statistics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To be able to understand the nature, characteristics, scope, application and abuse of statistics.",
+      "To make familiar with data, nature of data, how to process and condense the data, sources of data and graphical presentation of data, and to apply appropriate statistical tools and techniques to analyze the data.",
+      "To acquaint students with the necessary skills for solving probability-related problems using appropriate laws.",
+      "To provide knowledge on time series and statistical indices."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understand the nature, characteristics, scope, application, and abuse of statistics. Knowledge of sources of data and how to process, condense, and present data. Understand different characteristics of statistical data such as measures of location, dispersion, moments, skewness, kurtosis and their properties.",
+        "mappedPlos": [
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Understand the relationship between variables, such as simple correlation, rank correlation, correlation ratio, simple regression analysis, standard error of estimators of regression coefficients & their properties and fitting of regression lines.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-3",
+          "PLO-4",
+          "PLO-7",
+          "PLO-9"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Comprehend different approaches of defining probability and useful laws of probability to solve problems. Also learn some commonly used probability distributions.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Gain knowledge about meaning and application of statistical indices.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Identify the pattern and trends and isolate the influencing factors of the time series data for future planning and control.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-6",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Understand the concept of numerical methods, including interpolation and use of numerical methods in application to real problems.",
+        "mappedPlos": [
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Descriptive Statistics: Statistics-Its nature and some important uses, Qualitative and quantitative data, Classification, Tabulation and frequency distribution, Graphical representation of data, Measures of location, Measures of Dispersion, Skewness and Kurtosis, Mathematical relationship among different measures of location, dispersion, Skewness and kurtosis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Bivariate Data: Correlation coefficient, Correlation analysis, The purpose and uses of regression analysis, Simple regression and methods of least squares and estimation of parameters, Correlation ratio, Rank correlation, Partial and multiple correlation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Elementary Probability: Meaning of Probability, Classical and empirical definitions of Probability, Axiomatic approach of defining probability, Event, Sample space and simple problems on probability, Addition rule, Conditional probability, Multiplication rule and Bayes theorems, The concept of a random variables, Probability function and probability density function, Joint probability function. Marginal and conditional distributions, Statistical independence, Expected value and related theorems, Moment generating function, Common probability distributions, Binomial, Poisson and Normal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Index Number: Concept of an index number and problems in the construction of index number, Types of indices (Price, Quantity, Value and cost of living indices) and their uses, Tests for index numbers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Workshop and Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Time Series analysis: Elements of time-series analysis, Measurement of trend by moving average, By least square method, Trend curve, Determination of seasonal indices, Cyclical movements.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Numerical Mathematics: Differences of a polynomial, Finite difference operator, Difference table, Newton's formula and starling's central difference formula, Inverse interpolation, Numerical integration.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Workshop and Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Gupta, S.C. & Kapoor, V.K. (1994). Fundamentals of Applied Statistics. Sultan Chand & Sons.",
+      "Hoel, P.G. Introduction to Statistics, 4th Edition. Wiley and Sons",
+      "Islam, M.N. (2015). An introduction to Statistics and Probability (4th ed.) Mullick & Brothers, Dhaka.",
+      "Jalil, M. A. & Ferdous, R. (1999). Basic statistics: Methods and Applications, Robi Publications.",
+      "Mostafa, M.G. (1989). Method of Statistics (4th ed.). Karim press and Publications.",
+      "Shil, R.N & Debnath, S.C. (2016). An introduction to the theory of Statistics. Star Publications.",
+      "Simpson, G., & Kafka, F. Basic Statistics. Oxford Ibh Publishing Co.",
+      "Weiss, N. A., & Weiss, C. A. (2012). Introductory statistics. Pearson Education."
+    ]
+  },
+  {
+    "id": "statistics-213610",
+    "departmentId": "statistics",
+    "yearId": "1",
+    "code": "213610",
+    "title": "Lab 1: Fundamentals of Statistics",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "Data condensation and tabulation. Formation of a frequency distribution from both qualitative and quantitative data. Construction of a bivariate table. Graphical representation of data. Measures of location and dispersion, Calculation of moments, Measures of skewness and kurtosis. Simple correlation coefficient and fitting of regression lines. Computation of the rank correlation coefficient. Fitting of Binomial, Normal, and Poisson distributions, Finding trend values and seasonal variation from time series data by different methods, Calculation of Index numbers and test of index number, Use of Newton's forward and backward formula, Solution of numerical integration.",
+    "objectives": [],
+    "outcomes": [],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Data condensation and tabulation. Formation of a frequency distribution from both qualitative and quantitative data. Construction of a bivariate table. Graphical representation of data. Measures of location and dispersion, Calculation of moments, Measures of skewness and kurtosis. Simple correlation coefficient and fitting of regression lines. Computation of the rank correlation coefficient. Fitting of Binomial, Normal, and Poisson distributions, Finding trend values and seasonal variation from time series data by different methods, Calculation of Index numbers and test of index number, Use of Newton's forward and backward formula, Solution of numerical integration.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Data condensation and tabulation.",
+        "Formation of a frequency distribution from both qualitative and quantitative data.",
+        "Construction of a bivariate table.",
+        "Graphical representation of data.",
+        "Measures of location and dispersion, Calculation of moments, Measures of skewness and kurtosis.",
+        "Simple correlation coefficient and fitting of regression lines.",
+        "Computation of the rank correlation coefficient.",
+        "Fitting of Binomial, Normal, and Poisson distributions.",
+        "Finding trend values and seasonal variation from time series data by different methods.",
+        "Calculation of Index numbers and test of index number.",
+        "Use of Newton's forward and backward formula, Solution of numerical integration."
+      ],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": null
+      }
+    },
+    "books": []
+  }
+]

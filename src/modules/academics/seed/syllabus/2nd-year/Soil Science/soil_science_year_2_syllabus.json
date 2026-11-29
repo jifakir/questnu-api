@@ -1,0 +1,2123 @@
+[
+  {
+    "id": "soil-science-8223351",
+    "departmentId": "soil-science",
+    "yearId": "2",
+    "code": "8223351",
+    "title": "Soil Physics – I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive foundation in soil physical properties and processes that govern soil behavior, plant growth, water movement, aeration, and agricultural productivity. It covers key topics including particle-size distribution, soil texture and structure, soil consistence, soil air, thermal regime, soil water and related properties. Understanding these properties is essential for assessing soil quality, managing soil water and aeration, optimizing crop production, and promoting sustainable soil and environmental management.",
+    "objectives": [
+      "The objective of this course is to provide students with a fundamental understanding of the physical properties and processes of soil, including particle-size distribution, texture, structure, and consistence. The course emphasizes soil air, water, thermal regime properties, with particular attention to their measurement, interpretation, and practical significance. It aims to develop students’ ability to assess soil physical conditions and understand their influence on plant growth, water movement, aeration, and agricultural productivity.",
+      "Ultimately, the course equips students with the knowledge and skills to apply soil physical principles in effective, efficient, and sustainable soil management and mapping with SDG. This course is relevant to achieve SDG 4."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain basic physical properties of soil related to its solid phase, including particle-size distribution, soil textural classes, and density.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Describe soil structural classification, genesis, Atterberg’s constants (consistence), and evaluate their agricultural significance.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Analyze the composition of soil air, gas transport, gaseous exchange mechanisms, and apply techniques to measure soil aeration.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 5"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Evaluate the soil thermal regime, atmospheric energy balance, and determine thermal properties of soil (heat capacity, thermal conductivity).",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Determine soil water classifications, measurement methods, and application approaches to address environmental and land management challenges.",
+        "mappedPlos": [
+          "PLO 3",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Work effectively in teams to conduct field and laboratory analyses on soil physical properties and communicate scientific findings in an integrated way.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Physical Nature of Soil Particles: Primary knowledge on soil physical properties; particle-size distribution, soil textural classes; Soil bulk density and particle density.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Soil Structure & Consistence: Soil Structure - classification, genesis, evaluation and agriculture significance; Soil Consistence – Atterberg’s constants and their practical significance.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "The Gaseous Phase: Composition of soil air, gas transport through soil, gaseous exchange - the renewal of soil air; measurement of soil aeration.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "The Soil Thermal Regime: Atmospheric energy balance, solar radiation, factors affecting soil temperature, soil surface energy balance.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Thermal Properties of Soil: Temperature, heat capacity and thermal conductivity, measurement of thermal conductivity.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Soil Water potentials: Soil Water – Classifications and determination and approaches and applications.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Baver, L. D., Gardner, W. H., & Gardner, W. R. (1972). Soil physics (4th ed.). John Wiley & Sons.",
+      "Hillel, D. (1998). Environmental soil physics: Fundamentals, applications, and environmental considerations. Academic Press.",
+      "Kohnke, H. (1979). Soil physics. Tata McGraw-Hill Publishing Company.",
+      "Scott, H. D. (2000). Soil physics: Agricultural and environmental applications. Iowa State"
+    ]
+  },
+  {
+    "id": "soil-science-8223353",
+    "departmentId": "soil-science",
+    "yearId": "2",
+    "code": "8223353",
+    "title": "General Microbiology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides basic knowledge of microorganisms, soil microbial processes, microscopic study, aseptic techniques, microbial control, metabolism, and enzymes. It helps students understand microbial activities, nutrient cycling, soil fertility, and sustainable soil management.",
+    "objectives": [
+      "The objective of this course is to provide students with a fundamental understanding of microbial diversity, classification, nutritional requirements, and the ecological roles of microorganisms in the soil environment. The course also introduces students to the basic principles and techniques of microscopic assessment, isolation and maintenance of pure cultures, aseptic practices, and microbial control. In addition, it covers microbial metabolism of carbohydrates, protein synthesis, enzyme functions, and oxidative and fermentative pathways, with particular emphasis on the mode of enzyme action, Michaelis–Menten constant (Km), and factors influencing enzyme activity.",
+      "Mapping with SDG: This course is relevant to achieve SDG 4."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain the classification, diversity, characteristics, and nutritional requirements of microorganisms in relation to the living world.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Describe the role of soil as a habitat, energy source, and nutrient reservoir for microorganisms and explain the importance of soil organic matter and biomass.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Explain the principles, applications, and care of microscopes and demonstrate basic skills in pure culture isolation and aseptic techniques.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply appropriate physical and chemical methods of microbial control and explain the use and action of antimicrobial agents.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Explain microbial carbohydrate metabolism, oxidative and fermentation pathways, protein synthesis, and enzyme functions, including Km and factors affecting enzyme activity.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Conduct microbiological activities safely and ethically, work effectively in teams, and communicate experimental observations and scientific findings using appropriate formats.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO3"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Microorganisms & Classification: Microorganisms in the living world; two-kingdom classification; Haeckel’s kingdom; Protista; eukaryotic and prokaryotic protists; Whittaker’s five-kingdom concept; nutritional requirements.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "The Soil Environment and hub of bioenergy: Soil as a source of energy and nutrients for biota; soil organic matter and living biomass as sources of nutrients.",
+        "hours": 6,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Microscope and its components: Principles, functions, applications and care of different types of microscopes.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Isolation, Aseptic Techniques & Microbial Control: Isolation of pure cultures from different sources; aseptic techniques; physical and chemical methods of microbial control; antimicrobial agents.",
+        "hours": 12,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Microbial Metabolism: Microbial metabolism of carbohydrates; oxidative and fermentation pathways; enzymes involved in metabolic processes.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Protein Synthesis & Enzymes: Protein synthesis; types and functions of enzymes; mode of enzyme action; Km; factors affecting enzyme activity.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Atlas, R. M. (2010). Principles of microbiology. ASM Press.",
+      "Dubey, R. C. (2011). A textbook of microbiology. S. Chand Publishing.",
+      "Pelczar, M. J., Chan, E. C. S., & Krieg, N. R. (1986). Microbiology (5th ed.). McGraw-Hill"
+    ]
+  },
+  {
+    "id": "soil-science-8223355",
+    "departmentId": "soil-science",
+    "yearId": "2",
+    "code": "8223355",
+    "title": "Soil Mineralogy and Soil Colloids",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a fundamental understanding of soil minerals, clay minerals, and soil colloids, focusing on their structure, formation, properties, charge behavior, and surface reactions. It provides essential knowledge of cation exchange, adsorption–desorption, and colloidal interactions for understanding soil fertility, nutrient dynamics, soil quality, and sustainable soil management.",
+    "objectives": [
+      "The objective of this course is to provide students with a comprehensive understanding of soil minerals, clay minerals, and their physicochemical properties, including their formation, structure, stability, identification, and distribution. The course emphasizes clay charge, cation exchange capacity, soil oxides and hydroxides, and amorphous materials, along with the nature, classification, properties, and stability of soil colloids and their distinction from suspensions and solutions. The course also covers adsorption and desorption processes, adsorption capacity, and adsorption isotherms and equations, with emphasis on their applications in understanding soil colloidal processes and nutrient and chemical retention.",
+      "Mapping with SDG: This course is relevant to achieve SDG 4."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Classification, characteristics, crystal chemistry, stability, and sequence of occurrence of primary and secondary silicate and non-silicate minerals in different soil size fractions.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "The formation, crystal structure, physicochemical properties, and identification methods of major clay minerals, oxides, hydroxides, and amorphous soil constituents.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "The origin and development of surface charges in clay minerals, cation exchange capacity (CEC), and the properties of oxide and hydroxide minerals, with reference to their distribution in major soils of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "The fundamental properties of colloidal systems from suspensions and true solutions, including kinetic, optical, hydration, swelling, flocculation, and iso-electric properties.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "The electro-kinetic and membrane properties of soil colloids using Perrin’s law, electrical double/triple layer concepts and Donnan membrane equilibrium in relevant soil systems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Standard laboratory and field techniques using appropriate analytical tools for mineral identification, clay characterization, colloidal stability assessment, and soil testing, while maintaining accuracy and laboratory safety.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Applying adsorption–desorption principles and mathematical adsorption equations to determine adsorption capacity and interpret surface behavior of different soil colloidal components.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Soil Mineralogy and Primary Minerals: Concept and scope of soil mineralogy; importance of minerals in soils; classification of soil minerals; primary and secondary minerals; silicate and non-silicate minerals; occurrence of minerals in different soil size fractions; classification, crystal structure and chemistry of primary silicate minerals; quartz, feldspars, micas, pyroxenes, amphiboles and olivine; stability and sequence of mineral occurrence during weathering.",
+        "hours": 6,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Secondary and Non-Silicate Minerals: Formation and characteristics of secondary minerals; carbonates, phosphates, sulfates and other non-silicate minerals; mineral stability and weathering sequence; distribution of minerals in different soil fractions; relationship between mineral composition and soil properties.",
+        "hours": 6,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Clay Minerals: Formation, Classification and Crystal Structure: Origin and formation of clay minerals; 1:1, 2:1 and 2:1:1 layer structures; kaolinite, illite, smectite, vermiculite and chlorite; crystal structure, layer arrangement, interlayer materials and major physicochemical properties.",
+        "hours": 6,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Clay Mineral Chemistry, Charge and Identification: Isomorphous substitution; permanent and variable charge; layer charge; hydration and swelling; shrink–swell behavior; methods of clay-mineral identification including XRD, DTA and selective dissolution; interpretation of mineral identification data.",
+        "hours": 6,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Soil Colloids and Their Fundamental Properties: Definition and classification of soil colloids; colloids compared with true solutions and suspensions; kinetic and optical properties; Brownian movement; Tyndall effect; hydration; swelling; flocculation; dispersion; isoelectric properties and colloidal stability.",
+        "hours": 6,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Surface Charge, Ion Exchange and CEC: Origin and development of permanent and variable charges; pH-dependent charge; point of zero charge; cation exchange capacity (CEC); anion exchange capacity; ion adsorption and exchange reactions; role of clay minerals and oxides in charge development and ion exchange.",
+        "hours": 6,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Electrical Double Layer and Electro-Kinetic Properties: Electrical double layer concepts; Helmholtz, Gouy–Chapman and Stern models; diffuse double layer; zeta potential; electro-osmosis; electrophoresis; electro-kinetic behavior of soil colloids.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Adsorption–Desorption and Surface Reactions: Adsorption and desorption mechanisms; physical and chemical adsorption; adsorption sites and surface reactions; adsorption of ions by clay and oxide colloids; adsorption isotherms; Freundlich and Langmuir equations; determination and interpretation of adsorption capacity; application to soil and environmental management.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO6",
+          "CLO7",
+          "CLO8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bahl et al. 2009. Essentials of Physical Chemistry. S. Chand & Company Ltd., India.",
+      "Grim, R. E. Clay Mineralogy. McGraw-Hill Book Company, Inc. New York, USA.",
+      "Tan, K. H. 1993. Principles of Soil Chemistry. (2nd ed.) Marcel Dekker, Inc."
+    ]
+  },
+  {
+    "id": "soil-science-8223366",
+    "departmentId": "soil-science",
+    "yearId": "2",
+    "code": "8223366",
+    "title": "Soil Science Practical",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Practical",
+    "description": "The course provides essential hands-on laboratory and analytical skills for understanding the physical, chemical, and biological properties of soil. Through practical determination of glucose, mineral identification, soil pH, free carbonates, cation exchange capacity, particle-size distribution, bacterial staining, and total and available nitrogen, students develop their ability to analyze soil properties, interpret laboratory results, and relate analytical findings to soil fertility and soil management.",
+    "objectives": [
+      "The course aims to develop students’ practical skills in soil and microbiological analysis, enabling them to determine and interpret important soil properties such as pH, free carbonates, cation exchange capacity, particle-size distribution, minerals, glucose, and total and available nitrogen, while applying appropriate laboratory techniques, calculations, safety procedures, and scientific reporting skills.",
+      "Mapping with SDG: This course is relevant to achieve SDG 4, 6, 13, 14, 15 and 17."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Identify common soil minerals based on their observable physical characteristics and diagnostic properties.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Determine glucose content using appropriate laboratory procedures and interpret the obtained results.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Measure and interpret soil pH and free carbonate content using standard laboratory methods.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Determine the cation exchange capacity (CEC) of soils and explain its significance in soil nutrient retention.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Determine soil particle-size distribution through practical size/mechanical analysis and interpret soil textural characteristics.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Perform bacterial staining techniques and recognize basic bacterial characteristics under a microscope.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Determine total and available nitrogen in soil using appropriate analytical procedures and interpret their implications for soil fertility.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Apply laboratory safety, accurate measurement, data recording, basic calculation, result interpretation, and scientific reporting skills in soil and microbiological practical work.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Course 223301: Determination of Soil pH: Principle, preparation, pH measurement, calibration, calculation and interpretation of soil reaction; Determination of Free Carbonates of Soil: Principle, reagents, experimental procedure, estimation, calculation and interpretation; Determination of CEC: Principle, sample preparation, laboratory procedure, calculation and significance of CEC in nutrient retention; Determination of Total Nitrogen: Principle, sample preparation, digestion/distillation or appropriate analytical procedure, calculation and interpretation; Determination of Available Nitrogen: Soil extraction, estimation, calculation, result interpretation and assessment of nitrogen availability; Particle Size Analysis of Soil: Particle-size analysis, dispersion, sedimentation/mechanical analysis, calculation, textural classification and interpretation.",
+        "hours": 25,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO4",
+          "CLO5",
+          "CLO7",
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Course 223303: Determination of Glucose: Principle, preparation of reagents, laboratory procedure, calculation, observation and interpretation of results; Bacterial Staining: Preparation of bacterial smear, fixation, staining procedure, microscopic observation and interpretation of bacterial characteristics.",
+        "hours": 12,
+        "teachingStrategies": [
+          "Visual",
+          "Auditory",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6",
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Course 223305: Identification of Soil Minerals: Physical characteristics, diagnostic properties and identification of common soil minerals.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Visual",
+          "Kinesthetic"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO8"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [],
+      "exam": {
+        "format": "Examination Duration: 4 Hours. Total Course Marks: 100. Formative Assessment (20%): Attendance & Class Participation 5%, In-course Examination 10%, Quiz / Assignment Presentation 5%. Summative Assessment (80%): Final Examination - students will have to answer 8 questions out of 12, 10 marks per question (8 × 10 = 80 marks); each question may contain maximum 3 sub-sections (e.g., a, b, c). Assessment strategy: practical test in lab and field as well, identification report preparation, practical identification, microscope observation, laboratory notebook, visual presentation and viva etc.",
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": 100
+      }
+    },
+    "books": [
+      "Black, C. A. (Ed.). (1965). Methods of soil analysis: Part 1. Physical and mineralogical properties. American Society of Agronomy.",
+      "Cappuccino, J. G., & Welsh, C. T. (2020). Microbiology: A laboratory manual (12th ed.). Pearson.",
+      "Jackson, M. L. (1973). Soil chemical analysis. Prentice-Hall of India.",
+      "Page, A. L., Miller, R. H., & Keeney, D. R. (Eds.). (1982). Methods of soil analysis: Part 2. Chemical and microbiological properties. American Society of Agronomy.",
+      "Sparks, D. L. (Ed.). (1996). Methods of soil analysis: Part 3. Chemical methods. Soil Science Society of America."
+    ]
+  },
+  {
+    "id": "soil-science-8222857",
+    "departmentId": "soil-science",
+    "yearId": "2",
+    "code": "8222857",
+    "title": "Chemistry-II",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive foundation in the essential branches of chemical sciences, spanning biological, physical, inorganic, organic, industrial, and environmental chemistry. The curriculum begins with the fundamental chemical blocks of life, exploring structural and operational dynamics through bio-macromolecules, enzymes, co-enzymes, and endocrine hormones. In the realm of physical chemistry, it introduces the core principles of chemical energetics—focusing on the laws of thermodynamics, system boundaries, and enthalpy variations—alongside electrochemistry, exploring the mechanics, parameters, and electromotive forces (EMF) of galvanic and electrolytic cells. The inorganic module provides a periodic evaluation of s-, p-, and d-block elements and their industrial utility. Furthermore, the course expands into polymer chemistry, examining macromolecular structures, natural fibers, and biopolymers. Finally, it emphasizes environmental systems by evaluating pollution mechanics, persistent hazards like PCBs, biochemical toxicities of deadly heavy metals (mercury, chromium, arsenic, lead), and quantitative measurements of standard water quality indices such as pH, DO, BOD, and COD.",
+    "objectives": [
+      "Elucidate the structural composition, synthesis pathways, functions, and biochemical operations of life-sustaining entities including carbohydrates, amino acids, proteins, enzymes, and hormones.",
+      "Analyze thermodynamic properties, energy transformations, and work expansions using the laws of chemical energetics.",
+      "Evaluate the electrical behaviors of electrochemistry systems by determining electrode potentials, EMF measurements, and cell mechanics for both reversible and irreversible operations.",
+      "Explain the periodic trends, configurations, positions, and industrial application capacities of s-, p-, and d-block elements.",
+      "Classify complex macromolecules, industrial polymers, elastomers, and biopolymers based on their synthesis, structure, and technological importance.",
+      "Assess the societal and environmental footprint of pollutants by tracking persistent organic contaminants (PCBs), mitigating heavy metal toxicology, and executing standard parameters for soil and water quality monitoring."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain the Chemistry of Life and Biomolecules",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze Chemical Energetics and Thermodynamic Systems",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Evaluate Electrochemical Systems and Cells",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Categorize Main Group and Transition Elements",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Characterize Polymers and Macromolecules",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Assess Environmental Pollution and Toxicities",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1 (Week: 1)",
+        "topic": "The Chemistry of Life: The stuff of life, Energy, Water, The chemical building block of life.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "2 (Weeks: 3)",
+        "topic": "Chemical Energetics: scopes and limitations of chemical thermodynamics, system, surrounding and boundary, heat and work, thermodynamic properties, state function, thermodynamic process, work of expansions reversible, irreversible and adiabatic expansions, concepts of internal energy and enthalpy, First law of thermodynamics: applications, entropy and its physical significance, free energy. various type of reaction enthalpy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "3 (Weeks: 3)",
+        "topic": "Electrochemistry: Electrolytes, electrolysis: mechanism, factors and applications; electrodes, Electrolytic cell, Galvanic cells: Daniel Cell, simple voltaic cell, half-cell and half-cell reaction, cell notation, reversible & irreversible cell, emf and its measurement, standard emf.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "4 (Weeks: 3)",
+        "topic": "s-block, p-block & d-block elements: Overview of the main group elements, characteristics and periodic position of s-, p- & d-block elements, applications and important compounds, characteristics and periodic position.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5 (Weeks: 3)",
+        "topic": "Carbohydrate Chemistry: Sources of carbohydrates and photosynthesis. Detailed classification of carbohydrates: classification, isomerism and reactions of monosaccharides. A brief introduction of disaccharides (e.g., Sucrose, maltose, lactose) and Polysaccharides (e.g., starch, and cellulose). Economic and biological importance of carbohydrates.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6 (Weeks: 3)",
+        "topic": "Chemistry of Amino acid, proteins Enzyme: Definition, Source, Structures, classification, synthesis physical and chemical properties of amino acids. Brief study on peptide and proteins. Biological and industrial importance, application of amino acids, proteins & enzymes. Co-enzyme: Classification, structure and mechanism and their role.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7 (Weeks: 2)",
+        "topic": "Hormones: classification, general characteristics of hormone action. Functions of different hormone - thyroid, pituitary, pancreatic and hormones of the adrenal glands, their physiological roles and disease states.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "8 (Weeks: 3)",
+        "topic": "Polymer chemistry: Polymers and macro molecules, Detailed classification of polymers, basic structure of polymers, Copolymers; alternating, random, block and graft copolymers. Industrial polymers: rubber, elastomer, plastics and fibers. Natural, synthetic and biopolymers, Application of polymers and biopolymers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "9 (Weeks: 4)",
+        "topic": "Pollution and Pollutants: Pollution, environmental pollution environmental pollution (air, water & soil pollution), pollutant, classification of pollutants, types of pollution PCBS and their sources and hazards, Detection & estimation of PCBS. Bio-multifaction. measurements of important parameters such as PH, DO, BOD, COD and temperature for water quality assessments. effects of industrial effluents, effects of urban wastes, control of soil pollution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "10 (Weeks: 3)",
+        "topic": "Heavy metals in the Environment: trace metals, light metals and heavy metals, deadly heavy metals, sources of heavy metals, biochemical effects, toxicity, toxicology, control and treatment of mercury, chromium, arsenic and lead.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bahl, B. S., & Bahl, A. (2024). Text- Book of Organic Chemistry. S. Chand & Company Ltd Ram Nagar, New Delhi-1I005S",
+      "Darrell, E. and Gammon, S. D. (11th Edition). General Chemistry, Published by Mc Grew Hill.",
+      "De, A. K. (2003). Environmental Chemistry. Publisher, New Age International. ISBN, 8122414885, 9788122414882",
+      "English, J., & H.G Cassidy and Baird, R. I. (1949). Principles of Organic Chemistry: An Introductory Text in Organic Chemistry. MeGraw Hill.",
+      "Finar, I. L. (1973). Organic Chemistry, Vol. I. Pearson Education India.",
+      "Griffin, R. W. (2024).Modern Organic Chemistry. McGraw Hill.",
+      "Haider, S. Z. (2024 Reprint). Selected Topics on Advanced Inorganic Chemistry, Students’ publication.",
+      "Morrison, R.T. and Boyd, R. N. (1992). Organic Chemistry. Benjamin-Cummings Pub Co",
+      "Muny, J. Mc. (2010). Organic Chemistr. Thomson Broks-Coole.",
+      "Benjamin, Inc., Menlo Park, CA. ISBN 0-8053-8329-8.",
+      "Solomons, T. W. G. (2008). Fundamental of Organic Chemistry. Wiley, ISBN: 0471146498, 9780471146490"
+    ]
+  },
+  {
+    "id": "soil-science-8222861",
+    "departmentId": "soil-science",
+    "yearId": "2",
+    "code": "8222861",
+    "title": "Environmental Chemistry",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 28,
+    "examDuration": 2.5,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive introduction to the chemical principles governing the natural environment and the impact of anthropogenic activities on earth systems. It encompasses a detailed study of the structural segments of the environment—atmosphere, hydrosphere, lithosphere, and biosphere—and focuses on the chemical pathways, transport dynamics, and transformations of pollutants. Students will explore the mechanisms behind critical global phenomena, including acid rain, the greenhouse effect, ozone depletion, and bio-magnification. The curriculum emphasizes quantitative water quality metrics (pH, DO, BOD, COD), modern wastewater treatment processes, soil degradation vectors, and the biochemical toxicology of toxic persistent compounds like PCBs and heavy metals. Through theoretical frameworks, case studies, and numerical assessments, this course equips students with the essential analytical tools needed to evaluate environmental degradation and formulate sustainable mitigation strategies.",
+    "objectives": [
+      "Develop a fundamental understanding of the chemical composition, interactions, and structural layers defining environmental segments.",
+      "Analyze the chemical reactions, source identification methods, and transport pathways of hazardous air, water, and soil pollutants.",
+      "Evaluate industrial and municipal water contamination by measuring key water quality parameters and understanding standard purification technologies.",
+      "Explain the biochemical mechanisms of toxicity, bioaccumulation, and environmental hazards associated with heavy metals and persistent organic compounds.",
+      "Apply physical and chemical principles to design sustainable control mechanisms for industrial effluents, urban waste management, and soil remediation.",
+      "Cultivate scientific reasoning, problem-solving abilities, and an ethical foundation required to address domestic and global environmental challenges."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Define and explain the fundamental segments of the environment and their systemic interactions",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze the sources, chemical behavior, and global consequences of air, water, and soil pollutants.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Evaluate wastewater and municipal water treatment parameters (pH, DO, BOD, COD).",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Assess the biochemical toxicity and control methods for heavy metals and hazardous compounds like PCBs.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1. Environment (Weeks 1-3)",
+        "topic": "Environment: Introduction components of environment, factors affecting environment, environmental management, environment and health, environmental chemistry, segments of environment – atmosphere, hydrosphere, lithosphere and biosphere, structure of atmosphere.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2. Pollution and Pollutants (Weeks 4-7)",
+        "topic": "Pollution and Pollutants: Pollution, environmental pollution, pollutant, classification of pollutants, types of pollution. PCBs and their sources and hazards, Detection & estimation of PCBs. Bio-magnification/Biomultification.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study Analysis",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "3. Air Pollution (Weeks 8-14)",
+        "topic": "Air Pollution: Introduction, air quality, major sources of air pollution, gaseous pollutants. Acid rain-how acid rain is formed, adverse effects of acid rain. Greenhouse effect- how the greenhouse effect is produced, consequences of greenhouse effect and global warming. El Niño phenomenon and its effect. Ozone depletion, mechanism of ozone depletion, effects of ozone depletion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Multimedia Presentation",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4. Water Pollution (Weeks 15-19)",
+        "topic": "Water Pollution: Introduction, classification of water pollutants. Physical, chemical and biological characteristics of wastewater. Industrial wastewater treatment, municipal water treatment. Water quality parameters and standards, measurements of important parameters such as pH, DO, BOD, COD and temperature for water quality assessments.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Numerical Exercises",
+          "Laboratory Demonstration"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5. Soil Pollution (Weeks 20-24)",
+        "topic": "Soil Pollution: Composition of soil, importance of soil to the biosphere, sources of soil pollution. Effects of soil pollution- synthetic fertilizer and pesticides, effects of industrial effluents, effects of urban wastes, control of soil pollution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study Analysis",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "6. Heavy metals in the Environment (Weeks 25-28)",
+        "topic": "Heavy metals in the Environment: Trace metals, light metals and heavy metals, deadly heavy metals, sources of heavy metals, biochemical effects, toxicity, toxicology, control and treatment of mercury, chromium, arsenic and lead.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem-Based Learning",
+          "Course Revision"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Dara, S. S. (2010). A textbook of environmental chemistry and pollution control. S. Chand & Company Ltd.",
+      "De, A. K. (2010). Environmental chemistry (7th ed.). New Age International Publishers.",
+      "Manahan, S. E. (2022). Environmental chemistry (11th ed.). CRC Press.",
+      "Sharma, B. K. (2014). Environmental chemistry. Goel Publishing House."
+    ]
+  },
+  {
+    "id": "soil-science-8223057",
+    "departmentId": "soil-science",
+    "yearId": "2",
+    "code": "8223057",
+    "title": "Botany – II",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an integrated understanding of fundamental concepts in cell biology, genetics, plant breeding, biotechnology, ecology, conservation biology, plant physiology, and phytochemistry. It examines cellular organization and division, inheritance and genetic variation, plant improvement and evolution, biotechnological applications, ecosystem structure and function, biodiversity conservation, plant physiological processes, and major plant biomolecules. The course emphasizes the application of botanical knowledge to plant growth, crop improvement, environmental management, biodiversity conservation, and sustainable development.",
+    "objectives": [
+      "Develop a comprehensive understanding of cell biology, genetics, plant breeding, and evolutionary principles underlying plant growth, reproduction, inheritance, and variation.",
+      "Explain the fundamental principles and applications of biotechnology in agriculture, industry, environmental management, plant improvement, and sustainable resource utilization.",
+      "Develop an understanding of ecological processes, environmental issues, ecosystem functioning, and biodiversity conservation, with emphasis on sustainable management of plant resources.",
+      "Apply knowledge of plant physiology and phytochemistry to explain plant growth, metabolism, productivity, adaptation, and the importance of major plant biomolecules"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the ultrastructure of plant cells, chromosome organization, and the mechanisms and significance of mitosis and meiosis.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the fundamental principles of inheritance, linkage, crossing over, mutation, and their roles in plant genetics and crop improvement.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Describe the principles and applications of plant breeding, artificial pollination, selection methods, and theories of evolution.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain the basic concepts and applications of biotechnology, including microbial fermentation, dairy biotechnology, and biogas production.",
+        "mappedPlos": [
+          "PLO8",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze ecological principles, ecosystem structure and function, ecological adaptations, biogeochemical cycles, environmental pollution, and greenhouse effects.",
+        "mappedPlos": [
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Explain the importance of biodiversity conservation and evaluate in-situ and ex-situ conservation strategies for sustainable management of plant resources.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Explain the physiological processes of plants, including water relations, mineral nutrition, photosynthesis, respiration, enzyme action, photoperiodism, vernalization, and plant hormones.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Describe the classification, structure, biological functions, and economic importance of major plant carbohydrates and communicate scientific concepts effectively through assignments and examinations.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1. Cytology (Weeks 1–4)",
+        "topic": "Cytology: Ultra-structure of a eukaryotic cell, differences between prokaryotic and eukaryotic cells, physical and chemical composition of cell wall and plasma membrane. Chromosome: Physical and chemical nature, chromosome organization, types of chromosomes and role in heredity. Cell division: Mitosis and meiosis, stages and significance in growth, reproduction, genetic variation and evolution. Cell organelles: Structure and functions of nucleus, mitochondria, chloroplast, endoplasmic reticulum, ribosome, Golgi apparatus, vacuole and other cellular components.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "multimedia presentations",
+          "classroom discussion",
+          "diagrams"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Unit 2. Genetic (Weeks 5–8)",
+        "topic": "Genetic: Basic concepts of genetics: Gene, DNA and RNA structure, DNA replication, gene expression, Mendel's laws; linkage and crossing over; mutation, point mutation, physical and chemical mutagens and significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "multimedia presentations"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 3. Plant Breeding and Evolution (Weeks 9–11)",
+        "topic": "Plant Breeding and Evolution: Definition and significance of plant breeding. Method of artificial pollination in plants. Selection method. Theories of evolution: Darwin's theory and synthetic theory of evolution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "case studies",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 4. Biotechnology (Weeks 12–15)",
+        "topic": "Biotechnology: Definition, concept, history and scope of biotechnology; applications in agriculture, industry, medicine and environmental management. Milk products: Techniques of production of curd and butter; role of microorganisms in dairy fermentation. Biogas technology: Production methods, microbial role, composition of biogas and its uses as renewable energy. Plant tissue culture and its applications: Principles, techniques, micropropagation and importance in crop improvement and conservation. Biofertilizers and biopesticides: Types, production, applications and importance in sustainable agriculture.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "demonstrations",
+          "case studies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 5. Plant Ecology and Environmental Science (Weeks 16–20)",
+        "topic": "Plant Ecology and Environmental Science: Definition, differences between autecology and synecology. Ecological factors: Climatic, edaphic and biotic. Ecological adaptation: Characteristics of hydrophytes, xerophytes and halophytes. Ecosystem: Definition; pond ecosystem; food chain; food web; ecological pyramids. Biogeochemical cycles: Nitrogen and carbon cycles. Pollution: Air and water pollution. Greenhouse effects: Definition, sources of greenhouse gases; causes and effects of greenhouse gases; CO₂, CFC, CH₄ and N₂O; ozone layer depletion; carbon dioxide and the world climate; control of greenhouse effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "field examples",
+          "case studies",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Unit 6. Conservation Biology",
+        "topic": "Conservation Biology: Conservation: Importance of conservation of plant species. Methods of ex-situ and in-situ conservation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "case studies"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Unit 7. Plant Physiology and Phytochemistry (Weeks 21–28)",
+        "topic": "Plant Physiology and Phytochemistry: Water relation: Mechanisms of absorption of water and minerals. Mineral nutrition. Photosynthesis: General account and modern concept. Respiration: Aerobic and anaerobic. Enzymes: Definition and properties. Photoperiodism. Vernalization: Definition and mechanism. Plant hormones: A general account. Carbohydrates: Classification with examples; structures of important monosaccharides and oligosaccharides and isomerism; storage polysaccharides; starch, inulin, glycogen; structural polysaccharides; cellulose and economic importance of carbohydrates.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "tutorials",
+          "problem-solving",
+          "multimedia presentations"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Agrios, G. N. (1997). Plant Pathology (4th ed.). Academic Press, London, UK.",
+      "Lewin, B. (2000). Gene 2000. Oxford University Press & Cell Press, Oxford, UK.",
+      "Devlin, M. R., & Witham, H. F. (1986). Plant Physiology (4th ed.). CBS Publishers and Distributors, New Delhi, India.",
+      "Esau, K. (1953). Plant Anatomy. John Wiley & Sons, Inc., New York, USA.",
+      "Kumar, H. D. (1995). General Ecology. Vikas Publishing House, New Delhi, India.",
+      "Pelczar, M. J., Chan, E. C. S., & Krieg, N. R. (1993). Microbiology: Concepts and Applications. McGraw-Hill Book Company, New York, USA.",
+      "Vashishta, P. C. (1993). Botany for Degree Students: Pteridophyta. S. Chand & Company Ltd., New Delhi, India.",
+      "আখতারুজ্জামান, ম. (২০০০). বিবর্তনবাদ, হাসান বুক হাউজ, ঢাকা।",
+      "কর্মকার, যদুলাল. (২০০০) উদ্ভিদ শরীর বিজ্ঞান, হাসান বুক হাউজ, ঢাকা।",
+      "খন্দকার এম. (১৯৯৪). লিমনোলজী, ঢাকা বিশ্ববিদ্যালয় প্রকাশনা, ঢাকা।",
+      "বাসার, এম. এ., এম.এ. হাসান এবং ম. রফিকুল ইসলাম. (২০০৪). উদ্ভিদ বিজ্ঞান, হাসান বুক হাউজ, বাংলা বাজার, ঢাকা।",
+      "হাসান, এম. এ. (১৯৯৬). বাংলাদেশের ভেষজ উদ্ভিদ, আশরাফিয়া বই ঘর, বাংলা বাজার, ঢাকা।",
+      "হাসান, এম. এ. এবং এম. কে. আলম. (১৯৯৭). উদ্ভিদ শ্রেণী বিন্যাস তত্ত্ব (৩য় সংস্করণ), হাসান বুক হাউস, ঢাকা।"
+    ]
+  },
+  {
+    "id": "soil-science-8223058",
+    "departmentId": "soil-science",
+    "yearId": "2",
+    "code": "8223058",
+    "title": "Botany Practical – II",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 42,
+    "examDuration": 6,
+    "orientation": "Practical",
+    "description": "This practical course develops fundamental skills in the identification, classification, and study of major plant groups, including algae, fungi, bryophytes, pteridophytes, gymnosperms, and angiosperms. It provides hands-on experience in specimen collection, dissection, mounting, microscopy, scientific drawing, plant physiology experiments, mitotic cell division, and ecological adaptation studies. The course emphasizes accurate observation, laboratory techniques, scientific documentation, specimen identification, and interpretation of botanical characteristics and their ecological significance.",
+    "objectives": [
+      "Develop practical skills in the identification, classification, and study of representative algae, fungi, bryophytes, pteridophytes, gymnosperms, and angiosperms through dissection, mounting, observation, and illustration.",
+      "Explain the morphological and anatomical characteristics of different plant groups and relate their structural adaptations to their ecological habitats.",
+      "Perform basic physiological experiments to understand fundamental plant processes such as plasmolysis, osmosis, and photosynthetic oxygen evolution.",
+      "Observe and identify different stages of mitotic cell division using plant materials and understand their significance in growth and development.",
+      "Develop skills in scientific observation, laboratory techniques, record keeping, scientific drawing, and interpretation of botanical specimens."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Identify and classify representative genera of algae, fungi, bryophytes, pteridophytes, gymnosperms, and angiosperms through practical study.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Perform dissection, mounting, microscopic observation, scientific drawing, and description of plant specimens.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Conduct basic plant physiology experiments and interpret the results related to water relations and photosynthesis.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Identify different stages of mitosis and explain their importance in plant growth and development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze ecological adaptations of hydrophytic and xerophytic plants through morphological and anatomical observations.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Maintain laboratory records, prepare scientific reports, and demonstrate botanical knowledge through viva-voce.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO11"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Plant Diversity, Identification and Systematics",
+        "topic": "Plant Diversity, Identification and Systematics: Detailed study including dissection (where necessary), mounting, drawing, description and identification with classification of the following genera: Algae: Chlamydomonas, Oedogonium and Vaucheria. Fungi: Yeast and Ascobolus. Bryophyte: Riccia and Marchantia. Pteridophyte: Selaginella. Gymnosperms: Cycas. Angiosperm: Poaceae and Fabaceae.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration of specimens",
+          "laboratory observation",
+          "microscopic study",
+          "dissection and temporary slide preparation",
+          "scientific drawing practice",
+          "guided identification exercises"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Identification of Plant Genera with Diagnostic Characters",
+        "topic": "Identification of Plant Genera with Diagnostic Characters: Identification of the following genera with reasons: Algae: Volvox, Polysiphonea and Fucas. Fungi: Agaricus, Puccinia and Penicillium. Lichen: Crustose, Foliose and Fructose. Bryophyte: Anthoceros. Pteridophyte: Psilotum, Azolla and Pteris. Gymnosperms: Male and female cones of Cycas. Angiosperms: Scientific names of common plants.",
+        "hours": null,
+        "teachingStrategies": [
+          "Specimen display",
+          "field-based observation",
+          "herbarium study",
+          "comparative analysis",
+          "identification keys and discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Plant Physiology Experiments",
+        "topic": "Plant Physiology Experiments: Experimental study of basic physiological processes: (a) Demonstration of plasmolysis: principle, experimental procedure, observation and precautions. (b) Demonstration of osmosis: experimental setup, observation and interpretation. (c) Evolution of oxygen during photosynthesis: experimental demonstration and factors affecting photosynthetic activity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory demonstration",
+          "hands-on experimentation",
+          "observation recording",
+          "data interpretation and discussion of physiological processes"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Unit 4: Cytology and Cell Division",
+        "topic": "Cytology and Cell Division: Study of different stages of mitosis in onion (Allium cepa) root tip: Preparation of root tip squash. Identification of stages: prophase, metaphase, anaphase and telophase. Significance of mitosis in plant growth and development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Microscopic observation",
+          "slide preparation demonstration",
+          "image-based learning",
+          "identification and interpretation of mitotic stages"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Unit 5: Plant Ecology and Adaptation Studies",
+        "topic": "Plant Ecology and Adaptation Studies: (a) Morphological and anatomical studies of hydrophytic and xerophytic plants. (b) Ecological identification of plants: Identification of plants according to habitat. Scientific naming and ecological significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field observation",
+          "specimen collection",
+          "ecological comparison",
+          "anatomical study",
+          "group discussion and field-based learning"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Unit 6: Laboratory Documentation and Scientific Communication",
+        "topic": "Laboratory Documentation and Scientific Communication: Preparation and maintenance of laboratory notebook including: Recording observations. Scientific drawings and labeling. Classification and description of specimens. Preparation of practical reports.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided note preparation",
+          "feedback on scientific documentation",
+          "demonstration of proper laboratory practices"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Unit 7: Viva-Voce and Practical Competency Evaluation",
+        "topic": "Viva-Voce and Practical Competency Evaluation: Viva-Voce: Assessment of students’ understanding of: Plant identification and classification. Laboratory techniques. Experimental principles and observations. Ecological and cytological concepts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive questioning",
+          "specimen-based discussion",
+          "problem-solving and conceptual assessment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students must submit properly prepared practical notebooks containing classification, descriptions, observations and labelled drawings.",
+        "Slides must be prepared carefully following standard laboratory techniques.",
+        "Identification answers must include appropriate diagnostic characters.",
+        "Scientific names should be written according to accepted botanical nomenclature.",
+        "Herbarium specimens and field collections must include proper labels.",
+        "Viva-voce will evaluate students’ understanding of practical techniques, specimen identification and botanical concepts."
+      ],
+      "exam": {
+        "format": "Time: 6 hours. Marks: 50. 1. Detailed study, dissection, mounting, description and identification of plant genera (Specimens A & B; slide preparation/mounting 2 + neat labeled diagrams 2 + identification 0.5 + classification and identifying characters 1.5 = 6 × 2): 12 marks. 2. Spot identification of plant genera with reasons (Specimens C–H; identification 0.5 + identifying characteristics 1.0 = 1.5 × 6): 9 marks. 3. Plant physiology experiment (experimental setup and procedure 3 + observation and interpretation 2 + precautions and conclusion 1): 6 marks. 4. Cytology: study of mitosis in onion root tip (preparation of slide 2 + identification of mitotic stages 2 + neat labelled diagrams 1 + significance/comment 1): 6 marks. 5. Plant ecology and adaptation study (Specimens I & J; identification 0.5 + identifying characters/adaptive features 1.5 = 2 × 2): 4 marks. 6. Collection 3 + Practical Laboratory Notebook 5 + Viva-Voce 5 = 13 marks. Grand Total: 50.",
+        "experimentMarks": 37,
+        "vivaMarks": 5,
+        "total": 50
+      }
+    },
+    "books": [
+      "Agrios, G.N. (1997). Plant Pathology (4th ed.). Academic Press, London.",
+      "Benjamin L. (2000). Gene 2000. Oxford University Press and Cell Press.",
+      "Bold, H.C. and Kumar, H.D. (1995). General Ecology, Vikash Pub. House, India.",
+      "Lawrence, G.H.M. (1951). Taxonomy of Vascular Plants. The Macmillan Co. New York.",
+      "Pelczer, M. J., Chan, E. C. S. & Krieg, N. R. (1993). Microbiology: Concepts and Applications. McGraw Hill Book Co. Inc. New York.",
+      "Vashista, P.C. 1993). Botany for Degree Students: Pteridophyta. S.C. Chand & Co. Ltd. Ramnagar, New Delhi.",
+      "আখতারুজ্জামান, ম. (২০০০). বিবর্তন বাদ, হাসান বুক হাউজ, ঢাকা।",
+      "কর্মকার, যদুলাল. (২০০০). উদ্ভিদ শরীর বিজ্ঞান, হাসান বুক হাউজ, ঢাকা।",
+      "খন্দকার মনিরুজ্জামান, (১৯৯৪). লিমনোলজী, ঢাকা বিশ্ববিদ্যালয় প্রকাশনা, ঢাকা।",
+      "বাসার, এম. এ., এম.এ. হাসান এবং ম. রফিকুল ইসলাম. (২০০৪). উদ্ভিদ বিজ্ঞান, হাসান বুক হাউজ, বাংলা বাজার, ঢাকা।",
+      "হাসান, এম. এ. (১৯৯৬). বাংলাদেশের ভেষজ উদ্ভিদ, আশরাফিয়া বই ঘর, বাংলা বাজার, ঢাকা।",
+      "হাসান, এম. এ. এবং এম. কে. আলম. (১৯৯৭). উদ্ভিদ শ্রেণী বিন্যাস তত্ত্ব (৩য় সংস্করণ), হাসান বুক হাউস, ঢাকা।"
+    ]
+  },
+  {
+    "id": "soil-science-8223358",
+    "departmentId": "soil-science",
+    "yearId": "2",
+    "code": "8223358",
+    "title": "Viva-Voce (Soil Science)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-Voce course is designed to comprehensively assess students' conceptual depth, analytical capabilities, communication clarity, and practical competencies acquired during their second year. The oral examination directly evaluates the students' synthesis of Soil Physics-I, General Microbiology, Soil Mineralogy and Colloids, and their corresponding Practical Laboratory Applications. Furthermore, the course gauges students' ability to link fundamental soil science concepts with contemporary global issues such as food security, environmental sustainability, climate change resilience, and the United Nations Sustainable Development Goals (SDGs 4, 6, 13, and 15) within the context of Bangladesh.",
+    "objectives": [
+      "Core Assessment: Evaluate the depth of understanding of second-year core Soil Science courses.",
+      "Practical Application: Verify the students' technical grasp of field sampling, lab instrumentation, and data interpretation.",
+      "Critical Thinking: Measure the ability to diagnose land degradation, soil degradation, and nutrient deficiencies using scientific reasoning.",
+      "Communication & Professionalism: Assess scientific terminology usage, oral presentation flow, confidence, and academic ethics.",
+      "Global Alignment: Examine the students' awareness of soil resources as critical assets for national food security and climate resilience."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Articulate primary soil physical properties, water regimes, thermal attributes, and gaseous exchanges clearly using professional terminology.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Categorize microbial diversity, metabolic pathways, and describe the biochemical dynamics of the soil biomass habitat.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Explain the crystalline structure, charge characteristics, weathering sequences, and adsorption behaviors of primary/secondary soil minerals and colloids.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Demonstrate an understanding of the working principles, calculations, and error management of key laboratory procedures (e.g., pH, CEC, Nitrogen distillation, mechanical analysis, and bacterial staining).",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Connect soil science interventions to real-world national problems like soil salinity, erosion, and agricultural adaptation under climate change pressures.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Pillar 1: Soil Physics – I",
+        "topic": "Soil Physics – I: Key Topics: Particle size distribution, texturing methods, bulk vs. particle density, soil structure genesis, Atterberg’s constants, gas transport mechanisms, thermal conductivity, and soil water potentials. Sample Viva Questions: How does high bulk density affect root penetration and soil aeration? Can you explain the practical agricultural significance of the Plastic Limit and Liquid Limit (Atterberg's constants)? Differentiate between gravitational water, capillary water, and hygroscopic water in terms of soil water potential. What mechanisms govern gaseous exchange between the atmosphere and the soil matrix?",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Pillar 2: General Microbiology",
+        "topic": "General Microbiology: Key Topics: Whittaker’s five-kingdom concept, soil as a bioenergy hub, microscopic physics, pure culture isolation, microbial control, carbohydrate metabolism, and enzyme kinetics. Sample Viva Questions: Why is the soil rhizosphere considered the primary hub of bioenergy for soil biota? Explain the significance of the Michaelis-Menten constant regarding soil enzyme activities. What is the difference between physical sterilization and chemical disinfection in microbial control? Describe the pathway variations between oxidative and fermentative microbial metabolism.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Pillar 3: Soil Mineralogy and Colloids",
+        "topic": "Soil Mineralogy and Colloids: Key Topics: Silicate structures weathering sequences, permanent vs. variable charge, Helmholtz/Gouy-Chapman double layer models, zeta potential, Donnan membrane equilibrium, and adsorption isotherms (Langmuir & Freundlich). Sample Viva Questions: Explain how isomorphous substitution leads to the development of permanent negative charges in 2:1 clay minerals. Compare the structural configurations and swelling behaviors of Kaolinite versus Smectite. What is the \"Zeta Potential,\" and how does it influence soil colloidal flocculation and dispersion? How do Langmuir and Freundlich adsorption isotherms help us understand nutrient retention in soils?",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Pillar 4: Soil Science Practical & Instrumentation",
+        "topic": "Soil Science Practical & Instrumentation: Key Topics: Glass electrode pH meters, Kjeldahl digestion/distillation, mechanical analysis (hydrometer/pipette methods), ammonium acetate extraction for CEC, and gram staining. Sample Viva Questions: Walk me through the chemical principles behind determining Cation Exchange Capacity (CEC) using ammonium acetate. Why do we use a dispersing agent (like sodium hexa-metaphosphate) during soil particle-size mechanical analysis? What are the main steps and active reagents used in determining Total Nitrogen using the Kjeldahl method? What color do Gram-negative bacteria retain during staining, and what structural feature causes this?",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "soil-science-8221171",
+    "departmentId": "soil-science",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "soil-science-8226601",
+    "departmentId": "soil-science",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "soil-science-8226602",
+    "departmentId": "soil-science",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

@@ -1,0 +1,1654 @@
+[
+  {
+    "id": "anthropology-214001",
+    "departmentId": "anthropology",
+    "yearId": "1",
+    "code": "214001",
+    "title": "Introduction to Anthropology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This foundational course introduces students to the discipline of anthropology-its historical evolution, subfields, key concepts, and unique methodological and theoretical approaches. It explores how anthropology developed in the UK and USA as a distinct academic discipline and how it examines human culture, society, language, kinship, politics, belief systems, and inequality through both comparative and emic/etic perspectives. Students will also explore fieldwork traditions and the growing relevance of applied anthropology in addressing contemporary global and local issues, with attention to Bangladesh.",
+    "objectives": [
+      "To equip students from diverse academic backgrounds with a comprehensive understanding of anthropology as a holistic and comparative social science, introducing its history, concepts, methods, subfields, and contemporary applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define and describe the scope, subfields, and subject matter of anthropology.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the historical development of anthropology in the UK and USA and compare key schools of thought.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Identify and illustrate core anthropological concepts such as culture, kinship, belief, power, and inequality.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO7",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze the significance of anthropological methods (e.g., fieldwork, participant observation).",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6",
+          "PLO8",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate the relevance of anthropology in addressing contemporary issues in Bangladesh and beyond.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Demonstrate introductory academic writing and presentation skills using anthropological concepts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO6",
+          "PLO8",
+          "PLO10",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to anthropology",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "multimedia presentations (Understand)"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Historical formation of anthropology",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures with case studies",
+          "group discussion (Understand, Analyze)"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Distinctive approaches in anthropology",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative analysis",
+          "debates",
+          "guided readings (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Subfields and interdisciplinary branches",
+        "hours": null,
+        "teachingStrategies": [
+          "Guest lectures",
+          "visual charts",
+          "group discussions (Understand, Apply)"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Anthropology and other disciplines",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "cross-disciplinary examples (Understand, Apply)"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Core concepts in sociocultural anthropology",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study analysis",
+          "peer learning (Analyze)"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Social institutions",
+        "hours": null,
+        "teachingStrategies": [
+          "Field observation",
+          "lecture discussions (Apply, Analyze)"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Anthropological methods and fieldwork",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical sessions",
+          "simulated interviews (Apply, Create)"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Applied anthropology",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "real-world cases"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Anthropology in contemporary Bangladesh",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminars",
+          "expert talks",
+          "media analysis"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Academic writing and communication in anthropology",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshops",
+          "peer review"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "12",
+        "topic": "Review, discussion, and final presentations",
+        "hours": null,
+        "teachingStrategies": [
+          "Review sessions",
+          "student-led presentations (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO1-6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Erickson, P. A., & Murphy, L. D. (2008). A history of anthropological theory (3rd ed.). University of Toronto Press.",
+      "Eriksen, T. H. (2004). What is anthropology? London, England: Pluto Press.",
+      "Eriksen, T. H., & Nielsen, F. S. (2001). A history of anthropology. Pluto Press.",
+      "Haviland, W. A., Prins, H. E. L., Walrath, D., & McBride, B. (2011). Cultural anthropology: The human challenge (13th ed.). Wadsworth, Cengage Learning.",
+      "Kottak, C. P. (2012). Anthropology. New York, NY: McGraw-Hill.",
+      "Pink, S. (2015). Doing sensory ethnography. London: Sage.",
+      "Podolefsky, A., and Peter J. B. (1989). Applying anthropology: An introductory reader. California, CA: Mayfield Publishing Company.",
+      "Rapport, N. (2014). Social and cultural anthropology: The key concepts (3rd ed.). Routledge.",
+      "Scupin, R., and Christopher R. D. (2015). Anthropology: A global perspective. New York: Pearson Education.",
+      "Service, E. (1985). Cultural anthropology vs social anthropology. In a century of controversy: Ethnological issues from 1860 to 1960. Orlando: Academic Press, Inc."
+    ]
+  },
+  {
+    "id": "anthropology-214003",
+    "departmentId": "anthropology",
+    "yearId": "1",
+    "code": "214003",
+    "title": "Kinship",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course offers a foundational understanding of kinship as a central concept in anthropology. It explores how different societies organize social relationships through descent, marriage, alliance, residence, and related practices. Through classic and contemporary theories, cross-cultural case studies, and attention to South Asian and Bangladeshi contexts, students will learn how kinship shapes identity, gender roles, power structures, and cultural continuity.",
+    "objectives": [
+      "To introduce students to the fundamental concepts, theories, and ethnographic examples of kinship, enabling them to analyze how human societies construct relatedness and social organization through culturally meaningful patterns and practices."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define key kinship terms, concepts, and categories used in anthropological studies.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO8",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain major theories and models of kinship, including descent, alliance, and residence patterns.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO6",
+          "PLO8",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Identify and compare different kinship systems and terminologies across cultures.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO7",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze how kinship intersects with gender, marriage, inheritance, power, and social roles.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO7",
+          "PLO9",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply kinship concepts to interpret ethnographic data, including cases from Bangladesh and South Asia.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Communicate anthropological insights on kinship effectively through oral presentations and written assignments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Kinship: Definitions, importance of kinship in anthropology, kinship and relatedness",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "guided Q&A (Understand)"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Basic Concepts and Terminologies: Descent, lineage, clan, kin types vs. kin terms, consanguinity, affinity",
+        "hours": null,
+        "teachingStrategies": [
+          "Concept mapping",
+          "comparative examples (Understand, Apply)"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Theoretical Approaches to Kinship: Descent theory, alliance theory, structuralism, feminist and post-structural critiques",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "debates on theoretical perspectives (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Descent and Residence Systems: Unilineal (patrilineal/matrilineal), bilineal, ambilineal; patrilocal, matrilocal, neolocal",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study analysis",
+          "kinship diagramming (Apply, Analyze)"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Marriage and Alliance Systems: Types of marriage, exchange, incest taboo, cross-cousin marriage, levirate/sororate, dowry vs. bridewealth",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative analysis",
+          "group discussions (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Kinship Terminologies: Classificatory vs. descriptive, Eskimo, Sudanese, Dravidian, Hawaiian, Iroquois systems",
+        "hours": null,
+        "teachingStrategies": [
+          "Visual kinship charting",
+          "interactive lectures (Apply)"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Kinship and Gender: Gender roles in kinship systems, inheritance and authority, critiques from feminist anthropology",
+        "hours": null,
+        "teachingStrategies": [
+          "Critical readings",
+          "seminar discussions (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Kinship and Power, Politics, and Property: Kinship and social hierarchy, political alliances, property transmission",
+        "hours": null,
+        "teachingStrategies": [
+          "Case-based lectures",
+          "group discussions (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Contemporary Kinship- New Forms and Debates: Reproductive technologies, adoption, fosterage, global kinship trends",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "expert talk (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Kinship in South Asia and Bangladesh: Case studies of kinship patterns in Bangladesh; matrilineal communities, Islamic and Hindu kinship norms",
+        "hours": null,
+        "teachingStrategies": [
+          "Ethnographic case study review (Analyze)"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Reading and Interpreting Kinship in Ethnography: Selected ethnographic texts, visual representation of kinship, kinship charts",
+        "hours": null,
+        "teachingStrategies": [
+          "Ethnographic reading workshops (Apply, Analyze)"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "12",
+        "topic": "Academic Writing and Presentation on Kinship: Writing kinship analysis, presenting comparative studies, and kin diagrams",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshops",
+          "peer feedback (Create)"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barnard, A., Good, A., & Firth, R. (1984). Research practices in the study of kinship. Academic Press.",
+      "Carsten, J. (2004). After kinship. Cambridge University Press.",
+      "Engels, F. (2021). The origin of the family, private property, and the state (D. Torr, Ed.; Α. West, Trans.; Paperback Edition). Verso Books.",
+      "Evans-Pritchard, E. E. (1940). The Nuer: a description of the modes of livelihood and political institutions of a Nilotic people. Patavium Publishing.",
+      "Holý, L. (1996). Anthropological perspectives on kinship. Pluto Press.",
+      "Maynes, M. J., Waltner, A., Soland, B., & Strasser, U. (2014). Gender, Kinship and Power: A comparative and interdisciplinary history. Taylor and Francis.",
+      "Stack, C. B. (1997). All our kin. Basic Books.",
+      "Stone, L. (2001). New directions in anthropological kinship. Rowman & Littlefield Publishers.",
+      "Stone, L., & King, D. E. (2019). Kinship and gender: an introduction (Sixth edition). Routledge.",
+      "Thorne, B., & Yalom, M. (1992). Rethinking the family: some feminist questions (Rev. ed.). Northeastern University Press."
+    ]
+  },
+  {
+    "id": "anthropology-214005",
+    "departmentId": "anthropology",
+    "yearId": "1",
+    "code": "214005",
+    "title": "Introduction to Biological Anthropology and Archaeology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This foundational course introduces students to two of the major subfields of anthropology: biological (physical) anthropology and archaeology. It provides a scientific and evolutionary perspective on human origins, biological diversity, and adaptation, alongside a historical approach to studying human societies through material remains. Emphasis is placed on evolutionary theory, primatology, fossil records, dating techniques, and archaeological methods, with examples from South Asia and Bangladesh.",
+    "objectives": [
+      "To equip students with an introductory understanding of the biological and archaeological dimensions of human history, enabling them to grasp the evolutionary, cultural, and methodological foundations of human origins and past societies."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Describe the scope, goals, and subfields of biological anthropology and archaeology.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain major concepts in evolutionary theory, genetics, primate behavior, and fossil evidence.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Identify key archaeological methods, dating techniques, and types of material culture.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO7",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze human biological variation and adaptation in relation to environment, culture, and evolution.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply archaeological and biological concepts to interpret evidence of the human past in global and South Asian contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Communicate basic scientific and anthropological ideas effectively in oral and written form.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO8",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Biological Anthropology and Archaeology: Scope, objectives, subfields, methods, ethics",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "multimedia presentations (Understand)"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Evolutionary Theory and Principles of Genetics: Natural selection, adaptation, Mendelian and molecular genetics",
+        "hours": null,
+        "teachingStrategies": [
+          "Visual explanations",
+          "concept modeling",
+          "peer instruction (Understand, Apply)"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Primatology: Primate classification, behavior, social organization, conservation",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative analysis",
+          "concept mapping (Apply, Analyze)",
+          "video study"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Human Evolution and the Fossil Record: Key hominin fossils, evolutionary trends, paleoanthropology methods",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study analysis",
+          "fossil diagramming",
+          "debates (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Human Biological Variation and Adaptation: Skin color, altitude and climate adaptations, race and racism debates",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussion",
+          "media critique",
+          "simulation tasks (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Introduction to Archaeology: Concepts and History: What is archaeology, historical development, archaeology in South Asia",
+        "hours": null,
+        "teachingStrategies": [
+          "Timeline construction",
+          "local case comparison (Understand, Analyze)"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Archaeological Methods and Field Techniques: Survey, excavation, stratigraphy, dating methods (e.g., radiocarbon, dendrochronology)",
+        "hours": null,
+        "teachingStrategies": [
+          "Simulation",
+          "mock excavation",
+          "field method videos (Apply, Analyze)"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Material Culture and Interpretation: Stone tools, pottery, architecture, cultural sequences, interpretation frameworks",
+        "hours": null,
+        "teachingStrategies": [
+          "Object-based learning",
+          "comparative analysis (Apply, Evaluate)"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Major Archaeological Discoveries in the World and Bangladesh: Indus Valley, Olduvai Gorge, Mahasthangarh, Wari-Bateshwar, Mainamat",
+        "hours": null,
+        "teachingStrategies": [
+          "Slide lectures",
+          "Bangladeshi case reviews (Understand, Evaluate)"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Human Origins and the Peopling of the World: Out-of-Africa theory, migration, adaptation to diverse environments",
+        "hours": null,
+        "teachingStrategies": [
+          "Migration modeling",
+          "map work",
+          "documentary review (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Biological and Archaeological Perspectives on Early Societies: From foraging to farming, early cities and inequality",
+        "hours": null,
+        "teachingStrategies": [
+          "Thematic lectures",
+          "comparative readings (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "12",
+        "topic": "Communicating Anthropological and Scientific Knowledge: Writing reports, reading scientific texts, kinship diagrams, and presenting archaeological data",
+        "hours": null,
+        "teachingStrategies": [
+          "Report writing workshop",
+          "peer editing (Create)"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bahn, P. & Renfrew, C. (2008). Archaeology: Techniques, methods and practice. New York: Thames and Hudson.",
+      "Barnouv, V. (1989). Physical anthropology and archaeology (4th ed.). Georgetown: The Dorsey Press.",
+      "Bennett, K. A. (1979). Fundamentals of biological anthropology. W.C. Brown Co. Publishers.",
+      "Birdsell, J. B. (1981). Human evolution: an introduction to the new physical anthropology (3rd ed). Houghton Mifflin Co.",
+      "Boaz, N. T. (1996). Biological anthropology: A synthetic approach to human evolution. London: Prentice-Hall.",
+      "Campbell, B. G. (2017). Human evolution: an introduction to man's adaptations (4th ed.). Routledge.",
+      "Feder, K. L. & Park, M. Alan. (2001). Human antiquity: An introduction to physical anthropology and archaeology (4th ed.). New York: McGraw-Hill.",
+      "Jolly, C. J., & White, R. (1995). Physical anthropology and archaeology (5th ed.). McGraw-Hill.",
+      "Kottak, C. P. (2003). Physical anthropology and archaeology. New York: McGraw-Hill, Inc.",
+      "Trevathan, W., Jurmain, R., Kilgore, L., Ciochon, R., & Bartelink, E. (2017). Introduction to physical anthropology (15th ed.). CENGAGE Learning Custom Publishing."
+    ]
+  },
+  {
+    "id": "anthropology-214007",
+    "departmentId": "anthropology",
+    "yearId": "1",
+    "code": "214007",
+    "title": "Other Culture",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the anthropological concept of \"Otherness\"-a key framework for understanding how human difference is constructed, represented, and contested across cultures. By tracing the history of \"othering\" in classical ethnography and colonial contexts, the course encourages students to critically examine how categories such as race, class, gender, ethnicity, and nation shape cultural perception. Students will also explore efforts to deconstruct and reimagine the boundaries between \"self\" and \"other\" in both global and local ethnographic contexts, including Bangladesh.",
+    "objectives": [
+      "To familiarize students with the conceptual and historical dimensions of \"Otherness\" in anthropology, enabling them to critically evaluate how cultural difference is represented, produced, and challenged through ethnographic writing and social discourse."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define the anthropological concepts of \"Other,\" \"Otherness,\" and \"Other Culture.\"",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain how \"Otherness\" has been historically constructed in colonial and classical ethnography.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO7",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze how race, gender, class, and ethnicity contribute to practices of \"othering.\"",
+        "mappedPlos": [
+          "PLO1",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate cross-cultural and local expressions of \"otherness\" in the context of globalization, transnationalism, and diaspora.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Identify and assess how anthropologists reflect on \"othering\" while studying their own culture.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO8",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Present coherent arguments on the ethics and politics of representation using academic writing and discussion skills.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO6",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to the Concept of \"Other\" and \"Otherness\": Definitions, emergence in anthropology, basic distinctions from self vs. other, culture vs. other culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Introductory lecture",
+          "concept mapping",
+          "Q&A (Understand)"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Historical Roots of \"Othering\" in Anthropology: Early ethnography, colonial contexts, classic case studies (e.g., Malinowski, Evans-Pritchard, Mead)",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study analysis",
+          "timeline construction (Understand, Analyze)"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Critiques of Classical Anthropology and the \"Colonial Gaze\": Postcolonial theory, Said's Orientalism, reflexive turn in anthropology",
+        "hours": null,
+        "teachingStrategies": [
+          "Reading seminars",
+          "debates (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Ethnography and the Representation of \"Others\": Ethics of representation, voice, authority, anthropologists' positionality",
+        "hours": null,
+        "teachingStrategies": [
+          "Ethnographic text analysis",
+          "group discussion (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 5",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Race, Gender, Class, and Ethnicity in the Construction of \"Otherness\": Intersectionality, inequality, and power in knowledge production",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "comparative analysis (Understand, Analyze)"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "\"Otherness\" across Borders and in Global Flows: Ethnocentrism, Westernization, Globalization, Transnationalism, Diaspora",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lectures",
+          "global case comparisons (Understand, Apply)"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Case Studies: Global and Local Expressions of \"Otherness\": Marginalized groups, Indigenous peoples, migrant communities, refugees, minorities (incl. Bangladeshi contexts)",
+        "hours": null,
+        "teachingStrategies": [
+          "Case-based learning",
+          "group workshops (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Studying One's Own Culture and the Problem of Internal \"Othering\": Reflexivity in native ethnography, insider-outsider dilemmas, ethical and methodological challenges",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflexive journals",
+          "peer feedback sessions (Analyze, Evaluate)"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Re-conceptualizing Otherness in Contemporary Anthropology: Hybridity, relational identity, \"partial truths,\" multi-sited ethnography",
+        "hours": null,
+        "teachingStrategies": [
+          "Advanced reading seminars",
+          "synthesis workshops (Evaluate, Create)"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Writing and Communicating Anthropological Arguments: Framing ethnographic essays, presenting analyses of othering, visual and digital storytelling tools",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing labs",
+          "digital storytelling exercises (Create)"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Introduction to the Concept of \"Other\" and \"Otherness\": Definitions, emergence in anthropology, basic distinctions from self vs. other, culture vs. other culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Introductory lecture",
+          "concept mapping",
+          "Q&A (Understand)"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "12",
+        "topic": "Historical Roots of \"Othering\" in Anthropology: Early ethnography, colonial contexts, classic case studies (e.g., Malinowski, Evans-Pritchard, Mead)",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study analysis",
+          "timeline construction (Understand, Analyze)"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anderson, B. (1991). Imagined communities: An inquiry into the origins and spread of nationalism. London: Verso.",
+      "Asad, T. (1973). Anthropology and the colonial encounter. New York: Humanities Press.",
+      "Gellner, E. (1983). Nations and nationalism. Oxford: Blackwell.",
+      "Hall, S. (ed). (1991). Representations: Cultural representations and signifying practices. London: Open University Press and Sage.",
+      "Mamdani, M. (2004). Good Muslim, bad Muslim: America, the Cold War, and the roots of terror. Pantheon.",
+      "Okely, J. (1996). Own and other culture. London: Routledge.",
+      "Said, E. 1978. Orientalism. London: Routledge.",
+      "Wolf, E. (1982). Europe and the people without history. Berkeley: University of California Press.",
+      "Woodward, K. (1997). Identity and differences. London: Open University Press.",
+      "Worsley, P. (1984). The three worlds. London: Weidenfeld & Nicolson."
+    ]
+  },
+  {
+    "id": "anthropology-211909",
+    "departmentId": "anthropology",
+    "yearId": "1",
+    "code": "211909",
+    "title": "Introduction to Political Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To absorb the basic concepts of political organization and their composition, functions and institutional structures;",
+      "To identify various forms of government and organs of the state;",
+      "To identify and explain the central principles, institutions, procedures, and decision-making processes of the political system;",
+      "To evaluate the basic strengths and weaknesses of the political systems of the Western World;",
+      "To give knowledge about the theoretical and practical role of the state, its governmental organs, and the relationship among the legislatures, executives, and the judiciary."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Understand the basic concept of political organizations, relations, and functions of institutional structure.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Think critically about why countries choose different mechanisms and institutions for governing and why these choices are important.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Develop a sound knowledge of the major concepts, tools of political science, and the relationships among organs of the government and their application in different countries.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introducing Political Science, Definition, Scope, Nature, State and Society, State and Government, Theories of the Origin of State. Fundamental Concepts: Sovereignty, Law, Liberty, Rights, Nation, Nationalism, and Internationalism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Constitution: Definition, Necessity, Methods of Establishing Constitution, Characteristics of a Good Constitution, supremacy of the Constitution, amendment process.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Forms of Government: Democracy and Dictatorship, Parliamentary and Presidential, and Unitary and Federal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Organs of State: Legislature-Its Importance and Functions, Unicameral and Bi-cameral Legislature, Decline of the Power of the Legislature; Executive Its Importance and Functions, Growing Power of the Executive, Cabinet Dictatorship; Judiciary Its Importance and Functions, Independence of Judiciary, Judicial Review.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Separation of Powers, Representation: Proportional and Majoritarian Representation, and Consociationalism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Political party: Origin and development of Political parties, Coalition Politics, Functions of Pressure Groups, Difference between Political Parties and Pressure Groups, Bureaucracy and Pressure Groups.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Public Opinion: Its Meaning, and Significance, State and Civil Society, Governance, Good Governance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ball, A. R., & Peters, B.G. (2000). Modern politics & government. Seven Bridges Press.",
+      "Islam, M. (2005). Constitutional law of Bangladesh. BILIA.",
+      "Laski, H. J. (1967). A grammar of politics (5th ed.). HarperCollins Publishers.",
+      "Lijphart, A. (1977). Democracy in plural societies: A comparative exploration. Yale University Press.",
+      "Lijphart, A. (2008). Thinking about democracy: Power sharing and majority rule in theory and practice. Routledge.",
+      "March, J. G., & Olsen, J.P. (1989). Rediscovering institutions: The organizational basis of politics. Free Press.",
+      "Wilson, J. Q. (1995). Political organizations. Princeton University Press."
+    ]
+  },
+  {
+    "id": "anthropology-219901",
+    "departmentId": "anthropology",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture, and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity.",
+      "By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation.",
+      "The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities.",
+      "Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism in the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "reading",
+          "assignments"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussion"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion; From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and thematic assignments"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-Cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-Autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture; From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1-4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. The University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergence of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "anthropology-219903",
+    "departmentId": "anthropology",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work.",
+      "Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education, Information Processing Cycle. Classification of Computers, The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit, Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software, Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera; Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures and Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation, Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Subscript, Superscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border, Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border, Layout: Page setup, print",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook), Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes, Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDoS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software, Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam- Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application, Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML, Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Practical Demos",
+          "Assignments",
+          "Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "anthropology-219904",
+    "departmentId": "anthropology",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work.",
+      "It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic.; Formatting the slides & using different tools.; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Use of email; Access information from the internet, use a search engine.; Use of virtual drive for collaboration; Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab",
+          "Hands-on",
+          "Group Work",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

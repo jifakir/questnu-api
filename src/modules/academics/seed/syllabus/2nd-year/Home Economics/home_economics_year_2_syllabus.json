@@ -1,0 +1,3607 @@
+[
+  {
+    "id": "home-economics-8223551",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8223551",
+    "title": "Food Science and Technology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides fundamental knowledge of food components, food deterioration, processing, preservation, and quality control. It covers thermal and non-thermal preservation techniques, processing of milk, meat, seafood, cereals, fruits, vegetables, fats, oils, beverages, and indigenous food preservation methods to ensure food safety, nutrition, and extended shelf life.",
+    "objectives": [
+      "This course covers knowledge of food-processing and preservation methods and the choice of a technique concerning food types.",
+      "It overviews various conventional thermal and non-thermal food processing methods.",
+      "It also overviews various types of preservation methods available and to maximize the nutritive value of foods with safety, quality, and shelf life."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Identify the primary constituents of food and explain the factors that lead to food deterioration and spoilage.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Evaluate different preservation techniques, including heat (canning), cold (refrigeration/freezing), and dehydration.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Describe the industrial processing methods for major commodities like milk, meat, poultry, and seafood.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze the production and quality control processes for fats, oils, and their secondary products like margarine and mayonnaise.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 3",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Explain the milling and baking processes of cereals and the post-harvest handling of fruits and vegetables.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Identify the significance of indigenous food preservation techniques in Bangladesh and their impact on public health.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Constituents of foods and significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-4",
+        "topic": "Deteriorative factors of foods and their control.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Weeks 5-6",
+        "topic": "Heat preservation and processing: method of heat preservations, canning methods, types of driers, benefits and limitations of heat processing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Cold preservation and processing: principle and methods of refrigerated storage, cold storage, and freezing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 9-10",
+        "topic": "Dehydration and concentration: principles and methods, merits and demerits.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 11-12",
+        "topic": "Milk and Milk products: milk processing and preservation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "field trip to related food industry"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 13-15",
+        "topic": "Meat and poultry: grading, inspection and aging, pigments and color changes, curing, smoking, sausages, frankfurters and freezing, egg composition, quality, storage and freezing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "field trip to related food industry"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 16-17",
+        "topic": "Sea-foods: processing, preservation and spoilage.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "field trip to related food industry"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Fats and Oils: production and processing methods, fats and oils products (butter, hydrogenated products, margarine, shortening and frying oils, mayonnaise production and salad dressing), and quality control of fats and oils.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Weeks 20-21",
+        "topic": "Cereals: milling of wheat, rice and corn, principles of baking and major baking ingredients, functions of ingredients.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Weeks 22-23",
+        "topic": "Vegetables and fruits: general properties, harvesting and post-harvest.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Weeks 24-25",
+        "topic": "Juices and Beverages: manufacture and ingredients of fruit juices and non-alcoholic, alcoholic carbonated beverages.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Confectionery and chocolate product: types, ingredients and principles of manufacture.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Indigenous food preservation techniques in Bangladesh and their roles in public nutrition.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Borgstrom, G. (1968). Principles of Food Science (Vol. 1 & 2). Macmillan.",
+      "Mowlah, G., Sheik, N. M., and Kamal, A. S. M. (1990). A Handbook on Edible Oils and Fats (1st ed.). The City Press.",
+      "Potter, N. N. (2001). Food Science (5th ed.). New York: Chapman & Hall, Inc.",
+      "Rahman, M. S. (2020). Handbook of Food Preservation (3rd ed.). CRC Press."
+    ]
+  },
+  {
+    "id": "home-economics-8223553",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8223553",
+    "title": "Family Resource Management",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the principles and practices of effective family resource management. It focuses on resource utilization, decision-making, time and energy management, household work simplification, ergonomics, budgeting, financial planning, consumer education, and sustainable management practices for improving family well-being.",
+    "objectives": [
+      "The course is designed to provide students with a comprehensive understanding of the concepts, principles and practices of family resource management.",
+      "It aims to develop competencies in the effective planning, utilization and conservation of family resources through decision-making, time and energy management, household activity analysis, work simplification, income management, budgeting and financial planning.",
+      "The course further enhances students' ability to apply ergonomic and quality management principles for improving household efficiency, promoting sustainable resource utilization, strengthening financial responsibility and consumer awareness, and contributing to the well-being of individuals, families and society."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Explain the concepts, principles, components, and sustainable utilization of family resources for effective family resource management.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Analyze time, energy, and household activities by considering factors affecting resource utilization, ergonomics, fatigue, and work efficiency in family management.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 3",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Apply principles of body mechanics, work simplification, motion economy, and ergonomic approaches to improve household work performance, safety, and productivity.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Evaluate family resource management decisions related to income utilization, budgeting, financial planning, consumer education, and resource allocation for achieving family well-being.",
+        "mappedPlos": [
+          "PLO 3"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Demonstrate skills in planning, organizing, implementing, and monitoring family resource management practices using appropriate managerial processes and digital financial tools.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Demonstrate ethical values, responsible decision-making, and commitment to sustainability and continuous quality improvement in family resource management.",
+        "mappedPlos": [
+          "PLO 6",
+          "PLO 11"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Resources and constraints in management: Definition, characteristics and classification of resources: i) Human and non-human resources ii) Resources classified by their sources iii) Economic and non-economic resources, Resources as a system, Relationship among management components, Determinants and guidelines for effective resource utilization, Decision making in resource utilization, Resource conservation and sustainability, Family values and goals in resource management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Interactive Discussion",
+          "Case Study",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 4-7",
+        "topic": "Concepts needed for time and energy management: Concepts of time and energy management, Time as an integrative concept: i) Nature of time ii) Time use and family interaction, Time management techniques, Time scheduling, prioritization and goal setting, Energy as a management resource, Fatigue: causes, types and management, The work production curve.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Demonstration",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Weeks 8-10",
+        "topic": "Household activity analysis: Household activity analysis and its importance, Factors affecting time patterns for household tasks: i) Internal factors ii) External factors, Analysis of energy cost of household tasks: i) Relation to weight of body parts ii) Elements of motion and pace iii) Classification of household tasks according to energy cost, Ergonomic principles in household work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Practical Demonstration",
+          "Practical Exercise"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-13",
+        "topic": "Principles of Effective Home Work: Effective use of the body: i) Posture ii) Body mechanics iii) Effective use of muscles iv) Prevention of fatigue and injury v) Taking advantages of momentum vi) Considering the center of gravity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Demonstration",
+          "Practical Exercise"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 14-17",
+        "topic": "Work Simplification and work improvement: Concept and importance of work simplification, Techniques for improving work methods: i) Charting methods (process, operation and pathway charts) ii) Armchair methods (Gilbreth questions) iii) Principles of motion economy iv) Ergonomic approach to household work, Work Simplification for persons with disabilities, Managerial Process for Work Simplification: i) Planning ii) Implementing iii) Evaluation and Feedback.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Demonstration",
+          "Case Study",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 18-21",
+        "topic": "Income Management and Utilization: Concepts of income: i) Money income ii) Real income iii) Psychic income iv) Total income, Factors affecting income utilization: i) Size of income ii) Family size iii) Family life cycle iv) Multiple earners v) Occupation, Saving and investment, Consumer education, financial decision making, Inflation and purchasing power.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study",
+          "Practical Exercise",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Budgeting and Financial Planning: Budget and spending plan: i) Significance ii) Types iii) Steps in budget preparation iv) Major expenditure items, Personal Financial Planning: i) Concepts and importance ii) Goal setting iii) Saving and investment planning iv) Risk management and emergency fund, Implementation of financial plans: i) Record keeping and accounting system ii) Family and individual bank account management iii) Digital banking iv) Mobile financial services v) Electronic payment systems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Demonstration",
+          "Practical Exercise",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-28",
+        "topic": "Total Quality Management (TQM): Concept, philosophy and principles of TQM, Tools and techniques of TQM, Application of TQM in: i) Household management ii) Service organizations iii) Public and private sectors, Benefits and challenges of TQM implementation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study",
+          "Seminar Presentation"
+        ],
+        "clos": [
+          "CLO-5",
+          "CLO-6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Batra, S., & Mehra, P. (2005). Family Resource Management, Asia Printograph, Delhi.",
+      "Goetsch, D. L., & Davis, S. B. (2021). Quality Management for Organizational Excellence: Introduction to Total Quality (9th ed.), Pearson.",
+      "Goldsmith, E. B. (2023). Foundations of Family Resource Management (6th ed.), Routledge.",
+      "Gross, E. C., & Crandall, E. (1995). Management Families, Kalyani Publishers, India.",
+      "Kapoor, J. R., Dlabay, L. R., & Hughes, R. J. (2022). Personal Finance (14th ed.), McGraw-Hill Education.",
+      "Nickell, P., Dorsey, J. M., & Muri, J. (2005). Management in Family Life, Asia Printograph.",
+      "খান, মমতাজ (১৯৮৯) পারিবারিক সম্পদের ব্যবস্থাপনা, নিউ নেশন।",
+      "খান, মমতাজ (১৯৯৮), পারিবারিক জীবন ও গৃহ ব্যবস্থাপনা (২য় সংস্করণ), ক্লাসিক প্রকাশনী।",
+      "সুলতানা, ফিরোজা (২০০৬). গৃহ ব্যবস্থাপনা ও বাসগৃহ, সোলার বুকস এন্ড বুকস, বাংলাবাজার, ঢাকা।",
+      "সুলতানা, ফিরোজা (২০২৩), গৃহ, সম্পদ ব্যবস্থাপনা ও উদ্যোক্তা, ওমর ফারুক প্রকাশনী।"
+    ]
+  },
+  {
+    "id": "home-economics-8223555",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8223555",
+    "title": "Principles of Family Clothing",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course develops knowledge and skills related to family clothing selection, budgeting, wardrobe planning, consumer decision-making, children's clothing, clothing construction, care, and storage. It emphasizes economical, functional, and aesthetic clothing choices considering health, comfort, and family resource management.",
+    "objectives": [
+      "The course aims to develop students' knowledge and skills in family clothing management.",
+      "To understand the factors influencing clothing selection, budgeting, wardrobe planning, consumer decision-making, children's clothing, basic garment construction.",
+      "Students will be able to perform clothing care and proper storage.",
+      "It also enables students to make economical, functional, and aesthetically appropriate clothing choices that promote health, comfort and efficient resource management for individuals and families."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Realize factors involved in clothing of the family; familiar with socio-economic and psychological issues, relation of clothing with health and life cycle.",
+        "mappedPlos": [
+          "PLO-1"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Develop knowledge about money management, total family clothing expenditure, and budget making.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Understand the decision-making process about clothing selection of the family and realizing effecting factors.",
+        "mappedPlos": [
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Plan a family wardrobe based on needs and budget; apply art elements and principles in suitable clothing, and explain the impact of clothing on personality and appearance.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-4"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Identify major consumer problems in family clothing and explain how income, family size, individual differences, inflation, motivation and unplanned shopping affect decisions.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-5",
+          "PLO-9"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Describe the principles of selecting suitable clothing for children based on comfort, safety, durability and ease of care.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO-7",
+        "text": "Explain principles of clothing construction including body measurement, pattern drafting, fabric cutting, material estimation, and construct garments accurately.",
+        "mappedPlos": [
+          "PLO-4",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-8",
+        "text": "Describe proper methods of laundering, stain removal, ironing, and use of washing agents to maintain cleanliness and durability.",
+        "mappedPlos": [
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO-9",
+        "text": "Explain principles of proper clothing storage including brushing, airing, and anti-insect treatment to preserve quality and lifespan.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Factors involved in clothing of the family: Needs for clothing, Economic, social and psychological factors involved in clothing. Clothing and health, Clothing consumption at different stages of family life cycle.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Weeks 4-6",
+        "topic": "Budget making for family clothes: Family clothing budget, Clothing expenditure.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 7-9",
+        "topic": "Decision making in selection for clothing: Making clothing decisions, Factors affecting clothing decisions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 10-13",
+        "topic": "Planning the family's wardrobe: Wardrobe planning with special emphasis on Income, Occasion, Climate, Occupation, Size of the family, Age, Fashion, Figure, quality, and accessories. Art elements and art principles in relation to choice of clothing for various family members. Principles applied to special problems. Impact of Clothing on personality.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 14-16",
+        "topic": "Consumer problems in family clothing: Family size and income; Individual differences; Motivational force; Inflation and fluctuation; Unplanned shopping.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 17-19",
+        "topic": "Children's Clothing: Principles in selecting suitable fabrics, colors and textures for children of different age groups viz. infant, creeping and preschool. Designing children's clothes - safety measures, functional and self-help garments.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-3",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 20-22",
+        "topic": "General principles for clothing construction: Study of body measurement in relation to height and age. Importance of drafting and making patterns. Placing and cutting of paper patterns in relation to texture and design fabric. Calculating the amount of material required for different garments.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "Weeks 23-25",
+        "topic": "Care of clothing and household linen in use: Characteristics of washing agents such as water, soap and detergent. General process of laundering. Stain removal. Ironing and pressing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "Weeks 26-28",
+        "topic": "Proper storage of clothing: Brushing and airing; Anti-insect treatment; Principles of storing clothes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Dantyagi, S. (n.d.). Textiles and their care (5th ed.). Orient Longman Ltd.",
+      "Lewis, D. S., Bowers, M. G., & Kettunen, M. (1960). Clothing construction and wardrobe planning (2nd ed.). The Macmillan Company.",
+      "McJimsey, H. T. (1973). Art and fashion in clothing selection (2nd ed.). Iowa State University Press.",
+      "জামান, ত (২০১৬), বস্ত্র ও পরিচ্ছদ (৯ম সংস্করণ), আগামী প্রকাশনী।"
+    ]
+  },
+  {
+    "id": "home-economics-8223556",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8223556",
+    "title": "Practical: Food Science and Technology, Family Resource Management, Principles of Family Clothing",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 6,
+    "orientation": "Practical",
+    "description": "This practical course provides hands-on experience in applying theoretical knowledge through laboratory activities, household management exercises, budgeting practices, clothing construction, food processing, preservation techniques, and report preparation. It develops technical skills, analytical ability, and practical competence in Home Economics-related activities.",
+    "objectives": [
+      "This laboratory course provides students with hands-on experience in the application of food preservation and processing technologies.",
+      "It bridges the gap between theoretical food science and real-world production by focusing on the physical transformation of raw ingredients into shelf-stable products.",
+      "Students will master domestic and industrial-scale techniques, ranging from thermal processing and dehydration to the biological process of fermentation.",
+      "Develop practical competencies in family resource management through the application of time planning, energy management, household work analysis, work simplification, expenditure analysis, budgeting, and financial planning.",
+      "Develop skills in family clothing management including wardrobe planning, budgeting, pattern drafting, garment construction, stain removal, and fabric care."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Execute diverse food preservation methods (drying, freezing, frying, canning) while maintaining the nutritional and sensory quality of the food.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 9"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Formulate fruit and vegetable-based products such as juices, pickles, jams, and jellies.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 5",
+          "PLO 7",
+          "PLO 9"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply the principles of bottling and canning to ensure commercial sterility and extended shelf life.",
+        "mappedPlos": [
+          "PLO 8"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Perform controlled fermentation of milk and other food substrates to produce value-added products (e.g., yogurt, vinegar).",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 5",
+          "PLO 9"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Evaluate the quality and safety of processed foods through basic sensory and physical testing.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 3"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Prepare time plans for individuals and families using Gantt charts and appropriate time management techniques to improve efficiency in household activities.",
+        "mappedPlos": [
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO 7",
+        "text": "Compare time and energy management practices of homemakers, working women, and students to identify factors affecting efficient utilization of family resources.",
+        "mappedPlos": [
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO 8",
+        "text": "Observe, analyze, and evaluate household work methods using principles of work simplification, ergonomics, and motion economy for improving work efficiency.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 10"
+        ]
+      },
+      {
+        "id": "CLO 9",
+        "text": "Demonstrate the ability to collect, organize, interpret data, and present practical findings through reports and presentations using appropriate analytical and communication skills.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 10",
+        "text": "Develop knowledge about money management, total family clothing expenditure, and budget making.",
+        "mappedPlos": [
+          "PLO 4",
+          "PLO 8"
+        ]
+      },
+      {
+        "id": "CLO 11",
+        "text": "Select appropriate clothing for the family.",
+        "mappedPlos": [
+          "PLO 3"
+        ]
+      },
+      {
+        "id": "CLO 12",
+        "text": "Identify major consumer problems in family clothing and explain how factors such as income, family size, individual differences, inflation, motivation and unplanned shopping affect decisions.",
+        "mappedPlos": [
+          "PLO 7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Part A: Weeks 1-3",
+        "topic": "Different methods of Food preservation - drying, freezing, frying, canning, bottling etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture/Demonstration",
+          "Lab Execution",
+          "Report Writing"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Part A: Weeks 4-6",
+        "topic": "Preparation of juice, pickles, sauce, jam, jelly, tomato puree, squashes etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture/Demonstration",
+          "Lab Execution",
+          "Group Project",
+          "Report Writing"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Part A: Weeks 7-8",
+        "topic": "Fermentation of milk and other food.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture/Demonstration",
+          "Lab Execution",
+          "Report Writing"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Part A: Week 9",
+        "topic": "Industrial visit and Report Writing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field Visit",
+          "Report Writing"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Part B: Weeks 10-11",
+        "topic": "Preparation and Evaluation of Time Plans using Gantt Charts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "Hands-on Practice",
+          "Feedback"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Part B: Weeks 12-13",
+        "topic": "Comparative Study of Time Planning between a Homemaker and a Working Woman.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field Study",
+          "Observation",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "Part B: Weeks 14-15",
+        "topic": "Preparation of Students' Time Plans for Working Days and Holidays.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical Exercise",
+          "Self-Assessment",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Part B: Weeks 16-17",
+        "topic": "Study of Household Work Methods through Observation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Observation",
+          "Practical Exercise",
+          "Report Writing"
+        ],
+        "clos": [
+          "CLO-8",
+          "CLO-9"
+        ]
+      },
+      {
+        "unit": "Part B: Weeks 18-19",
+        "topic": "Comparative Study of Energy Management Practices of Homemakers and Working Women with Presentation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field Study",
+          "Data Analysis",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO-7",
+          "CLO-8",
+          "CLO-9"
+        ]
+      },
+      {
+        "unit": "Part B: Weeks 20-21",
+        "topic": "Comparative Study of Expenditure Patterns of Different Types of Families with Presentation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Survey",
+          "Data Analysis",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO-8",
+          "CLO-9"
+        ]
+      },
+      {
+        "unit": "Part B: Weeks 22-23",
+        "topic": "Preparation of a Monthly Family Budget and Analysis of Family Income and Expenditure Patterns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on Practice",
+          "Case Study",
+          "Budget Analysis"
+        ],
+        "clos": [
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "Part C: Week 24",
+        "topic": "Submission of five craft design objects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "Hands-on Practice",
+          "Feedback"
+        ],
+        "clos": [
+          "CLO-10"
+        ]
+      },
+      {
+        "unit": "Part C: Week 25",
+        "topic": "Make a clothing budget for one year for different family income groups.",
+        "hours": null,
+        "teachingStrategies": [
+          "Observation",
+          "Presentation",
+          "Budget Analysis"
+        ],
+        "clos": [
+          "CLO-11"
+        ]
+      },
+      {
+        "unit": "Part C: Week 26",
+        "topic": "Prepare a body measurement sheet for garments construction.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical Exercise",
+          "Self-Assessment",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO-10"
+        ]
+      },
+      {
+        "unit": "Part C: Week 27",
+        "topic": "Construct one set of garments for boys or girls considering their personal likes or dislikes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Observation",
+          "Practical Exercise"
+        ],
+        "clos": [
+          "CLO-10",
+          "CLO-12"
+        ]
+      },
+      {
+        "unit": "Part C: Week 28",
+        "topic": "Removal of different types of stains from cloth.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on Practice",
+          "Report Writing"
+        ],
+        "clos": [
+          "CLO-10",
+          "CLO-11",
+          "CLO-12"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will perform practical experiments in three parts: Food Science & Technology, Family Resource Management, and Principles of Family Clothing.",
+        "Practical notebooks, observation records, craft objects, and laboratory products must be submitted."
+      ],
+      "exam": {
+        "format": "Exam Duration: 6 Hours. Formative Assessment: Attendance, Class Participation, Notebook, Practical Demonstration (20%). Final Practical Exam (60%): Answer a total of six questions with two questions from each section/part (6 x 10 = 60 marks, 3 questions set from each section). Viva-voce on practical works (20%). Total = 100 marks.",
+        "experimentMarks": 60,
+        "vivaMarks": 20,
+        "total": 100
+      }
+    },
+    "books": []
+  },
+  {
+    "id": "home-economics-8223558",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8223558",
+    "title": "Viva-voce (Home Economics)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "Comprehensive oral examination on second-year Home Economics subjects, evaluating students' knowledge across food science and technology, family resource management, principles of family clothing, practical applications, and allied courses.",
+    "objectives": [
+      "Evaluate students' comprehensive understanding of core and allied Home Economics disciplines.",
+      "Assess students' oral communication, critical thinking, and professional presentation skills.",
+      "Test students' readiness to apply Home Economics concepts to real-world and community contexts."
+    ],
+    "outcomes": [],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "home-economics-8223457",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8223457",
+    "title": "Developmental Psychology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Developmental Psychology is designed to provide students with knowledge about the developmental processes that occur from conception through adolescence. It provides a comprehensive overview of normative development and empirically derived milestones in physical, cognitive and socio-emotional developmental domains. This course also presents an overview of major developmental theories; research methods used in developmental psychology and the application of knowledge of child and adolescent development in the real world.",
+    "objectives": [
+      "Explain the fundamental concepts, lifespan divisions, genetic mechanisms, and research methodology of developmental psychology to evaluate key determinants and patterns of human development.",
+      "Analyze major developmental theories (Freud, Erikson, Piaget) and evaluate the chronological processes, environmental factors, and complications involved in prenatal growth and birth.",
+      "Assess physical, cognitive, linguistic, sensory, and psychosocial developmental processes from neonatal stage through childhood.",
+      "Examine the physical, cognitive, and psychosocial transitions of adolescence, including peer/family dynamics, identity choices, and high-risk behavioral issues."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain the fundamental concepts, lifespan divisions, genetic mechanisms, and research methodology of developmental psychology to evaluate key determinants and patterns of human development.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze major developmental theories (Freud, Erikson, Piaget) and evaluate the chronological processes, environmental factors, and complications involved in prenatal growth and birth.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Assess the physical, cognitive, linguistic, sensory, and psychosocial developmental processes from neonatal stage through childhood, incorporating theories of moral development and social play.",
+        "mappedPlos": [
+          "PLO 3",
+          "PLO 5",
+          "PLO 6",
+          "PLO 8",
+          "PLO 11"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Examine the physical, cognitive, and psychosocial transitions of adolescence, including peer/family dynamics, identity choices, and high-risk behavioral issues such as delinquency, substance abuse, and suicide.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Introduction: Definition of Developmental Psychology, Divisions of the life span, Patterns of Development, Goals of Developmental Psychology, Practical application of developmental psychology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "multimedia presentations",
+          "class discussion",
+          "question-answer sessions"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-4",
+        "topic": "Developmental Determinants: Biological determinants, Environmental determinants.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "class discussion",
+          "question-answer sessions"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Weeks 5-7",
+        "topic": "Research Methods: Self-Report: interviews and questionnaires, diary study, the clinical method; Observation method, case studies, Twin studies; Research Designs: The correlational design, The cross-cultural design, The longitudinal design, The sequential design.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "video demonstrations",
+          "case analysis",
+          "classroom discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Weeks 8-11",
+        "topic": "Theories of Child Development: Psychoanalytic theory of personality development, Erikson's theory of personality development, Piaget's theory of cognitive developmental stage.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "PowerPoint presentations",
+          "video content",
+          "group presentations"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 12-14",
+        "topic": "Prenatal Development: How life begins, three stages of pre-natal development, Factors influencing prenatal development, Maternal factors, Environmental factors.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group activities",
+          "case discussions"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Birth: Nature and type of birth, the birth processes, Birth complications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "video analysis",
+          "case discussions"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 17-19",
+        "topic": "Neonate: Physical appearance and assessment, Physiological functioning, Behavioral capacities, Sensory capacities.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions",
+          "student presentations"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 20-24",
+        "topic": "Infancy and Childhood: Physical Development: Body growth; Motor Development: Sequence of motor development, Gross and Fine motor development; Handedness; Play: Types and importance of play; Language: Components of Language (phonological, semantical), how language develops, Speech disorder; Emotional and Social Development; Moral Development: Piaget's theory, Kohlberg's theory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group presentations",
+          "PowerPoint presentations"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 25-28",
+        "topic": "Adolescence: Physical Changes in Adolescence, Stage of Puberty, Growth spurt in height and weight, Changes in proportion and shape, hormonal controls, primary and secondary sex characteristics, psychological effects of physical changes, developmental tasks, Adolescent sexuality, Social Relationships (family-peer relationships), Vocational Choice: factors influencing vocation choice (personal and social factors), Problems in adolescence: juvenile delinquency, drug abuse, school dropout, suicide.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "problem-based learning",
+          "group discussions",
+          "PowerPoint presentations"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ambron, S. R., & Brodzinsky, D. (1979). Lifespan human development. New York: Holt, Rinehart & Winston.",
+      "Clarke-Stewart, A., Friedman, S. and Coch, J. (1985). Child Development: A Topical Approach. John Wiley & Sons.",
+      "Hetherington, E. M., Parke, R. D., & Locke, V. O. (1999). Child psychology: A contemporary viewpoint (5th ed.). McGraw-Hill.",
+      "Hurlock, E. B. (1972). Child development. New York: McGraw-Hill Book Company Inc.",
+      "Hurlock, E. B. (1982). Developmental psychology: A lifespan approach (5th ed.). New York: McGraw Hill Book Co.",
+      "Johnson, R. C., and Medinnus, G. R. (1974). Child psychology: behavior and development. New York: John Wiley and Sons.",
+      "Maier, H. (1978). Three Theories of Child Development (3rd ed.). New York: Harper & Row.",
+      "Mussen, P. H., Conger, J. J. & Kagan, J. (1974). Child development and personality. New York: Harper & Row Publishers.",
+      "Papalia, D. E., Olds, S. W., Feldman, R. D. (2009). Human Development. New York: McGraw-Hill.",
+      "Santrock, J. W. (2019). Life-span development. New York: McGraw-Hill.",
+      "Sarafino, E. P. and Armstrong, J. W. (1980). Child and adolescent development. Scott, Foresman and Company.",
+      "Tomlinson, C. & Keasey. (1985). Child Development. Homewood, Illinois: The Dorsey Press.",
+      "Watson, R. T., and Lindgren, H. C. (1973). Psychology of the Child. New York: John Wiley and Sons Inc.",
+      "ছিদ্দিক, আবু বক্কর (২০২০): বিকাশ মনোবিজ্ঞান। ঢাকা: প্রত্যয় পাবলিকেশন্স।",
+      "বানু, সুলতানা (১৯৯২): বিকাশ মনোবিজ্ঞান ১ম খন্ড। ঢাকা: বাংলা একাডেমি।",
+      "হক, মোঃ আমিনুল (২০২০): বিকাশ মনোবিজ্ঞান। ঢাকা: হাসান বুক হাউস।"
+    ]
+  },
+  {
+    "id": "home-economics-8223458",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8223458",
+    "title": "Practical: Developmental Psychology",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 42,
+    "examDuration": 6,
+    "orientation": "Practical",
+    "description": "This laboratory course introduces students to the fundamental methods and techniques of experimental psychology through a series of practical experiments. It provides hands-on experience in designing, conducting, recording, analyzing, and interpreting psychological experiments related to perception, learning, memory, motivation, problem solving, sensory processes, and cognitive functioning. Students gain practical knowledge of psychological measurement, data collection, and scientific reporting while developing skills in observation, critical thinking, ethical research practices, and statistical interpretation.",
+    "objectives": [
+      "Evaluate the impact of mental set and cognitive bias on individual problem-solving performance and decision-making strategies.",
+      "Analyze the interference effects (proactive and retroactive) of previously acquired information on learning, retention, and recall of new paired associations.",
+      "Assess the role of overlearning and extended practice in facilitating long-term memory retention and recall efficiency.",
+      "Demonstrate how task completion status (Zeigarnik effect) influences memory recall and cognitive retention for interrupted versus completed tasks.",
+      "Investigate visual perceptual distortions and context-dependent illusions using experimental paradigms such as the Müller-Lyer illusion."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Evaluate the impact of mental set and cognitive bias on individual problem-solving performance and decision-making strategies; analyze the interference effects (proactive and retroactive) of previously acquired information on paired associate learning.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 9"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Investigate visual perceptual distortions and context-dependent illusions using experimental paradigms such as the Müller-Lyer illusion.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 6",
+          "PLO 10"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Demonstrate how task completion status (Zeigarnik effect) influences memory recall and cognitive retention for interrupted versus completed tasks.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10",
+          "PLO 11"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Assess the role of overlearning and extended practice in facilitating long-term memory retention and recall efficiency.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 3",
+          "PLO 6",
+          "PLO 7",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10",
+          "PLO 11",
+          "PLO 12"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Investigate visual perceptual distortions and context-dependent illusions using experimental paradigms.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Experiment 1",
+        "topic": "To study the effect of set on problem solving behaviors.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "demonstration",
+          "group problem-solving activities",
+          "supervised experiment"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Experiment 2",
+        "topic": "To study the effect of proactive inhibition on paired associate learning.",
+        "hours": null,
+        "teachingStrategies": [
+          "Introductory lecture",
+          "demonstration",
+          "hands-on experimentation",
+          "discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Experiment 3",
+        "topic": "To investigate the phenomenon of Müller-Lyer illusion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "demonstration",
+          "observe and record judgments"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Experiment 4",
+        "topic": "To study the Zeigarnik effect.",
+        "hours": null,
+        "teachingStrategies": [
+          "Brief lecture",
+          "concept clarification",
+          "perform interrupted and completed tasks",
+          "discussion"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Experiment 5",
+        "topic": "To study the effect of over learning on retention.",
+        "hours": null,
+        "teachingStrategies": [
+          "Explain learning, practice, and retention",
+          "demonstrate overlearning procedures",
+          "retention tests"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Any 3 of the 5 listed experiments to be conducted.",
+        "Students must maintain a laboratory notebook with experimental design, records, and statistical data interpretation."
+      ],
+      "exam": {
+        "format": "Exam Duration: 6 Hours. Formative Assessment: Class Participation, Laboratory notebook (20%). Final Practical Exam (80%): Practical experiment conduction (20%, student performs 1 experiment out of 6), Report/Script writing on performed experiment (40%), Viva-voce on practical experiments (20%). Total = 50 marks.",
+        "experimentMarks": 30,
+        "vivaMarks": 10,
+        "total": 50
+      }
+    },
+    "books": [
+      "Katz, S., Woods, G. T., & Carrithers, J. H. (1966). On reinforcement after effects. Journal of Experimental Psychology, 63, 624-626.",
+      "Gupta, B. S., & Nagpal, M. (1978). Sociability and reinforcement in verbal operant conditioning. British Journal of Psychology, 203-206.",
+      "Levine, M. (1962). Cue neutralization: the effect of random reinforcement (RRS) upon discrimination learning. Journal of Experimental Psychology, 59, 438-443.",
+      "রহমান, মোঃ আবদুর (২০১৪): উচ্চতর ব্যবহারিক মনোবিজ্ঞান। বগুড়া: প্রকাশিকা সা. রহমান।",
+      "সাহা, নিতাই কুমার (২০১৯): হাতে কলমে মনোবিজ্ঞান প্রথম খন্ড। ঢাকা: হাসান বুক হাউস।"
+    ]
+  },
+  {
+    "id": "home-economics-8222959",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8222959",
+    "title": "Biochemistry and Metabolism",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the biochemical basis of human nutrition and metabolism, emphasizing the structure, functions, digestion, absorption, transport, and metabolism of carbohydrates, proteins, lipids, vitamins, minerals, and water. It examines energy metabolism, metabolic integration, enzyme action, acid-base balance, and biochemical regulation of nutrients. The course also relates nutritional biochemistry to health, disease, dietary requirements, and common metabolic disorders, providing a foundation for clinical nutrition and dietetics.",
+    "objectives": [
+      "Develop an understanding of the biochemical principles underlying human nutrition and metabolism.",
+      "Explain the digestion, absorption, transport, utilization, storage, and metabolism of major nutrients and micronutrients.",
+      "Understand energy production and metabolic regulation.",
+      "Relate biochemical processes to nutritional status, health, disease, dietary management, and common metabolic abnormalities."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain basic biochemical concepts, biomolecules, enzymes, metabolic pathways, and biochemical regulation relevant to human nutrition.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 6",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Describe the digestion, absorption, transport, storage, and utilization of carbohydrates, proteins, and lipids.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 5",
+          "PLO 6",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10",
+          "PLO 12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the biochemical functions, metabolism, and nutritional significance of vitamins, minerals, electrolytes, and water.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 6",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze energy metabolism, ATP production, basal metabolism, substrate utilization, and metabolic adaptation under different physiological conditions.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 6",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10",
+          "PLO 12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Explain and relate integrated metabolic pathways to nutritional status, growth, physical activity, fasting, pregnancy, and disease conditions.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 6",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply nutritional biochemistry principles to understand selected metabolic abnormalities and their implications for nutrition and dietary management.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10",
+          "PLO 11",
+          "PLO 12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Fundamentals of Biochemistry: Introduction to biochemistry and metabolism; Biochemical organization of the human body; Atoms, molecules, chemical bonds, acids, bases, pH, and buffers; Water and its biochemical importance; Major biomolecules: carbohydrates, proteins, lipids, and nucleic acids; Cellular organization and biochemical compartments; Introduction to metabolic pathways; Anabolism and catabolism; Homeostasis and metabolic regulation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "interactive discussion",
+          "concept explanation",
+          "molecular representation"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-6",
+        "topic": "Enzymes and Biochemical Regulation: Structure and functions of enzymes; Enzyme-substrate interaction; Factors affecting enzyme activity; Cofactors, coenzymes, and prosthetic groups; Enzyme inhibition and activation; Allosteric and hormonal regulation; Enzymes of nutritional and clinical importance; Relationship between enzymes and metabolic disorders.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "discussion",
+          "diagrams",
+          "conceptual problem-solving"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Carbohydrate Biochemistry and Metabolism: Classification and structure of carbohydrates; Dietary carbohydrates and their nutritional significance; Digestion and absorption of carbohydrates; Blood glucose regulation; Glycolysis; Pyruvate metabolism; Citric acid/Krebs cycle; Gluconeogenesis; Glycogenesis and glycogenolysis; Pentose phosphate pathway; Regulation of carbohydrate metabolism - Insulin, glucagon, and glucose homeostasis; Biochemical basis of diabetes mellitus.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "numerical problem-solving",
+          "board work",
+          "discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Protein and Amino Acid Metabolism: Structure and classification of amino acids; Protein structure and biological functions; Dietary protein quality; Digestion and absorption of proteins; Amino acid pool and protein turnover; Transamination and deamination; Urea cycle and nitrogen balance; Essential and non-essential amino acids; Glucogenic and ketogenic amino acids; Protein metabolism during growth, fasting, and illness; Biochemical aspects of protein-energy malnutrition.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "numerical exercises",
+          "graphical explanation",
+          "problem-solving"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 15-18",
+        "topic": "Lipid Biochemistry and Metabolism: Classification and structure of lipids; Fatty acids and essential fatty acids; Triglycerides, phospholipids, and sterols; Digestion and absorption of dietary lipids; Lipoproteins and lipid transport; β-oxidation of fatty acids; Fatty acid synthesis; Ketone body formation and utilization; Cholesterol metabolism; Eicosanoids and their nutritional significance; Regulation of lipid metabolism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "cell diagram demonstration",
+          "problem-solving",
+          "discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 19-20",
+        "topic": "Nucleic Acids and their roles: Catalyst, homogeneous catalysis, enzyme catalysis, auto catalysis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "discussion",
+          "conceptual explanation"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 21-24",
+        "topic": "Energy Metabolism and Integrated Metabolism: Concept of energy in human nutrition; ATP and high-energy compounds; Biological oxidation and electron transport chain; Oxidative phosphorylation; Energy yield from carbohydrates, proteins, and fats; Basal metabolic rate and energy expenditure; Metabolic integration among major nutrients.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "diagrams",
+          "model/visual demonstration",
+          "problem-solving"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 25-28",
+        "topic": "Vitamins and Mineral Biochemistry: Fat-soluble vitamins (A, D, E, K); Water-soluble vitamins (B-complex and vitamin C); Biochemical functions, coenzyme roles, absorption, transport, storage, excretion, deficiency, toxicity, nutritional and biochemical assessment. Minerals: Calcium, phosphorus, magnesium, sodium, potassium, chloride, iron, zinc, copper, iodine, selenium; Bioavailability, electrolyte and fluid balance, mineral interactions, biochemical basis of deficiencies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "structural representation",
+          "nomenclature exercises",
+          "discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ferrier, D. R. (2017). Lippincott Illustrated Reviews: Biochemistry (7th ed.). Wolters Kluwer.",
+      "Gropper, S. S., Smith, J. L., & Carr, T. P. (2021). Advanced Nutrition and Human Metabolism (8th ed.). Cengage Learning.",
+      "Kennelly, P. J., Botham, K. M., McGuinness, O., Rodwell, V. W., & Weil, P. A. (2026). Harper's Illustrated Biochemistry (33rd ed.). McGraw Hill.",
+      "Murray, R. K., Bender, D. A., Botham, K. M., Kennelly, P. J., Rodwell, V. W., & Weil, P. A. (2012). Harper's Illustrated Biochemistry (29th ed.). McGraw Hill.",
+      "Nelson, D. L., & Cox, M. M. (2021). Lehninger Principles of Biochemistry (8th ed.). W. H. Freeman / Macmillan Learning.",
+      "Groff, J. L., Gropper, S. S., & Hunt, S. M. Advanced Nutrition and Human Metabolism. Cengage Learning.",
+      "Ross, A. C., Caballero, B., Cousins, R. J., Tucker, K. L., & Ziegler, T. R. (Eds.). Modern Nutrition in Health and Disease. Wolters Kluwer.",
+      "Whitney, E., & Rolfes, S. R. Understanding Nutrition. Cengage Learning."
+    ]
+  },
+  {
+    "id": "home-economics-8222960",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8222960",
+    "title": "Practical: Biochemistry and Metabolism",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 42,
+    "examDuration": 6,
+    "orientation": "Practical",
+    "description": "This practical course provides hands-on experience in selected biochemical techniques relevant to nutrition and metabolism. Students perform basic qualitative and quantitative tests for carbohydrates, proteins, lipids, vitamins, and selected biochemical parameters, while learning principles of sample handling, laboratory safety, measurement, calculation, and interpretation. Practical activities also introduce basic assessment of glucose, lipid profiles, enzyme activity, and nutritional biomarkers, linking laboratory findings with nutritional and metabolic conditions.",
+    "objectives": [
+      "Develop students' practical skills in basic nutritional biochemistry laboratory procedures.",
+      "Enable students to identify and estimate selected nutrients and biochemical constituents.",
+      "Develop competence in sample collection, handling, measurement, calculation, and laboratory safety.",
+      "Strengthen students' ability to interpret basic biochemical findings in relation to nutritional status, metabolism, and common health conditions."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Demonstrate appropriate laboratory safety, personal protection, sample handling, and basic biochemical laboratory procedures.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Perform qualitative tests for selected carbohydrates, proteins, lipids, and other nutritional compounds.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 7",
+          "PLO 8",
+          "PLO 11"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Conduct basic quantitative biochemical estimations using appropriate laboratory methods and instruments.",
+        "mappedPlos": [
+          "PLO 3",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Calculate and interpret selected biochemical parameters relevant to nutritional assessment.",
+        "mappedPlos": [
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Identify potential relationships between biochemical findings and nutritional or metabolic abnormalities.",
+        "mappedPlos": [
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Prepare and present accurate laboratory records, calculations, results, observations, and practical reports.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-4",
+        "topic": "Laboratory Orientation and Basic Biochemical Techniques: Introduction to nutritional biochemistry laboratory, safety and biosafety, PPE, glassware and equipment, weighing and measurement, solution and buffer preparation, pipetting and dilution, pH measurement, sample collection, handling and storage, lab report writing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 5-9",
+        "topic": "Qualitative Analysis of Macronutrients: Carbohydrates (reducing sugars, starch, general tests); Proteins and Amino Acids (protein identification, peptide bonds, amino acid tests); Lipids (detection of fats and oils, solubility, emulsion formation).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study Analysis",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Weeks 10-16",
+        "topic": "Food and Nutrient Biochemical Analysis: Moisture/water content determination; basic estimation of protein, fat, ash/minerals; demonstration of carbohydrate content; energy value calculation from proximate composition.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Multimedia Presentation",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 17-23",
+        "topic": "Biochemical Assessment of Nutritional Status: Introduction to biochemical indicators; blood glucose estimation (fasting and postprandial); total cholesterol, triglycerides, HDL and LDL; hemoglobin estimation; serum protein/albumin; enzyme assays.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Numerical Exercises",
+          "Laboratory Demonstration"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 24-28",
+        "topic": "Metabolic Calculations and Interpretation: Calculation of energy contribution from macronutrients; energy balance calculation; basic metabolic rate (BMR) and energy expenditure calculations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study Analysis",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students must follow laboratory safety, biosafety protocols, and wear personal protective equipment.",
+        "Systematically maintain laboratory records, observations, and calculations."
+      ],
+      "exam": {
+        "format": "Exam Duration: 6 Hours. Laboratory Note: 5 marks, Final Practical Examination: 40 marks, Viva: 5 marks. Total: 50 marks.",
+        "experimentMarks": 40,
+        "vivaMarks": 5,
+        "total": 50
+      }
+    },
+    "books": [
+      "Bishop, M. L., Fody, E. P., Van Siclen, C., Mistler, J. M., & Moy, M. (2020). Clinical Chemistry: Principles, Techniques, and Correlations (9th ed.). Jones & Bartlett Learning.",
+      "Plummer, D. T. (1987). An Introduction to Practical Biochemistry (3rd ed.). McGraw-Hill.",
+      "Rifai, N., Horvath, A. R., & Wittwer, C. T. (Eds.). (2018). Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics (8th ed.). Elsevier.",
+      "Segel, I. H. (1976). Biochemical Calculations: How to Solve Mathematical Problems in General Biochemistry (2nd ed.). John Wiley & Sons.",
+      "Wilson, K., & Walker, J. (Eds.). (2010). Principles and Techniques of Biochemistry and Molecular Biology (7th ed.). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "home-economics-8222159",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8222159",
+    "title": "Social Work Practice",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an introductory and comprehensive understanding of Social Work as a knowledge-based, value-oriented and practice-focused discipline. It introduces students to the fundamental concepts, principles, values, ethics, historical development and contemporary fields of Social Work practice in Bangladesh and global context. The course highlights Social Work as an emerging profession in Bangladesh and examines its applications in hospitals, government social welfare programs, NGOs, community settings, probation and correctional services. It also explores major social problems and social services, basic Social Work methods and skills, social research, climate justice, sustainable development, and the implications of the Fourth and Fifth Industrial Revolutions and Artificial Intelligence for Social Work. Through field-based learning, students will develop basic communication, analytical, problem-solving, digital, AI-assisted and employability skills relevant to contemporary society and public and private service sectors.",
+    "objectives": [
+      "Introduce students to the fundamental concepts, principles, values, ethics, scope and contemporary relevance of Social Work.",
+      "Provide students with a brief understanding of the historical emergence and development of Social Work in Bangladesh and the global context, and its evolution as an emerging profession.",
+      "Familiarize students with major fields of Social Work practice in Bangladesh, including hospitals, government social welfare services, NGOs, community settings, probation and correctional services.",
+      "Develop students' ability to understand and respond to contemporary social problems through basic Social Work methods, communication, helping, advocacy, networking, problem-solving, climate justice and sustainable development perspectives.",
+      "Develop awareness of the implications of the Fourth and Fifth Industrial Revolutions, Artificial Intelligence and digital transformation for Social Work practice, professional development and employment.",
+      "Develop students' basic research, field-based and employability skills through evidence-based learning, responsible use of AI tools, field observation, teamwork, communication, analytical reasoning and reflective practice."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, principles, values, ethics, scope, and historical foundations of Social Work, Social Welfare, and related social development practices.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Describe and analyze the emergence, development, and contemporary practice of Social Work in Bangladesh and the global context.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 5",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze major social problems, social services, Social Work interventions, basic methods, research approaches, and emerging social risks from individual, community, and societal perspectives.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 3",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply basic Social Work knowledge, communication, helping, advocacy, networking, and problem-solving skills to contemporary social issues and field-based situations.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4",
+          "PLO 8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate and develop personal digital, AI-assisted, analytical, communication, teamwork, adaptability, and employability skills to respond effectively to the challenges of the Fourth and Fifth Industrial Revolutions.",
+        "mappedPlos": [
+          "PLO 3",
+          "PLO 4",
+          "PLO 7",
+          "PLO 8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Develop evidence-informed and socially responsible responses to social problems, climate vulnerability, social inequality, and sustainable development challenges through Social Work perspectives.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7",
+          "PLO 8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Basic concepts and Issues relating to Social Work: Social Work, Social Welfare, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Relevancy to social work with allied disciplines.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "short case analysis",
+          "classroom discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 4-6",
+        "topic": "Social Work: Global and Bangladesh Perspective: Origin and evolution of Social Work; major stages of development in the UK and USA, social reform, reformers and humanitarian movements in undivided India; Development of Social Work in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "timeline activity",
+          "visual presentation",
+          "comparative discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Social Work Profession and Its Practice: Profession, occupation, characteristics of a profession; Social Work as an emerging profession in Bangladesh: problem and prospects, probation, parole and correctional services, counselling and positive parenting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "practitioner interaction",
+          "role play",
+          "field-based examples"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 9-10",
+        "topic": "Social Problems and Social Services in Bangladesh: Concept, characteristics, major social problems in Bangladesh and its interventions, social policy and planning for social problem mitigation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "case analysis",
+          "group discussion",
+          "service-mapping exercise"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 11-13",
+        "topic": "Social Work Methods and Skills: Types, methods and practicing skills in Social Work; rapport building, advocacy, networking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "role play",
+          "simulation",
+          "peer learning",
+          "skills practice"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 14-16",
+        "topic": "Industrial Transformation and Emerging Technologies: Renaissance, Industrial Revolution, globalization; 4th IR and emerging social risks; AI and Social Work; digital literacy, analytical ability; communication; problem-solving; adaptability; ethical use of AI; 5th IR and need of human-centered technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "AI-assisted learning",
+          "digital tools demonstration",
+          "scenario analysis"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 17-19",
+        "topic": "Climate Justice and Sustainable Development: Climate change and justice; migration and livelihood insecurity; community resilience; Sustainable Development Goals (SDGs), Social Work responses to climate-related problems, Green Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "community mapping",
+          "SDG activity",
+          "field observation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 20-22",
+        "topic": "Social Research and AI Tools: Social Research: types, methods, techniques and tools; sampling, qualitative and quantitative data; research proposal; ethics in research; basic use of AI tools in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Mini research exercise",
+          "questionnaire design",
+          "sampling exercise",
+          "data interpretation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 23-25",
+        "topic": "Social Work Practice and Field-Based Learning: Social Work practice in hospital, GO and NGOs, field work, report writing; presentation and teamwork.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field visit (mandatory)",
+          "observation",
+          "structured field notes",
+          "interview with practitioner"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 26-28",
+        "topic": "Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Practice of Welfare State in Bangladesh, Religions and Humanitarian Basis of Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "short case analysis",
+          "classroom discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: NASW Press.",
+      "Dominelli, L. (2012). Green social work: From environmental crises to environmental justice. Polity Press.",
+      "Friedlander, W.A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Houssian, M.N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka: Bangladesh, Anwari publication.",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: USA, Allyn and Bacon.",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey: USA, Prentice Hall.",
+      "ইসলাম, ড. মো. নুরুল (২০১৪): সমাজকর্ম পরিচিতি। তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, মোঃ শহিদুল এবং হাসান, মো. খালিদ। (২০২৫): সমাজকর্ম পরিচিতি। মাইলস্টোন পাবলিকেশন্স।",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮): রাষ্ট্রচিন্তা পরিচিতি প্লেটো থেকে মার্ক (২য় সংস্করণ), আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬): সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন। জ্ঞানকোষ প্রকাশনী।",
+      "রহমান, হাবিবুর, দাস, তুলসী, ইসলাম, মো. ফখরম্নল ও ইসলাম, মো. রেজাউল (অনূদিত) (১৯৯৭): সমাজকর্ম অনুশীলন। গতিধারা।"
+    ]
+  },
+  {
+    "id": "home-economics-8222160",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8222160",
+    "title": "Field Work",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 112,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "Field work consists of supervised practice in problem solving and socio-economic development activities in recognized government or non-government agencies operating in respective areas. Through field practicum students are expected to learn to apply social work knowledge and develop insight in professional context and acquire necessary skills. The students will be required to do field practicum for a period of 112 working hours under the direct supervision of an agency executive along with a counterpart teacher of the department.",
+    "objectives": [
+      "Provide students with knowledge of social work practices.",
+      "Encourage them to practice social work methods in the field in government and non-governmental agencies.",
+      "Help them apply social work theories to various settings and user groups.",
+      "Encourage students to practice social work principles and values while working with people and groups.",
+      "Help them develop case studies for problem detection and intervention.",
+      "Help them create fieldwork reports and share knowledge and experiences."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Learn how to apply social work practices in the field.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Apply social work practices while working with individuals, groups and communities.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Intervene with social work theoretical knowledge at various levels of practice.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply social work principles and values, skills & knowledge to a specific social environment during practical work.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Gain an in-depth understanding of different aspects of people's lives as individuals, groups & communities.",
+        "mappedPlos": [
+          "PLO 10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Prepare and submit fieldwork reports and share experiences etc.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Field Practicum (112 Hours)",
+        "topic": "Supervised practice in problem solving and socio-economic development activities in recognized government or non-government agencies. Agency placement, orientation, client/community interaction, case study development, field intervention, report writing, and viva-voce examination.",
+        "hours": 112,
+        "teachingStrategies": [
+          "Field placement",
+          "supervision",
+          "case study",
+          "report writing",
+          "viva-voce"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Field practicum requires 112 working hours under agency and departmental supervision.",
+        "Students must submit a detailed fieldwork report at the end of the internship.",
+        "Thirty-five (35) marks are allotted for field practicum performance and report writing awarded jointly by supervisors; fifteen (15) marks for viva-voce examination."
+      ],
+      "exam": {
+        "format": "Field Practicum Performance & Report: 35 marks; Viva-voce examination: 15 marks. Total: 50 marks.",
+        "experimentMarks": 35,
+        "vivaMarks": 15,
+        "total": 50
+      }
+    },
+    "books": [
+      "Bogo, M. (2010). Achieving competence in social work through field education. Toronto, ON: University of Toronto Press.",
+      "Doel, A. Mark and Steven, M. Shardlow (2005). Modern Social Work Practice: Teaching and Learning in Practice Setting. Hampshire: Ashgate Publishing Ltd.",
+      "IASSW and IFSW (2004). Global Standards for the Education and Training of the Social Work Profession. Switzerland: Sage Publication.",
+      "Momen, M. A. (1998). Field Work Manual. Institute of Social Welfare and Research, University of Dhaka.",
+      "Verma, R. B. S. & Singh, Atul Pratap (2011). Handbook of Field Work Practice Learning in Social Work. Lucknow: New Royal Book Company."
+    ]
+  },
+  {
+    "id": "home-economics-8222059",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8222059",
+    "title": "Sociology of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Sociology of Bangladesh offers a comprehensive exploration of the structural foundations, cultural diversity, and dynamic transformations of Bangladeshi society. Designed to bridge academic theory with everyday reality, the course examines how ecological factors, colonial legacies, and the 1971 Liberation War have shaped the nation's social institutions. Students will critically analyze rural and urban class structures, changing family dynamics, economic shifts driven by the RMG sector and remittances, and the rich tapestry of ethnic coexistence. Through the lens of foundational sociological theories, the curriculum addresses contemporary challenges including gender inequality, poverty, and climate change vulnerability empowering students to collaborate effectively and relate sociological insights to national development and real-world issues.",
+    "objectives": [
+      "Develop an understanding of the major features, concepts, and characteristics of Bangladeshi society, including its social, cultural, economic, and political conditions.",
+      "Explain the historical development of Bangladesh society, including the impacts of ecological factors, colonial experiences, the Language Movement, and the Liberation War.",
+      "Understand the structure and functions of major social institutions, including family, culture, education, economy, politics, and governance systems in Bangladesh.",
+      "Analyze contemporary social issues of Bangladesh, including inequality, poverty, gender issues, migration, urbanization, and climate change vulnerability from a sociological perspective.",
+      "Apply basic sociological concepts and theories to understand social problems and social transformation processes in Bangladeshi society.",
+      "Develop awareness of cultural diversity, ethnic coexistence, and changing patterns of identity within Bangladesh.",
+      "Relate sociological knowledge to everyday life, national development, and real-world social challenges.",
+      "Develop collaborative learning skills through discussion, case studies, presentations, and analysis of social issues in Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Appreciate the importance of cultural diversity and ethnic coexistence in Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 11"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze several changing social issues of Bangladesh from a sociological perspective.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 4",
+          "PLO 7",
+          "PLO 10"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Explain the basic concepts, institutions, and characteristics of the society of Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 6",
+          "PLO 11"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply fundamental sociological theories to be informed about social problems in Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 8"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Illustrate the historical evolution, social background, family system, economy, and political system of Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 6",
+          "PLO 7",
+          "PLO 8",
+          "PLO 10",
+          "PLO 11"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Collaborate with peers on sociological ideas effectively for Bangladeshi society.",
+        "mappedPlos": [
+          "PLO 6",
+          "PLO 10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Chapter 1: Sociological Background and Historical Context: The physical and environmental factors shaping village society; Impact of British Colonialism, internal colonialism of Pakistan era, Language Movement, and Liberation War.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Timeline Mapping",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Weeks 4-6",
+        "topic": "Chapter 2: Population Dynamics and Ethnicity: Population composition including age-sex ratios, marital status, literacy rates, and labor force distribution; Patterns of fertility, mortality, migration, and national population control policies; Cultural profile and societal roles of different ethnic groups in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demographic Data Analysis",
+          "Case Studies on Migration",
+          "Documentary Screening"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Chapter 3: Socialization, Family, Culture, and Identity: Evolution and changing structures of marriage, divorce, family configurations, and kinship ties; Nature of socialization, religious beliefs, rituals, language groups, and local cultural patterns; Dilemmas of cultural identity, modernization, globalization of culture, and cultural dependency.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflective Essays",
+          "Small Group Debates",
+          "Peer-to-Peer Dialogue"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 5",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "Weeks 11-13",
+        "topic": "Chapter 4: Macroeconomic Structure and Industrialization: Overview of farm and non-farm economic activities and complexities of agrarian transformation; Industrial growth patterns, expansion of working class/underclass, and role of informal economy; Global workforce migration and its role in fostering a remittance-reliant economy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture-Discussion",
+          "Economic Report Reviews",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Weeks 14-17",
+        "topic": "Chapter 5: Rural Society and Urbanization: Land tenure mechanisms and rural class stratifications; Power Dynamics: Traditional rural community systems, conflict resolution bodies, and social hierarchies (Samaj, Salish, and Patron-Client networks); Dynamics and challenges surrounding rural-to-urban domestic migration.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-Playing (Salish system)",
+          "Guest Speaker Lectures",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "Weeks 18-20",
+        "topic": "Chapter 6: Social Inequality, Class Structure, and Poverty: Dimensions of systemic social, income, gender, ethnic, and status inequalities; Middle Class & Poverty: The growth, socio-economic nature, and traits of emerging middle class alongside historical and current poverty trends.",
+        "hours": null,
+        "teachingStrategies": [
+          "Critical Literature Review",
+          "Comparative Analysis",
+          "Student Presentations"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Weeks 21-23",
+        "topic": "Chapter 7: Politics, State, and Governance: Structural nature of the state, civil bureaucracy, and political parties; Prevailing political culture, institutional governance issues, and structural setup of local government bodies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar Presentations",
+          "Case Studies on Governance",
+          "Group Brainstorming"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Weeks 24-28",
+        "topic": "Chapter 8: Crime, Education, and Social Control: Prevailing patterns of crime, penal frameworks, correctional philosophies, policing styles, and civil society's role in crime prevention; Primary, secondary, and higher education systems, institutional expansion, enrollment/dropout patterns, curriculum updates; Class variations in education access, social mobility channels, educational policies, systemic barriers, and comprehensive course synthesis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Panel Discussions",
+          "Policy Critique Workshops",
+          "Collaborative Projects"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4",
+          "CLO 6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chowdhury, A. (1982). Agrarian social relations and rural development in Bangladesh. Oxford & IBH Publishing.",
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2002). Bangladesh at the threshold of the twenty-first century. Asiatic Society of Bangladesh.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Rahman, A. (1986). Bangladesher krishi kathamo [Agricultural structure of Bangladesh]. University Press Limited.",
+      "Siddiqui, K. (2000). Jagatpur. University Press Limited."
+    ]
+  },
+  {
+    "id": "home-economics-8222165",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8222165",
+    "title": "Bangladesh Society and Culture",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive sociological and anthropological analysis of Bangladesh society and culture. Students will explore the historical evolution, social structures, cultural patterns, and contemporary transformations of the country.",
+    "objectives": [
+      "To provide students with a comprehensive understanding of the historical, social, and cultural evolution of Bangladesh from ancient Bengal to the post-independence era.",
+      "To analyze the core social structures, institutions, and forms of stratification, including class, gender, caste, and power relations in rural and urban settings.",
+      "To explore the pluralistic nature of Bangladeshi culture, covering religious traditions, secular celebrations, folk philosophies, and diverse artistic expressions.",
+      "To examine the socio-economic challenges and cultural dynamics of ethnic minorities and marginalized communities within Bangladesh.",
+      "To critically evaluate the impacts of globalization, urbanization, climate change, and economic transformations on contemporary Bangladeshi society."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Trace and explain the historical trajectories, turning points, and cultural shifts that shaped the national identity of Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 6",
+          "PLO 11"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Critically analyze structural inequalities, power dynamics, and institutional transitions within rural and urban families and communities.",
+        "mappedPlos": [
+          "PLO 3",
+          "PLO 11"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Demonstrate a nuanced understanding of cultural syncretism, literary heritages, and folk traditions unique to the Bengal delta.",
+        "mappedPlos": [
+          "PLO 3",
+          "PLO 11"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Assess the distinct socio-legal and economic vulnerabilities faced by indigenous peoples and marginalized groups in the country.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 6",
+          "PLO 7",
+          "PLO 8"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Evaluate how global vectors like the Readymade Garment (RMG) industry, international migration, and climate vulnerability drive social change in Bangladesh.",
+        "mappedPlos": [
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10",
+          "PLO 11",
+          "PLO 12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Historical Foundations and Emerging Identity: Ancient roots: Bengal's early history and archaeological heritage; Religious shifts: Expansion of Buddhism, Hinduism, Islam, and Christianity; Colonial impact: British rule, permanent settlement, and social stratification; Language movement: The 1952 struggle as a cultural turning point; Independence: The 1971 Liberation War and birth of Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Video Screenings",
+          "Guided Group Discussions"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-7",
+        "topic": "Social Structure and Stratification Class dynamics: Agrarian structures, elite groups, and urban working class; Caste system: Historical remnants and manifestation among Hindu communities; Power relations: Patron-client politics in rural and urban settings; Inequality: Income distribution, resource access, and social mobility gaps.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-Based Learning",
+          "Case Studies on Power Dynamics",
+          "Sociological Concept Mapping"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 8-11",
+        "topic": "Rural and Urban Society: Village life: The traditional Gram structure, Samaj, and local leadership; Agrarian economy: Changing faces of farming, sharecropping, and land reforms; Urbanization: Rapid growth of Dhaka, Chittagong, and secondary cities; Slum dynamics: Migration, informal economies, and urban poverty challenges.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative Group Analysis",
+          "Documentary Analysis",
+          "Guest Speaker"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 12-14",
+        "topic": "Family, Kinship, and Marriage: Family types: Transition from joint families to nuclear households; Kinship networks: Ghoti and Bangal identities, lineage, and social capital; Marriage practices: Dowry systems, arranged vs. romantic marriages, and divorce trends; Gender roles: Patriarchy, decision-making power, and changing family expectations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflexive Dialogue Workshops",
+          "Genogram Exercises",
+          "Think-Pair-Share Activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-17",
+        "topic": "Religion, Festivals, and Rituals: Religious pluralism: Syncretism, Sufism, and secularist principles in Bengal; Major celebrations: Eid, Durga Puja, Christmas, and Buddha Purnima; Secular festivals: Pohela Boishakh, Nabanna, and national memorial days; Folk religion: Baul philosophy, local shrines (Mazars), and popular myths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field-Observation Presentation",
+          "Textual Analysis of Baul Songs",
+          "Group-led Cultural Panels"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-20",
+        "topic": "Cultural Expressions: Art, Literature, and Media: Literary giants: Legacies of Rabindranath Tagore, Kazi Nazrul Islam, and Zainul Abedin; Folk culture: Lalon Geeti, Bhatiali, Jatra, and traditional embroidery (Nakshi Kantha); Food culture: Rice, fish, Pitha festivals, and regional culinary variations; Media landscape: Cinema, television dramas, and the rise of digital social media.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia Presentations",
+          "Visual & Textual Artifact Analysis",
+          "Class Debate on Digital Media Impacts"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 21-23",
+        "topic": "Ethnicity and Marginalized Communities: Chittagong Hill Tracts: Chakma, Marma, Tripura, and other indigenous groups; Plains tribes: Santal, Garo, Khasi, and Oraon communities; Minority challenges: Land rights, cultural preservation, and state integration; Other margins: The Bihari camp community and Hijra third-gender rights.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study Reviews",
+          "Human Rights Framework Analysis",
+          "Guided Empathy Mapping"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Weeks 24-26",
+        "topic": "Globalization and Contemporary Social Change: RMG sector: Women's empowerment, labor rights, and economic transformation; Remittance economy: Impact of Middle East and Western migration on rural life; Climate vulnerability: Social displacement, river erosion, and adaptation strategies; Youth culture: Tech adoption, consumerism, and shifting traditional values.",
+        "hours": null,
+        "teachingStrategies": [
+          "Research Paper Workshops",
+          "Brief Policy Drafting Simulation",
+          "Socratic Seminars"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Weeks 27-30",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture and open discussion"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, I. (Ed.). (2013). The cultural characteristics of Bangladeshis. University Press Limited.",
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2016). Bangladesh: History, politics, economy, society and culture: Essays in honour of Professor Emeritus Anisuzzaman. University Press Limited.",
+      "Jansen, E. G. (1987). Rural Bangladesh: Competition for scarce resources. University Press Limited.",
+      "Kabeer, N. (2000). The power to choose: Bangladeshi women and labour market decisions in London and Dhaka. Verso.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Lewis, D. (2011). Bangladesh: Politics, economy and civil society. Cambridge University Press.",
+      "Siddiqui, K., Ahmed, J., Kaniz, F., Shafi, S., Islam, M. S., & Asaduzzaman, M. (2010). Social formation in Dhaka City: A study in third world urban sociology. University Press Limited.",
+      "Van Schendel, W. (2020). A history of Bangladesh. Cambridge University Press."
+    ]
+  },
+  {
+    "id": "home-economics-8223261",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8223261",
+    "title": "Tourism Geography and Bangladesh Tourism Resources",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the geographical principles of tourism and examines the relationship between geography, travel patterns, destinations, resources, and tourism development. It focuses on the physical, cultural, historical, and socioeconomic tourism resources of Bangladesh, including beaches, forests, rivers, hills, archaeological sites, heritage, religious attractions, and cultural landscapes. Students develop an understanding of destination distribution, accessibility, regional tourism potential, and sustainable utilization of Bangladesh's tourism resources.",
+    "objectives": [
+      "To develop students' understanding of tourism geography and the spatial distribution of tourism resources.",
+      "Students can explain the influence of physical, cultural, economic, and environmental factors on tourism development; identify and assess major tourism resources of Bangladesh.",
+      "To develop awareness of destination planning, accessibility, resource conservation, and sustainable tourism development."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain the fundamental concepts of tourism geography and the geographical factors influencing tourism demand, movement, and destination development.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Identify and classify major natural, cultural, historical, archaeological, religious, and recreational tourism resources of Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Analyze the geographical distribution, accessibility, tourism potential, and development challenges of selected destinations in Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 6",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply basic principles of sustainable destination planning and resource management to promote responsible tourism development in Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 6",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-4",
+        "topic": "Fundamentals of Tourism Geography: Concepts, scope, and importance of tourism geography; physical and human geography; geographical factors affecting tourism; climate, landscape, accessibility, location, seasonality, and tourist movement; tourism destinations and spatial patterns; introduction to destination mapping and regional tourism analysis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "historical video screenings",
+          "guided group discussions",
+          "timeline activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Weeks 5-8",
+        "topic": "Natural and Cultural Tourism Resources of Bangladesh: Physiography and geographical regions of Bangladesh; rivers, wetlands, forests, hills, beaches, islands, biodiversity, and wildlife; cultural landscapes; ethnic and indigenous heritage; festivals, traditional lifestyles, crafts, cuisine, music, and performing arts as tourism resources.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-Based Learning",
+          "case studies",
+          "sociological concept mapping",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 9-12",
+        "topic": "Major Tourism Destinations and Regional Resources of Bangladesh: Tourism resources of Dhaka and Central Bangladesh; Chattogram and Chattogram Hill Tracts; Cox's Bazar and coastal areas; Sylhet and northeastern Bangladesh; Sundarbans and southwestern Bangladesh; archaeological and historical destinations; religious and cultural tourism sites.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative group analysis",
+          "documentary analysis",
+          "guest lecture",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 13-16",
+        "topic": "Tourism Accessibility, Destination Development and Sustainability: Transportation and accessibility; tourism infrastructure and facilities; destination carrying capacity; regional tourism development; community participation; conservation of natural and cultural resources; environmental impacts; climate and disaster risks; sustainable and responsible tourism planning in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflexive dialogue workshops",
+          "genogram exercises",
+          "Think-Pair-Share",
+          "case studies"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 17-20",
+        "topic": "Tourism Resource Planning and Future Destination Development: Tourism resource inventory and classification, Assessment of tourism potential and destination attractiveness, Destination carrying capacity and visitor management, Tourism zoning and spatial planning, Destination image, branding and interpretation, Community participation in tourism-resource development, Conservation of natural, cultural, archaeological and heritage resources.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field observation",
+          "textual analysis",
+          "group-led cultural panels",
+          "multimedia learning"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 21-24",
+        "topic": "Climate change, disaster risk and tourism resilience; Digital mapping, GIS and technology in tourism geography; Emerging tourism opportunities in Bangladesh: ecotourism, community-based tourism, river tourism, rural/agritourism, heritage tourism, wellness tourism and adventure tourism; Principles of sustainable and responsible destination development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia presentations",
+          "visual and textual artifact analysis",
+          "class debate",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 25-28",
+        "topic": "Preparation of a basic tourism-resource development plan for a selected Bangladesh destination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case-study review",
+          "human-rights framework analysis",
+          "guided discussion",
+          "empathy mapping"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Goeldner, C. R., & Ritchie, J. R. B. (2012). Tourism: Principles, Practices, Philosophies (12th ed.). John Wiley & Sons.",
+      "Hall, C. M., & Page, S. J. (2014). The Geography of Tourism and Recreation: Environment, Place and Space (4th ed.). Routledge.",
+      "Williams, S., & Lew, A. A. (2015). Tourism Geography: Critical Understandings of Place, Space and Experience (3rd ed.). Routledge.",
+      "Wilson, J., & Müller, D. K. (Eds.). (2025). The Routledge Handbook of Tourism Geographies (2nd ed.). Routledge.",
+      "Cooper, C., Fletcher, J., Fyall, A., Gilbert, D., & Wanhill, S. (2018). Tourism: Principles and Practice (6th ed.). Pearson.",
+      "Saarinen, J., Rogerson, C. M., & Hall, C. M. (Eds.). (2017). Tourism and Regional Development: New Pathways and Approaches. Routledge.",
+      "Telfer, D. J., & Sharpley, R. (2015). Tourism and Development in the Developing World (2nd ed.). Routledge.",
+      "Bangladesh Tourism Board. Official Tourism Publications, Destination Guidelines, and Research Reports. Ministry of Civil Aviation and Tourism, Government of the People's Republic of Bangladesh.",
+      "রব, মোহাম্মদ আবদুর, ও সিরাজুল ইসলাম। (২০১০)। বাংলাদেশের পর্যটন ভূগোল। বাংলা একাডেমি, ঢাকা।"
+    ]
+  },
+  {
+    "id": "home-economics-8222259",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8222259",
+    "title": "Economy of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces Home Economics Honours students to the structure, performance, and policy management of the Bangladesh economy. It begins with an overview of macroeconomic trends in growth, savings, and investment before moving into the fiscal, monetary, and external sectors that underpin national economic management. Particular attention is given to the agriculture and industrial sectors, the role of state-owned enterprises, and the ongoing shift toward private sector-led development. The course also examines employment, wages, and poverty trends alongside government efforts in human development and social protection, and closes with a look at infrastructure, environmental challenges, and Bangladesh's climate vulnerability. Rather than treating economics as a technical subject in isolation, the course consistently draws out its political dimensions: budget-making as a political act, regulatory reform as a contest of interests, and development planning as a reflection of governance priorities. By the end, students should be able to follow Bangladesh's economic policy debates with confidence and understand economic performance as part of the larger picture of governance.",
+    "objectives": [
+      "Build a working understanding of Bangladesh's macroeconomic structure, growth performance, and the institutional framework within which economic policy is formulated and implemented.",
+      "Examine the role and performance of the agriculture, industrial, and external sectors in Bangladesh's development, along with the government policies that shape them.",
+      "Assess the fiscal and monetary management practices of Bangladesh, including public revenue and expenditure, taxation, budgetary management, banking, and financial sector reforms.",
+      "Analyze trends in employment, wages, prices, and poverty in Bangladesh, and evaluate the effectiveness of government programs addressing these areas.",
+      "Develop the ability to critically connect Bangladesh's economic performance with questions of governance, public policy, and political decision-making, so that economic issues can be read through a political science lens."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Demonstrate a clear and working understanding of Bangladesh's macroeconomic performance, national income, savings, and investment trends, and the institutional structure guiding economic policy.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 6",
+          "PLO 10",
+          "PLO 12"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze the contribution, performance, and challenges of the agriculture, industrial, and external (trade) sectors to Bangladesh's overall economic development.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 4",
+          "PLO 6",
+          "PLO 7",
+          "PLO 10",
+          "PLO 11"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Evaluate the fiscal and monetary management systems of Bangladesh, including public finance, taxation, budgetary practices, banking, and financial sector reforms.",
+        "mappedPlos": [
+          "PLO 4",
+          "PLO 8"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Assess trends in employment, wages, prices, and poverty in Bangladesh, along with the design and effectiveness of related government programs.",
+        "mappedPlos": [
+          "PLO 3",
+          "PLO 7",
+          "PLO 11",
+          "PLO 12"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Critically appraise the political economy dimensions of Bangladesh's development policy, linking economic outcomes with governance, planning, and public administration.",
+        "mappedPlos": [
+          "PLO 4",
+          "PLO 6",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10",
+          "PLO 11",
+          "PLO 12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Overview of the Bangladesh Economy: growth performance, savings and investment trends, and the institutional and policy framework guiding macroeconomic management, including the medium-term macroeconomic framework and ongoing reform programs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "discussion on recent Bangladesh Economic Review data"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-7",
+        "topic": "National Income and Price Trends: sector-wise growth of GDP, savings and investment; consumer price index and inflation; wage trends, labor force, employment, overseas employment, and remittances.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "data reading exercises",
+          "class discussion"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Weeks 8-10",
+        "topic": "Fiscal Policy and Public Finance Management: government receipts and tax management, revenue collection, public expenditure and the Annual Development Programme, budget balance and financing, and public debt management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "case-based discussion",
+          "budget document review"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Monetary Management and Financial Market Development: monetary policy, money and credit situation, the banking and non-banking financial sector, interest rate movements, financing of agriculture, industry and SMEs, and capital market development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion",
+          "guided reading assignments"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-19",
+        "topic": "The External Sector: world trade scenario, export and import policy, tariff structure, Bangladesh's position in the WTO and regional trade arrangements, balance of payments, exchange rate policy, and foreign exchange reserves.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Weeks 20-21",
+        "topic": "Agriculture, Industry and State-Owned Enterprises: management of food grain production and agricultural credit; growth and performance of the manufacturing sector and SMEs; the production, financial performance, and reform of state-owned enterprises.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "sector case studies",
+          "group presentations"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Weeks 22-23",
+        "topic": "Power, Energy, Transport, Communication and Human Development: power generation and transmission, transport and communication infrastructure, and human development outlays covering education, health, women and children's affairs, and social welfare.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Weeks 24-26",
+        "topic": "Poverty Alleviation, Private Sector Development and Environment: poverty trends and reduction strategies, employment generation programs, a private-investment-friendly environment, privatization and public-private partnership, and environmental and climate change challenges facing Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "thematic assignments",
+          "policy debate"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Weeks 27-28",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture and open discussion"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bangladesh Bank. (n.d.). Annual report.",
+      "Islam, N. (2003). Making of a nation, Bangladesh: An economist's tale. University Press Limited.",
+      "Islam, S. M. M. (n.d.). Bangladesh economy. Bangladesh Publishers.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Mahmud, W. (Ed.). (n.d.). Bangladesh's development experience: Some selected issues. University Press Limited.",
+      "Ministry of Finance, Government of Bangladesh. (n.d.). Bangladesh economic review. Finance Division.",
+      "Sen, B., & Ali, Z. (Eds.). (n.d.). Bangladesh development studies. Bangladesh Institute of Development Studies (BIDS).",
+      "Sobhan, R. (2016). Untranquil recollections: Nation building in post-liberation Bangladesh. SAGE Publications.",
+      "অর্থ মন্ত্রণালয়, গণপ্রজাতন্ত্রী বাংলাদেশ সরকার। (২০২৫): বাংলাদেশ অর্থনৈতিক সমীক্ষা। অর্থ বিভাগ।",
+      "ইসলাম, ন. (২০০৩): মেকিং অফ এ নেশন, বাংলাদেশ: অ্যান ইকোনমিস্টস টেল। ইউনিভার্সিটি প্রেস লিমিটেড।",
+      "ইসলাম, র. (২০১৫): উন্নয়ন ভাবনায় কর্মসংস্থান ও শ্রমবাজার। ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "ইসলাম, র. (২০২৩): উন্নয়নের অর্থনীতি। ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "ইসলাম, এস. এম. মুজাহিদুল (প্রকা.কা.অ.): বাংলাদেশ ইকোনমি। বাংলাদেশ পাবলিশার্স।",
+      "উল্লাহ, ম. (২০০৩): বাংলাদেশ অর্থনীতি। বাংলাদেশ পাবলিশার্স।",
+      "খান, আ. আ. (১৯৯৬): ডিসকভারি অফ বাংলাদেশ। ইউনিভার্সিটি প্রেস লিমিটেড।",
+      "খান, আ. আ. (২০২০): দারিদ্র্যের অর্থনীতি: অতীত, বর্তমান ও ভবিষ্যৎ। প্রথমা প্রকাশন।",
+      "বাংলাদেশ ব্যাংক। (প্রকা.কা.অ.): অ্যানুয়াল রিপোর্ট।",
+      "বায়েস, আ., এবং হোসেন, ম. (২০১৩): গল্পে গল্পে অর্থনীতি। এ এইচ ডেভেলপমেন্ট পাবলিশিং হাউস।",
+      "মাহমুদ, ও. (সম্পা.): (প্রকা.কা.অ.): বাংলাদেশস ডেভেলপমেন্ট এক্সপেরিয়েন্স: সাম সিলেক্টেড ইস্যুজ। ইউনিভার্সিটি প্রেস লিমিটেড।",
+      "মুহাম্মদ, আ. (২০১০): অর্থশাস্ত্র পরিচয়। সংহতি প্রকাশন।",
+      "রহমান, র. ই. (২০১২): বাংলাদেশের অর্থনীতি ও উন্নয়ন। সাহিত্য প্রকাশ।",
+      "সেন, বি., এবং আলী, জ. (সম্পা.) (প্রকা.কা.অ.): বাংলাদেশ ডেভেলপমেন্ট স্টাডিজ, বাংলাদেশ ইনস্টিটিউট অফ ডেভেলপমেন্ট স্টাডিজ (বিআইডিএস)।",
+      "সোবহান, রে. (২০১৬): আনট্রাঙ্কুইল রিকলেকশনস: নেশন বিল্ডিং ইন পোস্ট-লিবারেশন বাংলাদেশ। সেজ পাবলিকেশন্স।"
+    ]
+  },
+  {
+    "id": "home-economics-8221171",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "home-economics-8226601",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "home-economics-8226602",
+    "departmentId": "home-economics",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

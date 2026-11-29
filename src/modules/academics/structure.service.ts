@@ -22,11 +22,12 @@ import type {
   UpdateDepartmentDto,
   UpdateYearDto,
 } from './dto/academic.dto';
+import { STARTER_DEPARTMENTS, STARTER_YEARS } from './seed/starter-catalog';
 import {
-  STARTER_DEPARTMENTS,
-  STARTER_YEARS,
-} from './seed/starter-catalog';
-import { AcademicYear, AcademicYearDocument } from './schemas/academic-year.schema';
+  AcademicYear,
+  AcademicYearDocument,
+} from './schemas/academic-year.schema';
+import { SeedLedgerService } from './seed/seed-ledger.service';
 import { College, CollegeDocument } from './schemas/college.schema';
 import { Department, DepartmentDocument } from './schemas/department.schema';
 import { Question, QuestionDocument } from './schemas/question.schema';
@@ -53,6 +54,7 @@ export class StructureService {
     private readonly subjects: Model<SubjectDocument>,
     @InjectModel(Question.name)
     private readonly questions: Model<QuestionDocument>,
+    private readonly ledger: SeedLedgerService,
   ) {}
 
   listColleges() {
@@ -91,9 +93,14 @@ export class StructureService {
         this.years.countDocuments().exec(),
         this.subjects.countDocuments().exec(),
         this.questions.countDocuments().exec(),
-        this.subjects.countDocuments({ status: AcademicDraftStatus.Draft }).exec(),
+        this.subjects
+          .countDocuments({ status: AcademicDraftStatus.Draft })
+          .exec(),
       ]);
-    const byYear = await this.subjects.aggregate<{ _id: string; count: number }>([
+    const byYear = await this.subjects.aggregate<{
+      _id: string;
+      count: number;
+    }>([
       { $group: { _id: '$yearId', count: { $sum: 1 } } },
       { $sort: { _id: 1 } },
     ]);
@@ -147,8 +154,13 @@ export class StructureService {
     };
   }
 
+  /**
+   * Adds starter departments, years and colleges the seed has never added.
+   * Ones an admin edited or deleted stay as the admin left them.
+   */
   async ensureStarter() {
-    const departments = await this.insertMissing(
+    const departments = await this.seedOnce(
+      'department',
       this.departments,
       STARTER_DEPARTMENTS.map((item) => ({
         slug: item.slug,
@@ -157,7 +169,8 @@ export class StructureService {
         sortOrder: item.sortOrder,
       })),
     );
-    const years = await this.insertMissing(
+    const years = await this.seedOnce(
+      'year',
       this.years,
       STARTER_YEARS.map((item) => ({
         slug: item.slug,
@@ -168,6 +181,26 @@ export class StructureService {
     );
     const colleges = await this.seedOfficialColleges();
     return { departments, years, colleges };
+  }
+
+  /** Inserts the [rows] of [kind] the seed has never added, then records them. */
+  private async seedOnce<T>(
+    kind: string,
+    model: Model<T>,
+    rows: Record<string, unknown>[],
+  ) {
+    const fresh = await this.ledger.unseen(
+      kind,
+      rows.map((row) => String(row.slug)),
+      async () =>
+        (await model.distinct('slug').exec()).map((slug) => String(slug)),
+    );
+    const result = await this.insertMissing(
+      model,
+      rows.filter((row) => fresh.has(String(row.slug))),
+    );
+    await this.ledger.remember(kind, [...fresh]);
+    return { ...result, unchanged: rows.length - result.created };
   }
 
   /** Insert official colleges that are not already stored. Does not overwrite edits. */
@@ -211,20 +244,40 @@ export class StructureService {
     const rows = raw.flatMap((item) => {
       if (!item || typeof item !== 'object') return [];
       const row = item as Record<string, unknown>;
-      const slug = String(row.college_code ?? '').trim().toLowerCase();
+      const slug = String(row.college_code ?? '')
+        .trim()
+        .toLowerCase();
       const name = String(row.college_name ?? '').trim();
       if (!slug || !name) return [];
-      return [{
-        slug,
-        name,
-        email: String(row.email ?? '').trim(),
-        address: String(row.address ?? '').trim(),
-        upazilla: String(row.upazilla ?? '').trim(),
-        district: String(row.districts_name ?? '').trim(),
-        division: String(row.div_name ?? '').trim(),
-      }];
+      return [
+        {
+          slug,
+          name,
+          email: String(row.email ?? '').trim(),
+          address: String(row.address ?? '').trim(),
+          upazilla: String(row.upazilla ?? '').trim(),
+          district: String(row.districts_name ?? '').trim(),
+          division: String(row.div_name ?? '').trim(),
+        },
+      ];
     });
-    return this.seedCollegeList(rows);
+    const fresh = await this.ledger.unseen(
+      'college',
+      rows.map((row) => row.slug),
+      async () =>
+        (await this.colleges.distinct('slug').exec()).map((slug) =>
+          String(slug),
+        ),
+    );
+    const result = await this.seedCollegeList(
+      rows.filter((row) => fresh.has(row.slug)),
+    );
+    await this.ledger.remember('college', [...fresh]);
+    return {
+      ...result,
+      unchanged: rows.length - result.created,
+      total: rows.length,
+    };
   }
 
   private async findCollegeList(): Promise<string | null> {
@@ -246,27 +299,9 @@ export class StructureService {
     return null;
   }
 
+  /** Same as the startup seed: adds what is missing and never overwrites. */
   async bootstrap() {
-    const departments = await this.upsertMany(
-      this.departments,
-      STARTER_DEPARTMENTS.map((item) => ({
-        slug: item.slug,
-        name: item.name,
-        nameBn: item.nameBn ?? '',
-        sortOrder: item.sortOrder,
-      })),
-    );
-    const years = await this.upsertMany(
-      this.years,
-      STARTER_YEARS.map((item) => ({
-        slug: item.slug,
-        label: item.label,
-        labelBn: item.labelBn,
-        sortOrder: item.sortOrder,
-      })),
-    );
-    const colleges = await this.seedOfficialColleges();
-    return { departments, years, colleges };
+    return this.ensureStarter();
   }
 
   async createDepartment(dto: CreateDepartmentDto) {
@@ -289,7 +324,9 @@ export class StructureService {
             ...(dto.slug ? { slug: next } : {}),
             ...(dto.name !== undefined ? { name: dto.name.trim() } : {}),
             ...(dto.nameBn !== undefined ? { nameBn: dto.nameBn.trim() } : {}),
-            ...(dto.sortOrder !== undefined ? { sortOrder: dto.sortOrder } : {}),
+            ...(dto.sortOrder !== undefined
+              ? { sortOrder: dto.sortOrder }
+              : {}),
           },
         },
         { new: true },
@@ -312,7 +349,9 @@ export class StructureService {
 
   async removeDepartment(slug: string) {
     const id = assertSlug(slug, 'Department');
-    const used = await this.subjects.countDocuments({ departmentId: id }).exec();
+    const used = await this.subjects
+      .countDocuments({ departmentId: id })
+      .exec();
     if (used > 0) {
       throw new ConflictException(
         `Cannot delete: ${used} course(s) still use this department`,
@@ -342,8 +381,12 @@ export class StructureService {
           $set: {
             ...(dto.slug ? { slug: next } : {}),
             ...(dto.label !== undefined ? { label: dto.label.trim() } : {}),
-            ...(dto.labelBn !== undefined ? { labelBn: dto.labelBn.trim() } : {}),
-            ...(dto.sortOrder !== undefined ? { sortOrder: dto.sortOrder } : {}),
+            ...(dto.labelBn !== undefined
+              ? { labelBn: dto.labelBn.trim() }
+              : {}),
+            ...(dto.sortOrder !== undefined
+              ? { sortOrder: dto.sortOrder }
+              : {}),
           },
         },
         { new: true },
@@ -352,8 +395,14 @@ export class StructureService {
       .exec();
     if (!doc) throw new NotFoundException('Year not found');
     if (next !== current) {
-      await this.subjects.updateMany({ yearId: current }, { $set: { yearId: next } });
-      await this.questions.updateMany({ yearId: current }, { $set: { yearId: next } });
+      await this.subjects.updateMany(
+        { yearId: current },
+        { $set: { yearId: next } },
+      );
+      await this.questions.updateMany(
+        { yearId: current },
+        { $set: { yearId: next } },
+      );
     }
     return doc;
   }
@@ -391,8 +440,12 @@ export class StructureService {
             ...(dto.slug ? { slug: assertSlug(dto.slug) } : {}),
             ...(dto.name !== undefined ? { name: dto.name.trim() } : {}),
             ...(dto.nameBn !== undefined ? { nameBn: dto.nameBn.trim() } : {}),
-            ...(dto.district !== undefined ? { district: dto.district.trim() } : {}),
-            ...(dto.sortOrder !== undefined ? { sortOrder: dto.sortOrder } : {}),
+            ...(dto.district !== undefined
+              ? { district: dto.district.trim() }
+              : {}),
+            ...(dto.sortOrder !== undefined
+              ? { sortOrder: dto.sortOrder }
+              : {}),
           },
         },
         { new: true },
@@ -462,13 +515,19 @@ export class StructureService {
   }
 
   async requireDepartment(slug: string) {
-    const doc = await this.departments.findOne({ slug: assertSlug(slug) }).lean().exec();
+    const doc = await this.departments
+      .findOne({ slug: assertSlug(slug) })
+      .lean()
+      .exec();
     if (!doc) throw new NotFoundException(`Department "${slug}" not found`);
     return doc;
   }
 
   async requireYear(slug: string) {
-    const doc = await this.years.findOne({ slug: assertSlug(slug) }).lean().exec();
+    const doc = await this.years
+      .findOne({ slug: assertSlug(slug) })
+      .lean()
+      .exec();
     if (!doc) throw new NotFoundException(`Year "${slug}" not found`);
     return doc;
   }
@@ -505,23 +564,5 @@ export class StructureService {
       if (res.upsertedCount) created += 1;
     }
     return { created, unchanged: rows.length - created, total: rows.length };
-  }
-
-  private async upsertMany<T>(
-    model: Model<T>,
-    rows: Record<string, unknown>[],
-  ) {
-    let created = 0;
-    let updated = 0;
-    for (const row of rows) {
-      const res = await model.updateOne(
-        { slug: row.slug },
-        { $set: row },
-        { upsert: true },
-      );
-      if (res.upsertedCount) created += 1;
-      else if (res.modifiedCount) updated += 1;
-    }
-    return { created, updated, total: rows.length };
   }
 }
