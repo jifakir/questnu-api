@@ -6,13 +6,19 @@ GitHub builds and tests everything. The VM only unpacks the finished files and r
 - **Admin** (`questnu-admin`): a push to `main` builds the static site and swaps it into the folder Nginx serves.
 - **App**: uploaded to Play by hand.
 
-Known values:
+Placeholders used below (keep the real values only in GitHub settings and on the VM):
 
-| Name | Value |
+| Placeholder | Meaning |
 |---|---|
-| VM user | `jifakir_dev` |
-| API folder | `/var/www/questnu-api` |
-| PM2 app name | `api` |
+| `<deploy-user>` | the VM user GitHub logs in as |
+| `<api-dir>` | the folder the API runs from on the VM |
+| `<admin-dir>` | the folder the web server serves the admin from |
+| `<vm-ip>` | the VM external IP |
+
+The PM2 app name is `api`.
+
+This repo is public: never put the IP, keys, `.env` values or passwords in this file.
+
 
 ---
 
@@ -53,8 +59,8 @@ Check: `redis-cli ping` answers `PONG`.
 ### A3. Let the deploy user write the API folder
 
 ```bash
-sudo chown -R jifakir_dev:jifakir_dev /var/www/questnu-api
-ls -la /var/www/questnu-api/.env
+sudo chown -R <deploy-user>:<deploy-user> <api-dir>
+ls -la <api-dir>/.env
 ```
 
 The `.env` must exist there. The deploy never touches `.env` or `uploads/`.
@@ -62,7 +68,7 @@ The `.env` must exist there. The deploy never touches `.env` or `uploads/`.
 Note the port the API uses (needed for the health check):
 
 ```bash
-grep '^PORT' /var/www/questnu-api/.env
+grep '^PORT' <api-dir>/.env
 ```
 
 ### A4. Find the admin folder
@@ -71,15 +77,15 @@ grep '^PORT' /var/www/questnu-api/.env
 grep -R "root " /etc/nginx/sites-enabled/
 ```
 
-Note the `root` path of the admin site, for example `/var/www/questnu-admin`.
+Note the `root` path of the admin site, for example `<admin-dir>`.
 The deploy swaps that folder with a new one, so the deploy user needs to own it and its parent:
 
 ```bash
-sudo chown -R jifakir_dev:jifakir_dev /var/www/questnu-admin
-sudo chown jifakir_dev:jifakir_dev /var/www
+sudo chown -R <deploy-user>:<deploy-user> <admin-dir>
+sudo chown <deploy-user>:<deploy-user> "$(dirname <admin-dir>)"
 ```
 
-(Use your real admin path in place of `/var/www/questnu-admin`.)
+(The second command gives the deploy user the parent folder, so the deploy can swap the admin folder.)
 
 ### A5. Make PM2 start the built file directly
 
@@ -87,7 +93,7 @@ Today PM2 runs a bash command. The deploy needs it to run `dist/src/main.js` str
 This causes a short restart of the API.
 
 ```bash
-cd /var/www/questnu-api
+cd <api-dir>
 ls dist/src/main.js
 ```
 
@@ -95,7 +101,7 @@ ls dist/src/main.js
 
 ```bash
 pm2 delete api
-pm2 start dist/src/main.js --name api --cwd /var/www/questnu-api
+pm2 start dist/src/main.js --name api --cwd <api-dir>
 pm2 save
 pm2 logs api --lines 30
 ```
@@ -136,10 +142,10 @@ rm ~/.ssh/github_deploy
 
 ### A8. Google Cloud checks
 
-The VM looks like a Google Compute Engine instance. Two settings can block GitHub:
+On Google Compute Engine, two settings can block GitHub:
 
 - **OS Login**: if it is on, `authorized_keys` is ignored and GitHub gets "Permission denied (publickey)".
-  Check in the console: VM instance > Edit > Metadata, key `enable-oslogin`. If it is `TRUE`, either set it to `FALSE` for this VM, or add the public key under Metadata > SSH keys for user `jifakir_dev`.
+  Check in the console: VM instance > Edit > Metadata, key `enable-oslogin`. If it is `TRUE`, either set it to `FALSE` for this VM, or add the public key under Metadata > SSH keys for user `<deploy-user>`.
 - **Firewall**: port 22 must accept connections from the internet (the default rule `default-allow-ssh` does this). GitHub runners have changing addresses, so it cannot be limited to one IP. Password login should stay off; key login only.
 
 Note the VM's **external IP** (VM instances list).
@@ -148,7 +154,7 @@ Note the VM's **external IP** (VM instances list).
 
 ## Part B: GitHub settings
 
-Do this in **both** repos: `jifakir/questnu-api` and `jifakir/questnu-admin`.
+Do this in **both** repos: `questnu-api` and `questnu-admin`.
 Open the repo > Settings > Secrets and variables > Actions.
 
 ### B1. Secrets (Secrets tab > New repository secret)
@@ -156,7 +162,7 @@ Open the repo > Settings > Secrets and variables > Actions.
 | Secret | Value |
 |---|---|
 | `VM_HOST` | the VM external IP |
-| `VM_USER` | `jifakir_dev` |
+| `VM_USER` | `<deploy-user>` |
 | `VM_SSH_KEY` | the private key from A7, all lines |
 | `VM_PORT` | only if SSH is not on port 22 |
 
@@ -166,7 +172,7 @@ Open the repo > Settings > Secrets and variables > Actions.
 
 | Variable | Value |
 |---|---|
-| `API_DIR` | `/var/www/questnu-api` |
+| `API_DIR` | `<api-dir>` |
 | `API_PM2_NAME` | `api` |
 | `API_HEALTH_URL` | `http://127.0.0.1:<PORT>/api` with the PORT from A3 (optional) |
 
@@ -202,7 +208,7 @@ On the VM:
 ```bash
 pm2 ls
 pm2 logs api --lines 60
-cat /var/www/questnu-api/RELEASE
+cat <api-dir>/RELEASE
 ```
 
 - `RELEASE` holds the commit that is live.
@@ -216,7 +222,7 @@ cat /var/www/questnu-api/RELEASE
 **API** (previous build is kept in `.previous`):
 
 ```bash
-cd /var/www/questnu-api
+cd <api-dir>
 for i in dist node_modules data package.json RELEASE; do rm -rf "$i"; mv ".previous/$i" .; done
 pm2 reload api
 ```
@@ -224,8 +230,8 @@ pm2 reload api
 **Admin** (previous build is kept next to it as `<ADMIN_DIR>.previous`):
 
 ```bash
-mv /var/www/questnu-admin /var/www/questnu-admin.broken
-mv /var/www/questnu-admin.previous /var/www/questnu-admin
+mv <admin-dir> <admin-dir>.broken
+mv <admin-dir>.previous <admin-dir>
 ```
 
 Or re-run an older successful deploy from the Actions tab.
