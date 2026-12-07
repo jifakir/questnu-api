@@ -297,8 +297,14 @@ export class SubjectsService {
 
   async importJson(
     raw: unknown,
-    opts: { createMissingStructure: boolean; insertStatus?: AcademicDraftStatus },
+    opts: {
+      createMissingStructure: boolean;
+      insertStatus?: AcademicDraftStatus;
+      /** Only add what is missing; existing courses and offerings stay as they are. */
+      insertOnly?: boolean;
+    },
   ): Promise<SubjectImportResult> {
+    const insertOnly = { insertOnly: opts.insertOnly ?? false };
     const rows = this.asSubjectArray(raw);
     const result: SubjectImportResult = {
       created: 0,
@@ -320,10 +326,13 @@ export class SubjectsService {
       try {
         const payload = this.fromImportRow(row);
         if (isSharedCoursePlaceholder(payload.departmentId)) {
-          await this.courses.upsertContent({
-            ...payload,
-            status: opts.insertStatus ?? AcademicDraftStatus.Draft,
-          });
+          await this.courses.upsertContent(
+            {
+              ...payload,
+              status: opts.insertStatus ?? AcademicDraftStatus.Draft,
+            },
+            insertOnly,
+          );
           continue;
         }
         if (opts.createMissingStructure) {
@@ -348,18 +357,17 @@ export class SubjectsService {
         });
         const res = await this.subjects.updateOne(
           { slug: payload.slug },
-          {
-            $set: offering,
-            $unset: this.syllabusUnset(),
-          },
+          opts.insertOnly
+            ? { $setOnInsert: offering }
+            : { $set: offering, $unset: this.syllabusUnset() },
           { upsert: true },
         );
         if (res.upsertedCount) result.created += 1;
         else result.updated += 1;
-        await this.courses.upsertFromSubject({
-          ...payload,
-          status: offering.status,
-        });
+        await this.courses.upsertFromSubject(
+          { ...payload, status: offering.status },
+          insertOnly,
+        );
       } catch (err) {
         result.failed += 1;
         if (result.errors.length < 40) {
@@ -592,12 +600,13 @@ export class SubjectsService {
   }
 
   /** Compulsory-course JSON is a course, not a department paper. */
+  /** Adds a compulsory course from the bundled syllabus. A course that already exists is left as it is. */
   async importAsSharedCourse(
     row: unknown,
     status = AcademicDraftStatus.Ready,
   ) {
     const payload = this.fromImportRow(row);
-    await this.courses.upsertContent({ ...payload, status });
+    await this.courses.upsertContent({ ...payload, status }, { insertOnly: true });
   }
 
   /**

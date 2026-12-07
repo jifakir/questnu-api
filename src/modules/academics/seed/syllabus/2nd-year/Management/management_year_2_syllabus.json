@@ -1,0 +1,2041 @@
+[
+  {
+    "id": "management-8222651",
+    "departmentId": "management",
+    "yearId": "2",
+    "code": "8222651",
+    "title": "Principles of Accounting",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Principles of Accounting course introduces basic accounting concepts, positioning accounting as a key information system for effective business decision-making. Through a blend of conceptual understanding and hands-on practice, the course guides students through the complete accounting cycle- from transaction analysis and journalizing to financial statement preparation and analysis- alongside core operational topics like inventory, depreciation, and receivables. Beyond technical mastery, it equips BBA in Management students with critical analytical, digital, communication, and ethical decision-making skills essential for real-world business environments.\n\nPrinciples of Accounting provides foundational knowledge on how organizations measure and communicate financial activity, serving as a critical tool for BBA in Management students to plan, evaluate performance, and make informed managerial decisions. By bridging theoretical principles with practical application, the course directly supports the program's goal of cultivating adaptable, digitally literate graduates who can leverage data to solve real-world business challenges. Ultimately, it builds the core financial, analytical, and critical thinking skills needed to drive strategic decision-making in contemporary business contexts.",
+    "objectives": [
+      "The principle objective of the course is to Introduce students to the fundamental concepts, principles, assumptions, and terminology of accounting.",
+      "Develop students' ability to identify, analyze, and record business transactions using the double-entry accounting system.",
+      "Develop practical competence in completing the accounting cycle from source transactions through the preparation of financial statements.",
+      "Enable students to prepare and interpret basic financial statements for business decision-making.",
+      "Develop students' ability to account for major current and non-current assets and liabilities.",
+      "Develop students' analytical and problem-solving skills through accounting-based business cases and practical exercises.",
+      "Familiarize students with the ethical responsibilities involved in preparing and communicating accounting information.",
+      "Develop the ability to use accounting information and appropriate digital tools for basic business analysis and decision-making."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Explain the nature, objectives, users, functions, principles, assumptions, and basic concepts of accounting and the accounting information system.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Analyze business transactions and apply the accounting equation and double-entry principles to record accounting information.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Apply the accounting cycle to prepare journals, ledgers, trial balances, adjusting entries, and closing entries.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Prepare basic financial statements, including the income statement, statement of owner's equity, balance sheet/statement of financial position, and cash flow information, from accounting data.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-4",
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Apply appropriate accounting procedures to cash, receivables, inventory, plant assets, depreciation, and current liabilities.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Analyze and interpret basic financial information and accounting ratios to support business and managerial decision-making.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-5",
+          "PLO-6",
+          "PLO-7",
+          "PLO-8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Accounting – The Language of Business: Definition and Scope of Accounting, Its role and Functions, History of Accounting, Purpose and Nature of Accounting Information—Users of Accounting Information. Branches of Accounting: Nature of Business and Accounting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-5",
+        "topic": "Conceptual Framework for Financial Accounting: FASB Conceptual Framework for Financial Accounting- First Level: Basic Objectives (SFAC-1); Second Level: Qualitative Characteristics of Accounting Information (SFAC-2); Third Level: Operational Guidelines.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 6-8",
+        "topic": "The Accounting Process: Double-Entry Accounting System (vis-à-vis Incomplete System). Accounting Equation—Effects of Transactions on the Accounting Equation. The Account—Classification of Accounts—Selection of Account Titles—Chart of Accounts—Coding—Rules of Debit and Credit—Balancing and Normal Balance—Recording (Bookkeeping) Aspect of Accounting Cycle: Documentary Evidence and Identification, Analysis, and Recording of Transactions and Other Events—Journalization—Posting to the Ledger—Preparation of Trial Balance—Limitations of Trial Balance, Errors and their Rectification.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 9-11",
+        "topic": "The Adjustment Process and Completing the Accounting Process: Key aspects of the Accrual basis of accounting, Cash accounting and Break-up basis of accounting—Adjustments—Adjusted Trial Balance—Preparation of Work Sheet—Closing Entries—Post-Closing Trial Balance—Reversing Entries.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 12-14",
+        "topic": "Merchandising Operations and Accounting System: Merchandising Operations and Classifying Inventory—Purchases, Sales, Other Use or Loss and Returns of Merchandise Inventory—Periodic and Perpetual Inventory Systems and Journal Entries—Specific Identification Method and Inventory Cost Flow Assumption (FIFO, LIFO and Average Cost).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 15-18",
+        "topic": "Accounting Systems and Special Ledgers: Manual and Computerized Accounting Systems and their effectiveness—The Voucher System—General Ledgers and Subsidiary Ledgers: General Ledger Control Accounts and Subsidiary Ledger Individual Accounts. Special Journals: Advantages of Special Journals—Cash Receipts Journal—Sales Journals—Purchase Journal—Cash Payments Journal and General Journal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Quiz"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 19-22",
+        "topic": "Financial Statements: Idea on a Complete Set of Financial Statement. Purpose and interrelationship of the Financial Statement. Importance & Limitations of Financial Statements. Preparation of Financial Statements-Income Statement, Statement of Financial Position, Statement of Changes in Equity, Statement of Cash Flows. Supplementary Statements/Schedules. Preparation of Financial Statements for Sole-Proprietorship Organizations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Workshop"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 23-25",
+        "topic": "Financial Statement Analysis: Horizontal analysis and vertical analysis of comparative financial statements; Preparation and use of common-size financial statements; Ratio Analysis—Basic Ratios of Liquidity, Activity, Profitability, and Solvency.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 26-28",
+        "topic": "Preparing Financial Statement using Spreadsheet: Introduction to Spreadsheet-Based Accounting; Accounting Data Entry and Worksheet Preparation; Spreadsheet Formulas and Functions for Accounting; Preparing the Trial Balance Using Spreadsheet; Adjustments and Adjusted Trial Balance; Income Statement, Statement of Owner's Equity, Balance Sheet/Statement of Financial Position; Linking Financial Statements; Formatting and Presenting Financial Statements; Accuracy and Formula Auditing; Practical Exercise.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab Practical"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Libby, R., Libby, P. A., & Hodge, F. (2022). Financial accounting (11th ed.). McGraw-Hill.",
+      "Meigs, R. F., Haka, S. F., & Bettner, M. S. (2021). Financial accounting (18th ed.). McGraw-Hill Inc.",
+      "Weygandt, J. J., Kimmel, P. D., & Kieso, D. E. (2020). Accounting principles (14th ed.). Wiley.",
+      "Williams, J. R., Haka, S. F., Bettner, M. S., & Carcello, J. V. (2021). Financial accounting (19th ed.). McGraw-Hill."
+    ]
+  },
+  {
+    "id": "management-8222653",
+    "departmentId": "management",
+    "yearId": "2",
+    "code": "8222653",
+    "title": "Principles of Marketing",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Principles of Marketing provides a comprehensive foundation in the core concepts, theories, and practices of modern marketing. The course explores how organizations identify customer needs, develop targeted offerings, create value, and build sustainable relationships within dynamic business environments. Key focus areas include market environment analysis, consumer decision-making, market segmentation, targeting, positioning, and the strategic implementation of the marketing mix (Product, Price, Place, and Promotion). Additionally, the course addresses modern digital marketing frameworks and contemporary ethical considerations required for strategic business decisions in both traditional and digital marketplaces.\n\nIn today's globally connected and rapidly changing business landscape, a strong foundation in marketing is essential for management professionals. This course bridges foundational marketing theories with practical management applications. By exploring consumer behavior, market strategy, and integrated communication tools, BBA Management students gain the critical, analytical, and digital competencies needed to solve complex marketplace challenges, launch innovative ventures, and drive responsible, strategic decision-making in diverse organizational settings.",
+    "objectives": [
+      "The main objective of this course is to introduce students to the key concepts, frameworks, and practical applications of marketing, enabling them to analyze consumer markets and design strategic marketing programs.",
+      "To develop an understanding of foundational marketing concepts, philosophies, and environmental drivers.",
+      "To enable students to analyze consumer behavior and execute market segmentation, targeting, and positioning strategies.",
+      "To build proficiency in designing and implementing strategic marketing mix options (Product, Price, Place, and Promotion).",
+      "To familiarize students with emerging digital marketing techniques and channels.",
+      "To cultivate critical thinking, ethical decision-making, and analytical capabilities for addressing real-life marketing and management challenges."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Explain the fundamental concepts, core philosophies, and strategic components of the marketing mix in modern business environments.",
+        "mappedPlos": [
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Analyze the micro and macro marketing environments to evaluate market dynamics and strategic business opportunities.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Examine consumer decision-making models, behavioral factors, and stages of the buying process to predict consumer choices.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-6",
+          "PLO-7",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Apply segmentation bases, targeting criteria, and positioning strategies to create effective market-entry and branding plans.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Formulate strategic decisions regarding product life cycles, service strategies, distribution networks, and pricing structures.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Introduction: Meaning and Definition, Core concepts, Marketing management philosophies. Concepts of Marketing mix.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-6",
+        "topic": "Environment: Definition, influence of micro and macro environment on marketing. Responding to the marketing environment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group Work"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Weeks 7-9",
+        "topic": "Consumer Buying Behavior: Definition, characteristics and model of consumer behavior. Factors affecting consumer behavior. Types of buying decision behavior. Stages in the buying decision process.",
+        "hours": null,
+        "teachingStrategies": [
+          "Story Telling"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 10-12",
+        "topic": "Market Segmentation, Targeting and Positioning: Definition, benefits, and bases of market segmentation. Market Targeting, Evaluating and selecting target markets. Market Positioning, Strategies for market positioning, choosing a positioning strategy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 13-16",
+        "topic": "Product and Service: Definition of Product, Levels, Classification, Consumer product and Industrial Product, New product development process, product life cycle. Meaning of Service, Characteristics of Service-marketing Strategies for Service Firms. Branding strategy: building strong brands.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 17-19",
+        "topic": "Price: Definition, Objectives, Pricing considerations, General approaches of pricing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reading"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 20-22",
+        "topic": "Place/Distribution: Definition, Objectives, Functions, Importance, Types, Channel selection, Retailing, Wholesaling.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group Work"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 23-25",
+        "topic": "Promotion: Meaning, Importance, Objectives, Promotion mix-advertising, personal selling, sales promotion, public relations, Direct Marketing, On-line Marketing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role Playing"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 26-28",
+        "topic": "Digital Marketing: Concepts, Affiliate marketing, social media marketing, Search Engine Marketing, Mobile and E-mail Marketing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role Playing"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Armstrong, G., & Kotler, P. (2017). Principles of Marketing (17th ed. /latest). Pearson.",
+      "Chaffey, D., & Smith, P. R. (2013). E-marketing Excellence: Planning and Optimizing Your Digital Marketing (4th ed. /latest). Routledge.",
+      "McCarthy, E. J., & Perreault, W. D. (1988). Essentials of Marketing (Irwin series in marketing). Irwin Professional Publishing.",
+      "Stanton, W. J., Etzel, M. J., & Walker, B. J. (1993). Fundamentals of Marketing (McGraw- Hill series in marketing). McGraw-Hill College."
+    ]
+  },
+  {
+    "id": "management-8222655",
+    "departmentId": "management",
+    "yearId": "2",
+    "code": "8222655",
+    "title": "Principles of Finance",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Principles of Finance introduces students to the fundamental concepts, principles, and practices of business finance and develops their ability to understand and apply financial techniques in managerial decision-making. The course covers the financial environment, role and functions of the financial manager, financial markets and institutions, short-, intermediate-, and long-term financing, valuation of securities, time value of money, risk and return, capital budgeting, leverage, cost of capital, financial statement analysis, and working capital management. Emphasis is placed on both conceptual understanding and quantitative application so that students can evaluate financing and investment decisions and use financial information to address real-life business problems.\n\nFinance is a fundamental area of business management because managers must understand how financial resources are acquired, allocated, invested, and controlled. For BBA in Management students, knowledge of finance is essential for evaluating investment opportunities, financing alternatives, risk-return relationships, financial performance, and short-term and long-term financial decisions. The course therefore provides students with the financial knowledge and analytical skills necessary to address real-life business challenges, interpret financial information, and make informed managerial decisions. This directly supports the program's PLOs relating to business problem-solving, data analysis, managerial capabilities, marketplace analysis, and a strong foundation in business administration.",
+    "objectives": [
+      "The main objective of the course is to develop students' conceptual and practical understanding of financial management and enable them to apply financial theories, techniques, and analytical tools in making sound investment, financing, and working capital decisions.",
+      "Introduce students to the nature, scope, objectives, and functions of finance and the role of the financial manager.",
+      "Develop an understanding of the financial environment, financial markets, financial institutions, and different forms of business organization.",
+      "Develop students' ability to evaluate short-, intermediate-, and long-term sources of finance.",
+      "Enable students to apply time value of money concepts and financial valuation techniques.",
+      "Develop students' ability to evaluate risk and return and apply quantitative techniques in financial analysis.",
+      "Develop competence in capital budgeting and investment decision-making using appropriate financial techniques.",
+      "Enable students to understand leverage and cost of capital and their implications for financial decisions.",
+      "Develop students' ability to analyze financial statements and manage working capital effectively."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Explain the fundamental concepts, objectives, functions, and environment of finance, including the role of financial managers, financial markets, financial institutions, and sources of business finance.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Apply time value of money, security valuation, and risk-return concepts using appropriate financial techniques and quantitative methods to evaluate financial alternatives.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Evaluate short-, intermediate-, and long-term financing alternatives and apply capital budgeting, leverage, and cost of capital techniques to support investment and financing decisions.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Analyze financial statements and financial ratios to assess the financial performance, financial position, and strengths and weaknesses of business organizations.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Apply working capital management techniques to manage cash, inventory, accounts receivable, and short-term financial requirements and support effective managerial decision-making.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-6",
+          "PLO-7",
+          "PLO-8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Introduction to Finance: Concept of finance, Definition of finance, Financial manager, Definition of financial manager, Goals of a firm, Functions of finance, Agency issue, Agency problem, Agency cost and Role of finance in a firm.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-4",
+        "topic": "Financial Environment: Sole proprietorship, Partnership, Corporation, Income tax, corporate tax, capital gain tax, Sales tax, VAT, Import duties, concept of Financial market, purpose of financial market, Types of financial market, Financial intermediaries and Brokers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 5-6",
+        "topic": "Short-Term Financing: Characteristics and sources, spontaneous sources, unsecured and secured short term loan, Assignment and factoring of accounts receivables and inventory financing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Intermediate-Term Financing: Characteristics and sources, different methods, repayment method and effective interest calculation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 9-11",
+        "topic": "Long-Term Financing and Valuation: Concept of common stock and Preferred stock, Characteristics of common stock and Preferred stock, Meaning of bond, Characteristics of bond, Classification of bonds, Bond indenture, Call provision, Sinking fund, Valuation of common stock, Valuation of preferred stock, Yield to maturity, Basic bond valuation model and Equation (numerical) solution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 12-14",
+        "topic": "Time value of Money: Concept of time value of money, Time line, Annuity, Types of annuity, Cash flow, Types of cash flow, Present value, Future value, Perpetual annuity, Rule of 72 and Rule of 69, Simple interest rate, Compounding interest rate, Amortization, and some mathematical application on Time value of money.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Weeks 15-17",
+        "topic": "Risk and Return: Meaning of Risk, Rate of return and Expected value, Risk premium, Types of risk, Total risk, Corporate risk, Systematic risk and Unsystematic risk, Measuring risk: Probability distribution, Standard Deviation (S.D) and Coefficient of Variation (C.V) and some mathematical application on S.D and C.V.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Weeks 18-20",
+        "topic": "Capital Budgeting Techniques: Meaning of Capital, capital budgeting, capital budget, Motives for Capital Expenditure, Types of Investment decision, Steps in capital budgeting, Techniques of capital budgeting: Payback Period Method, Average Rate of Return, NPV, IRR, Profitability Index Method and Capital Rationing, and Comparing NPV and IRR.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 21-22",
+        "topic": "Leverage: Meaning of leverage, Types of leverage: Operating leverage, Financial leverage, Combined or Total leverage, Breakeven point, Degree of operating leverage (DOL), Degree of financial leverage (DFL), Degree of combined or Total leverage (DCL or DTL) and some mathematical application of leverage.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 23-25",
+        "topic": "Cost of Capital: Concept of cost of capital Cost of long-term debt: Before-tax cost of debt, After-tax cost of debt, Cost of preferred stock: Preferred stock dividends, Calculating the cost of preferred stock, Cost of common stock: Finding the cost of common stock equity, Cost of retained earnings, Cost of new issues of common stock, Weighed average cost of capital (WACC): Calculating Weighted Average Cost of Capital (WACC) and Marginal cost of investment decisions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Financial Statement Analysis: Basic concepts of financial statement, Importance and Interested parties of financial statements, Ratio, Types of ratios: Liquidity ratios, Activity ratios, Debt ratios, Profitability ratios, Market ratios and A complete ratio analysis: Summarizing all ratios and Ratio limitations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion",
+          "Surprise Test"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Working Capital Management: Working capital management, Net working capital, Trade-off between profitability and risk, Operating cycle, Cash conversion cycle: Calculating the cash conversion cycle, Funding requirements of the cash conversion cycle, Strategies for managing the cash conversion cycle, Inventory management: Differing viewpoints about inventory level, Common techniques for managing inventory, Accounts receivable management: Credit selection and standards, Credit terms, Credit monitoring, Management of receipts and disbursement: Float, Speeding up collections and Slowing down payments.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Brigham, E. F., & Ehrhardt, M. C. (2017). Financial management: Theory & practice (15th ed.). Cengage Learning.",
+      "Gitman, L. J., Zutter, C. J., & Smart, S. B. (2018). Principles of managerial finance (15th ed.). Pearson.",
+      "Ross, S. A., Westerfield, R. W., Jaffe, J., & Jordan, B. D. (2022). Corporate finance (13th ed.). McGraw-Hill.",
+      "Schall, L. D., & Haley, C. W. (1991). Introduction to financial management (6th ed.). McGraw-Hill."
+    ]
+  },
+  {
+    "id": "management-8222657",
+    "departmentId": "management",
+    "yearId": "2",
+    "code": "8222657",
+    "title": "Organizational Behaviour",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Organizational Behaviour is a fundamental management course that examines how individuals, groups, and organizational systems behave and interact in workplace settings. The course introduces students to the major concepts, theories, and practices related to individual behaviour, personality, perception, attitudes, motivation, job satisfaction, group behaviour, communication, leadership, power and politics, conflict, organizational culture, organizational structure, and organizational change. Emphasis is placed on developing students' analytical, interpersonal, leadership, problem-solving, and decision-making abilities so that they can understand workplace behaviour and apply organizational behaviour concepts to real-life managerial situations.\n\nOrganizational Behaviour is essential for BBA in Management students because effective management requires an understanding of how people behave individually and collectively within organizations. Managers need to motivate employees, communicate effectively, build teams, manage conflict, exercise leadership, deal with diversity, and facilitate organizational change. The course therefore provides students with the knowledge, skills, and behavioural competencies necessary to address workplace problems and develop effective managerial and leadership capabilities. This is consistent with the program's emphasis on theoretical and practical management knowledge, real-life problem-solving, social skills, leadership, collaboration, adaptability, and decision-making.",
+    "objectives": [
+      "The main objective of this course is to develop students' understanding of individual, group, and organizational behaviour and enable them to apply Organizational Behaviour concepts and theories to solve workplace problems and improve managerial effectiveness.",
+      "Explain the fundamental concepts, nature, scope, and importance of Organizational Behaviour.",
+      "Develop an understanding of individual differences, personality, perception, attitudes, and emotions in organizational settings.",
+      "Explain major theories and practices of employee motivation and job satisfaction.",
+      "Develop students' understanding of group dynamics, teamwork, communication, and interpersonal relationships.",
+      "Develop leadership, power, and conflict-management skills for effective managerial practice.",
+      "Explain organizational culture, structure, change, and development.",
+      "Develop students' analytical, problem-solving, decision-making, communication, and interpersonal skills.",
+      "Promote ethical, responsible, collaborative, and adaptable behaviour in organizational settings."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Explain the nature, scope, foundations, and importance of Organizational Behaviour and its relevance to effective management.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-4",
+          "PLO-5",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Analyze individual behaviour in organizations by applying concepts of personality, perception, attitudes, emotions, learning, and individual differences.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-4",
+          "PLO-5",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Apply motivation theories, job satisfaction concepts, and motivational techniques to improve employee performance and organizational effectiveness.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Analyze group and team behaviour, communication, leadership, power, and conflict to develop effective interpersonal and managerial relationships.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-4",
+          "PLO-5",
+          "PLO-7",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Evaluate organizational culture, structure, organizational change, and related organizational processes to identify challenges and recommend appropriate managerial actions.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-4",
+          "PLO-5",
+          "PLO-6",
+          "PLO-7",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Demonstrate effective problem-solving, decision-making, communication, collaboration, ethical judgment, and adaptive skills in organizational situations.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-4",
+          "PLO-5",
+          "PLO-6",
+          "PLO-7",
+          "PLO-8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Introduction to Organizational Behaviour: Meaning and nature of Organizational Behaviour; scope and importance; foundations of Organizational Behaviour; contributing disciplines; organizational effectiveness; role of managers; challenges and opportunities of Organizational Behaviour; contemporary issues in organizational behaviour.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Interactive Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-6",
+        "topic": "Individual Behaviour in Organizations: Biographical characteristics; ability; personality; personality theories; Big Five personality traits; values; perception; factors influencing perception; attribution theory; learning; emotions and moods; emotional intelligence; implications for managerial behaviour.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study",
+          "Individual Exercise"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Attitudes, Job Satisfaction and Stress: Components of attitudes; job satisfaction; job involvement; organizational commitment; employee engagement; organizational citizenship behaviour; job stress; sources and consequences of stress; stress management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Analysis",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 9-11",
+        "topic": "Motivation and Employee Performance: Meaning and importance of motivation; hierarchy of needs theory; Theory X and Theory Y; two-factor theory; ERG theory; expectancy theory; equity theory; goal-setting theory; reinforcement theory; application of motivation theories in organizations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem Solving",
+          "Case Study",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 12-14",
+        "topic": "Group Behaviour and Teamwork: Meaning and types of groups; stages of group development; group structure; group norms; roles and status; group decision-making; teams and teamwork; types of teams; team effectiveness; building and managing effective teams.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Activity",
+          "Simulation",
+          "Case Study"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Communication and Interpersonal Behaviour: Meaning and process of communication; functions of communication; formal and informal communication; direction of communication; barriers to effective communication; interpersonal communication; listening; feedback; communication in digital workplaces.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Role Play",
+          "Presentation",
+          "Communication Exercises"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 17-19",
+        "topic": "Leadership, Power and Politics: Meaning and importance of leadership; leadership theories; trait and behavioural approaches; contingency approaches; situational leadership; transformational and transactional leadership; power and influence; organizational politics; ethical leadership.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study",
+          "Role Play",
+          "Leadership Exercise"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 20-21",
+        "topic": "Conflict and Negotiation: Meaning and nature of conflict; sources and types of conflict; functional and dysfunctional conflict; conflict-management strategies; negotiation process; distributive and integrative bargaining; mediation; managing conflict constructively.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study",
+          "Role Play",
+          "Negotiation Simulation"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 22-24",
+        "topic": "Organizational Structure and Culture: Organizational structure; elements of organizational structure; departmentalization; span of control; centralization and decentralization; organizational culture; characteristics and functions of culture; creating and sustaining organizational culture; diversity and inclusion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study",
+          "Group Discussion",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO-5",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 25-28",
+        "topic": "Organizational Change and Development: Forces for change; resistance to change; managing organizational change; change-management approaches; organizational development; organizational learning; innovation and creativity; technology and digital transformation; building adaptable and sustainable organizations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Analysis",
+          "Group Project",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO-5",
+          "CLO-6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Luthans, F. (2011). Organizational behavior: An evidence-based approach (12th ed.). McGraw-Hill/Irwin.",
+      "McShane, S. L., & Von Glinow, M. A. (2021). Organizational behavior: Emerging knowledge, global reality (9th ed.). McGraw-Hill.",
+      "Newstrom, J. W. (2015). Organizational behavior: Human behavior at work (14th ed.). McGraw-Hill Education.",
+      "Robbins, S. P., Judge, T. A., & Vohra, N. (2019). Organizational behavior (18th ed.). Pearson."
+    ]
+  },
+  {
+    "id": "management-8222659",
+    "departmentId": "management",
+    "yearId": "2",
+    "code": "8222659",
+    "title": "Legal Environment of Business",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Business Laws and Ethics introduces students to the legal and ethical environment within which business organizations operate in Bangladesh. The course develops an understanding of major business laws governing contracts, sale of goods, negotiable instruments, arbitration, labour relations, environmental protection, banking, financial institutions, insurance, intellectual property, and securities regulation. It also examines the rights, duties, liabilities, and responsibilities of individuals and business organizations under relevant laws.\n\nThe Business Law course equips students with essential knowledge of the legal framework governing business activities in Bangladesh. It enables students to understand legal rights, duties, liabilities, and responsibilities in business transactions and decision-making. The course also develops awareness of legal compliance, dispute resolution, and ethical business practices, preparing students to make responsible and legally sound managerial decisions.",
+    "objectives": [
+      "This course is designed to familiar the concept of business and corporate laws as well as ethical issues as demand driven discipline necessitated by the business imperative and guided by the legal and social justification.",
+      "To familiarize students with the structure of the Bangladeshi legal system and the statutes most relevant to business operations.",
+      "To develop the ability to apply legal principles to real business scenarios.",
+      "To build critical awareness of contemporary ethical issues- digital privacy, AI, fintech in the Bangladeshi and global context.",
+      "To cultivate professional judgment, written analysis, and oral advocacy skills through case-based and problem-based learning."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Explain the legal environment of business and the role of laws in regulating business activities, protecting consumers, and preventing fraudulent and deceptive practices.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5",
+          "PLO-7",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Apply the principles of the Contract Act, 1872 and Sale of Goods Act, 1930 to analyze business contracts, obligations, breaches, and legal remedies.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-3",
+          "PLO-5",
+          "PLO-6",
+          "PLO-7",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Analyze the legal provisions of the Negotiable Instruments Act, 1881 and Bangladesh Labour Act, 2006 relating to negotiable instruments, employment, workplace conditions, industrial relations, and dispute resolution.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-7",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Analyze the legal framework of companies under the Companies Act, 1994, including company formation, management, share capital, directors, meetings, audit, and winding-up.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-3",
+          "PLO-4",
+          "PLO-5",
+          "PLO-6",
+          "PLO-7",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Evaluate the importance and application of intellectual property laws in Bangladesh concerning patents, designs, trademarks, and copyright for protecting business innovations and creative works.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-4",
+          "PLO-5",
+          "PLO-6",
+          "PLO-7",
+          "PLO-8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Legal Environment Overview: Meaning of Legal Environment, Rational for Understanding Legal Environment, The Demand for Legislation, The Demand for Consumer Protection, Law Influencing Business Decision, Law against Deceptive Practice, The Purpose of Laws, Design to Prevent Fraudulent, Deception Nature of State Influence, Resorts for Maintaining Legal Framework.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-7",
+        "topic": "The Contract Act, 1872: Definition of contract–Essentials of contract–Communication, acceptance and revocation of proposals, Contracts; voidable contracts and void agreements–Consignment contracts–Contracts which must be performed–Time and place of performance–Contracts which need not be performed–Breach of contract–Indemnity and guarantee–Bailment–Bailment of pledges–Agency, appointment and authority of agents, sub-agents, revocation of authority, agent’s duty to the principal, principal’s duty to the agent.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Case Discussion"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-4",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 8-10",
+        "topic": "The Sale of Goods Act, 1930: Formation of the contract; Effects of the contract; Performance of the contract; Rights of unpaid seller against the goods; Suits for breach of the contract.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Case Study (Legal Cases)"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 11-13",
+        "topic": "The Negotiable Instruments Act, 1881: Promissory Notes, Bills of Exchange and Cheques; Negotiations; Payment and Interest; Discharge from Liability on Notes, Bills and Cheques; Notice of Dishonour; Special Provisions Relating to Cheques; Special Provisions Relating to Bills of Exchange; Penalties in Case of Dishonour of Certain Cheques for Insufficiency of Funds in the Accounts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 14-17",
+        "topic": "The Bangladesh Labor Act, 2006: Important Statutory Definitions: Factory, Worker, Employer, Commercial Establishment, Industrial Establishment; Summary of major provisions on Employment and Conditions of Services, Employment of Adolescent, Provisions of Health, Hygiene, Safety and Welfare Measures, Working hours and leave, Trade Union and Industrial relations, Dispute resolution, Workers’ Participation in Companies’ Profits.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 18-22",
+        "topic": "The Companies Act, 1994: Nature and Kind of Company; Formation of Company; Memorandum and Article of Association; Prospectus; Member and Director in the Company; Meetings and Minutes; Shares and Shares Capital; Audit and Accounts; Winding up, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-4",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 23-28",
+        "topic": "Intellectual Property law in Bangladesh: Patents and Designs Act 1911; Trademarks Act 2009- Registration procedures and duration, Effects of registration, Use of trademark; Copyright Act 2023.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Quiz"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bangladesh Labor Act, 2006.",
+      "Companies Act, 1994.",
+      "Contract Act, 1872.",
+      "Copyright Act, 2023.",
+      "Negotiable Instruments Act, 1881.",
+      "Patents and Designs Act, 1911.",
+      "Sale of Goods Act, 1930.",
+      "Trademarks Act, 2009.",
+      "Beatty, J. F., Samuelson, S. S., & Abril, P. S. (2023). Introduction to business law (7th ed.). Cengage Learning."
+    ]
+  },
+  {
+    "id": "management-8222661",
+    "departmentId": "management",
+    "yearId": "2",
+    "code": "8222661",
+    "title": "Macroeconomics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Macroeconomics is a fundamental course that provides students with an understanding of the economy as a whole and the major economic forces that influence business organizations and managerial decisions. The course examines key macroeconomic variables, national income accounting, aggregate demand and aggregate supply, consumption, saving and investment, money and banking, inflation and unemployment, fiscal and monetary policy, international trade and balance of payments, economic growth and development, and contemporary macroeconomic issues. Particular attention is given to macroeconomic issues in developing economies, including poverty, income inequality, unemployment, inflation, economic reforms, and the Bangladesh economy.\n\nUnderstanding macroeconomic conditions is essential for managers because business decisions are influenced by changes in national income, inflation, interest rates, unemployment, government policies, exchange rates, economic growth, and international economic conditions. This course enables BBA in Management students to interpret macroeconomic information, assess the effects of fiscal and monetary policies, understand economic fluctuations, and evaluate economic issues affecting businesses and society. It also develops students' ability to apply economic knowledge to real-life business problems and supports the program's emphasis on data interpretation, managerial decision-making, global business practices, and addressing real-life challenges.",
+    "objectives": [
+      "The main objective of this course is to develop students' understanding of major macroeconomic concepts, theories, policies, and issues and enable them to analyze their implications for business organizations, managerial decision-making, and economic development.",
+      "Explain the nature, scope, key variables, and fundamental concepts of macroeconomics and their relevance to business decision-making.",
+      "Develop students' ability to measure and interpret national income and analyze aggregate economic activity.",
+      "Enable students to analyze aggregate demand and supply, consumption, saving, investment, business cycles, inflation, and unemployment.",
+      "Develop students' ability to evaluate the role and effectiveness of fiscal and monetary policies in achieving macroeconomic objectives.",
+      "Enable students to analyze international trade, balance of payments, exchange rate systems, economic growth, and development.",
+      "Enhance students' analytical, problem-solving, decision-making, and economic reasoning skills for evaluating contemporary macroeconomic issues and their implications for businesses and the Bangladesh economy."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Explain the nature, scope, key variables, circular flow of income, economic systems, and fundamental concepts of macroeconomics and national income accounting.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Analyze aggregate demand and aggregate supply, consumption, saving, investment, equilibrium output, multiplier effects, and business cycles to explain changes in macroeconomic activity.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Evaluate the functions of money and banking and analyze inflation, unemployment, fiscal policy, and monetary policy and their implications for economic stability and business decisions.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Analyze international trade, balance of payments, exchange rate systems, economic growth, productivity, human capital, and sustainable economic development in national and global contexts.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-4",
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Evaluate major macroeconomic issues in developing economies and contemporary economic challenges, including poverty, income inequality, economic reforms, globalization, financial crises, the digital economy, climate change, COVID-19 impacts, and sustainable macroeconomic policies.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-4",
+          "PLO-5",
+          "PLO-6",
+          "PLO-7",
+          "PLO-8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Introduction to Macroeconomics: Nature and scope of macroeconomics, key macroeconomic variables, circular flow of income, economic systems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Interactive Discussion",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-4",
+        "topic": "National Income Accounting: GDP, GNP, NNP, national income measurement, income and expenditure approaches, limitations of national income accounting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Numerical Exercises",
+          "Problem Solving",
+          "Data Interpretation"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 5-6",
+        "topic": "Aggregate Demand and Aggregate Supply: Aggregate demand, aggregate supply, equilibrium output, multiplier effect, business cycles.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Graphical Analysis",
+          "Numerical Exercises",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Consumption, Saving and Investment: Consumption function, saving function, investment function, Keynesian equilibrium.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Graphical Analysis",
+          "Numerical Exercises",
+          "Case Discussion"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Weeks 9-10",
+        "topic": "Money and Banking: Functions of money, money supply, commercial banking, central banking, money creation, monetary policy instruments.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Interactive Discussion",
+          "Case Study",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-12",
+        "topic": "Inflation and Unemployment: Types and causes of inflation, unemployment, Phillips Curve, inflation-unemployment trade-off.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Graphical Analysis",
+          "Case Study",
+          "Data Interpretation"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 13-14",
+        "topic": "Fiscal Policy: Government expenditure, taxation, budget deficits, public debt, fiscal policy objectives and effectiveness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study",
+          "Policy Analysis",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Monetary Policy: Central bank functions, monetary policy tools, inflation targeting, monetary policy transmission mechanism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study",
+          "Policy Analysis",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 17-19",
+        "topic": "International Trade and Balance of Payments: Comparative advantage, trade policies, balance of payments, exchange rate systems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Graphical Analysis",
+          "Case Study",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 20-22",
+        "topic": "Economic Growth and Development: Sources of economic growth, productivity, human capital, sustainable economic development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study",
+          "Data Analysis",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 23-28",
+        "topic": "Macroeconomic Issues in Developing Economies: Poverty, income inequality, unemployment, inflation, economic reforms, financial crises, digital economy, Bangladesh economy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Study",
+          "Data Analysis",
+          "Group Presentation"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Dornbusch, R., Fischer, S., & Startz, R. (2018). Macroeconomics (13th ed. /latest). McGraw-Hill Education.",
+      "Mankiw, N. G. (2021). Macroeconomics (11th ed. /latest). Worth Publishers.",
+      "McConnell, C. R., Brue, S. L., & Flynn, S. M. (2021). Macroeconomics: Principles, problems, and policies (22nd ed. /latest). McGraw Hill."
+    ]
+  },
+  {
+    "id": "management-8222664",
+    "departmentId": "management",
+    "yearId": "2",
+    "code": "8222664",
+    "title": "Viva-voce (Management)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-voce is a comprehensive oral examination designed to evaluate students’ overall academic achievement, subject knowledge, communication skills, critical thinking ability, and professional competence acquired during the Second year Bachelor of Business Administration (BBA) in Management program. Conducted after the completion of written examinations, this course provides students with an opportunity to demonstrate their understanding of core areas covered during the year, including principles of accounting, principles of marketing, principles of finance, organizational behaviour, legal environment of business, and macroeconomics.\n\nThe examination also assesses students’ ability to explain business and management concepts clearly, apply qualitative and quantitative management tools in practical contexts, analyze academic questions critically, and demonstrate ethical values, leadership capabilities, digital fluency, and readiness for professional life.",
+    "objectives": [
+      "Evaluate students’ knowledge of major areas of Business Management and allied disciplines through oral examination.",
+      "Assess students’ understanding of accounting cycles, marketing mix strategies, financial management techniques, organizational behaviour dynamics, business legal frameworks, and macroeconomic environments.",
+      "Develop students’ communication skills, confidence, and ability to present business concepts effectively.",
+      "Evaluate students’ analytical thinking and ability to relate management theories to contemporary corporate and socioeconomic issues.",
+      "Assess students’ professional attitude, ethical responsibility, social accountability, and problem-solving ability.",
+      "Prepare students for higher education, research, professional interviews, entrepreneurial ventures, and career development related to business administration."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate comprehensive knowledge of fundamental concepts, principles, and frameworks in accounting, marketing, finance, and management.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and analyze major themes related to financial statement preparation, consumer behavior, risk-return trade-offs, and individual or group workplace behavior.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Communicate business ideas, financial data, and strategic recommendations clearly and confidently through effective oral presentation.",
+        "mappedPlos": [
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze contemporary business and macroeconomic challenges using analytical tools, legal frameworks, and academic approaches.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate critical thinking, professional ethics, leadership qualities, corporate social responsibility, and sound decision-making skills.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Show readiness for higher studies, entrepreneurial initiatives, professional leadership, and lifelong learning in the dynamic global economy.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "management-8221171",
+    "departmentId": "management",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "management-8226601",
+    "departmentId": "management",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "management-8226602",
+    "departmentId": "management",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

@@ -1,0 +1,2192 @@
+[
+  {
+    "id": "pali-211401",
+    "departmentId": "pali",
+    "yearId": "1",
+    "code": "211401",
+    "title": "Life and Basic Teachings of Gautam Buddha",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "The focal point of this course is to develop the knowledge of the students as to the Life & basic teachings of Buddha. This course covers the whole life history of Buddha, for example Birth, education, four incidents etc, dynasty of Buddha; origin and development Buddhist Sangha; the four noble truths; eightfold paths, dependent origination; Ten Perfections and its nature; the sublime states; Bodhipakkhiya- Dhamma; the theory of Kamma, the doors of Kamma, theory of non-Soul, the doctrine of universal change and impermanence; Nibbāna etc. The course provides the basic knowledge of Buddha's teachings. It will help students to learn the moral values, religious harmony and co-existence.",
+    "objectives": [
+      "To provide an understanding of the life and teachings of Buddha, especially, the Life and activities of Buddha from Birth to Death (Mahaparinibbana).",
+      "To demonstrate the basic knowledge of the tenants of Buddha, especially the four noble truths, eight-fold paths, dependent origination, ten perfections and their nature, theory of kamma and nibbana etc.",
+      "To enrich the basic concept of Buddhism.",
+      "To develop the analytical knowledge of the students regarding the doctrines of Buddha."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Learn the life story of Siddhartha Gautama from birth to death (Mahaparinibbana).",
+        "mappedPlos": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Organize the relevant information as to the origin and development of Buddhist Sangha and able to demonostrate the Conversion of Yasa and His Friends, Conversion of Three Kassapa brothers and Conversion of Sariputta and Moggallana, the two chief disciples.",
+        "mappedPlos": [
+          "1",
+          "8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Interpret the essence of Four Noble Truths and Eight Noble Paths, and relate the importance of them in human life.",
+        "mappedPlos": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explore critically the theory of Dependent Origination and its application to the cessation of sufferings.",
+        "mappedPlos": [
+          "1",
+          "3",
+          "6",
+          "7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Relate the Ten Perfections (Dasa Parami), and its nature and necessity to establish peace and harmony in the society.",
+        "mappedPlos": [
+          "1",
+          "3"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Be capable of discussing the importance of Brahma Vihara and the process of its practice.",
+        "mappedPlos": [
+          "7"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Deliver the theory of Kammma (action) preached by the Buddha and its impact on human life.",
+        "mappedPlos": [
+          "1",
+          "3"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Critically explain the theory of non-soul, the doctrine of universal change and impermanence and Nibbana and their influence on Indian Philosophy.",
+        "mappedPlos": [
+          "1",
+          "3"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Explain with example the Values of Buddhs's Teachings and meaning of Pali Words (Vocabulary).",
+        "mappedPlos": [
+          "1",
+          "3",
+          "8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "01",
+        "topic": "Life story of Buddha - Birth to Marriage along with Buddha's Dynasty, and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "1",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "02",
+        "topic": "Four Incidents, Renunciation, Enlightenment and Preaching Dharma (Dhammacakka pabatana Sutta), and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "1",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "03",
+        "topic": "Great Demise or Mahaparinibbana and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "1",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "04",
+        "topic": "Origin and development of Buddhist Sangha, and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "2",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "05",
+        "topic": "The Four Noble Truths and The Eight Noble Paths and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "3",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "06",
+        "topic": "Ten Perfections (Dasa Parami) and Dependent Origination and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "4",
+          "5",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "07",
+        "topic": "Brahmavihara (The Sublime States) and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "6",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "08",
+        "topic": "Kammavada Theory and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment and feedback"
+        ],
+        "clos": [
+          "7",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "09",
+        "topic": "Anatmavada (the Theory of Non-existence of the Soul) and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions",
+          "Assignment and Presentation"
+        ],
+        "clos": [
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "The Doctrine of Universal Change, Impermanence, and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion and feedback"
+        ],
+        "clos": [
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Nibbana and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion"
+        ],
+        "clos": [
+          "8",
+          "10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Davids, R. T. W. (Ed.). (1958). Dīgha Nikāya. London: P.T.S.",
+      "Law, B. C. (2000). A History of Pali Literature. Varanasi: Indica Books.",
+      "Morris, R., & Hardy, E. (1985). Majjhima Nikaya. London: P.T.S.",
+      "Norman, K. R. (1983). A History of Indian Literature. Wiesbaden: Otto Harrassowitz.",
+      "Sthabir, P. (Trans. 1937). (Reprint 2021). Mahavarga. Chattogram: Tripitak Research Society.",
+      "Sthabir, P. (Trans. 1935). (Reprint 2021). Theragatha. Chattogram: Tripitak Research Society.",
+      "Thero, N. (1973). The Buddha and His Teachings. Colombo.",
+      "Thomas, E. J. (1987). The life of Buddha as legend and history. London: P.T.S.",
+      "চৌধুরী, সুকোমল (১৯৯৫), গৌতম বুদ্ধের ধর্ম-দর্শন। কলিকাতা: মহাবোধি বুক এজেন্সি।",
+      "বড়ুয়া, রবীন্দ্র বিজয় (১৯৮৪/৮৬), পালি সাহিত্যের ইতিহাস। ১ম ও ২য় খণ্ড। ঢাকা: বাংলা একাডেমী।",
+      "বড়ুয়া, জগন্নাথ (২০১৪), গৌতম বুদ্ধের মহাজীবন ও ধর্মদর্শন। ঢাকা: নবরাগ প্রকাশনী।",
+      "বড়ুয়া, জিতেন্দ্র লাল (২০১৪), বৌদ্ধ দর্শনের রূপরেখা। ঢাকা: জাতীয় সাহিত্য প্রকাশ।",
+      "মহাস্থবির, ধর্মরত্ন (১৯৪১), মহাপরিনির্বাণ সূত্র। চট্টগ্রাম।"
+    ]
+  },
+  {
+    "id": "pali-211403",
+    "departmentId": "pali",
+    "yearId": "1",
+    "code": "211403",
+    "title": "Introduction to Pali Grammar and Translation",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces the basic concepts of Pali Grammar. It is designed in a view to enrich the students with the knowledge of basic rules and formulas of Pali Grammar. It will mainly focus on introduction of Pali Language and Pali Grammar, especially focus given on: Conjugation of verb, Use of Conjugation of verb, Declension - A and A Stem (Sabdarupa A and A Stem), Declension Amha (I), Tumha (You), So (He), Use of Declension, Parts of Speech, Tense and Mode, Gender, Person, Voice, Suffix, Number, Euphony (Sandhi), Comparison of adjective, Pali Numerical, Pali Vocabulary and Translation by using above mentioned Topics. It will develop the logical, critical and analytical understanding of the students as to above mentioned topics. It will also provide knowledge on the technique of translation from Bengali to Pali and Pali to Bengali.",
+    "objectives": [
+      "To provide the basic knowledge of Pali grammatical rules along with the background of historical development of Pali language and Literature.",
+      "To introduce the basic concept of Pali Grammar, such as Conjugation of verb, Use of Conjugation of verb, Declension - A and Ā Stem (Sabdarupa A and Ā Stem), Declension - Amha (I), Tumha (You), So (He), Use of Declension, Parts of Speech, Tense and Mode, Gender, Person, Voice, Suffix, Number, Comparison of adjective, Pali Numerical, Euphony (Sandhi), Pali Vocabulary etc.",
+      "To equip with the analytical knowledge of basic concepts of Pali grammar. To enrich the skill of reading, writing and speaking of Pali language and Sanskrit and Prakrit.",
+      "To teach the technique of translation from Bengali to Pali, Pali to Bengali and Pali to English.",
+      "To provide the comparative knowledge (similarity and dissimilarity) between Pali and Bengali, Pali and Sanskrit and Sanskrit and Prakrit.",
+      "To develop the skill of Pali Text Translation."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn the Historical development of Pali Language.",
+        "mappedPlos": [
+          "1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Identify the similarity and dissimilarity between the languages of Pali and Bengali.",
+        "mappedPlos": [
+          "1",
+          "4",
+          "6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Interpret the patterns and formulas of Conjugation of Verb (Dhaturupa) of Pali Language.",
+        "mappedPlos": [
+          "1",
+          "3"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Deliver the formulas and techniques of Pali Declension (Sabdarupa) of the nouns or noun based words ending with a and ā stem and Amha (I), Tumha (You), So (Не).",
+        "mappedPlos": [
+          "1",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Explore the rules of Tense and Mood of Pali Language and Characteristics of Parts of Speech of Pali Language.",
+        "mappedPlos": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Explore critically the rules of Gender, Person, Voice, Suffix, Numerical, Comparison of Adjective of Pali Language comparing with those of Bengali Language.",
+        "mappedPlos": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Organize the relevant information of Pali Euphony (Sandhi), and compare those to the Bengali contexts and able to solve the problems of Pali Euphony (Sandhi).",
+        "mappedPlos": [
+          "1",
+          "3"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Create Sentence in Pali with Pali words (Vocabulary).",
+        "mappedPlos": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Develope the skill of Pali Texts Translation",
+        "mappedPlos": [
+          "3"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "01",
+        "topic": "Introduction to Pali Language and Pali Grammar and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "1",
+          "2",
+          "8"
+        ]
+      },
+      {
+        "unit": "02",
+        "topic": "Formula: Conjugation of Verb (Dhaturupa) and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "2",
+          "3",
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "03",
+        "topic": "Use of Verb in Sentences and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "2",
+          "3",
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "04",
+        "topic": "Formulas of Declension: A and Ā Stem, Amha (I), Tumha (You), So (He), and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "2",
+          "4",
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "05",
+        "topic": "Use of the above mentioned Declension in Sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "4",
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "06",
+        "topic": "Pali Numerical and Vocabulary and their use",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "6",
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "07",
+        "topic": "Parts of Speech, Tense and Mode and their use",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion and feedback"
+        ],
+        "clos": [
+          "5",
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "08",
+        "topic": "Gender, Person, Voice, Suffix, Number, Comparison of adjective and their use",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion and Presentation"
+        ],
+        "clos": [
+          "6",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "09",
+        "topic": "Euphony (Sandhi) and its use and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Method of Translation: Pali to Bengali and Bengali to Pali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Sanskrit Grammar and Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "6",
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "12",
+        "topic": "Prakrit and Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "5",
+          "6",
+          "8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Buddhadatta, A. P. (1983). The new Pali course (Vols. 1-3). Sri Lanka.",
+      "Buddhadatta, A. P. (1966). A new Pali course. London: P.T.S.",
+      "Maitreya, B. A. (1986). Pali made easy. Anuradhapura, Sri Lanka: Anuradhapura University.",
+      "Perniola, V. (1998). Pali grammar. Kandy: Peradeniya University.",
+      "বড়ুয়া, জগন্নাথ (১৯১৪), পালি ভাষাতত্ত্ব ও লিপিবিদ্যা। ঢাকা: নবরাগ প্রকাশনী।",
+      "বড়ুয়া, প্রমোদ রঞ্জন (১৯৮৪), পালি প্রকাশিকা। চট্টগ্রাম: আন্দরকিল্লা, নালন্দা।",
+      "বড়ুয়া, দিলীপ কুমার ও বড়ুয়া, শান্টু (২০১৮), পালি ভাষার সহজ ব্যাকরণ। ঢাকা: জাতীয় সাহিত্য প্রকাশ।",
+      "বড়ুয়া, বিমান চন্দ্র (২০১৪), পালি মঞ্জুষা। ঢাকা: পালি এন্ড বুদ্ধিস্ট স্টাডিজ বিভাগ, ঢা.বি।",
+      "বড়ুয়া, রবীন্দ্র বিজয় (১৯৭০), মধ্য ভারতীয় আর্যভাষা ও সাহিত্য। চট্টগ্রাম: অভয়তিষ্য প্রকাশনী।",
+      "মুৎসুদ্দি, নিরোদ এবং মুৎসুদ্দি, ভূপেন্দ্রনাথ (১৯৮৪), পালি ব্যাকরণ ও অনুবাদ। কলিকাতা: মহাবোধি সোসাইটি।",
+      "মজুমদার, অতীন্দ্র (১৩৮৮ বাংলা), মধ্য ভারতীয়-আর্য ভাষা ও সাহিত্য। কলিকাতা: নয়া প্রকাশ।",
+      "মজুমদার, পরেশ চন্দ্র (২০০০), সংস্কৃত ও প্রাকৃত ভাষার ক্রমবিকাশ। কলিকাতা: দে'জ পাবলিশিং।",
+      "মহাস্থবির, জ্ঞানীশ্বর (১৯৬৮), পালি প্রবেশ। চট্টগ্রাম: রেঙ্গুন মিশন প্রেস।"
+    ]
+  },
+  {
+    "id": "pali-211405",
+    "departmentId": "pali",
+    "yearId": "1",
+    "code": "211405",
+    "title": "Pali Language and Literature",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "The Course will focus on the history of Pali Language and Literature. It mainly considers the Pali Alphabets: Vowel and Consonant; Phonological and Morphological characteristics of Pali language; Phonetic change in Pali: Anaptyxis, Insertion, Apothesis, Amplification, Aphesis, Syncopation, Metathesis, Dissimilation, Assimilation, Prothesis, Epenthesis, Umlaut, Haplology, Analogy; Relation of Pali with Sanskrit, Prakrit and Bengali language, Roman Alphabet and Method of Translation and Transliteration: Bengali to Roman and Roman to Bengali.",
+    "objectives": [
+      "To introduce students with the concept of origin and development of Pali Language and Indo-European Language Family.",
+      "To provide the basic knowledge of Pali-Nomenclature along with the meaning and derivation of the word 'Pali', date and socio-religious impact of Pali Language.",
+      "To introduce the Theories about the home or origin of Pali language, especially the Magadhi theory, Western Indian theory and South Indian theory.",
+      "To equip with the analytical knowledge of the basic concepts of Alternative Theories of Magadhi Theory as to the home/origin of Pali language, such as: Rhys David's Theory, E. Windisck's Theory, G. A. Griersion's Theory and Max Walleser's Theory.",
+      "To explore the Relation of Pali with Sanskrit, Prakit and Bengali Language. To provide the comparative knowledge of Roman and Bengali Alphabet.",
+      "Origin and Development of Pali Literature, Compilation of Tipitaka, Division of Tipitaka",
+      "Classification of Pali Literture, Role of Buddhist Councils, Tipitaka: Historical and Literary Values"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Learn the History of Pali language and its significance; and the origin and development of Pali literature.",
+        "mappedPlos": [
+          "2",
+          "5",
+          "7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Identify the nomenclature, meaning, derivation of the word 'Pali', date of origin and categorization of Pali language, and its socio-religious effects.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Interpret on three main theories about the home of Pali language, especially as to the Magadhi Theory, Western Indian Theory and South Indian Theory.",
+        "mappedPlos": [
+          "2",
+          "5",
+          "10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Deliver the three alternative theories of Magadhi theory, especially they will be able to learn the Rhys David's Theory, E. Windisch's Theory, G.A. Griersion's Theory and Max Walleser's Theory",
+        "mappedPlos": [
+          "2",
+          "5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Explore knowledge of Pali alphabets, especially vowel and consonant, Short Vowel, Long Vowel, Variable length, Phonological and Morphological characteristics of Pali Language.",
+        "mappedPlos": [
+          "2"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Explore critically the Phonetic change in Pali, especially, Anaptyxis, Insertion, Apo thesis, Amplification, Aphesis, Syncopation, Metathesis, Dissimilation, Assimilation, Prosthesis, Epenthesis, Umlaut, Haplology, Analogy.",
+        "mappedPlos": [
+          "2",
+          "10"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Organize the relation between Pali and Sanskrit Language, relation between Pali and Prakrit Language and relation between Pali and Bengali Language.",
+        "mappedPlos": [
+          "2"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Explore critically the compilation of Tipitaka, Language of Tipitaka compiled in first council, Language used by the Buddha during preachings and Language used in Buddha's visiting places.",
+        "mappedPlos": [
+          "2"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Interpret the nine kinds of formation of Buddha's gospel (Navangasatthusasana); Deliver the basis of Pali Tipitaka, Classification of Pali Literature and the division of Tipitaka.",
+        "mappedPlos": [
+          "4"
+        ]
+      },
+      {
+        "id": "CLO10",
+        "text": "Organize the information on the first Council, Second Council, Third Council, and Fourth Council along with their importance.",
+        "mappedPlos": [
+          "5",
+          "10"
+        ]
+      },
+      {
+        "id": "CLO11",
+        "text": "Analysis the subject matter of Tipitaka and its importance in socio-religious values of Pali Tipitaka.",
+        "mappedPlos": [
+          "2"
+        ]
+      },
+      {
+        "id": "CLO12",
+        "text": "Critically explain the subject matter of Pali Semi-Canonicals Texts, Atthakathas and Chronicles.",
+        "mappedPlos": [
+          "2"
+        ]
+      },
+      {
+        "id": "CLO13",
+        "text": "Develop the knowledge of Create transliterations from Bengali to Roman and Roman to Bengali; Earn money through Language and Literature, Translation of Pali Texts that help to achieve the goal of SDG.",
+        "mappedPlos": [
+          "2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "01",
+        "topic": "Origin and development of Pali Language: Indo-European Language Family, and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "1",
+          "2",
+          "8",
+          "10"
+        ]
+      },
+      {
+        "unit": "02",
+        "topic": "Pali-Nomenclature, Meaning and derivation, Date of Pali Language. Pali Alphabet: Vowel and Consonant and Roman Alphabet, and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "2",
+          "5",
+          "8",
+          "10"
+        ]
+      },
+      {
+        "unit": "03",
+        "topic": "Impact of Pali Language on Socio-Cultural and Religious Study, and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "2",
+          "8",
+          "10"
+        ]
+      },
+      {
+        "unit": "04",
+        "topic": "Theories about the home of Pali language: Magadhi Theory, Western Indian Theory and South Indian Theory",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "3",
+          "10"
+        ]
+      },
+      {
+        "unit": "05",
+        "topic": "Alternative Theories of Magadhi Theory: Rhys David's Theory, E. Windisck's Theory, G. A. Griersion's Theory, Max Walleser's Theory",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "4",
+          "8",
+          "10"
+        ]
+      },
+      {
+        "unit": "06",
+        "topic": "Transliteration: Bengali to Roman, Roman to Bengali, Pali to Bengali and English",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion and feedback"
+        ],
+        "clos": [
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "07",
+        "topic": "Phonological and Morphological Characteristics of Pali language, and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion and Presentation"
+        ],
+        "clos": [
+          "5",
+          "6",
+          "8",
+          "10"
+        ]
+      },
+      {
+        "unit": "08",
+        "topic": "Phonetic change in Pali: Anaptyxis, Insertion, Apothesis, Amplification, Aphesis, Syncopation, Metathesis, Dissimilation, Assimilation, Prothesis, Epenthesis, Umlaut, Haplology, Analogy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "6",
+          "10"
+        ]
+      },
+      {
+        "unit": "09",
+        "topic": "Relation of Pali with Sanskrit, Prakrit, Bengali and Modern Languages.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "7",
+          "8",
+          "10"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Origin and Development of Pali Literature And Compilation of Tipitaka, Language of Tipitaka compiled in first council,",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "7",
+          "8",
+          "10"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Navangasutthasasana, Basis of Pali Tipitaka, Division of Tipitaka, Classification of Pali Literture",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "1",
+          "2",
+          "8",
+          "10"
+        ]
+      },
+      {
+        "unit": "12",
+        "topic": "Role of Buddhist Councils: First Council, Second Council, Third Council, Fourth Council (held in Ceylon)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "2",
+          "8",
+          "10"
+        ]
+      },
+      {
+        "unit": "13",
+        "topic": "Tipitaka: Historical and Literary Values; Introduction of Pali Literature: Tipitaka, Semi Canonicals Texts, Atthakatha and Chronicles.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "2",
+          "8",
+          "10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barua, S. (1997). Buddhist councils and development of Buddhism. Calcutta: Atisa Memorial Publishing Society.",
+      "Chatterji, S. K. (1975). The origin and development of the Bengali language. Calcutta: Rupa & Co.",
+      "Gune, D. P. (1918). An introduction to comparative Philology. Poona.",
+      "Geiger, W. (1996). Pali literature and language. New Delhi: Munshiram Manoharlal Publishers Pvt. Ltd.",
+      "Hazra, K. L. (1994). Pali language and literature. New Delhi: D. K. Printworld (P) Ltd.",
+      "Law, B. C. (2000). A history of Pali literature. Varanasi: Indica Books.",
+      "Winternitz, M. (1991). History of Indian literature. New Delhi: Munshiram Manoharlal Publishers.",
+      "বড়ুয়া, রবীন্দ্র বিজয় (১৯৮০), পালি সাহিত্যের ইতিহাস। ১ম খণ্ড ও ২য় খণ্ড, ঢাকা: বাংলা একাডেমী।",
+      "বড়ুয়া, জগন্নাথ (১৯১৪), পালি ভাষাতত্ত্ব ও লিপিবিদ্যা। ঢাকা: নবরাগ প্রকাশনী।",
+      "বড়ুয়া, দিলীপ কুমার (২০১০), পালি ভাষার ইতিবৃত্ত। ঢাকা: বাংলা একাডেমী।",
+      "বড়ুয়া, সুকোমল ও বড়ুয়া, সুমন কান্তি (২০০০), ত্রিপিটক পরিচিতি এবং অন্যান্য প্রসঙ্গ। ঢাকা: বাংলা একাডেমী।",
+      "বড়ুয়া, দিলীপ কুমার (২০১৩), পালি অঠকথার ইতিবৃত্ত। ঢাকা: অ্যাডর্ন প্রকাশনী।",
+      "বড়ুয়া, সিতাংশু বিমল (১৯৮৮), চরিয়াপিটক ও দশ পারমী। চট্টগ্রাম।",
+      "মজুমদার, অতীন্দ্র (১৩৮৮ বাংলা), মধ্য ভারতীয়-আর্য ভাষা ও সাহিত্য। কলিকাতা: নয়া প্রকাশ।",
+      "মজুমদার, পরেশ চন্দ্র (২০০০), সংস্কৃত ও প্রাকৃত ভাষার ক্রমবিকাশ। কলিকাতা: দে'জ পাবলিশিং।",
+      "রামেশ্বর, শ' (১৯৯৬), ভাষাবিজ্ঞান ও বাংলা ভাষা। কলকাতা: পুস্তক বিপণি।",
+      "সেন, সুকুমার (২০০৪), ভাষার ইতিবৃত্ত। কলিকাতা: আনন্দ প্রকাশ।"
+    ]
+  },
+  {
+    "id": "pali-211407",
+    "departmentId": "pali",
+    "yearId": "1",
+    "code": "211407",
+    "title": "Pali Poetical Texts and Translation",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "The purpose of the course is to contribute to the knowledge of Suttapitaka, especially the peotry portion. Through this course students will be able to enrich their knowledge of the origin, development, formation, essence and teachings of Suttapitaka along with the literary, moral & philosophical values of Suttapitaka (poetry). The course also covers the study of Dhammapada, Suttanipata, Theragatha, Therigatha, Samyutta Nikaya, Khuddakapatha, Cariyapitaka and their importance.",
+    "objectives": [
+      "To introduce students to the essence and teachings of Suttapitaka (Poetry Portion).",
+      "To explore the moral, literary & philosophical values of Suttapitaka (Poetry).",
+      "To enrich the knowledge of Pali Vocabulary.",
+      "To develop analytical knowledge of the students regarding the subeject matter of Suttapitaka"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understand the Political History of Sixteen Janapadas.",
+        "mappedPlos": [
+          "1",
+          "8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret the Religious and Social Condition in India before preaching Buddhism",
+        "mappedPlos": [
+          "1",
+          "2",
+          "3",
+          "6",
+          "8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Organize the information on the contribution of Kings Bimbisara, King Prasenjit and King Udayana, King Kalasoka towards Buddhism.",
+        "mappedPlos": [
+          "1",
+          "6",
+          "8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Develop the knowledge of the socio-religious and political condition of Pre-Ashokan period, especially during the rule of Nanda dynasty.",
+        "mappedPlos": [
+          "1",
+          "2",
+          "6",
+          "8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Critically explain the Political and Religious condition of Ashokan and Post Ashokan period, especially the role of Emperor Ashoka towards the spread of Buddhism and his administrative and welfare activities.",
+        "mappedPlos": [
+          "1",
+          "2",
+          "6"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Explore the Political history of Early Christian period along with the role of King Kaniska, Harshavardhana and Gupta Kings to the spread of Buddhism.",
+        "mappedPlos": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Relate the Political and religious history of Begal during Pala and post Pala period along with the socio-religious activities.",
+        "mappedPlos": [
+          "2",
+          "6"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Deliver the political and religious condition of ancient India during Sena-Varman and Sultani period.",
+        "mappedPlos": [
+          "2",
+          "8"
+        ]
+      },
+      {
+        "id": "CL09",
+        "text": "Creat Ideas on Political and religious history of Buddhism: From Sultani to British Period and use of Pali Vocabulary.",
+        "mappedPlos": [
+          "1",
+          "6",
+          "8"
+        ]
+      },
+      {
+        "id": "CL10",
+        "text": "Contribute to the economic arena by publishing books on history of Buddhism that help to achieve the goal of SDG.",
+        "mappedPlos": [
+          "1",
+          "2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "01",
+        "topic": "Origin, development and formation of Sutta Pitaka (Poetry). Literary, Moral and Philosophical Values of Sutta Pitaka (Poetry) and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "1",
+          "10"
+        ]
+      },
+      {
+        "unit": "02",
+        "topic": "Literary, Ethical and Universal value of Dhammapada, Theirgātha, Theragātha, and Suttanipāta, and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "3",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "03",
+        "topic": "Dhammapada: YamakaVagga, Appamada Vagga, Citta Vagga, Bhikkhu Vagga and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "3",
+          "4",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "04",
+        "topic": "Dhammapada: Brahamana Vagga, Puppha Vagga, Danda Vagga and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "4",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "05",
+        "topic": "Theragāthā: Vanggisa, Ananda, Upāli, Sariputta, Moggalāna and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "3",
+          "5",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "06",
+        "topic": "Therigāthā: Mahapajapati Gautami, Kisa Gotami, Punnikā, Patācarā, Isidāsi, Subha.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "3",
+          "6",
+          "10"
+        ]
+      },
+      {
+        "unit": "07",
+        "topic": "Suttanipāta: Dhaniya Sutta, Vāsettha Sutta, Kalahavivāda Sutta, Sela, Magandiya muni, Parabhava, Alavaka, Vasala and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion and feedback"
+        ],
+        "clos": [
+          "3",
+          "7",
+          "10"
+        ]
+      },
+      {
+        "unit": "08",
+        "topic": "Samyutta Nikāya: Kutikā, Jatā, Accharā, Alavaka, Kasi Bharadhāja, and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "09",
+        "topic": "Khuddakapatha: Mangala Sutta, Nidhikunda Sutta, Karaniya Metta Sutta",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "9",
+          "10"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Cariyapitaka: Sankhacariya, Mahasudassana Sutta, Nemiraja Cariya, Siviraj Cariya and Pali Vocabulary.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "10"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Cariyapitaka: Vessanta cariya, Sasa Pandita cariya, Bhuridatta, Bhisacacariya and Pali Vocabulary",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussions and Assignment"
+        ],
+        "clos": [
+          "10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anderson, D., & Smith, H. (Eds.). (1913). Suttanipata. London: P.T.S.",
+      "Hazra, K. L. (1994). Pali Language and Literature. New Delhi: D. K. Printworld (P) Ltd.",
+      "Law, B. C. (2000). A History of Pali Literature (3rd ed.). Varanasi: Indica Books.",
+      "Thera, N. (n.d.). The Dhammapada. Taiwan: The Corporate Body of the Buddha Educational Foundation.",
+      "Winternitz, M. (1991). History of Indian Literature. New Delhi: Munshiram Manoharlal Pvt. Ltd.",
+      "চৌধুরী, বিনয়েন্দ্র নাথ (১৯৯৫), বৌদ্ধ সাহিত্য। কলকাতা: মহাবোধি বুক এজেন্সি।",
+      "বড়ুয়া, গিরিশ চন্দ্র (১৯৮৭), ধম্মপদ। ঢাকা: বাংলা একাডেমী।",
+      "বড়ুয়া, সুকোমল ও বড়ুয়া, রেবতপ্রিয় (১৯৯৭), পালি সাহিত্যে ধম্মপদ। ঢাকা: বাংলা একাডেমী।",
+      "বড়ুয়া, রবীন্দ্র বিজয় (১৯৮০), পালি সাহিত্যের ইতিহাস, ১ম খণ্ড। ঢাকা: বাংলা একাডেমী।",
+      "বড়ুয়া, বেলু রানী (২০০৪), থেরীগাথা। ঢাকা: বাংলাদেশ রিচার্স ফর বুদ্ধিস্ট স্টাডিজ।",
+      "মহাস্থবির, সাধনানন্দ (১৯৮৭), সুত্তনিপাত। রাঙ্গামাটি: রাজবন বিহার।",
+      "স্থবির, প্রজ্ঞালোক (১৯৩৫ বঙ্গাব্দ), থেরগাথা। রেঙ্গুন: রেঙ্গুন বৌদ্ধ মিশন প্রেস।"
+    ]
+  },
+  {
+    "id": "sociology-212009",
+    "departmentId": "sociology",
+    "yearId": "1",
+    "code": "212009",
+    "title": "Introducing Sociology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed to provide foundational knowledge of sociology as a social science.",
+      "It will explain key concept, principles and perspectives in sociology.",
+      "It will highlight various structural issues like major social institutions, social classes, inequality,, population and urbanization.",
+      "Besides this, the course helps the students to develop sociological thinking to understand society and human behavior."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Students will be demonstrating knowledge about preliminary ideas of sociology.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "They will be informed about the contributions of sociologists.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "They will apply several procedures of scientific social research.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "They will explain various terms of culture and cultural diversity in society.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Students will get knowledge about different types and evolution of society.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Students will know both about social institutions and various factors which contribute to social stratification and mobility within society.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "They will recognize different social problems of Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO8",
+        "text": "They will be able to analyse the influences of social forces on individual behaviour and social change that happens globally.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "01",
+        "topic": "Definition, Scope and Development of Sociology: Definition of Sociology, Nature and scope of Sociology, Emergence of Sociology, Importance of Sociology as a science, Value freeness of sociology, relation with other scientific subjects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "02",
+        "topic": "Founding thinkers and major theoretical perspectives: Auguste Comte, Karl Marx, Herbert Spencer, Emile Durkheim, Max Weber, Functionalist, conflict and Interactionist perspectives.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Assignment and Group discussion"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "03",
+        "topic": "Major Methods and Techniques of Sociology: Social research, Qualitative and Quantitative techniques, Survey method, Comparative Method, historical method, Scientific method, Case study, FGD, Interviews, Observation, and Experiments. Ethics in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Fieldwork and Group presentation"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "04",
+        "topic": "Culture, Society and Civilization: Meaning and characteristics of culture, elements of culture and cultural change, Cultural lag, civilization, culture and civilization, community, organization and group.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "05",
+        "topic": "Evolution and different types of society: Hunting and food gathering society, Horticultural society, Agricultural Society, Industrial society, Primitive communism, Slavery, Feudal, Capital, Socialism, Different types of capitalism, Socialism and modern communism,",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "06",
+        "topic": "Social Institutions: Marriage and family, education, religion, economy and state. Characteristics and functions of each institution. Changing nature of institutions in modern society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "07",
+        "topic": "Social problems and Inequality: Nature of social problems, Population problem, poverty, unemployment, crime and deviance, corruption, drug addiction, over-urbanization. Social inequality and forms of stratification: caste, class race and gender. Theories of inequality and Social mobility.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment"
+        ],
+        "clos": [
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "08",
+        "topic": "Social Interaction and Social Change: Social interaction and exchange, socialization, Causes of Social Change, theories of Social Change, technology and Social Change, globalization and its impact. Postmodern and postindustrial society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Assignment and Group Discussion"
+        ],
+        "clos": [
+          "CLO-8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Giddens, A. (2009). Sociology (6th ed.). Cambridge, UK: Polity Press.",
+      "Goldthorpe, J. H. (1985). An introduction to sociology. Cambridge, UK: Cambridge University Press.",
+      "Haralambos, M., & Holborn, M. (2013). Sociology: Themes and perspectives. London, UK: Harper Collins Publications.",
+      "Ritzer, G., & Murphy, W. W. (2019). Introduction to sociology. London, UK: SAGE Publications.",
+      "Schaefer, R. T. (2012). Sociology: A brief introduction (10th ed.). New York, NY, USA: McGraw-Hill.",
+      "Stolley, K. S. (2005). The basics of sociology (1st ed.). Boston, MA, USA: Greenwood Press.",
+      "Turner, B. S. (1999). Classical sociology (1st ed.). London, UK: Sage Publications.",
+      "সেন, রঙ্গলাল (১৯৯৭), বাংলাদেশের সামাজিক স্তরবিন্যাস (২য় সংস্করণ), ঢাকা: নিউ এজ পাবলিকেশনস।",
+      "সেন, রঙ্গলাল এবং নাথ, বিমল কুমার (২০১৭), প্রাথমিক সমাজবিজ্ঞান (২য় সংস্করণ), ঢাকা: নিউ এজ পাবলিকেশনস।"
+    ]
+  },
+  {
+    "id": "social-work-212109",
+    "departmentId": "social-work",
+    "yearId": "1",
+    "code": "212109",
+    "title": "Introduction to Social Work (Allied Course)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Introductory social work is an allied course for the registered students of respective disciplines. The focal objective of this course is to spread basic knowledge of social work education along with the concept, methods, relationship of social work with other disciplines, practice in different settings and social work as a profession. The course also covers industrial revolution, the philosophical foundations of social work, the development of professional education and its relationship with various religious creeds. Ethical principles and values are also discussed in this course.",
+    "objectives": [
+      "To familiarize students about historical development and associated disciplines of social work;",
+      "To help students able to understand the social work profession and industrial revolution;",
+      "To attain knowledge about major social problems and intervention of social work;",
+      "To introduce students about social work methods, types and practice in different settings;",
+      "To introduce students to research and social research in social work arenas;",
+      "Introduce students to religious and philosophical foundations of social work."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Know about the related concepts and associated disciplines of social work;",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO8",
+          "PLO9",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Elucidate the international growth and development of social work profession;",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO7",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate major social problems and social services in Bangladesh;",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Understand the Industrial revolution and its challenges;",
+        "mappedPlos": [
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Know about social work types, methods of social work and social research;",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO8",
+          "PLO9",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Understanding of social philosophy, religions and social work.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Concepts Relevant to Social Work Practice: Social Work, Social Welfare, Social Value, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Climate Justice, Field Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Class Lectures",
+          "PP Presentations",
+          "Content Analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Associated Disciplines and Their Relations with Social Work: Sociology, Psychology, Economics, Political Science, Law, Journalism, Medical and Public Health, Anthropology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson Plans",
+          "Lectures",
+          "Handouts",
+          "Paraphrasing"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "a. International Growth and Development of Social Work: UK and USA. b. Social Welfare Practices and Movements in Undivided India and Bangladesh: Traditional Welfare Activities and Charity, Social Reformers and their Movements. c. Evolution of Social Work Education in the Sub-continent and Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Exhibition of Audio-Visual Recordings",
+          "PP Presentations."
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Social Work Profession: Profession, Occupation, Social Work as a Profession, Values and Professional Code of Ethics of Social Work, NASW.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Seminar Presentation",
+          "Group Discussion."
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Social Problems and Social Services in Bangladesh: Major Social Problems and Intervention of Social Work, Social Work Practice in Govt. Organizations (USS, RSS) and NGOs, Probation and Parole.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Content Analysis",
+          "Visit And Demonstration"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Industrial Revolution (IR): Renaissance, Globalization, Industrialization, Urbanization, Impacts of IR on Society, Facing 4th IR challenges with Communication skill, Analytical Ability, Problem Solving Ability, Digital Literacy and Adaptability; Skills of Social Work, 5th Industrial Revolution and Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Audio-Visual Recordings",
+          "Visit And Demonstration.",
+          "symposium"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Types and Methods of Social Work: Types, Green Social Work, Basic and Auxiliary Methods; Concept, Elements, Principles, Significance of Social Work Methods in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Content Analysis",
+          "Seminar presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Social Research: Research, Research as a Scientific Method, Social Research, Methods, Techniques and Tools of Social Research, Sampling and Its Types, Research Proposal, Importance of Social Research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Handouts",
+          "Reading",
+          "Assignments",
+          "Content Analysis"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Welfare State, Contribution of Major Religions on Social Work and Humanity, Philosophical, Religions and Humanitarian Basis of Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "PP presentations",
+          "Workshop according to pedagogy. etc."
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: NASW Press.",
+      "Friedlander, W.A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Houssian, M.N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka: Bangladesh, Anwari publication.",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: USA, Allyn and Bacon.",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey: USA, Prentice Hall.",
+      "ইসলাম, ড. মো. নুরুল (২০১৪)। সমাজকর্ম পরিচিতি, ঢাকা: বাংলাদেশ, তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, মো. শহিদুল (২০০৮)। সমাজকর্ম, ঢাকা: বাংলাদেশ, গ্রন্থ কুটির।",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি প্লেটো থেকে মার্ক (২য় সংস্করণ), ঢাকা: বাংলাদেশ, আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন, ঢাকা: বাংলাদেশ, জ্ঞানকোষ প্রকাশনী।",
+      "রহমান, হাবিবুর, দাস, তুলসী, ইসলাম, মো. ফখরুল ও ইসলাম, মো. রেজাউল (অনূদিত) (১৯৯৭)। সমাজকর্ম অনুশীলন, ঢাকা: বাংলাদেশ, গতিধারা।"
+    ]
+  },
+  {
+    "id": "political-science-211909",
+    "departmentId": "political-science",
+    "yearId": "1",
+    "code": "211909",
+    "title": "Introduction to Political Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To absorb the basic concepts of political organization and their composition, functions and institutional structures;",
+      "To identify various forms of government and organs of the state;",
+      "To identify and explain the central principles, institutions, procedures, and decision-making processes of the political system;",
+      "To evaluate the basic strengths and weaknesses of the political systems of the Western World;",
+      "To give knowledge about the theoretical and practical role of state, their governmental organs and the relationship among legislatures, executives and judiciaries."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "understand the basic concept of political organizations, relations and functions of institutional structure;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO-2",
+        "text": "think critically why countries choose different mechanisms and institutions for governing and why these choices are important;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO-3",
+        "text": "develop a sound knowledge about the major concepts, and tools of political science and the relationships among organs of the government and their application in different countries.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter: 1",
+        "topic": "Introducing Political Science, Definition, Scope, Nature, State and Society, State and Government, Theories of the Origin of State. Fundamental Concepts: Sovereignty, Law, Liberty, Rights, Nation, Nationalism, and Internationalism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Chapter: 2",
+        "topic": "Constitution: Definition, Necessity, Methods of Establishing Constitution, Characteristics of a Good Constitution, supremacy of the Constitution, amendment process",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Chapter: 3",
+        "topic": "Forms of Government: Democracy and Dictatorship, Parliamentary and Presidential, and Unitary and Federal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Chapter: 4",
+        "topic": "Organs of State: Legislature-Its Importance and Functions, Unicameral and Bi-cameral Legislature, Decline of the Power of the Legislature; Executive Its Importance and Functions, Growing Power of the Executive, Cabinet Dictatorship; Judiciary Its Importance and Functions, Independence of Judiciary, Judicial Review",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Chapter: 5",
+        "topic": "Separation of Powers, Representation: Proportional and Majoritarian Representation, and Consociationalism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Chapter: 6",
+        "topic": "Political party: Origin and development of Political parties, Coalition Politics, Functions of Pressure Groups, Difference between Political Parties and Pressure Groups, Bureaucracy and Pressure Groups",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Chapter: 7",
+        "topic": "Public Opinion: Its Meaning, and Significance State and Civil Society, Governance, Good Governance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ball, A. R., & Peters, B. G. (2000). Modern politics & government. New York, NY: Seven Bridges Press.",
+      "Colomer, J. M. (2003). Political institutions. Oxford, UK: Oxford University Press.",
+      "Islam, M. (2005). Constitutional law of Bangladesh. Dhaka: BILIA.",
+      "Lijphart, A. (1977). Democracy in plural societies: A comparative exploration. New Haven, CT: Yale University Press.",
+      "Lijphart, A. (2008). Thinking about democracy: Power sharing and majority rule in theory and practice. Abingdon, UK: Routledge.",
+      "Laski, H. J. (1967). A grammar of politics (5th ed.). New York, NY: HarperCollins Publishers Ltd.",
+      "March, J. G., & Olsen, J. P. (1989). Rediscovering institutions: The organizational basis of politics. New York, NY: Free Press.",
+      "Wilson, J. Q. (1995). Political organizations. Princeton, NJ: Princeton University Press.",
+      "আহমেদ, এমাজউদ্দীন (১৯৯৪), গণতন্ত্রের ভবিষ্যৎ, বাংলা একাডেমি, ঢাকা।",
+      "নাথ, বিপুল রঞ্জন (১৯৯৭), রাজনৈতিক তত্ত্ব ও সংগঠন, বুক সোসাইটি, ঢাকা।",
+      "ভূইয়া, মোঃ আবদুল ওদুদ (১৯৯৫), রাষ্ট্রীয় সংগঠন, আজিজিয়া বুক ডিপো, ঢাকা।"
+    ]
+  },
+  {
+    "id": "history-219901",
+    "departmentId": "history",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity. By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation. The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities. Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal, Bengal Under Muslim Rulers: Society, Culture, and Religion, Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society, Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757)and the Beginning of British Colonialism, Bengal Renaissance, Reforms in Hindu Society, New Forms in Bengali Literature and Culture, The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "reading",
+          "and assignments"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905), Hindu-Muslim Disagreements, Formation of the All India Muslim League (AIML), Muslim Shahitya Samaj, Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society, Growth of Religion-based Identity, Politics of Hindutva and the Two-Nation Theory, Spread of Communalism in Society, The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures andgroup discussions"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement, Political, Economic, and Cultural Aspects, Growth of Vernacular Nationalism, Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussion"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion, From Ancient Times to the Present, The Role of the Bengali Language in Shaping Identity, The Language Movement of 1952 and Its Long-term Impact on National Consciousness, The Influence of Religion on Bengali Identity, The Impact of Socio-political Movements on Identity Formation, The Liberation War of 1971, Contemporary Debates on Bengali Identity, The Role of Youth in Redefining Identity, The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and thematic assignments"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan, Six (6) Points Movement, Uprising of 1969, The 1970 General Elections, The Non-cooperation Movement and the Declaration of Independence, The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman, The Liberation War of 1971, Genocide and Resistance, The Role of the Mukti Bahini, Post-independence Challenges, Nation-building, Political Instability, Mass Uprisings and Democratic Movements, The Anti-autocracy Movement of the 1980s, The 1990s Movement for Democracy and Afterwards, The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions",
+          "and thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh, Historical Presence, Cultural Practices, Land Rights and Cultural Assimilation, Contributions and Sacrifices, Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture, From Ancient Traditions to Modern Expressions, The Role of Literature, Music, and Art in Shaping Bengali Identity, Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons, The Impact of Globalization on Bengali Culture, The Revival of Traditional Arts, The Role of Youth in Cultural Innovation Urbanization, Environmental Changes, The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "and thematic assignments"
+        ],
+        "clos": [
+          "CLO 1-4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. The University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengali frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "ict-219903",
+    "departmentId": "ict",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work. Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information, Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education, Information Processing Cycle. Classification of Computers, The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices, Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit, Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software, Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures and Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation, Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border, Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border, Layout: Page setup, print",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook), Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes, Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video, hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDOS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software, Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam- Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application, Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML, Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Practical Demos",
+          "Assignments",
+          "Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "ict-219904",
+    "departmentId": "ict",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic; Formatting the slides & using different tools; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Use of email; Access information from the internet, use a search engine; Use of virtual drive for collaboration; Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab",
+          "Hands-on",
+          "Group Work",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "1. Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "2. Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "3. Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

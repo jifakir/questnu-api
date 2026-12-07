@@ -1,0 +1,128 @@
+name: Deploy API
+
+# Builds and tests on GitHub, then copies the finished package to the VM.
+# The VM never compiles or installs anything: it only unpacks and restarts.
+#
+# Repository secrets:   VM_HOST, VM_USER, VM_SSH_KEY, VM_PORT (optional, default 22)
+# Repository variables: API_DIR         folder of the API on the VM, e.g. /home/deploy/questnu-api
+#                       API_PM2_NAME    name of the app in PM2, e.g. questnu-api
+#                       API_HEALTH_URL  optional, e.g. http://127.0.0.1:5050/api
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-api
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm test
+
+      # Swap the full install for runtime packages only, in a plain folder
+      # layout (no symlinks) so it survives being packed and unpacked.
+      - name: Keep runtime packages only
+        run: |
+          rm -rf node_modules
+          pnpm install --prod --frozen-lockfile --config.node-linker=hoisted
+
+      - name: Pack release
+        run: |
+          echo "${GITHUB_SHA}" > RELEASE
+          tar -czf release.tgz dist node_modules data package.json RELEASE
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: api-release
+          path: release.tgz
+          retention-days: 7
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: production
+    env:
+      VM_HOST: ${{ secrets.VM_HOST }}
+      VM_USER: ${{ secrets.VM_USER }}
+      VM_PORT: ${{ secrets.VM_PORT || '22' }}
+      API_DIR: ${{ vars.API_DIR }}
+      API_PM2_NAME: ${{ vars.API_PM2_NAME }}
+      API_HEALTH_URL: ${{ vars.API_HEALTH_URL }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: api-release
+
+      - name: Check settings
+        run: |
+          for name in VM_HOST VM_USER API_DIR API_PM2_NAME; do
+            if [ -z "${!name}" ]; then echo "::error::$name is not set"; exit 1; fi
+          done
+
+      - name: Set up SSH
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "${{ secrets.VM_SSH_KEY }}" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -p "$VM_PORT" "$VM_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+
+      - name: Copy release to the VM
+        run: scp -i ~/.ssh/deploy_key -P "$VM_PORT" release.tgz "$VM_USER@$VM_HOST:/tmp/questnu-api-release.tgz"
+
+      # .env and uploads/ live in API_DIR and are never touched.
+      # The previous build is kept in API_DIR/.previous for a quick roll back.
+      - name: Unpack and restart
+        run: |
+          ssh -i ~/.ssh/deploy_key -p "$VM_PORT" "$VM_USER@$VM_HOST" \
+            "API_DIR='$API_DIR' API_PM2_NAME='$API_PM2_NAME' API_HEALTH_URL='$API_HEALTH_URL' bash -s" <<'REMOTE'
+          set -eo pipefail
+          # SSH commands do not load the login profile, so find node and pm2 ourselves.
+          export NVM_DIR="${NVM_DIR:-$HOME/.nvm}"
+          if [ -s "$NVM_DIR/nvm.sh" ]; then . "$NVM_DIR/nvm.sh"; fi
+          export PATH="$HOME/.local/share/pnpm:$HOME/.npm-global/bin:/usr/local/bin:$PATH"
+          command -v pm2 >/dev/null || { echo "pm2 was not found on the VM" >&2; exit 1; }
+          set -u
+          cd "$API_DIR"
+          rm -rf .incoming && mkdir .incoming
+          tar -xzf /tmp/questnu-api-release.tgz -C .incoming
+          rm -f /tmp/questnu-api-release.tgz
+
+          rm -rf .previous && mkdir .previous
+          for item in dist node_modules data package.json RELEASE; do
+            if [ -e "$item" ]; then mv "$item" .previous/; fi
+            mv ".incoming/$item" .
+          done
+          rmdir .incoming
+
+          # Reload the running app, or start it the first time.
+          if pm2 describe "$API_PM2_NAME" >/dev/null 2>&1; then
+            pm2 reload "$API_PM2_NAME" --update-env
+          else
+            pm2 start dist/src/main.js --name "$API_PM2_NAME" --cwd "$API_DIR"
+          fi
+          pm2 save
+
+          if [ -n "$API_HEALTH_URL" ]; then
+            for try in $(seq 1 20); do
+              code=$(curl -s -o /dev/null -w '%{http_code}' "$API_HEALTH_URL" || true)
+              if [ "$code" != "000" ] && [ "$code" -lt 500 ]; then echo "API answered $code"; exit 0; fi
+              sleep 3
+            done
+            echo "API did not answer at $API_HEALTH_URL" >&2
+            exit 1
+          fi
+          REMOTE

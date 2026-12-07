@@ -1,0 +1,1976 @@
+[
+  {
+    "id": "accounting-8222551",
+    "departmentId": "accounting",
+    "yearId": "2",
+    "code": "8222551",
+    "title": "Intermediate Accounting (In English)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides students with an advanced understanding of financial accounting concepts, principles, and reporting requirements in accordance with the IFRS/IAS framework and the applicable accounting regulatory environment in Bangladesh. It covers the conceptual framework of accounting, financial reporting, cash and receivables, cash flow statements, inventories, property, plant and equipment, intangible assets, leases, accounting policies and errors, and current liabilities and contingencies. Emphasis is placed on the recognition, measurement, presentation, disclosure, and analysis of financial information and the practical application of relevant IASs and IFRSs. The course also develops students' ability to interpret accounting standards and apply them to complex financial reporting situations.",
+    "objectives": [
+      "To develop students' understanding and practical skills in intermediate financial accounting by applying IFRS principles for recognition, measurement, presentation, and disclosure of financial information.",
+      "The course emphasizes conceptual understanding, accounting problem-solving, financial statement preparation, and analysis of complex accounting transactions."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Explain the conceptual framework of accounting, the role of IFRS Foundation, IASB, FRC, ICAB, ICMAB, GAAP, and the principles governing financial reporting and standard-setting processes.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Apply IFRS principles for recognition, measurement, presentation, and disclosure of financial statement elements.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Analyze accounting treatments related to cash, cash equivalents, bank reconciliation, receivables, notes receivable, valuation, and derecognition of financial assets.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Prepare and interpret cash flow statements and evaluate operating, investing, and financing activities according to IAS 7 requirements.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5",
+          "PLO-7",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Apply appropriate accounting methods for inventories, including inventory measurement, cost flow assumptions, valuation adjustments, and impairment considerations under IAS 2.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Analyze accounting issues related to property, plant and equipment and intangible assets, including acquisition, depreciation/amortization, impairment, revaluation, disposal, and relevant IFRS requirements.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-7",
+        "text": "Analyze accounting policy changes, changes in accounting estimates, correction of errors, current liabilities, provisions, contingent liabilities, and contingent assets according to IAS 8 and IAS 37.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO-8",
+        "text": "Solve complex accounting problems and communicate financial reporting decisions effectively through case analysis, presentations, assignments, and collaborative learning activities.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5",
+          "PLO-9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "An Overview of Conceptual Framework of Financial Reporting: The IFRS Foundation; the IASB; Setting of IFRS; Standard Setting Process in Bangladesh; the Financial Reporting Council (FRC); the ICAB; ICMAB; GAAP; IASB vs FASB. IASB Conceptual Framework: Introduction; Objective of General-Purpose Financial Reporting; Assumptions and Principles; Qualitative Characteristics of Useful Financial Information; Financial Statements and the Reporting Entity; Elements of Financial Statements; Aggregation and Disaggregation; Recognition and Derecognition; Measurement; Presentation and Disclosure; Concepts of Capital and Capital Maintenance. IFRS-18.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Cash and Receivables: Nature of Cash; Reporting of Cash: Cash Equivalents, Restricted Cash, Bank Overdrafts; Cash Control; Differences in Amount between Cash Book and Bank Statement; Bank Reconciliation; Nature and Classifications of Receivables; Recognition of Accounts Receivable Using Gross and Net Method; Valuation of Accounts Receivable Using Direct Write-off and Allowance Method; Recognition of Notes Receivable Issued and Not Issued at Face Value with Interest-Bearing and Not-Interest-Bearing Notes; Valuation of Notes Receivable; Derecognition and Transfer of Receivables: Sale of Receivables with and without Guarantee and Secured Borrowing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Cash Flow Statement: Purpose of Cash Flow Statement; Types of Cash Flows: Operating activities, investing activities and Financing activities; Preparation of Cash Flow Statement: Indirect methods; Analysis of Cash Flow Statement; IAS-7.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-4",
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Accounting for Inventories: Definition and Classification of Inventories; Goods and Costs Included in Inventory; Cost Flow Assumptions: Specific Identification, Average-Cost, and First-In, First-Out (FIFO); Effect of Inventory Errors; Lower-of-Cost-or-Net Realizable Value (LCNRV); Methods of Applying LCNRV; Use of an Allowance; Recovery of Inventory Loss; The Gross Profit Method of Estimating Inventory; Retail Inventory Method; IAS 2.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-5",
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Accounting for Property, Plant and Equipment (PPE): Nature and Characteristics of Property, Plant, and Equipment (PPE); Acquisition of PPE; Self-Constructed Assets; Interest Costs During Construction; Qualifying Assets; Valuation of Property, Plant, and Equipment; Exchanges of Non-Monetary Assets; Costs Subsequent to Acquisition; Disposition of Property, Plant, and Equipment; Depreciation; Impairments; Depletion; Revaluations; Non-Current Assets Held for Sale and Discontinued Operations; IAS 16, IAS 23, IAS 36 and IFRS 5.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-6",
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Accounting for Intangible Assets: Nature and Characteristics of Intangible Assets; Valuation of Purchased and Internally Created Intangibles; Amortization of Intangibles; Types of Intangible Assets; Impairment of Limited-Life Intangibles; Reversal of Impairment Loss; Impairment of Goodwill; Research and Development Costs; Accounting for R&D Activities; Costs Similar to R&D Costs; IAS 38, IAS 36.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-6",
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Accounting Policies, Changes and Errors: Accounting Changes; Changes in Accounting Policy; Retrospective Accounting Change Approach; Changes in Accounting Estimates; Prospective Reporting; Accounting Errors; Error Analysis; Non-Counterbalancing Errors; Counterbalancing Errors; IAS 8.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-7",
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Current Liabilities and Contingencies: Types of Current Liabilities; Different Contingencies - Loss Contingencies, Gain Contingencies; Presentation of Current Liabilities and Contingencies; IAS 37 Provisions, Contingent Liabilities and Contingent Assets.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-7",
+          "CLO-8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Kieso, D. E., Weygandt, J. J. Warfield, T. D. (2020). Intermediate Accounting, IFRS Edition (4th edition), John Wiley & Sons, Inc.",
+      "Picker, R., Leo, K., Radford, J., Alfredson, K., Pactor, P. and Wise, V. Australian Accounting Standards, John Wiley & Sons Australia, Ltd."
+    ]
+  },
+  {
+    "id": "accounting-8222553",
+    "departmentId": "accounting",
+    "yearId": "2",
+    "code": "8222553",
+    "title": "Fundamentals of Taxation",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the fundamental principles of public finance and taxation, with particular emphasis on the income tax system of Bangladesh. It covers tax concepts, classification, tax burden and incidence, public revenue and expenditure, and the economic effects of taxation. The course also focuses on the Income Tax Act, 2023, including income computation, exemptions and deductions, tax payment, returns, assessments, and tax administration. Students develop the ability to apply tax rules to practical situations and understand the role of taxation in economic development and public finance management in Bangladesh.",
+    "objectives": [
+      "To give ideas about concepts and principles of public finance and taxation;",
+      "To give concepts about budget, revenue, and expenditure and basic concepts of taxation;",
+      "To focus on issues that relate to the computation of income tax for individuals and partnerships."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Explain the fundamental principles of public finance, taxation, tax systems, tax burden, tax incidence, public revenue, and public expenditure.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Analyze the effects of taxation and tax incidence on production, resource allocation, economic growth, and economic stabilization.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-3",
+          "PLO-5",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Explain the legal, institutional, and administrative framework of income taxation in Bangladesh, including taxpayer classification, residential status, assessment authorities, and dispute resolution.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Apply the provisions of the Income Tax Act, 2023 to compute taxable income and tax liability under different heads of income.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-3",
+          "PLO-5",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Apply relevant provisions relating to exemptions, deductions, allowances, rebates, tax holidays, TDS, advance income tax, returns, and assessment procedures to practical taxation problems.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-3",
+          "PLO-5",
+          "PLO-6",
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Analyze and evaluate practical tax assessment and compliance issues involving individuals and partnership firms and assess the contribution of taxation to economic development in Bangladesh.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-5",
+          "PLO-6",
+          "PLO-7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Part-A: 1",
+        "topic": "Introduction: Definition of Public Finance; Difference between Public Finance and Private Finance; Public Finance and the Economic Systems; the Principles of Maximum Advantage and its Limitations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Part-A: 2",
+        "topic": "Classification and Choice of Taxes: Single and Multiple Tax Systems; Proportional and Progressive Taxes; Direct and Indirect Taxes; VAT and other Taxes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Case Study"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Part-A: 3",
+        "topic": "Tax Burden: Approaches in Allocating Tax Burden: The Expediency Approach, the Socio-Political Approach; the Benefit Received Approach, Cost of Service Approach, the Ability-to-Pay Approach; Limitations and Usefulness of the Approaches.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Part-A: 4",
+        "topic": "Impact and Incidence of Taxes: Impact; Incidence; Effect and Burden of Taxes; Theories of Shifting Tax Incidence; Imposition of a Specific Tax; Deficit Financing as a Hidden Tax.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Illustrative Examples"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Part-A: 5",
+        "topic": "Effects of Taxes: Effects of Tax on Production and Growth; Effect on Supply of Resources; Effect on Economic Stabilization.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Part-A: 6",
+        "topic": "Public Finance Management: Revenue- Revenue Receipts and Capital Receipts; Tax Revenue and Non-tax Revenue; Tax-Base; Principles of Taxation; Characteristics of a Good Tax System. Expenditure- Theories of Public Expenditure; Kinds of Public Expenditure; Canons of Expenditure; Effects of Public Expenditure.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Part-B: 1",
+        "topic": "Introduction to Bangladesh Income Tax: Bangladesh Tax Structure; Sources of Tax Laws and Practice (Legislation, Case law, NBR Publication); Scope of Bangladesh Income Tax; Structure of Income Tax Laws (Income Tax Ordinance & Rules); Objectives and Importance of Income Tax: Role of Income Tax in Economic Development of Bangladesh; Statutory Definitions and Important Concepts relating to Income Tax; Concept of Income; Capital or Revenue; Tax and Income Tax; Different Rates of Income Tax for Different Assessees; Some Significant Issues of Income Tax (Assessment Year vs. Income Year; Different Classes of Assessees; Residential Status of an Assessee; Taxation Implication of Resident or Non-resident).",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Case-based Discussion"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Part-B: 2",
+        "topic": "Administration and Tribunal (Income Tax Act-2023, Part-2 & 3): Income Tax Authorities; Administrative (NBR at Top & Other officials) and Judicial (Appellate Tribunal & Other Appellate Authorities); Appointment, Subordination, Power and Functions; Alternative Dispute Resolution (ADR).",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Part-B: 3",
+        "topic": "Computation of Income under Different Heads (Income Tax Act-2023, Part- V): Computation of Income under Statutory Heads (Section, 30): Income from employment; Income from rent; Income from agriculture; Income from business; Capital gains; Income from financial assets; Income from other sources.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem Solving",
+          "Numerical Practice",
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Part-B: 4",
+        "topic": "Exemptions, Allowances, and Tax Holidays (under the Income Tax Act, 2023): The concept of tax exemption, Section 2(26); exempt income provisions under Section 44 and the First Schedule; treatment of employment-related allowances and benefits under Sections 32 and 33; allowable business deductions and depreciation provisions under Sections 55-58; tax rebate and investment incentives under Sections 78-79; and tax holiday provisions for eligible entities under Sections 76-77; compliance requirements, approval procedures, and withdrawal of tax benefits under relevant provisions including Sections 81-85.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Case Study"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Part-B: 5",
+        "topic": "Payment of Tax before Assessment: Tax Deduction at Source (TDS); Advance Income Tax (AIT) and Tax Payment on the Basis of Return; TDS vs. Collection of Tax at Sources; Incomes subject to TDS and Formalities and Consequences; TDS as Final Discharge of Tax Liability; Requirement and Procedures of AIT and Consequence on Failure to Pay AIT.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Part-B: 6",
+        "topic": "Return of Income and Statements: Requirement to File Return of Income; Form of Return of Income; Due Date of Submission of Return of Income; Documents to be Submitted along with the Return of Income; Return of Withholding Tax; Obligation to Furnish Annual Information Return; Certificate in Place of Return; Filling of Revised Return; Statement of Assets and Liabilities and Life Style; Production of Accounts and other Documents.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Practical Exercise Demonstration (Return Form Filling)"
+        ],
+        "clos": [
+          "CLO-5",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Part-B: 7",
+        "topic": "Assessments: Definition of Assessment; Provisional Assessment; Assessment on Correct Return; Universal Self-Assessment & Audit thereafter; Spot Assessment; Assessment after Hearing; Assessment on the Basis of Report of a Chartered Accountant; Best Judgment Assessment; Presumptive Tax Assessment on Owners of Road and Water Transports; Various Specialized Assessments; Income Escaping Assessment; Limitation for Assessment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Case Study"
+        ],
+        "clos": [
+          "CLO-5",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Part-B: 8",
+        "topic": "Assessment of Individuals: Definition of Individual; Computation of Total Income of an Individual Assessee; Procedure of Assessment: Assessment Order and Tax Clearance Certificate; Procedure of e-return submission.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical/Numerical Problem Solving",
+          "Live/Simulated Demonstration of e-Return Filing"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-5",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Part-B: 9",
+        "topic": "Assessment of Partnership Firms: Computation of Total Income of a Firm; Procedure of Assessment (Firm vs. Partners); Computation of Partners' Share in the Firm's Income; Liability of a Firm for Unrecoverable Tax due from Partners; Assessment of Firm in Special Cases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Income Tax Act, 2023. National Board of Revenue, Government of the People's Republic of Bangladesh.",
+      "MCC (2026). Summary of Taxation Rules in Bangladesh, Metropolitan Chamber of Commerce and Industry, Dhaka.",
+      "আয়কর পরিপত্র, ২০২৬-২০২৭। জাতীয় রাজস্ব বোর্ড কর নীতি উইং, গণপ্রজাতন্ত্রী বাংলাদেশ সরকার।"
+    ]
+  },
+  {
+    "id": "accounting-8222555",
+    "departmentId": "accounting",
+    "yearId": "2",
+    "code": "8222555",
+    "title": "Business Laws and Ethics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Business Laws and Ethics introduces students to the legal and ethical environment within which business organizations operate in Bangladesh. The course develops an understanding of major business laws governing contracts, sale of goods, negotiable instruments, arbitration, labor relations, environmental protection, banking, financial institutions, insurance, intellectual property, and securities regulation. It also examines the rights, duties, liabilities, and responsibilities of individuals and business organizations under relevant laws.",
+    "objectives": [
+      "To familiarize students with the structure of the Bangladeshi legal system and the statutes most relevant to business operations.",
+      "To develop the ability to apply legal principles to real business scenarios.",
+      "To build critical awareness of contemporary ethical issues- digital privacy, AI, fintech in the Bangladeshi and global context.",
+      "To cultivate professional judgment, written analysis, and oral advocacy skills through case-based and problem-based learning."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Explain the legal environment of business and the role of law in regulating business activities, protecting stakeholders, and guiding business decisions.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Apply the principles of contract, sale of goods, negotiable instruments, arbitration, labour, environmental, banking, financial institution, insurance, and intellectual property laws to business situations.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-5",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Analyze legal provisions in relation to regulatory requirements and their implications for business organizations.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-5",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Analyze business-related legal cases and identify the rights, duties, obligations, liabilities, and remedies of relevant parties.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Evaluate business decisions using ethical theories and principles, including utilitarianism, rights and duties, justice, fairness, and moral reasoning.",
+        "mappedPlos": [
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Develop legally compliant and ethically responsible solutions to contemporary business problems involving digital technology, data privacy, AI, fintech, MFS, platform work, leadership, and organizational compliance.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-5",
+          "PLO-6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Legal Environment Overview: Meaning of Legal Environment, Rational for Understanding Legal Environment, The Demand for Legislation, The Demand for Consumer Protection, Law Influencing Business Decision, Law against Deceptive Practice, The Purpose of Laws, Design to Prevent Fraudulent, Deception Nature of State Influence, Resorts for Maintaining Legal Framework.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "The Contract Act, 1872: Definition of contract-Essentials of contract-Communication, acceptance and revocation of proposals, Contracts; voidable contracts and void agreements-Consignment contracts-Contracts which must be performed-Time and place of performance-Contracts which need not be performed-Breach of contract-Indemnity and guarantee-Bailment-Bailment of pledges-Agency, appointment and authority of agents, sub-agents, revocation of authority, agent's duty to the principal, principal's duty to the agent.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Case Discussion"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-4",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "The Sale of Goods Act, 1930: Formation of the contract; Effects of the contract; Performance of the contract; Rights of unpaid seller against the goods; Suits for breach of the contract.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Case Study (Legal Cases)"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "The Negotiable Instruments Act, 1881: Promissory Notes, Bills of Exchange and Cheques; Negotiations; Payment and Interest; Discharge from Liability on Notes, Bills and Cheques; Notice of Dishonour; Special Provisions Relating to Cheques; Special Provisions Relating to Bills of Exchange; Penalties in Case of Dishonour of Certain Cheques for Insufficiency of Funds in the Accounts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "The Arbitration Act, 2001: Arbitration Agreement; Subject Matter of Arbitration; Different Methods of Arbitration; Arbitration Tribunal; Arbitral Proceedings; Arbitral Award; Appeals.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Case Study"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "The Bangladesh Labor Act, 2006: Important Statutory Definitions: Factory, Worker, Employer, Commercial Establishment, Industrial Establishment; Summary of major provisions on Employment and Conditions of Services, Employment of Adolescent, Provisions of Health, Hygiene, Safety and Welfare Measures, Working hours and leave, Trade Union and Industrial relations, Dispute resolution, Workers' Participation Companies' Profits.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Intellectual property law in Bangladesh: Patents and Designs Act 1911; Trademarks Act 2009- Registration procedures and duration, Effects of registration, Use of trademark; Copyright Act, 2023.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Ethics in Business: Ethical issues in business, utilitarianism, rights and duties, justice and fairness, moral, alternative subjectivism; Digital ethics- data privacy, the Cyber Security surveillance, and platform accountability. Artificial intelligence and algorithmic ethics in business. Fintech and mobile-financial-services (MFS) ethics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Beatty, J. F., Samuelson, S. S., & Abril, P. S. (2023). Introduction to business law (7th ed.). Cengage Learning.",
+      "Arbitration Act, 2001",
+      "Bankruptcy Act, 1997",
+      "Bangladesh Labor Act, 2006",
+      "The Bangladesh Environment Conservation Act, 1995",
+      "Contract Act, 1872",
+      "Financial Institutions Act, 1993",
+      "Negotiable Instruments Act, 1881",
+      "Patents and Designs Act, 1911",
+      "Sale of Goods Act, 1930",
+      "Securities and Exchange Commission Ordinance, 1969",
+      "Securities and Exchange Rules, 1987",
+      "Trade Marks Act, 2009"
+    ]
+  },
+  {
+    "id": "accounting-8222557",
+    "departmentId": "accounting",
+    "yearId": "2",
+    "code": "8222557",
+    "title": "Business Mathematics (In English)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Business Mathematics is a core course that examines the basic business mathematical concepts. This foundational course is designed to equip BBA in Accounting students with the essential mathematical concepts and analytical tools required for effective decision-making in the business world. The curriculum bridges the gap between abstract mathematical theory and practical business application, covering a wide range of topics including number systems, indices, logarithms, set theory, linear and quadratic equations, coordinate geometry, permutations and combinations, mathematics of finance, and matrix algebra. Emphasis is placed on developing problem-solving skills, logical reasoning, and the ability to formulate and interpret mathematical models for real-world business scenarios such as cost analysis, profit optimization, financial planning, and resource allocation. By integrating theoretical knowledge with practical business applications, this course prepares students to handle quantitative challenges in their subsequent accounting and finance coursework and future professional careers.",
+    "objectives": [
+      "The purpose of this course is to provide students with basic mathematic skills useful in solving real-life business problems.",
+      "The course involves concept understanding, problems formulation and solution, quantifying and graphing application in the areas of business mathematics.",
+      "Specifically, students are to use a teamwork approach, applying mathematical tools to obtain quantitative information that is relevant to business decisions.",
+      "Hence, the primary objective of Business Mathematics is to prepare students for subsequent work in Business College and for their future careers in business."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Remember and understand the fundamental concepts of real numbers, indices, logarithms, sets, sequences, series, and functions as they form the foundational language of business mathematics.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-3",
+          "PLO-4",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Apply the principles of indices, logarithms, and set theory to simplify complex mathematical expressions and solve practical business problems related to operations and data categorization.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Solve linear, quadratic, and simultaneous equations, as well as linear inequalities, to determine optimal solutions and analyze decision-making scenarios in a business context.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Analyze the nature of roots of quadratic equations, the relationship between roots and coefficients, and formulate new quadratic equations from given roots for predictive business modeling.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Apply the principles of coordinate geometry to compute distances, midpoints, areas, and solve for various equations of straight lines, including cost equations, to model and interpret linear business relationships.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Differentiate between permutations and combinations and apply their fundamental principles to calculate the number of possible arrangements and selections in business scenarios such as resource allocation and scheduling.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-4",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO-7",
+        "text": "Analyze and evaluate various business and financial problems by applying mathematical concepts of simple interest, compound interest, annuities, depreciation, amortization, and sinking funds to calculate present and future values.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO-8",
+        "text": "Apply matrix algebra and determinant principles, including the inverse of a matrix and Cramer's Rule, to solve systems of linear equations, thereby addressing complex business problems that involve multiple interrelated variables.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO-9",
+        "text": "Create and formulate mathematical models from real-world business data, integrating concepts from algebra, finance, and geometry to propose effective and well-reasoned business solutions.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Number System: Introduction, Real Number Systems, Absolute Value of a Number, Special Properties of Zero. Fractions, Complex and Imaginary Number, Sequence and Series, Sigma Notation, Principles of Mathematical Indication, Sum of Natural Number, Relations and Functions, Business Application.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & In-Class Activity"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Indices and Logarithms: Introduction, Index and Base of a Number, Law of Indices, Meaning of a Positive and Fractional Indices, Operation with Power Functions. Logarithm, Anti-Logarithm, Laws of Logarithms, Common Logarithm, Natural Logarithm, Characteristics and Mantissa.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Problem-Solving Sessions"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Theory of Sets: Definition of a Set, Methods of Describing a Set, Types of Sets, Operation on Sets, Venn Diagram, De-Morgan's Laws, Cartesian Product of Two Sets, Business Applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Case-Based Discussion"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Linear and Quadratic Equations: Linear Equations: Equation and Identity, Linear Equations, Degree of an Equation, Solution of an Equation, Linear Simultaneous Equations with Two Variables, Linear Inequalities, Business Applications. Quadratic Equations: Nature of the roots of a Quadratic Equation, Relationship between Roots and Coefficients of a Quadratic Equation, Formation of Quadratic Equation with Given Roots. Business Application.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Lab Session"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "The Straight Lines: Abscissa and Ordinate of a Point, Rectangular Coordinates, Distance Between Two Points, Coordinates of Mid-Point, Division or Section Formula, Centroid of a Triangle, Area of a Triangle, Polar Coordinates, Relation between Polar and Cartesian Coordinates of a Point, Straight Line and Standard from of Its Equations, General Equation of a Straight Line, Intersection of Two Straight Lines, Condition for Concurrent of the Three Straight Lines, Angle between Two Straight Lines, Equation of a straight line passing through two points, Cost equation, Business Applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Practical Session & Scenario-Based Learning"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Permutations and Combinations: Fundamental Principles of Permutations, Permutations of Things which are and are not All Different, Circular Permutations. Combinations, Relations, Relation between Permutation and Combination, Business Applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Case Study"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Mathematics of Finance: Interest, Simple Interest, Compound Interest, Nominal and Effective Rates of Interest, Continuous Compounding, Discounting, Depreciation, Annuity, Derivation of Different Types of Annuities, Amortization and Sinking Funds, Business Applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Lab activities"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Matrices and Determinants: Definition of a Matrix, Types of Matrices, Algebra of Matrices, Inverse of a Square Matrix, Solving System of Linear Equations by Matrix Method, Determinants of a Square Matrix, Cramer's Rule to Solve System of Linear Equations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Application Workshop"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-8",
+          "CLO-9"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Gordon D. Prichett & John C. Saber (1994). Mathematics with Application in Management and Economics (7th Edit), Irwin, USA",
+      "Islam, R. I. & Gani, M. S. (2017). Business Mathematics, 5th edition, CBO Publication.",
+      "Sanchetti, D. C. and V. K. Kapoor (1982). Business Mathematics (Latest Edt.), S. Chand and company Ltd."
+    ]
+  },
+  {
+    "id": "accounting-8222559",
+    "departmentId": "accounting",
+    "yearId": "2",
+    "code": "8222559",
+    "title": "Business Communication (In English)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Business Communication is a core course for BBA accounting students that examines business communication skills. This comprehensive course is designed to equip BBA students with the essential communication skills required for success in the modern business environment. The curriculum covers the entire spectrum of business communication, from foundational theories and models to practical applications in written, oral, and digital formats. Students will explore the communication process, various media and methods, principles of effective messaging (Seven C's), and strategies for overcoming communication barriers. The course places strong emphasis on practical skill development, including drafting professional letters, memoranda, and reports; planning and conducting effective meetings; and leveraging technology for enhanced communication. By integrating theoretical knowledge with hands-on practice, this course prepares students to communicate confidently, clearly, and professionally in diverse business situations, thereby contributing to organizational effectiveness and career success.",
+    "objectives": [
+      "The principal objective of this course is to convey the fundamental knowledge of business communication to students.",
+      "To understand different aspects/mechanism of communication.",
+      "To understand its scope and importance in business, and the role of communication and communication principles.",
+      "To know what the most common barriers to successful business communication are and how they can be overcome.",
+      "To learn the effective ways of communication and methods of communication.",
+      "To develop the student's capability of writing English competently, accurately and appropriately in variety of managerial communication scenarios.",
+      "To apply communication skills as a foundation for personal development as well as achieve better result and attain organizational goal through effective communication."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Understand the fundamental concepts, process, models, scope, and importance of business communication in organizational contexts.",
+        "mappedPlos": [
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Classify and differentiate between various types, methods, and media of communication, including formal/informal channels, grapevine, oral/written communication, and non-verbal cues.",
+        "mappedPlos": [
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Apply the principles of effective communication (Seven C's) to compose clear, concise, and professional business messages for diverse audiences and purposes.",
+        "mappedPlos": [
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Analyze communication barriers, including those prevalent in Bangladesh, and evaluate strategies to overcome them for improved organizational effectiveness.",
+        "mappedPlos": [
+          "PLO-7",
+          "PLO-9"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Apply appropriate communication technologies (e.g., email, video conferencing, instant messaging) and digital tools (e.g., Google Workplace) to enhance business communication efficiency.",
+        "mappedPlos": [
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Create various types of business correspondence including application letters, resumes, inquiry letters, complaint letters, order letters, collection letters, and resignation letters following standard professional formats.",
+        "mappedPlos": [
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO-7",
+        "text": "Develop and write effective memoranda and business reports by applying the systematic steps of report writing, including information gathering, interpretation, and presentation.",
+        "mappedPlos": [
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO-8",
+        "text": "Design and prepare professional business reports incorporating appropriate visuals (tables, diagrams, charts) and applying APA style documentation for citations and references.",
+        "mappedPlos": [
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO-9",
+        "text": "Plan, conduct, and follow up on effective business meetings by preparing agendas, recording minutes, and demonstrating strategies for productive group interactions.",
+        "mappedPlos": [
+          "PLO-7",
+          "PLO-9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Communication: Definition of Communication, Scope, process, steps, functions, importance and models of communication.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Visual Learning"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Classification & Methods of Communication: Horizontal and Vertical Communication, upward and downward communication, Formal and informal communication, mass communication, Grapevine: How the grapevine operates, importance & limitations of grapevine, how to use the grapevine effectively, barriers to communication, communication problems in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Brainstorming Session"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Media of communication: Oral communication, purpose, Merits & limitation, written communication, Aerial communication, visual and audio-visual communication, two-way and one way communication, Gesture, Nods, Body language, Face to face conversation, Interviews, Meeting, Telephonic conversation, limitations, Dos and Donts in oral communication.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Demonstration"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Principles of Effective Communication: The seven c's of Effective communication, Completeness, Conciseness, Consideration, Concreteness, Clarity, Courtesy, Correctness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Workshop"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Effective meeting: Preparation, Conduction, strategy and follow-up Agenda Minutes-Effective versus Ineffective groups.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Group Activity"
+        ],
+        "clos": [
+          "CLO-9"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Technology and Business Communication: Role, Effects and Advantages of Technology in Business Communication e.g. Email, Text Messaging, Instant Messaging and Modern Techniques Like, Video Conferencing, Social Networking. Strategic Importance of E-Communication, Google workplace.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Practical Lab Session"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Communication through letters: Application and resumes, Cover letter, employment letter, interviews and joining, Resignation letter, Inquiry letter, Reply to Inquiry letter, order letter, complaint letter, Collection letter, claim letter, regret and apology letter.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Workshop"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Communication through memorandum and Reports: Types of reports, purpose, Determining the factors, Gathering the information needed, Interpreting the findings, Writing the report, scope and preparation of reports, pattern of report, forms of shorter report and the longer report, The long analytical report, memorandum-meaning, functions, Importance, uses, procedures of writing memorandum.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Case Study"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Report Writing: Identify the Types of Reports, Define the Basic Format of a Report, Identify the Steps of Report Writing, Write a Report Meeting the Format Requirements, Determine the Process of Writing a Report, Importance of Including Visuals such as Tables, Diagrams and Charts in Writing Report, Apply Citation Rules (APA Style Documentation) in Reports.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture & Individual"
+        ],
+        "clos": [
+          "CLO-7",
+          "CLO-8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Batty, R., & Kay, F. G. (1987). Business Communication Systems and Application. Wiley.",
+      "Bovee, C. L., & Thill, J. V. (2016). Business Communication Today. Pearson Education.",
+      "Lesikar, R. V., Flatley, M. E., Rentz, K., & Pande, N. (2009). Business Communication. Tata McGraw Hill.",
+      "Murphy, H. (2008). Effective Business Communication. Tata McGraw Hill Education Private Limited."
+    ]
+  },
+  {
+    "id": "accounting-8222561",
+    "departmentId": "accounting",
+    "yearId": "2",
+    "code": "8222561",
+    "title": "Macroeconomics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Macroeconomics is a core business course that examines the behavior and performance of the economy as a whole. The course focuses on national income determination, inflation, unemployment, monetary and fiscal policies, economic growth, international trade, and exchange rate systems. It enables students to understand how macroeconomic forces influence business decisions, public policy, and overall economic development in both domestic and global contexts.",
+    "objectives": [
+      "Develop an understanding of macroeconomic concepts, theories, and national income accounting.",
+      "Analyze the determinants of aggregate output, employment, inflation, and economic growth.",
+      "Evaluate the roles of monetary and fiscal policies in stabilizing the economy.",
+      "Examine international trade, exchange rates, and global economic issues affecting business.",
+      "Apply macroeconomic concepts to contemporary economic challenges and business decision-making."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Explain the fundamental concepts, theories, and indicators of macroeconomics.",
+        "mappedPlos": [
+          "PLO-5",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Analyze national income, unemployment, inflation, and business cycle fluctuations using macroeconomic models.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Evaluate the effectiveness of fiscal and monetary policies in achieving macroeconomic stability.",
+        "mappedPlos": [
+          "PLO-3",
+          "PLO-5",
+          "PLO-6"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Assess international macroeconomic issues, including trade, exchange rates, and balance of payments.",
+        "mappedPlos": [
+          "PLO-5"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Recommend appropriate macroeconomic policy responses to contemporary economic challenges.",
+        "mappedPlos": [
+          "PLO-5",
+          "PLO-7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Macroeconomics: Nature and scope of macroeconomics, key macroeconomic variables, circular flow of income, economic systems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "National Income Accounting: GDP, GNP, NNP, national income measurement, income and expenditure approaches, limitations of national income accounting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Aggregate Demand and Aggregate Supply: Aggregate demand, aggregate supply, equilibrium output, multiplier effect, business cycles.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Consumption, Saving and Investment: Consumption function, saving function, investment function, Keynesian equilibrium.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Inflation and Unemployment: Types and causes of inflation, unemployment, Phillips Curve, inflation-unemployment trade-off.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reading & Discussion"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Fiscal Policy: Government expenditure, taxation, budget deficits, public debt, fiscal policy objectives and effectiveness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Analysis"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Monetary Policy: Central bank functions, monetary policy tools, inflation targeting, monetary policy transmission mechanism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group Work"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "International Trade and Balance of Payments: Comparative advantage, trade policies, balance of payments, exchange rate systems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Economic Growth and Development: Sources of economic growth, productivity, human capital, sustainable economic development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Research Paper Review"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Macroeconomic Issues in Developing Economies: Poverty, income inequality, unemployment, inflation, economic reforms, Bangladesh economy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Contemporary Macroeconomic Issues: Globalization, financial crises, digital economy, climate change, COVID-19 economic impacts, sustainable macroeconomic policies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study"
+        ],
+        "clos": [
+          "CLO-5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Dewett, K. K. (2010). Modern Economic Theory. New Delhi.",
+      "Lovewell, M. (2023). Understanding Economics (9th ed.). McGraw Hill Ryerson.",
+      "Samuelson, P., & Nordhaus, W. (2009). Economics (19th ed.). McGraw-Hill Book Company."
+    ]
+  },
+  {
+    "id": "accounting-8222564",
+    "departmentId": "accounting",
+    "yearId": "2",
+    "code": "8222564",
+    "title": "Viva-voce (Accounting)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-Voce is a comprehensive oral examination designed to evaluate students' overall academic achievement, accounting knowledge, communication skills, analytical ability, and professional readiness acquired during the BBA (Honors) in Accounting program. This course provides students an opportunity to demonstrate their understanding of fundamental accounting concepts, financial reporting, taxation, business communication, mathematics, legal and ethical issues, and other business-related areas covered throughout the academic year. The examination also assesses students' ability to explain accounting principles, interpret financial information, solve accounting-related problems, apply professional judgment, and communicate ideas effectively in academic and professional environments.",
+    "objectives": [
+      "Evaluate students' understanding of fundamental concepts and principles of Accounting and related business disciplines.",
+      "Assess students' ability to explain accounting procedures, financial reporting practices, taxation concepts, and business-related issues.",
+      "Examine students' analytical ability in interpreting financial information and solving accounting problems.",
+      "Develop students' oral communication skills, confidence, and professional presentation ability.",
+      "Evaluate students' awareness of ethical practices, legal compliance, and professional responsibilities in accounting.",
+      "Prepare students for higher education, professional accounting practice, and future career opportunities in accounting and business fields."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Demonstrate fundamental knowledge of accounting principles, financial reporting, taxation, and business concepts.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-3"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Explain and analyze accounting procedures, financial information, and business-related problems.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply accounting knowledge and problem-solving skills to practical business situations.",
+        "mappedPlos": [
+          "PLO-2",
+          "PLO-3"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Communicate accounting ideas, solutions, and professional opinions effectively through oral presentation.",
+        "mappedPlos": [
+          "PLO-9"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Demonstrate ethical awareness, professional responsibility, and readiness for accounting-related careers.",
+        "mappedPlos": [
+          "PLO-8"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Show preparedness for higher studies, professional development, and lifelong learning in accounting and business fields.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "accounting-8221171",
+    "departmentId": "accounting",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "accounting-8226601",
+    "departmentId": "accounting",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "accounting-8226602",
+    "departmentId": "accounting",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

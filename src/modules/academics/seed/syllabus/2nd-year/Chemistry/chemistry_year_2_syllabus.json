@@ -1,0 +1,2247 @@
+[
+  {
+    "id": "chemistry-8222851",
+    "departmentId": "chemistry",
+    "yearId": "2",
+    "code": "8222851",
+    "title": "Physical Chemistry-II",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To design the course for the students to impart and improve fundamental knowledge and as a support to understand the fundamental physical chemistry-II topics.",
+      "To develop and extend student's knowledge on thermodynamics, second and third law of thermodynamics Carnot cycle, Gibb's-Helmholtz equation, thermodynamic derivation of colligative properties electrochemistry, electrolytes, conductance, electrochemical cells and cell potentials, rate of reactions and catalysis."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental knowledge about the thermodynamics and its different equations, electrochemistry, different cells, rate of reactions and catalysis.",
+        "mappedPlos": [
+          "A1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Discuss the transformation of energy, and the laws governing the conversion of thermal energy into mechanical, electrical, or other forms of energy.",
+        "mappedPlos": [
+          "B2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply the second and third law of thermodynamics to thermochemistry, the study of energy changes in chemical reactions, enthalpy, entropy, and Gibbs free energy, thermodynamical concepts on chemical equilibrium.",
+        "mappedPlos": [
+          "A2",
+          "C2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Demonstrate the conduction with different theories. Application of thermodynamic principle, electrochemical cells and cell potentials.",
+        "mappedPlos": [
+          "A1",
+          "B2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate the conditions of the spontaneity of chemical reactions and physical processes.",
+        "mappedPlos": [
+          "C2"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Demonstrate the conditions of the spontaneity of chemical reactions and physical processes.",
+        "mappedPlos": [
+          "B2",
+          "C1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Assess how to apply concepts of catalysis on chemical equilibrium and its importance.",
+        "mappedPlos": [
+          "A1",
+          "C1",
+          "D1"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1. Chemical Thermodynamics (Weeks 1-6)",
+        "topic": "Second law of thermodynamics, spontaneous changes: Carnot cycle, entropy and entropy changes in various system, absolute entropy, Clausius-Clapeyron equation; Gibb's free energy and work function, Gibb's- Helmholtz equation; Nernst's heat theorem, third law of thermodynamics; Maxwell's relations; Vant-Hoff equation; chemical potential and fugacity, partial molar quantities, Gibb's-Duhem equation, thermodynamic derivation of colligative properties.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2. Applications of Thermodynamic Principles (Weeks 7-9)",
+        "topic": "Energy conversion in chemistry, efficiencies of power plants, fuels and combustion, ignition, flash point. Exergonic and endergonic reaction, Coupling reaction, thermodynamics of ATP, Ellingham diagram.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3. Theories of Electrolytes (Weeks 10-12)",
+        "topic": "Electrolyte, electrolysis and Faraday's laws, Debye-Hückel limiting law, Debye-Hückel-Onsagar equation: limitations and applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4. Conductance (Weeks 13-15)",
+        "topic": "Specific conductance, molar conductance, conductometric titration; ionic mobility, ion transport number and its determination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5. Electrochemical Cells and Cell Potentials (Weeks 16-23)",
+        "topic": "Cells: electrolytic and Galvanic cells; half cells; different types of electrodes and half cells, half-cell reactions & cell reactions, standard hydrogen electrode, electrode potentials, Nernst's equation, measurement of emf of a cell, relation between emf and free energy changes, equilibrium constant, standard Weston cadmium cell, dry cell, alkaline cell, lithium-ion cell, fuel cell. Applications of electrochemistry in Chloro-alkali industries and electrometallurgy, electrochemical treatment of industrial effluents.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6. Rates of Chemical reaction (Weeks 24-26)",
+        "topic": "Rate of reaction, rate constant, order and molecularity of reaction, concentration vs time curves, rate equation, zero, first, second, third-order reaction, factors affecting the rate of a reaction, elementary reaction, pseudo first-order reaction.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7. A brief treatment of Catalyst (Weeks 27-28)",
+        "topic": "Definition of catalysis and types of catalysts, Homogeneous and heterogeneous catalyst, and their theories, Enzyme catalysis, acid-base catalysis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Atkins, P. (2024). Physical chemistry. W. H. Freeman and Company New York.",
+      "Bahl, A., Bahl, B. S., & Tuli, G. D. (2022). Essentials of physical chemistry (28th ed.). Published by S. Chand, India.",
+      "Chang, R. (2008). General Chemistry: The Essential Concepts. McGraw-Hill.",
+      "Ebbing, D. (2009). General Chemistry. Publisher Brooks/Cole Cengage Learning.",
+      "Haque & Nawab. (2009). Principles of Physical Chemistry. Published by Brothers' Publication 3/5, Rafine Plaza Mirpur Road, Dhaka-1205.",
+      "হোসেন, এম. এম., ও রহিম, এ. (২০১৬), রাসায়নিক গতিবিদ্যা ও আলোক রসায়ন, পাঞ্জেরী পাবলিকেশন্স লিমিটেড।",
+      "রেজা, এ. এফ. জি. এম., আলম, এফ, আর, ও রায়, বি. কে. (২০২৬), ভৌত রসায়ন [Physical chemistry: 2nd year], জাতীয় বিশ্ববিদ্যালয়, গাজীপুর।",
+      "পাল, এস. সি., ও চক্রবর্তী, পি. কে. (১৯৮৮), স্নাতক ভৌত রসায়ন (দ্বাদশ সংস্করণ), বাংলাদেশ বুক করপোরেশন।"
+    ]
+  },
+  {
+    "id": "chemistry-8222853",
+    "departmentId": "chemistry",
+    "yearId": "2",
+    "code": "8222853",
+    "title": "Organic Chemistry",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To design the course for the students to impart and improve fundamental knowledge and aspects related to organic acid base, polynuclear aromatic hydrocarbons, naphthalene, anthracene, phenanthrene, Aliphatic and aromatic, heterocyclic compounds-furan, pyrrole, thiophene and pyridine.",
+      "To develop and extend student's knowledge on other organic compounds such as Nitro and Nitroso Compounds, Dye, Organo-Sulphur and Organo-Phosphorus Compounds, Bifunctional Compounds."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the chemistry of organic acids and bases and their strengths.",
+        "mappedPlos": [
+          "A1",
+          "B1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Draw and name the different functional groups; such as aldehydes, ketones, carboxylic acids, esters, amino-, nitro-compounds, organo-Sulphur and Organo-Phosphorus, heterocyclic organic compounds.",
+        "mappedPlos": [
+          "A2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the physical properties of organic compounds with different functional groups.",
+        "mappedPlos": [
+          "C2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare the different classes of organic compounds containing one or more functional groups.",
+        "mappedPlos": [
+          "D1"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Describe the reactivity and mechanism of different organic compounds containing different functional groups.",
+        "mappedPlos": [
+          "A1",
+          "B1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Synthesize the important compounds from different classes of organic materials, aspirin, paracetamol, azo dyes.",
+        "mappedPlos": [
+          "A1",
+          "A3",
+          "B1"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Explain the basic color theory in nature and compare color of dyes and apply the basic skills in the preparation of the dyes.",
+        "mappedPlos": [
+          "A2",
+          "B2"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Describe the preparations and reaction mechanism, polynuclear aromatic hydrocarbons, heterocyclic compounds.",
+        "mappedPlos": [
+          "A3",
+          "D2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1. Organic Acids and Bases (Weeks 1-2)",
+        "topic": "Organic acids and bases and their strength, inductive, mesomeric, structural, steric and solvent effects affecting the acidity and basicity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2. Carbonyl Compounds (Weeks 3-5)",
+        "topic": "Structure and Orbital picture of carbonyl group. General methods of preparation and reactions of aliphatic and aromatic aldehydes and ketones; nucleophilic addition reaction of carbonyl compounds.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "3. Carboxylic Acids (Weeks 6-9)",
+        "topic": "Structure and orbital picture; acidity, resonance effect and inductive effect on acidity, general methods of preparation and reactions of aliphatic and aromatic carboxylic acids. Preparation of carboxylic acid derivatives and their relative activity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "4. Amino compounds (Weeks 10-13)",
+        "topic": "Aliphatic and aromatic amines; preparation and reaction of amines, Hofmann degradation reaction, separation of amines, preparation and reactions of diazonium salt; organic dyes, coupling reaction.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5. Nitro and Nitroso Compounds (Weeks 14-15)",
+        "topic": "Synthesis, reactivity and reactions of aliphatic and aromatic nitro and nitroso compounds.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "6. Organo-Sulphur and Organo-Phosphorus Compounds (Weeks 16-19)",
+        "topic": "Structure, shape, synthesis, physical and chemical properties of thiols, alkyl-, dialkyl-, alkylaryl phosphines and sulphides, phosphonium salts. Organic Compounds containing C-N bond: Structure, synthesis, properties of nitriles, thiocyanates, ureas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7. Bifunctional Compounds (Weeks 20-21)",
+        "topic": "Chemical properties of α,β-unsaturated carbonyl compounds, hydroxy ketones, 1, 2- and 1, 3- diketones, keto-enol tautomerism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8. Polynuclear Aromatic Hydrocarbons (Weeks 22-24)",
+        "topic": "Structure and orbital picture; general methods of preparation and reactions of naphthalene, anthracene, phenanthrene.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "9. Heterocyclic organic chemistry (Weeks 25-28)",
+        "topic": "Classification, aromatic character, chemistry and structure of heterocyclic compounds; furan, pyrrole, thiophene and pyridine, applications of heterocyclic compounds.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bahl, B. S., & Bahl, A. (2024). Text- Book of Organic Chemistry. S. Chand & Company Ltd Ram Nagar, New Delhi-110055.",
+      "Finar, I. L. (1973). Organic Chemistry, Vol. I. Pearson Education India.",
+      "Griffin, R. W. (2024). Modern Organic Chemistry. McGraw Hill.",
+      "Morrison, R.T. and Boyd, R. N. (1992). Organic Chemistry. Benjamin-Cummings Pub Co.",
+      "Solomons, T. W. G. (2008). Fundamental of Organic Chemistry. Wiley.",
+      "পাল, এস. সি., ও চক্রবর্তী, পি. কে. (১৯৮৮), স্নাতক জৈব রসায়ন (দ্বাদশ সংস্করণ) [Degree organic chemistry]. বাংলাদেশ বুক করপোরেশন।",
+      "রেজা, এ. এফ. জি. এম., আলম, এফ. আর. ও রায়, বি. কে. (২০২৬), জৈব রসায়ন [Organic chemistry: 2nd year]. জাতীয় বিশ্ববিদ্যালয়, গাজীপুর।"
+    ]
+  },
+  {
+    "id": "chemistry-8222855",
+    "departmentId": "chemistry",
+    "yearId": "2",
+    "code": "8222855",
+    "title": "Chemistry of the Representative Elements & Its applications",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To design the course for the students to impart and improve fundamental knowledge and aspects related to hydrogen, ortho and para hydrogen molecules, alkali metals alkaline earth metals, boron Family.",
+      "To develop and extend student's knowledge on carbon and its congeners, nitrogen Family, chalcogens, halogens, inert Gases and Group-12 elements."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Assimilate the physical and chemical behavior of hydrogen and hydrides.",
+        "mappedPlos": [
+          "A1",
+          "B1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Describe the biological importance of group I and II elements.",
+        "mappedPlos": [
+          "A2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Recapitulate the physical and chemical properties of the boron and carbon.",
+        "mappedPlos": [
+          "A1",
+          "B1",
+          "C2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain the inter-halogen compound and the pseudo halogen compounds.",
+        "mappedPlos": [
+          "A1",
+          "B1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze the physical and chemical behavior of titanium, vanadium, copper, zinc, molybdenum, cobalt, nickel and iron.",
+        "mappedPlos": [
+          "A2",
+          "C3"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Describe the chemistry of group 15, 16, 17 and 18.",
+        "mappedPlos": [
+          "A2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1. Hydrogen (Weeks 1-2)",
+        "topic": "Resemblance with alkali metals and with halogens, various forms of hydrogen (nascent hydrogen, atomic hydrogen, and ortho and para hydrogen), manufacture of hydrogen, hydrogen as a fuel and water gas. Isotopes of hydrogen, binary hydrides and their classification. Dihydrogen complex.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2. The Group-1 Elements (Weeks 3-5)",
+        "topic": "Position in the periodic table, General characteristics e.g., ionization energies, cation size, reduction properties, flame coloration etc, chemical characteristics, Solubility of group I salts; hydration and lattice energies, anomalous behavior of Li, diagonal relationship of Li with Mg. Extraction and important compounds of Li, Na and K. Organolithium compounds. Applications of alkali metals.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3. The Group-2 Elements (Weeks 6-8)",
+        "topic": "Position in the periodic table, comparative properties, ionization energies, cation sizes, reducing character nature, flame coloration, hydration energy, lattice energy, solubility and thermal stability of alkaline earth metal compounds; anomalous behavior of Be, diagonal relationship between Be and Al, Extraction and important compounds of Be, Mg and Ca, Hardness of water, biological role of magnesium and calcium ions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4. The Group-13 Elements (Weeks 9-11)",
+        "topic": "Periodic position, general properties and allotropy of boron, Anomalous behavior of Boron, extraction of B and Al, electron deficient compounds. Chemistry of boron hydrides, boron nitrides, borax and boric acid, borazine and its similarity and dissimilarity with benzene, Lewis's acid, character of BX3 compounds. Important compounds of aluminum.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5. The Group-14 Elements (Weeks 12-14)",
+        "topic": "Periodic position and general properties, structure and allotropy of the elements, catenation, structure of graphite and diamond, carbides, oxides of carbon and carbonic acid, physiological aspects of CO, multiple bonding in carbon and silicon, silicates, classification of silicates, structure of silicates, lead and its toxicity, carbon dating.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6. The Group-15 Elements (Weeks 15-17)",
+        "topic": "General properties, anomalous nature of nitrogen, nitrogen fixation, nitrogen hydrides, NH3 as a nonaqueous solvent, hydroxylamine, azides, oxides and oxo-acids of nitrogen, allotropes of phosphorus, oxides and oxo-acids of phosphorus, phosphagens and cyclophosphagens, arsenic as a water pollutant.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7. The Group-16 Elements (Weeks 18-20)",
+        "topic": "General properties, anomalous nature of oxygen, allotropes of oxygen, uses of oxygen, ozone - its production and importance in atmosphere, Ionic and covalent oxides, peroxides and superoxides, occurrence and allotropes of sulfur, oxides and oxo-acids of sulfur, acid rain and SO2.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "8. The Group-17 Elements (Weeks 21-23)",
+        "topic": "Occurrence, comparative properties, colors and physical states of di-halogens, trends in bond dissociation energies, electrolytic production of F2 and Cl2 and their uses, hydrogen halides, bridging halides, interhalogen compounds.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "9. The Group-18 Elements (Weeks 24-25)",
+        "topic": "Occurrence, isolation, chemistry and uses, xenon compounds: fluorides, oxides and oxo acids and their structures, complexes of xenon, clathrate compounds of noble gases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "10. The Group-12 Elements (Weeks 26-28)",
+        "topic": "Zinc (Zn), cadmium (Cd), mercury (Hg): General properties, occurrence, extraction, and uses, Oxidation state, divalent and monovalent compounds with their applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Cotton, F. A., Wilkinson, G., & Gaus, P. L. (1995). Basic Inorganic Chemistry. John Wiley & Sons.",
+      "Ebbing, D. D. (2021). General Chemistry. Houghton Mifflin Co.",
+      "Madan, R. D. (2024). Modern Inorganic Chemistry. S. Chand & Company Ltd. New- Delhi.",
+      "Silberberg, M. & Amateis, P. (2017). Chemistry - The Molecular Nature of Matter and Change. McGraw-Hill Education.",
+      "রেজা, এ. এফ. জি. এম., আলম, এফ, আর, ও রায়, বি. কে. (২০২৬), অজৈব রসায়ন [Inorganic chemistry: 2nd year]. জাতীয় বিশ্ববিদ্যালয়, গাজীপুর।",
+      "কুণ্ডু, কে. (১৯৯৮), অজৈব রসায়ন, গ্লোব লাইব্রেরী (প্রাঃ) লি."
+    ]
+  },
+  {
+    "id": "chemistry-8222856",
+    "departmentId": "chemistry",
+    "yearId": "2",
+    "code": "8222856",
+    "title": "Quantitative Inorganic Analysis (Practical)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": 12,
+    "orientation": "Practical",
+    "description": null,
+    "objectives": [
+      "To design the course for the students to learn the data significant and collection, perform titrimetric analysis such as precipitation titration, neutralization titration, complexometric titration and gravimetric analysis volumetric and mixture analysis."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Apply and demonstrate the standard data handling techniques related to chemistry, and use of working curve, blank solution and curve fitting.",
+        "mappedPlos": [
+          "A1",
+          "B1",
+          "C1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Demonstrate the principle of volumetric analysis and classification methods, preparation of different types solutions.",
+        "mappedPlos": [
+          "B1",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Assess different types of neutralization titrations, redox titration, iodometric titrations, precipitation titration and complexometric titration.",
+        "mappedPlos": [
+          "A4",
+          "C2",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze the principle and utilize the application of gravimetric methods.",
+        "mappedPlos": [
+          "A4",
+          "B1",
+          "C3",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Utilize the titration techniques to separate and estimate the concentration of different metal in solution.",
+        "mappedPlos": [
+          "A4",
+          "C3",
+          "D2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1. Data Collection and Processing (Weeks 1-2)",
+        "topic": "Introduction to analytical balance, volumetric glassware's, reagents and standard solutions, calibration of weights and glassware's, uncertainty in measurements, accuracy and precision, standard deviation, systematic error, random error, rounding off, significant figures, primary and secondary standard substances. Gaussian curve drawing and analysis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2. Volumetric Analysis (Weeks 3-4)",
+        "topic": "The principle of volumetric analysis, preparation of standard solutions, other solutions, classifications of methods in volumetric analysis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "2(a). Neutralization Method (Weeks 5-7)",
+        "topic": "Standardization of sodium hydroxide solution using oxalic acid solution as a primary standard titrant, standardization of hydrochloric acid using standard sodium hydroxide solution, determination of acetic acid content in vinegar, determination of carbonate in washing soda.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "2(b). Oxidation-Reduction Method (Weeks 8-11)",
+        "topic": "Standardization of potassium permanganate solution using standard oxalic acid solution, determination of Fe(II) using standard permanganate solution, determination of Fe(II) using potassium dichromate solution as primary standard titrant, determination of Fe(II) and Fe(III) in a Fe(II)-Fe(III) mixture.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "2(c). Iodometric Method (Weeks 12-15)",
+        "topic": "Iodometry and Iodimetry; Standardization of sodium thiosulphate solution using dichromate solution, iodometric determination of copper (II).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "2(d). Precipitation Method (Weeks 16-18)",
+        "topic": "Preparation of standard silver nitrate solution, standardization of ammonium or potassium thiocyanate solution, determination of chloride by Volhard's method.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "2(e). Complexometric Method (Weeks 19-21)",
+        "topic": "Preparation of standard EDTA solution, complexometric determination of copper using Fast sulphon Black as indicator, zinc using Eriochrome Black T as indicator, nickel using mixture as indicator, determination of hardness of water.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "3. Gravimetric Analysis (Weeks 22-24)",
+        "topic": "Determination of calcium as oxalate, aluminum as 8-hydroxyquinolate, sulfate as barium sulfate.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "4. Analysis of Mixtures (Weeks 25-28)",
+        "topic": "Separation and quantitative determination of copper (II) and nickel (II), copper (II) and zinc (II) from the respective binary mixtures using suitable methods.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students must follow laboratory safety regulations, proper handling of volumetric glassware and analytical balance.",
+        "Lab reports and laboratory class notebooks must be maintained continuously and presented during examination."
+      ],
+      "exam": {
+        "format": "Exam Duration: 12 Hours (Each day 6 Hours). Formative Assessment (20%): Attendance 5%, Lab report writing 5%, Viva-voce 10%. Summative Assessment (80%): 4 short questions (2.5 marks each = 10 marks), 2 experiments out of 4 (35 marks each = 70 marks).",
+        "experimentMarks": 70,
+        "vivaMarks": 10,
+        "total": 100
+      }
+    },
+    "books": [
+      "Braun, D. R. (2024). Introduction to Chemical Analysis. McGraw Hill International.",
+      "Vogel, A. I. (2017). A Text-Book of Macro and Semimicro Qualitative Inorganic Analysis. Longmans, Green and Co. Ltd.",
+      "Vogel, A. I. (2017 Reprint). A Text-Book of Quantitative Inorganic Analysis. Longmans, Green and Co. Ltd.",
+      "Vogel, A. I. (2017 Reprint). A Text-Book of Qualitative Inorganic Analysis. Longmans, Green and Co. Ltd.",
+      "সিংহ হাজারী, এস. কে., ও নাগ, এইচ. (২০২৪), ব্যবহারিক রসায়ন [Practical chemistry] (নতুন সংস্করণ), হাসান বুক হাউস।",
+      "রেজা, এ. এফ. জি. এম., আলম, এফ. আর. ও রায়, বি. কে. (২০২৬), ব্যবহারিক রসায়ন [Practical chemistry: 2nd year], জাতীয় বিশ্ববিদ্যালয়, গাজীপুর।"
+    ]
+  },
+  {
+    "id": "chemistry-8222858",
+    "departmentId": "chemistry",
+    "yearId": "2",
+    "code": "8222858",
+    "title": "Viva-Voce (Chemistry)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-Voce is a comprehensive oral examination designed to evaluate students' overall academic achievement, fundamental chemical knowledge, laboratory skills, communication abilities, and professional readiness acquired during the second-year B.Sc. (Honours) Chemistry program. Conducted after the completion of written and practical examinations, this course provides students with an opportunity to demonstrate their understanding of Physical Chemistry, Organic Chemistry, Representative Elements, and Quantitative Inorganic Analysis. The examination assesses students' ability to explain chemical principles, discuss reaction mechanisms, interpret experimental data, apply analytical techniques, and communicate scientific concepts effectively in academic and professional settings.",
+    "objectives": [
+      "Evaluate students' knowledge of major branches of chemistry, including physical chemistry, organic chemistry, inorganic chemistry, and quantitative analysis.",
+      "Assess students' ability to explain fundamental concepts, theories, chemical structures, and laboratory methodologies.",
+      "Develop effective oral communication, presentation skills, and scientific confidence among students.",
+      "Evaluate students' analytical thinking and problem-solving capabilities when responding to chemical inquiries.",
+      "Assess students' understanding of laboratory safety, data handling, environmental considerations, and practical applications of chemistry.",
+      "Prepare students for advanced studies, research, industrial careers, and professional opportunities related to chemistry and allied fields."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Demonstrate comprehensive knowledge of core chemical disciplines, including thermodynamics, organic reaction mechanisms, representative elements, and quantitative analysis.",
+        "mappedPlos": [
+          "A1",
+          "A2",
+          "C1",
+          "C2"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Explain and analyze important chemical concepts, equations, functional groups, and laboratory procedures.",
+        "mappedPlos": [
+          "A1",
+          "A2",
+          "A3",
+          "C1",
+          "C2"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Communicate scientific ideas and experimental results effectively and confidently through oral presentations.",
+        "mappedPlos": [
+          "B1",
+          "B2",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze and respond critically to questions related to chemical calculations, titration methods, data collection, and error analysis.",
+        "mappedPlos": [
+          "A2",
+          "A3",
+          "C1",
+          "C2",
+          "C3"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Demonstrate a professional attitude, safety awareness, ethical values, and academic responsibility regarding chemical handling and environmental safety.",
+        "mappedPlos": [
+          "A1",
+          "A2",
+          "B2",
+          "C2",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Show readiness for higher education, research, laboratory careers, and professional development in chemical sciences.",
+        "mappedPlos": [
+          "A1",
+          "A2",
+          "A3",
+          "B2",
+          "C1",
+          "D1",
+          "D2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": [
+      "হোসেন, এম. এম., ও রহিম, এ. (২০১৬), রাসায়নিক গতিবিদ্যা ও আলোক রসায়ন, পাঞ্জেরী পাবলিকেশন্স লিমিটেড।",
+      "রেজা, এ. এফ. জি. এম., আলম, এফ. আর. ও রায়, বি. কে. (২০২৬), ভৌত রসায়ন [Physical chemistry: 2nd year], জাতীয় বিশ্ববিদ্যালয়, গাজীপুর।",
+      "পাল, এস. সি., ও চক্রবর্তী, পি. কে. (১৯৮৮), স্নাতক ভৌত রসায়ন (দ্বাদশ সংস্করণ), বাংলাদেশ বুক করপোরেশন।",
+      "রেজা, এ. এফ. জি. এম., আলম, এফ. আর. ও রায়, বি. কে. (২০২৬), জৈব রসায়ন [Organic chemistry: 2nd year]. জাতীয় বিশ্ববিদ্যালয়, গাজীপুর।",
+      "পাল, এস. সি., ও চক্রবর্তী, পি. কে. (১৯৮৮) স্নাতক জৈব রসায়ন (দ্বাদশ সংস্করণ) [Degree organic chemistry]. বাংলাদেশ বুক করপোরেশন।",
+      "রেজা, এ. এফ. জি. এম., আলম, এফ. আর ও রায়, বি. কে. (২০২৬), অজৈব রসায়ন [Inorganic chemistry: 2nd year]. জাতীয় বিশ্ববিদ্যালয়, গাজীপুর।",
+      "কুণ্ডু, কে. (১৯৯৮), অজৈব রসায়ন, গ্লোব লাইব্রেরী (প্রাঃ) লি.",
+      "সিংহ হাজারী, এস. কে., ও নাগ, এইচ. (২০২৪). ব্যবহারিক রসায়ন [Practical chemistry] (নতুন সংস্করণ), হাসান বুক হাউস।",
+      "রেজা, এ. এফ. জি. এম., আলম, এফ, আর. ও রায়, বি. কে. (২০২৬). ব্যবহারিক রসায়ন [Practical chemistry: 2nd year]. জাতীয় বিশ্ববিদ্যালয়, গাজীপুর।"
+    ]
+  },
+  {
+    "id": "chemistry-8223757",
+    "departmentId": "chemistry",
+    "yearId": "2",
+    "code": "8223757",
+    "title": "Calculus II and Ordinary Differential Equations",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the fundamental concepts of multivariable calculus and ordinary differential equations. It develops students' analytical and problem-solving skills through the study of vector-valued functions, functions of several variables, multiple integrals, and ordinary differential equations. The course emphasizes the application of calculus and differential equations to mathematical modelling and problems arising in science, engineering, and related disciplines.",
+    "objectives": [
+      "develop a sound understanding of multivariable calculus and ordinary differential equations.",
+      "develop analytical and problem-solving skills for vector functions, partial differentiation, multiple integration, and differential equations.",
+      "enable students to apply calculus and differential equation techniques to mathematical models and problems in science, engineering, and related disciplines."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain and analyze vector-valued functions of a single variable, including limits, derivatives, integrals, and geometric properties such as tangent lines and arc length.",
+        "mappedPlos": [
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Determine the curvature and radius of curvature, and identify properties of space curves using Cartesian and parametric equations.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Compute limits, partial derivatives, and differentials of functions of several variables, and apply optimization techniques including Lagrange multipliers.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate double and triple integrals over different regions and coordinate systems to compute areas, volumes, and other applications.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Classify ordinary differential equations and interpret their solutions using direction fields and basic existence and uniqueness concepts.",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply appropriate methods to solve first-order differential equations, including separable, linear, exact, homogeneous, Bernoulli, Riccati, and Clairaut's forms.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Solve higher-order linear differential equations, both homogeneous and non-homogeneous, using linear operators, reduction of order, and constant coefficient methods.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Vector-valued functions of a single variable: Limits. Derivatives and integrals. Tangent lines to graphs of such functions. Arc length from the vector viewpoint. Arc length parametrization.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Whiteboard Teaching",
+          "Worked Examples"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-6",
+        "topic": "Curvature of space curves: Definition. Curves of zero curvature. Curves of constant non-zero curvature. Cartesian equations and parametric equations. Radius of curvature. Centre of curvature.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Worked Examples",
+          "Tutorial Problem Solving"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 7-11",
+        "topic": "Functions of several variables: Limits and continuity. Partial derivatives. Differentiability, linearization, and differentials. The chain rule. Partial derivatives with constrained variables. Extreme values and saddle points of functions of several variables. Lagrange multipliers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Whiteboard Teaching",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 12-15",
+        "topic": "Multiple Integration: Double integrals and iterated integrals. Double integrals over nonrectangular regions. Double integrals in polar coordinates. Area by double integrals. Triple integrals and iterated integrals: Volume as a triple integral.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Worked Examples",
+          "Tutorial Problem Solving"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 16-18",
+        "topic": "Ordinary differential equations and their solutions: Classification of differential equations. Solutions. Implicit solutions. Singular solutions. Initial value problems. Boundary value problems. Basic existence and uniqueness theorems (statement and illustration only). Direction fields. Phase plane.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Whiteboard Teaching",
+          "Interactive Discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 19-23",
+        "topic": "Solution of first-order differential equations: Separable equations. Linear equations. Exact equations. Special integrating factors. Substitutions and transformations. Homogeneous equations. Bernoulli equation. Riccati equation. First-order higher degree equation solvable for x, y, and p. Clairaut's equation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Worked Examples",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 24-28",
+        "topic": "Solution of higher-order linear equations: Linear differential operators. Basic theory of linear differential equations. Solution space of homogeneous linear equations. Fundamental solutions of homogeneous solutions. Reduction of orders, Homogeneous linear equations with constant coefficients. Non-homogeneous equation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Worked Examples",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anton, H. (1995). Calculus (5th ed.). Wiley.",
+      "Ayres, F., & Ayres, J. R. (1999). Theory and problems of differential equations (Schaum's Outline Series). McGraw-Hill.",
+      "Braun, M. (1983). An introduction to differential equations and their applications. Springer-Verlag.",
+      "Gill, D. (1986). Introduction to differential equations. McGraw-Hill.",
+      "Ross, S. L. (1984). Differential equations. John Wiley & Sons.",
+      "Zill, D. G. (2009). A first course in differential equations with applications. Brooks/Cole, Cengage Learning."
+    ]
+  },
+  {
+    "id": "chemistry-8223758",
+    "departmentId": "chemistry",
+    "yearId": "2",
+    "code": "8223758",
+    "title": "Math Lab (Mathematica)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 42,
+    "examDuration": 2,
+    "orientation": "Practical",
+    "description": "This course introduces students to the use of Mathematica, a powerful Computer Algebra System (CAS), for solving mathematical problems. Students will perform symbolic, numerical, and graphical computations. Emphasis is placed on applying these skills to topics from first-year mathematics courses.",
+    "objectives": [
+      "To familiarize students with Mathematica software.",
+      "To teach students how to use Mathematica for symbolic and numerical calculations, data analysis, visualization, and problem-solving in mathematics and scientific research.",
+      "To enhance students' proficiency in utilizing Mathematica to improve their understanding and problem-solving abilities in various mathematical domains."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate fundamental skills in operating the Mathematica software interface and executing basic commands.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Apply Mathematica for symbolic and numerical computation, including operations with expressions, equations, and matrices.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply Mathematica to compute and verify derivatives, integrals, limits, and series solutions for problems drawn from Calculus and related mathematical courses.",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Create 2D and 3D graphical representations of mathematical functions and data using Mathematica's visualization tools.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Solve problems from first and second-year allied math courses (e.g., Foundations of Mathematics, Calculus I, Calculus II, and Ordinary Differential Equations) using Mathematica's built-in functions and packages.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO9",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Utilize Mathematica to explore mathematical patterns, test conjectures, and support experimental mathematics.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Integrate Mathematica into scientific or mathematical reporting, presentations, and research-oriented tasks.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO8",
+          "PLO9",
+          "PLO11"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Problem-solving using Mathematica",
+        "topic": "Problem-solving using the Computer Algebra System (CAS) Mathematica: Running the package. Numerical computation. Algebraic computation. Mathematical functions. Derivatives and integrals. Limits and series. Lists and matrices. Graphics. Standard packages. Solving problems in Foundations of Mathematics, Calculus I, Calculus II, and Ordinary Differential Equations that students studied in the first and second years.",
+        "hours": 42,
+        "teachingStrategies": [
+          "Lab-based Lectures",
+          "Class Tests",
+          "Lab Tasks"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5",
+          "CLO6",
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Instructors will assign at least 15 lab tasks.",
+        "Students must maintain a lab notebook."
+      ],
+      "exam": {
+        "format": "Final Exam: 2 hours, 30 marks (Three questions out of five). Continuous Assessment: Class Test (10 marks, 1 hour), Lab Performance & Notebook (5 marks), Class attendance (5 marks). Total = 50 marks.",
+        "experimentMarks": 30,
+        "vivaMarks": 0,
+        "total": 50
+      }
+    },
+    "books": [
+      "Don, E. (2009). Schaum's outline of Mathematica and the Wolfram language (2nd ed.). McGraw-Hill Education.",
+      "Mangano, S. (2009). Mathematica cookbook: Building blocks for science, engineering, finance, music, and more. O'Reilly Media.",
+      "Wolfram Research, Inc. (2024). Mathematica (Student Edition) [Software]. Wolfram Research."
+    ]
+  },
+  {
+    "id": "chemistry-8222757",
+    "departmentId": "chemistry",
+    "yearId": "2",
+    "code": "8222757",
+    "title": "Physics-III (Electricity and Modern Physics)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course develops fundamental knowledge of electricity, magnetism, electronics, electromagnetism, special relativity, quantum physics, atomic physics and nuclear physics. Students learn to apply physical principles to solve theoretical and practical problems, analyze electromagnetic phenomena, explain quantum behavior of matter, and understand nuclear processes and their applications.",
+    "objectives": [
+      "Develop a sound understanding of electricity and modern physics.",
+      "Explain the phenomenon laws of electricity and modern physics.",
+      "Apply knowledge of electricity, magnetism and modern physics to analyze theory of relativity and quantum concept of physical phenomenon.",
+      "Understand the physical principles underlying modern technologies.",
+      "Solve practical problems involving circuits, nuclear physics and real-life applications of modern physics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Explain the concepts of electrostatics, electric fields, electric potential, capacitance and dielectric materials using appropriate physical laws.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Analyze DC and AC electric circuits, electromagnetic induction and magnetic phenomena using mathematical techniques and circuit laws.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Apply the principles of electronics, semiconductors and transistor circuits in explaining the operation of electronic devices.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Interpret the principles of special relativity and quantum mechanics in explaining microscopic physical phenomena.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Explain atomic structure, nuclear properties, radioactivity, nuclear reactions and their technological applications.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Solve numerical and analytical problems involving electricity, magnetism, relativity, quantum physics and nuclear physics using appropriate mathematical and computational methods.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Electrostatic Field: Electric field. Electric field due to point charge, dipole and continuous charge distribution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Problem-solving sessions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-4",
+        "topic": "Electrostatic potential: Electric potential and potential energy, Relation between electric field and potential, Van de Graaff generator.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 5",
+        "topic": "Flux of electrostatic field: Electric flux, Gauss's law, Solid angle, Applications of Gauss's law.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Problem-solving sessions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 6",
+        "topic": "Capacitor and Dielectrics: Capacitors, Parallel plate and cylindrical capacitors, Dielectrics, Energy stored in electric field.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Problem-solving sessions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Electric Current (D.C): Current and current density. Resistance, Resistivity and conductivity, Atomic view of resistivity, Energy transfer in an electric circuit, Kirchhoff's laws and their applications. Potentiometer. Meter bridge and Post office box.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Problem-solving sessions"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 9-10",
+        "topic": "Magnetic Properties of matter: Magnetic dipole, Gauss's Law for magnetism, Paramagnetism, Diamagnetism and ferromagnetism, Nuclear magnetism, Energy in a magnetic field, Hysteresis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Problem-solving sessions"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 10-13",
+        "topic": "The Magnetic field and Electromagnetic induction: Motion of a charge in magnetic field. Magnetic force on a current, Torque on a current loop, the Hall effect, Circulating charges. Thomson's experiment, Ampere's law, B near a long wire, Ampere's circuital law, B due to a solenoid, the Biot-Savart law and its applications. Time-varying magnetic fields, Energy density in a magnetic field.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Problem-solving sessions"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 14-16",
+        "topic": "Alternating Currents: Alternating current, Concept of r.m.s and average values of current and voltage, Resistive circuit, CR, LR and LCR circuits in series and parallel, Resonance, Phase and Power, transformer.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Problem-solving sessions"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 17-18",
+        "topic": "Electronics: Vacuum diodes and triodes, p-type, n-type semiconductors, p-n junctions, Transistors, Transistor biasing, Transistor amplifiers, Transmitters and Receivers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Problem-solving sessions"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 19-21",
+        "topic": "Special Theory of Relativity: Inertial frame, Galilean transformation, Michelson-Morley experiment, Postulates of special theory of relativity, Lorentz transformation equations space contraction, Time dilation, Relativity of mass, Mass and energy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Problem-solving sessions"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-23",
+        "topic": "Light and Quantum Physics: Planck's radiation formula, Photoelectric effect, Einstein's Photon theory, The Compton effect, The hydrogen atom and The correspondence principle.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Problem-solving sessions",
+          "Group discussions"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 24-25",
+        "topic": "Waves and particles: Matter waves, atomic structure and standing waves, Mechanics, Uncertainty principle.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussions"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 26",
+        "topic": "The atomic nucleus: The nuclear force, Nuclear radius, Stable nuclei, The binding energy of stable nuclei mass defect and Packing fraction.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussions"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 27-28",
+        "topic": "Radioactivity: Meaning of radioactivity, Unstable nuclei, Exponential decay law, Half-life, Mean life and units of radioactivity, Basic ideas of nuclear reactor, Nuclear fission and Nuclear fusion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Problem-solving sessions"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Beiser, A. (2003). Concepts of Modern Physics (6th ed.). McGraw-Hill Higher Education.",
+      "Goldstein, H., Poole, C. P., & Safko, J. L. (2002). Classical mechanics (3rd ed.). Addison-Wesley.",
+      "Halliday, D., Resnick, R., & Walker, J. (2018). Fundamentals of physics (11th ed.). Wiley.",
+      "Marion, J. B., & Thornton, S. T. (2003). Classical dynamics of particles and systems (5th ed.). Brooks/Cole.",
+      "Purcell, E. M., & Morin, D. J. (2013). Electricity and magnetism (3rd ed.). Cambridge University Press.",
+      "Reitz, J. R., Milford, F. J., & Christy, R. W. (2008). Foundations of electromagnetic theory (4th ed.). Pearson.",
+      "Tarrant, G. T. P. (1949). Electricity, Magnetism and Modern Physics. Dent, UK.",
+      "Taylor, J. R. (2005). Classical mechanics. University Science Books."
+    ]
+  },
+  {
+    "id": "chemistry-8222758",
+    "departmentId": "chemistry",
+    "yearId": "2",
+    "code": "8222758",
+    "title": "Physics-IV (Physics Practical)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 42,
+    "examDuration": 6,
+    "orientation": "Practical",
+    "description": "This laboratory course is designed to provide students with practical knowledge and experimental skills in mechanics, thermal physics, electricity, magnetism, and optics. The course enables students to verify fundamental physical laws experimentally, acquire competence in handling laboratory instruments, analyze experimental data using graphical and statistical methods, estimate experimental errors, and prepare scientific laboratory reports. The laboratory activities strengthen the theoretical concepts learned in Physics courses and develop professional laboratory practices.",
+    "objectives": [
+      "Develop proficiency in handling standard laboratory instruments used in mechanics, thermal physics, electricity, magnetism, and optics.",
+      "Perform physics experiments systematically by following standard laboratory procedures and safety protocols.",
+      "Analyze experimental observations using appropriate mathematical and graphical techniques.",
+      "Estimate experimental uncertainties and interpret results using error analysis.",
+      "Prepare scientific laboratory reports and communicate experimental findings effectively."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the theoretical principles underlying laboratory experiments in mechanics, thermal physics, electricity, magnetism, and optics.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Conduct laboratory experiments related to Mechanics and Thermal Physics using appropriate apparatus while following laboratory safety and ethical practices.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Conduct laboratory experiments related to Electricity and Optics using appropriate apparatus while following laboratory safety and ethical practices.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze experimental data through calculations, graphs, and error estimation to obtain reliable physical parameters.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate experimental results by comparing them with theoretical predictions and identifying possible sources of error.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Prepare well-organized laboratory reports and effectively communicate experimental findings during viva-voce examinations.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Group A: Mechanics and Thermal Physics Laboratory (Expt 1-14)",
+        "topic": "1. Determination of acceleration due to gravity (g) by compound pendulum; 2. Determination of Young's and rigidity modulus by Searle's dynamic method; 3. Determination of Rigidity modulus by static method; 4. Determination of Surface tension of water by capillary tube method; 5. Determination of Spring constant, effective mass and rigidity modulus of a spiral spring; 6. Determination of Young's modulus by bending (flexure) method; 7. Determination of Moment of inertia of a flywheel; 8. Determination of Surface tension of mercury by Quincke's method; 9. Determination of Specific heat of a solid by method of mixtures; 10. Determination of Specific heat of a liquid by cooling method; 11. Determination of Thermal conductivity of a bad conductor by Lee's method; 12. Determination of Mechanical equivalent of heat (J) with radiation correction; 13. Verification of laws of transverse vibration using a sonometer; 14. Determination of Frequency by Melde's experiment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory demonstrations",
+          "Hands-on experiments",
+          "Guided laboratory sessions",
+          "Problem-solving during experiments",
+          "Data analysis using graphical methods"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Group B: Electricity and Optics Laboratory (Expt 15-23)",
+        "topic": "15. Comparison of EMFs using potentiometer; 16. Determination of Galvanometer resistance by half-deflection method; 17. Determination of Low resistance by fall of potential method; 18. Determination of Electrochemical equivalent of copper/silver; 19. Determination of Refractive index of prism using spectrometer; 20. Determination of Cauchy's constants and resolving power of prism; 21. Determination of Wavelength determination using Newton's rings; 22. Determination of Wavelength determination using Fresnel bi-prism; 23. Investigation of Specific rotation using polarimeter.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory demonstrations",
+          "Hands-on experiments",
+          "Guided laboratory sessions",
+          "Scientific report writing",
+          "Viva-voce"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Examination duration: 6 hours.",
+        "To perform two experiments (one from each group) each of 3 hours duration.",
+        "Follow laboratory safety regulations and handle fragile optical and electrical instruments carefully.",
+        "Record observations honestly and report equipment malfunction immediately."
+      ],
+      "exam": {
+        "format": "Experiments (3 hours each): 2 x 17 = 34 marks. Laboratory notebook: 4 marks. Class attendance: 4 marks. Experimental Viva-voce: 8 marks. Total: 50 marks. (Marks for each experiment: Theory, Data collection and Tabulation, Calculation, graphs and result, Discussion).",
+        "experimentMarks": 34,
+        "vivaMarks": 8,
+        "total": 50
+      }
+    },
+    "books": [
+      "Ahmed, G. U., & Uddin, M. S. (1992). Practical physics for degree students (3rd ed.). Hafiz Book House.",
+      "Cerny, E. J. (1976). Introduction to experimental physics. McGraw-Hill.",
+      "Halliday, D., Resnick, R., & Walker, J. (2018). Fundamentals of physics (11th ed.). Wiley.",
+      "Nelkon, M., & Parker, P. (1978). Advanced level physics. Heinemann.",
+      "Singh, S. P. (2011). Advanced practical physics (18th ed.). Pragati Prakashan.",
+      "Squires, G. L. (2001). Practical physics (4th ed.). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "chemistry-8221171",
+    "departmentId": "chemistry",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "chemistry-8226601",
+    "departmentId": "chemistry",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "chemistry-8226602",
+    "departmentId": "chemistry",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

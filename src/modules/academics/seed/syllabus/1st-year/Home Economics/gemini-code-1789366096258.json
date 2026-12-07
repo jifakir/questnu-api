@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "home-economics-213501",
+    "departmentId": "home-economics",
+    "yearId": "1",
+    "code": "213501",
+    "title": "Basic Nutrition and Nutrition in the Life Cycle",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course provides a foundational understanding of human nutrition, covering essential nutrients, energy balance, and major nutritional issues in Bangladesh. It also explores the changing nutritional needs across the life cycle from pregnancy to old age emphasizing practical dietary guidelines for each stage to promote health and well-being."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Define key concepts of nutrition, health, and malnutrition, and explain their interrelationships, including major nutritional problems in Bangladesh such as Protein-Energy Malnutrition (PEM) and micronutrient deficiencies.",
+        "mappedPlos": ["PLO-1", "PLO-3", "PLO-7"]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Describe the classification, chemical nature, sources, and physiological functions of macronutrients carbohydrates, proteins, and fats and discuss the health implications of deficiencies and excess intake.",
+        "mappedPlos": ["PLO-1", "PLO-3"]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Identify the types, functions, and food sources of essential micronutrients vitamins and minerals and recognize common deficiency disorders associated with them.",
+        "mappedPlos": ["PLO-1", "PLO-10"]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Explain the role of water and energy in human nutrition, including functions, daily requirements, energy expenditure, Basal Metabolic Rate (BMR), and methods of calculating energy needs.",
+        "mappedPlos": ["PLO-1", "PLO-3"]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Analyze the nutritional requirements and dietary modifications needed during different life stages, including pregnancy, lactation, infancy, toddlerhood, and preadolescence.",
+        "mappedPlos": ["PLO-1"]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Evaluate the changing nutritional needs during adolescence, adulthood, and older adulthood, and recommend dietary strategies to support health and prevent chronic diseases.",
+        "mappedPlos": ["PLO-1"]
+      },
+      {
+        "id": "CLO-7",
+        "text": "Apply evidence-based dietary guidelines to promote healthy eating habits and nutrition education across the lifespan.",
+        "mappedPlos": ["PLO-3", "PLO-6", "PLO-7"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Part- A (Basic Nutrition) - 1",
+        "topic": "Definition of Nutrition, Health, and Malnutrition: Relationship between nutrition and health; Major nutritional problems in Bangladesh- Protein Energy Malnutrition (PEM) and micronutrient deficiencies; Classification and functions of nutrients.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO-1"]
+      },
+      {
+        "unit": "Part- A (Basic Nutrition) - 2",
+        "topic": "Carbohydrates: Classification and chemical nature of carbohydrates; Sources and functions of simple and complex carbohydrates; Role and functions of dietary fiber.",
+        "hours": null,
+        "teachingStrategies": ["Lecture and Group Discussion"],
+        "clos": ["CLO-2"]
+      },
+      {
+        "unit": "Part- A (Basic Nutrition) - 3",
+        "topic": "Proteins: Classifications, chemical compositions and sources of proteins; Functions of protein and consequences of protein deficiency; Essential amino acids and their importance.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-2"]
+      },
+      {
+        "unit": "Part- A (Basic Nutrition) - 4",
+        "topic": "Fats and Fatty Acids: Classification and chemical nature of fats in the body; Essential fatty acids- Omega-3 and Omega-6 fatty acids and their nutritional roles; Health implications of excessive fat intake.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-2"]
+      },
+      {
+        "unit": "Part- A (Basic Nutrition) - 5",
+        "topic": "Vitamins: Classification, chemical nature and food sources of vitamins; Coenzyme functions of vitamins; Vitamin deficiency disorders.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-3"]
+      },
+      {
+        "unit": "Part- A (Basic Nutrition) - 6",
+        "topic": "Minerals: Macro and micro minerals- Physiological roles, functions and food sources.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-3"]
+      },
+      {
+        "unit": "Part- A (Basic Nutrition) - 7",
+        "topic": "Water: Importance of water as an essential nutrient; Functions of water in the body; Sources and daily requirements.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO-4"]
+      },
+      {
+        "unit": "Part- A (Basic Nutrition) - 8",
+        "topic": "Energy Intake and Expenditure: Measurement of energy expenditure including Basal Metabolic Rate (BMR); Factors influencing individual energy requirements; Calculation methods of estimating energy needs.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-4", "CLO-7"]
+      },
+      {
+        "unit": "Part B (Nutrition in the Life Cycle) - 1",
+        "topic": "Nutrition during Pregnancy: Nutritional requirements and dietary modifications during pregnancy; Key nutrients and trimester-specific needs; General dietary guidelines for pregnant women.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-5"]
+      },
+      {
+        "unit": "Part B (Nutrition in the Life Cycle) - 2",
+        "topic": "Nutrition during Lactation and Infancy: Increased nutritional needs of lactating mothers; Benefits and nutritional composition of breast milk; Guidelines for breastfeeding, formula feeding, and introduction of complementary foods.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-5"]
+      },
+      {
+        "unit": "Part B (Nutrition in the Life Cycle) - 3",
+        "topic": "Nutrition from Toddlerhood to Preadolescence: Energy and nutrient needs of toddlers and young children; Developing healthy eating habits and importance of school meal programs; Guidance on balanced meals and portion control.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-5"]
+      },
+      {
+        "unit": "Part B (Nutrition in the Life Cycle) - 4",
+        "topic": "Adolescent Nutrition: Nutritional demands during puberty and rapid growth; Dietary recommendations to support physical and cognitive development; Promoting balanced diets and healthy lifestyle choices.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-6"]
+      },
+      {
+        "unit": "Part B (Nutrition in the Life Cycle) - 5",
+        "topic": "Adult Nutrition: Nutritional requirements to maintain health and vitality; Balanced diet principles for adults in various lifestyles; Role of nutrition in preventing chronic diseases.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-6"]
+      },
+      {
+        "unit": "Part B (Nutrition in the Life Cycle) - 6",
+        "topic": "Nutrition in Older Adults: Adjusted nutrient needs due to aging physiology; Importance of hydration, calcium, vitamin D, and B12; Dietary strategies to support healthy aging and independence.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Boyle, M.A., & Holben, D.H. (2016). Community nutrition in action: An entrepreneurial approach (6th ed.). Cengage Learning.",
+      "Brown, J.E. (2017). Nutrition through the life cycle (6th ed.). Cengage Learning.",
+      "Gibney, M.J., Lanham-New, S.A., Cassidy, A., & Vorster, H.H. (2009). Introduction to human nutrition (2nd ed.). Wiley-Blackwell.",
+      "Grodner, M., Escott-Stump, S., & Dorner, S. (2018). Nutritional foundations and clinical applications: A nursing approach (7th ed.). Elsevier.",
+      "Gropper, S.S., & Smith, J.L. (2020). Advanced nutrition and human metabolism (7th ed.). Cengage Learning.",
+      "Sizer, F.S., & Whitney, E. (2021). Nutrition: Concepts and controversies (15th ed.). Cengage Learning.",
+      "Smolin, L.A., & Grosvenor, M.B. (2018). Nutrition: Science and applications (4th ed.). Wiley.",
+      "Whitney, E., & Rolfes, S.R. (2019). Understanding nutrition (15th ed.) Cengage Learning."
+    ]
+  },
+  {
+    "id": "home-economics-213503",
+    "departmentId": "home-economics",
+    "yearId": "1",
+    "code": "213503",
+    "title": "Philosophy of Management and Entrepreneurship",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course aims to provide students with a strong foundation in management principles and entrepreneurial skills. It covers the concept, objectives, importance, principles and various levels of management and managerial responsibilities. The course is designed to provide students with the ability to understand the theory and scope of evolution of entrepreneurship, various characteristics for the entrepreneur and the idea of risk management. Students will also learn about the concept, types, objectives, functions, characteristics, and role of small business management."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Explain fundamental concepts, objectives, and principles of management, including levels, types, and roles of managers",
+        "mappedPlos": ["PLO-6"]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Interpret major motivational theories and apply them to management practices, especially within the context of values, goals, and standards in home management",
+        "mappedPlos": ["PLO-1", "PLO-3"]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Describe and analyze the key functions of management planning, organizing, directing, controlling, and decision-making and apply them to practical scenarios",
+        "mappedPlos": ["PLO-1", "PLO-2", "PLO-7"]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Identify the characteristics, functions, and roles of entrepreneurs, and distinguish them from managers, with special focus on the entrepreneurial process, its impact in developing countries, and the role of institutional support and collaboration in entrepreneurship development",
+        "mappedPlos": ["PLO-6"]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Evaluate the challenges, roles, and contributions of women entrepreneurs, and assess strategies and policies to promote women-led enterprises",
+        "mappedPlos": ["PLO-1", "PLO-8", "PLO-11"]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Demonstrate understanding of small business development, entrepreneurial environments, and opportunity identification using tools such as SWOT analysis and digital resources for market research and business planning",
+        "mappedPlos": ["PLO-1", "PLO-2", "PLO-7", "PLO-10"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Part -A (Philosophy of Management) - 1",
+        "topic": "Introduction to Management: Concept, objectives, importance, principles and various levels of management; Types and functions of manager and managerial responsibility.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO-1"]
+      },
+      {
+        "unit": "Part -A (Philosophy of Management) - 2",
+        "topic": "Motivation initiating Management: Circle and different theories of motivation (A.H. Maslow, Herzberg, and Macgregor's theory). Forces motivating management (motivational forces) values, goals and standards -characteristics and classification; Interrelationship of values, goals and standards in home management.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-2"]
+      },
+      {
+        "unit": "Part -A (Philosophy of Management) - 3",
+        "topic": "Functions of Management: Planning- characteristics, types and necessity of planning; Qualities of a good plan; Relational between planning and other functions of making a plan. Organization- characteristics, style, importance and principles of organization. Direction & communication; Controlling- steps and importance of controlling. Utilizing feedback; Goal setting.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-3"]
+      },
+      {
+        "unit": "Part -A (Philosophy of Management) - 4",
+        "topic": "Decision Making: Meaning and process of decision making; Role of decision making in management; Ways to improve decision making skills; Kinds of decision families make; The decision maker.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO-3"]
+      },
+      {
+        "unit": "Part-B (Entrepreneurship) - 1",
+        "topic": "Introduction to Entrepreneur and Entrepreneurship: Differences between Entrepreneur and Entrepreneurship. Types, characteristics and qualities of an entrepreneur; Causation on success and failure of an entrepreneur; Functions of entrepreneur in developing country; Entrepreneur versus manager. Types and characteristics of entrepreneurship; Factor influence on entrepreneurship; Ethic and Social responsibility of entrepreneurship; Entrepreneurial process; Entrepreneurship versus Management",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-4"]
+      },
+      {
+        "unit": "Part-B (Entrepreneurship) - 2",
+        "topic": "Women Entrepreneurship: Concept, characteristics and function of women entrepreneurship; Problems of women entrepreneur; Way of increases women entrepreneur; Importance of women entrepreneur in economic development; Government assistance for women entrepreneur development introducing small business",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-5"]
+      },
+      {
+        "unit": "Part-B (Entrepreneurship) - 3",
+        "topic": "Introducing Small Business: Concept, types, objectives, functions and characteristics of small business Causes for success and failure of small business; Means to overcome the causes of failure of small business Advantage and disadvantage of small business Role of small business in economic development of the country.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO-6"]
+      },
+      {
+        "unit": "Part-B (Entrepreneurship) - 4",
+        "topic": "Entrepreneurial Environment and Business Opportunity Identification: Factors of Entrepreneurial Environment, business environment; Strength, Weakness, Opportunity and Threat (SWOT) analysis.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Griffin, R. W.(2000). Management, A.I.T.B.S. publishers and distributors, New Delhi, India.",
+      "Varghese, M.A., Ogale, N.N., Srinivasan, K. (1985). Home Management, Willy Eastern, India.",
+      "Weihrich, H., & Koontz, H. D. (2003). Management-A global perspective, 10th Edition, McGraw-Hill, Inc.",
+      "আলম, মো: শাহ্ এবং অন্যান্য (২০১৬) শিল্পোদ্যোগ, মিলেনিয়াম পাবলিকেসন্স, ঢাকা।",
+      "আলাউদ্দিন, মো: (২০০৯) ব্যবসায় উদ্যোগ ও ক্ষুদ্র ব্যবসায় ব্যবস্থাপনা, ঢাকা।",
+      "আহমেদ, শহীদ উদ্দিন (১৯৯৭) ব্যবস্থাপনা ও প্রশাসন, বাংলা একাডেমি, ঢাকা।",
+      "খান, মমতাজ (১৯৯৮) পারিবারিক জীবন ও গৃহ ব্যবস্থাপনা, ২য় সংস্করণ, প্রকাশক-আরিফ রশিদ, ঢাকা।",
+      "খালেকুজ্জামান, মোহাম্মাদ (২০১৩). ব্যবস্থাপনা নীতিমালা, দি যমুনা পাবলিশার্স, বাংলাবাজার, ঢাকা।",
+      "রশীদুজ্জামান (১৯৯৫) আধুনিক ব্যবস্থাপনা, আইডিয়াল লাইব্রেরী, ঢাকা।",
+      "সিদ্দিক, রেজাউল করিম ও সরকার, মো: আকতারুজ্জামান (২০০৬) ব্যবসায় উদ্যোগ ও ক্ষুদ্র ব্যবস্থাপনা, দ্বিতীয় সংস্করণ, ন্যাশনাল লাইব্রেরী, মিরপুর, ঢাকা।",
+      "সিদ্দিক, রেজাউল করিম ও সরকার, মো: আকতারুজ্জামান (২০২২) শিল্পোদ্যোগ, গ্রন্থকুটির, বাংলাবাজার, ঢাকা।",
+      "সুলতানা, ফিরোজা (১৯৯৭), গৃহ ব্যবস্থাপনা ও বাসগৃহ, ৪র্থ সংস্করণ, সোলার বুকস এন্ড বুকস, বাংলাবাজার, ঢাকা।",
+      "সুলতানা, ফিরোজা (২০১৫). গৃহ সম্পদ ব্যবস্থাপনা ও উদ্যোক্তা, ৮ম সংস্করণ, ইডেন বুক সেন্টার, ঢাকা।",
+      "হক, মীর মাহফুজুল, আহমেদ, মো: ফারুক ও প্রধান, মো: সাইফুল্লাহ (২০০৭). মৌলিকব্যবস্থাপনা, বাংলাদেশ বুক করপোরেশন লিঃ, ঢাকা।"
+    ]
+  },
+  {
+    "id": "home-economics-213505",
+    "departmentId": "home-economics",
+    "yearId": "1",
+    "code": "213505",
+    "title": "Maternal and Child Health",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "For every country, the most important and valuable asset is its human resources. Students will develop the knowledge and skills to advocate for mothers, children, and their families. They will have the ability to work with children and their families facing various health issues, such as maternal and child health concerns, abuse, neglect, family development, and activity-based interventions. Students will learn to encourage each other to be more resourceful and to use their voices confidently. They will prepare to enter various fields within child care. This course emphasizes applied skills, interventions, and theoretical knowledge. The curriculum supports and helps children and their mothers in their daily lives to promote optimal development and positive change."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Describe the fundamental concepts of mother and child health, including hygiene, pollution, maternal care, prenatal and postnatal development.",
+        "mappedPlos": ["PLO-1", "PLO-3"]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Analyze biological, environmental, and lifestyle factors affecting pregnancy outcomes and child development.",
+        "mappedPlos": ["PLO-1", "PLO-3"]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Explain antenatal, intra-natal, postnatal care, and neonatal health practices based on evidence and health guidelines.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO-4",
+        "text": "Identify common child health problems, immunization practices, and preventive healthcare measures for infants and children.",
+        "mappedPlos": ["PLO-2", "PLO-3"]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Assess the role of primary healthcare services, welfare agencies, and international organizations in promoting child and maternal welfare.",
+        "mappedPlos": ["PLO-5", "PLO-11"]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Demonstrate awareness of ethical issues related to child welfare, including child trafficking and community-based preventive strategies.",
+        "mappedPlos": ["PLO-8"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to mother and child health: Health, disease, food hygiene, and food poisoning; Role of the physician in health; Effect of pollution- air, water, and sound pollution",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO-1"]
+      },
+      {
+        "unit": "2",
+        "topic": "The prenatal development: Beginning of life; Stage of prenatal development; Genetic factors in development- heredity and environment controversy; Physical defects and disorders.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO-2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Motherhood: Making motherhood safe; Unsafe motherhood; Maternal mortality.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO-1", "CLO-2"]
+      },
+      {
+        "unit": "4",
+        "topic": "Pregnancy and delivery: Signs, symptoms, and diagnosis of pregnancy; Complications and high-risk pregnancy; Factors influencing outcome of pregnancy- (diet, drug, alcohol & nicotine, radiation, maternal disease, age, chemicals, environmental, physical agent, pollution); Stages & types of delivery.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO-2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Antenatal, Intra-natal, Postnatal care: Antenatal visit and advice; Environmental effects- diet, drug, alcohol, and nicotine, radiation, chemicals; Health effects- maternal disease, age of mother, Rh factors, psychological factors, specific health protection, mental preparation, family planning, pediatric component; Pregnancy care- Domiciliary, Institutional care, and rooming-in; Care of neonate- Immediate care, clearing the airway, APGAR score, care of eyes; Care of skin, maintenance of body temperature, breastfeeding.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO-3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Maternal Attachment: Definition of attachment; Maternal attachment in child development; Lessons from attachment studies.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO-1", "CLO-3"]
+      },
+      {
+        "unit": "7",
+        "topic": "Child health problem: Preterm baby- low birth weight, birth asphyxia, management of the complications; Factors affecting infant mortality- biological, economic, cultural, and social aspects.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO-4"]
+      },
+      {
+        "unit": "8",
+        "topic": "Common diseases and immunization: Jaundice, diarrhea, tetanus, poliomyelitis, hepatitis B, hepatitis C; Acute respiratory infection (ARI)- pneumonia, diphtheria, whooping cough, tuberculosis; Activities of EPI in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO-4"]
+      },
+      {
+        "unit": "9",
+        "topic": "Primary health care: Community clinic; Health and Family Welfare Centre (H&FWC); Upazilla Health Complex (UHC).",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO-5"]
+      },
+      {
+        "unit": "10",
+        "topic": "Welfare agencies for the child's: Child's welfare- city corporation, publicity department, orphanage, voluntary agencies, SOS village homes; Child trafficking and a step to combat crime; Preventive services- play and day care center, foster home, adoption center; Ministry of child and women's welfare in Bangladesh; Activities of international welfare agencies- i) WHO, ii) UNICEF, iii) CARE, iv) UNFPA",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion"],
+        "clos": ["CLO-5", "CLO-6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Campbell, S., & Less, C. (2000). Obstetrics by ten teacher, ELST with Arnold, London.",
+      "Karim, A. K. N. (1976). Changing society in India, Pakistan & Bangladesh, Dhaka, Bangladesh.",
+      "Mia, A., & Alauddin, M. (1973). Problems of children and adolescents in Bangladesh, Institute of Social Welfare and Research, Universty of Dhaka, Bangladesh.",
+      "Mia et al. (1975). Social stratification and social welfare services in emerging urban communities in Dacca, Dhaka, Bangladesh.",
+      "Park, K. (2011). Textbook of preventive and social medicine, M/S Banarsidas Bhanot, India.",
+      "আরা, গাজী হোসনে (২০১৫) শিশু বিকাশ পরিচিতি, মা ও শিশু স্বাস্থ্য, ফাহিম প্রকাশন, ঢাকা, বাংলাদেশ।",
+      "আহমেদ, শাহীন (২০১৬) শিশু বর্ধন, বিকাশ ও পরিচালনা, ৭ম সংস্ককরণ, আইডিয়াল বুকস, ঢাকা, বাংলাদেশ।",
+      "জামান, এস এস (১৯৯১) সমাজকর্ম সমীক্ষণ, ঢাকা, বাংলাদেশ।",
+      "বানু, সুলতানা (১৯৯২) বিকাশ মনোবিজ্ঞান, বাংলা একাডেমি, ঢাকা, বাংলাদেশ।",
+      "বেগম, দরিয়ানুর (১৯৮৯) শিশু পালন, দিশা পাবলিকেশন্স, ঢাকা।",
+      "বেগম, দরিয়ানুর (১৯৯০) শিশুর আচরন ও ক্রমবিকাশ, বাংলা একাডেমি, ঢাকা, বাংলাদেশ।",
+      "সুলতানা, কাজী আফিফা (২০০১) বিকাশ মনোবিজ্ঞান, পজিট্রন প্রকাশন, ৩৮, বাংলা বাজার, ঢাকা, বাংলাদেশ।"
+    ]
+  },
+  {
+    "id": "home-economics-213506",
+    "departmentId": "home-economics",
+    "yearId": "1",
+    "code": "213506",
+    "title": "Practical",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "To equip students with practical skills in entrepreneurship and maternal-child health by engaging them in real-world activities such as fieldwork, case studies, presentations, and project-based learning, fostering both business acumen and public health awareness."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Apply entrepreneurial knowledge and skills to design a socially responsible business venture, including customer analysis, business modeling, and risk evaluation.",
+        "mappedPlos": ["PLO-7", "PLO-8"]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate practical skills in observing and assessing infant development and maternal health through fieldwork and developmental tools.",
+        "mappedPlos": ["PLO-1", "PLO-2", "PLO-3"]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Collect, analyze, and report data from health service centers and community settings related to maternal and child health.",
+        "mappedPlos": ["PLO-2", "PLO-4", "PLO-5", "PLO-11"]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Communicate findings and awareness messages effectively through oral, written, and visual presentations on entrepreneurship or public health topics.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Apply ethical reasoning and social responsibility in decision-making processes related to both business and health-related community work.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Part A - Entrepreneurship (1)",
+        "topic": "Entrepreneurship Guideline: Set up your venture, Analysis of customers and market, Crafting a business model, Sales forecast, Launching a venture, Marketing strategy, Business risk, Find out the ethics and social responsibility of your business.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment", "Practical Application (Event)"],
+        "clos": ["CLO-1", "CLO-4", "CLO-5"]
+      },
+      {
+        "unit": "Part B - Maternal and Child Health (1)",
+        "topic": "Observation of the all-around development of an infant using developmental screening tools or, Evaluation of the growth and behavior of a neonate",
+        "hours": null,
+        "teachingStrategies": ["Observation", "Field Work", "Assignment"],
+        "clos": ["CLO-2"]
+      },
+      {
+        "unit": "Part B - Maternal and Child Health (2)",
+        "topic": "Prepare a PowerPoint presentation on any topic of child and mother health",
+        "hours": null,
+        "teachingStrategies": ["Presentation"],
+        "clos": ["CLO-4"]
+      },
+      {
+        "unit": "Part B - Maternal and Child Health (3)",
+        "topic": "Report on activities of a Community Clinic / H&FWC/UHC or, Visit and report on Govt. and Non-Govt. organizations working in mother and child health",
+        "hours": null,
+        "teachingStrategies": ["Field Visit", "Assignment", "Report Writing", "Lecture"],
+        "clos": ["CLO-3"]
+      },
+      {
+        "unit": "Part B - Maternal and Child Health (4)",
+        "topic": "Visit at least 3 EPI centers and prepare a summary or, Conduct interviews with mothers about EPI awareness",
+        "hours": null,
+        "teachingStrategies": ["Field Visit", "Interview", "Group Discussion"],
+        "clos": ["CLO-3"]
+      },
+      {
+        "unit": "Part B - Maternal and Child Health (5)",
+        "topic": "Case study report on antenatal, intra-natal, and post-natal care from a mother (esp. rural/low-income)",
+        "hours": null,
+        "teachingStrategies": ["Case Study", "Field Work", "Assignment"],
+        "clos": ["CLO-3"]
+      },
+      {
+        "unit": "Part B - Maternal and Child Health (6)",
+        "topic": "Poster or album presentation on neonatal health in Bangladesh using updated sources",
+        "hours": null,
+        "teachingStrategies": ["Presentation", "Assignment", "Visual Work"],
+        "clos": ["CLO-4"]
+      }
+    ],
+    "labDetails": {
+      "instructions": [],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": null
+      }
+    },
+    "books": []
+  },
+  {
+    "id": "home-economics-212807",
+    "departmentId": "home-economics",
+    "yearId": "1",
+    "code": "212807",
+    "title": "Chemistry-I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed for the student to impart and improve fundamental knowledge and aspects related to understand the fundamental physical, Organic and Inorganic chemistry topics. To develop and extend student's knowledge on state of matter, structure of atom, radiochemistry, chemical bonding, Liquid and Solution, chemical equilibrium, pH, aliphatic and aromatic hydrocarbons."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain fundamental concepts of matter & atomic structure to describe the states of matter and their transitions, apply Avogadro's number, mole concept, and stoichiometry in chemical calculations and analyze atomic models and electronic configurations using quantum numbers and Aufbau principle.",
+        "mappedPlos": ["PLO3", "PLO5", "PLO12"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Understand chemical bonding & molecular structure to classify types of chemical bonds, predict molecular geometry using VSEPR theory and hybridization and compare valence bond theory (VBT) and molecular orbital theory (MOT).",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze chemical reactions & equilibrium to differentiate between physical and chemical changes, balance redox reactions and determine oxidation states and apply Le Chatelier's principle to predict equilibrium shifts in reactions.",
+        "mappedPlos": ["PLO5"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply principles of physical chemistry to derive and apply gas laws, calculate colligative properties and interpret Raoult's & Henry's laws and determine pH, buffer capacity, and solubility product (Ksp) in acid-base systems.",
+        "mappedPlos": ["PLO2", "PLO4"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Classify & characterize hydrocarbons (aliphatic & aromatic) to name hydrocarbons using IUPAC nomenclature, compare reactivity of alkanes, alkenes, and alkynes and explain aromaticity, electrophilic substitution, and substituent effects in benzene derivatives.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "State of Matter in Chemistry: Nature and classification of matter. Classical states of solid, liquid, gas and Liquid crystals, state of aggregation of matter. Changes of state of matter. Intramolecular and intermolecular force and their role for the determination of state of matter. Modern state as plasma. Avogadro's number with application, Concept of mole: calculation and importance. Stoichiometry.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Structure of atom: Fundamental particles of atoms, Nucleus and discovery of nucleus, atomic model of Rutherford, Bohr atom model: postulates, limitations and success, Spectrum of atomic hydrogen, Dual nature of electron, Heisenberg uncertainty principle, Quantum numbers, atomic orbitals, Aufbau principle, Pauli exclusion principle, Hund's rule of maximum multiplicity, electronic configuration of atoms.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "3",
+        "topic": "Radiochemistry: Atomic number and mass number, atomic mass unit, atomic nucleus, Isotopes, Nuclear stability, natural and artificial radioactivity, half-life and average life of radioelements, radioactive decay, nuclear reactions.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "4",
+        "topic": "Periodic table: Periodic law, Periodic table, Periodic properties of the elements such as ionization energies, Electron affinity, Electro negativity, Atomic/ionic radius along a period and down a group, Diagonal relationship.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Chemical bond: Definition and causes chemical bonds, octet rule and duplet rule, types of chemical bonds: ionic, covalent bond, polar and non-polar bond, Ionic character of covalent compound and covalent character of ionic compounds VSEPR theory, Valence bond theory, Hybridization, σ and π-bonding in compounds, Molecular orbital theory, coordination, metallic, hydrogen bonds.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "6",
+        "topic": "Chemical Reactions: Physical change and Chemical change, Methods of bringing about chemical reaction, Redox reactions, oxidizing and reducing agents, oxidation state and oxidation number, redox half reactions, rules for balancing redox reactions, acid base reactions.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "7",
+        "topic": "Chemical Equilibrium: Equilibrium in chemical reactions. Stoichiometry, law of mass action, concentration Verus time curves, equilibrium law and equilibrium constant: Kp, Kc, and Kx, effects of temperature, pressure and concentration changes of equilibrium, principle and applications of Le Chatelier and Braun, reaction quotient, extent of reaction, thermodynamic equilibrium constant.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "8",
+        "topic": "Gaseous State: Vapour and gas, measurable properties of gases, determination of gas pressure, the gas laws: derivation, molecular explanation and practical applications, effusion, diffusion, osmosis, ideal and real gases, ideal gas equation with applications, kinetic theory of gas, deviation from ideal behaviour, Van der Walls equation, critical constants. Dalton's law of partial pressure.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "9",
+        "topic": "Liquids and Solutions: Liquids and their characteristics, evaporation, measurement vapour pressure, dependence of vapour pressure on temperature variation, boiling, distillation, Types of solution, solubility and solubility curve, units of concentration for solution, Raoult's law, ideal and non-ideal solutions. Henry's law. a brief treatment of colligative properties.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "10",
+        "topic": "pH and Buffer: Ostwald dilution law, solubility product with principle and applications, common ion effect, ionic product of water (Kw), pH with applications, buffer solution, buffer mechanism, Henderson-Hasselbach equation. Acid-base titrations, Acid-base indicators. Theories of acids and bases, conjugate acids and bases, neutralization reactions, acid- base strength, Salts: Classification and their applications, neutralization reactions.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "11",
+        "topic": "Aliphatic hydrocarbons: Organic compounds, homologous series, the causes of diversity of organic compounds, Hydrocarbons: classifications and IUPAC nomenclature. Formation of carbocations, carbanion, free radicals and their stabilities. Sources, properties, general methods of preparation of following hydrocarbons: Alkane, Alkene and Alkynes. Classification of organic compounds based on their functional groups.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "12",
+        "topic": "Aromatic hydrocarbons: Definition and classification, nucleus and side chain, Structure, preparation and uses of benzene. Aromaticity, Electrophilic aromatic substitution reactions with reference to nitration, halogenation, sulphonation and alkylation. Orientation of substituents in benzene ring, activating and deactivating group.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO5"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bahl, B. S., & Bahl, A. (2024). Text- Book of organic chemistry. S. Chand & Company Ltd Ram Nagar, New Delhi-11005S",
+      "English, J., Cassidy, H.G., & Baird, R. I. (1949). Principles of organic chemistry: An Introductory Text in Organic Chemistry. MeGraw Hill.",
+      "Finar, I. L. (1973). Organic chemistry, Vol. I. Pearson Education, India.",
+      "Griffin, R. W. (2024). Modern organic chemistry. McGraw Hill.",
+      "Morrison, R.T. & Boyd, R. N. (1992). Organic chemistry. Benjamin-Cummings Pub Co",
+      "Muny, J. Mc. (2010). Organic chemistry. Thomson Broks-Coole.",
+      "Roberts, J. D., & Caserio, M. C. (1977). Basic principles of organic chemistry. W. A. Benjamin, Inc., Menlo Park, CA.",
+      "Skoog, D. A., & West, M. D. (2022). Fundamentals of analytical chemistry. Publisher, Cengage Learning.",
+      "Solomons, T. W. G. (2008). Fundamental of organic chemistry. Wiley."
+    ]
+  },
+  {
+    "id": "home-economics-212808",
+    "departmentId": "home-economics",
+    "yearId": "1",
+    "code": "212808",
+    "title": "Chemistry-I Practical",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "To gain a fundamental knowledge on laboratory safety policy, some inorganic salts and radical analysis, preparation of solution with standerization, titration and precipitation."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Discuss about the general laboratory safety policy, rules and regulations and chemical management process.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the applications of apparatus and reagents in various experiments, different laboratory glassware and chemicals.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Prepare stander solution and pH- neutralization curves",
+        "mappedPlos": ["PLO5", "PLO12"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Qualitative analysis of mixtures of inorganic salts consisting of up to five different radicals",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Explain to determination of Fe2+, copper (II), nickel as Ni (HDMG) 2 complex 7 using difference methods.",
+        "mappedPlos": ["PLO5", "PLO12"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Safety: Introduction of chemical, equipment's and safety in the laboratory.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "2",
+        "topic": "Preparation: Preparation of FeSO4.7H2O Mohr's salt and potash alum.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "3",
+        "topic": "Separation and identification: Separation and identification of four radicals from a mixture of anions and cations The cations are Pb2+, Cu2+, Cd2+, Al3+, Fe2+, Fe3+, Co2+, Ni2+, Zn2+, Ca2+, Ba2+, Na+, K+, and NH4+, the anions are NO3-, CO3^2-, S2-, SO4^2-, Cl-, Br- and I-.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "4",
+        "topic": "Standardization: Standardization of NaOH solution using standard oxalic acid solution.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "5",
+        "topic": "Determination: Determination of Fe2+ using standard permanganate solution.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "6",
+        "topic": "Iodometric method: Iodometric determination of copper (II) using standard Na2SO3 solution.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "7",
+        "topic": "Gravimetric Method: Gravimetric determination of nickel as Ni (HDMG)2 complex.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "8",
+        "topic": "pH-Neutralization Curves: Determination of the pH-neutralization curves of a strong acid by a strong base.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      }
+    ],
+    "labDetails": {
+      "instructions": [],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": null
+      }
+    },
+    "books": [
+      "Alexeyev, V. (2024). Qualitative analysis. Mir Publishers.",
+      "Braun, D. R. (2024). Introduction to chemical analysis. McGraw Hill International. Christian, G. D. (2023). Analytical chemistry. John Wiley & Sons.",
+      "Vogel, A. I. (2017). A Text-Book of macro and semimicro qualitative inorganic analysis. Longmans, Green and Co. Ltd.",
+      "Welcher, F. J., & Hahn, R. B. (2024). Semimicro qualitative analysis. D. Van Nostrand Co. Inc."
+    ]
+  },
+  {
+    "id": "home-economics-213407",
+    "departmentId": "home-economics",
+    "yearId": "1",
+    "code": "213407",
+    "title": "Basic Psychology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course provides an introduction to psychology, covering the various approaches, subfields, and methods in the discipline. Students will explore the biological foundations of behavior, sensation and perception, learning, memory, language, and problem-solving. The course also delves into theories of motivation, emotion, personality, and intelligence, providing a broad understanding of psychological concepts and processes. It will offer a foundation for understanding human behavior from both a scientific and practical perspective."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define the key concepts of psychology, including its nature as a science, and explain the different approaches to the study of psychology (neurobiological, behavioral, cognitive, psychoanalytic, and humanistic approaches)",
+        "mappedPlos": ["PLO2"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the biological bases of behavior, including the structure and function of the nervous system, neural transmission, and the major divisions of the nervous system.",
+        "mappedPlos": ["PLO3"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply principles of sensation and perception to real-world scenarios, understanding sensory thresholds, attention, and depth perception.",
+        "mappedPlos": ["PLO2"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Demonstrate an understanding of the learning process, including classical and operant conditioning, and apply these theories to human behavior and cognitive development.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Psychology: Definition and nature of psychology, Psychology as a science, Approaches to the study of psychology: neurobiological approach, behavioral approach, cognitive approach, psychoanalytic approach, humanistic approach, The subfields of psychology: experimental and physiological psychology, clinical and counseling psychology, industrial, personnel and engineering psychology, school and educational psychology, social psychology, developmental psychology, personality psychology; The methods of psychology: experimental method, observational method, archival research, case history, survey method",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson plans",
+          "class lectures",
+          "handouts",
+          "power point presentations",
+          "seminar presentation"
+        ],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Biological Bases of Behavior: Cells, tissues, organs and systems of the body, Basic units of nervous structure and connectors, Transmission of neural impulses, The major divisions of nervous system: the central nervous system, brain and spinal cord, the peripheral nervous system-somatic and autonomic system, Glands: exocrine and endocrine glands; genetic influences of behavior.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "group activity on cosmic timeline",
+          "guided Q&A"
+        ],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "3",
+        "topic": "Sensation and Perception: What is sensation? Measuring sensory experience- absolute, differential, and terminal thresholds, Visual auditory and other senses, The nature of perception, Selectivity in perception: selective attention, determiners of stimulus selection, Form perception: figure and ground, contour perceptual organization, Perceptual constancy- size and brightness constancy, Depth perception-monocular and binocular cues to depth perception.",
+        "hours": null,
+        "teachingStrategies": [
+          "PPT-based lecture",
+          "discussion",
+          "solar system model interpretation",
+          "visual quiz"
+        ],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "4",
+        "topic": "Learning: Definition of learning, Classical conditioning: processes in classical conditioning, classical conditioning and human behavior, Operant conditioning: processes on operant conditioning, types of reinforcement, schedules of reinforcement, shaping, Cognitive mapping: latent learning, insight learning, observational learning.",
+        "hours": null,
+        "teachingStrategies": [
+          "Diagram demonstration",
+          "3D globe activity",
+          "interactive lecture",
+          "problem-solving"
+        ],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Memory and Forgetting: Defining memory, Types of memory: sensory memory, short-term memory, long term memory, Memory dysfunction, Improving memory, The physiology of memory, Why do we forget? interferences, decay, retrieval failure, repression.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lesson plans",
+          "class lectures",
+          "handouts",
+          "PowerPoint presentations",
+          "seminar presentations"
+        ],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "6",
+        "topic": "Language, Thinking and Problem Solving: The structure and rules of language, How language is learned, Language and concepts, The thinking process, Problem solving.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with animation",
+          "diagram-based demonstration",
+          "almanac analysis",
+          "class discussion"
+        ],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "7",
+        "topic": "Motivation: Defining motivation, Theories of motivation: instinct theory, drive theory, arousal theory, opponent process theory, incentive theory, cognitive theory, Maslow's Hierarchy Theory of motivation, Classification of motives: biological motives, social motives, Activity and stimulation needs, Motivation and behavior.",
+        "hours": null,
+        "teachingStrategies": [
+          "Timeline construction",
+          "comparative charting",
+          "calendar workshop",
+          "case-based learning"
+        ],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "8",
+        "topic": "Emotion: Defining emotion, Theories of emotion: James-Lange Theory of emotion, Cannon-Bard Theory of emotion and Schachter- Singer Theory of emotion, Physiological correlates of emotion, The brain and emotions, Primary emotions",
+        "hours": null,
+        "teachingStrategies": [
+          "Case studies (real-life emotional responses)",
+          "video-based observation and analysis of emotions",
+          "role-play to demonstrate theories",
+          "group discussion on emotional experiences",
+          "lecture with multimedia animation"
+        ],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "9",
+        "topic": "Personality: Defining personality, Determinants of personality, Approaches to personality: Freud and Neo-Freudians, Allport- identifying basic characteristics, Cattle & Eysenck: factoring out personality, are we born with personality? Measuring personality.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "personality test demonstrations",
+          "group discussions",
+          "case study analysis",
+          "self-reflection exercises"
+        ],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "10",
+        "topic": "Intelligence and Creativity: Definition of intelligence, Measurement of intelligence, Representative intelligence tests, Creativity and intelligence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration of IQ tests",
+          "group problem-solving tasks",
+          "creative thinking workshops",
+          "case studies on giftedness",
+          "interactive lectures",
+          "brainstorming sessions"
+        ],
+        "clos": ["CLO4"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Crider, A.B., Goethals, G.R., Roberts, D. Kavanaugh, R.D., & Solomon, P.R. (1993). Psychology. Harper Collins college publishers, New York.",
+      "Coon. D., & Martini, T. S. (2018). Introduction to psychology: Gateways to mind and behavior. Cengage Learning.",
+      "Feldman, R. S. (2019). Understanding psychology. McGraw Hill Education, New York. Morgan, C.T. (2007). Introduction to psychology. McGraw-Hill Publishing Company Limited, New York.",
+      "উদ্দিন, আফসার (২০০২) সাধারণ মনোবিজ্ঞান। রাজশাহী: রাজশাহী বিশ্ববিদ্যালয় প্রকাশন বোর্ড।",
+      "ছিদ্দিক (২০২৩) সাধারণ ও পরীক্ষণ মনোবিজ্ঞান। ঢাকা: প্রত্যয় পাবলিকেন্স।",
+      "মন্ডল, যোগেন্দ্র কুমার (২০০৮) সাধারণ মনোবিজ্ঞান। ঢাকা: হাসান বুক হাউস।",
+      "সাইফুদ্দীন, কাজী (২০০৭) সাধারণ মনোবিজ্ঞান। ঢাকা: আবির পাবলিকেসন্স।",
+      "সরকার, নিহাররঞ্জন (১৯৯০) মনোবিজ্ঞান ও জীবন। ঢাকা: জ্ঞানকোষ প্রকাশনী।",
+      "হক, মো: আমিনুল (২০১৯) সাধারণ মনোবিজ্ঞান ও পরীক্ষণ। ঢাকা: হাসান বুক হাউস।"
+    ]
+  },
+  {
+    "id": "home-economics-213408",
+    "departmentId": "home-economics",
+    "yearId": "1",
+    "code": "213408",
+    "title": "Practical: Basic Psychology",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course provides hands-on experience in designing, conducting, and analyzing psychological experiments. Students will explore foundational psychological processes through laboratory-based activities focusing on learning, memory, reaction time, attention, motor performance, and sensory perception. The course aims to develop students' practical skills in applying experimental methods and using scientific techniques to study human behavior.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understand and apply the principles of estimating time under both filled and unfilled conditions in experimental settings",
+        "mappedPlos": ["PLO6", "PLO9"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Identify and classify different types of variables used in psychological research",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO6", "PLO9", "PLO10", "PLO12"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Investigate the role of stimulus orientation in visual short-term memory and its impact on memory retention",
+        "mappedPlos": ["PLO1", "PLO12"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Design and conduct basic psychological experiments using appropriate tools and methods",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO6", "PLO7", "PLO9", "PLO11", "PLO12"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Estimation of time under filled and unfilled conditions",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with Demonstration",
+          "Guided Drawing Practice",
+          "Q/A Session",
+          "Class Discussion"
+        ],
+        "clos": ["CLO1", "CLO2", "CLO3"]
+      },
+      {
+        "unit": "2",
+        "topic": "Effect of feedback on sensory motor performance",
+        "hours": null,
+        "teachingStrategies": [
+          "Group Work",
+          "Hands-on Exercise",
+          "Field Demonstration",
+          "Use of Graph Paper"
+        ],
+        "clos": ["CLO2", "CLO4"]
+      },
+      {
+        "unit": "3",
+        "topic": "Effect of stimulus orientation on visual short-term memory",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": ["CLO1", "CLO3"]
+      },
+      {
+        "unit": "4",
+        "topic": "To study the retention as a function of time",
+        "hours": null,
+        "teachingStrategies": [
+          "On-site Task",
+          "Visual Demonstration",
+          "Manual Exercise",
+          "Observation Task"
+        ],
+        "clos": ["CLO3", "CLO4"]
+      },
+      {
+        "unit": "5",
+        "topic": "To study the effect of division of attention on learning/performance",
+        "hours": null,
+        "teachingStrategies": [
+          "Experimental",
+          "Hands-on Activities",
+          "Group Discussions"
+        ],
+        "clos": ["CLO2", "CLO4"]
+      },
+      {
+        "unit": "6",
+        "topic": "To investigate the phenomenon of bilateral transfer of learning",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Experimental",
+          "Class Discussion"
+        ],
+        "clos": ["CLO4"]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Laboratory Note Book: 5x1=5",
+        "Conduction: 10x1=10",
+        "Report/Script: 25x1=25",
+        "Viva: 10x1=10"
+      ],
+      "exam": {
+        "format": null,
+        "experimentMarks": 35,
+        "vivaMarks": 10,
+        "total": 50
+      }
+    },
+    "books": [
+      "Baddeley, A. D. (1986). Working memory. Oxford: Oxford University Press.",
+      "Baddeley, A. D. (2000). The episodic buffer: A new component of working memory? Trends in Cognitive Science 4, 417-423.",
+      "Ebbinghaus, H. (1985). Memory: A contribution to experimental psychology. New York: Colombia University",
+      "Hull, G. L. (1933). The meaningfulness of 320 selected nonsense syllables. Amer J. Psy 45, 730-734.",
+      "রহমান, মো: আবদুর (২০১৪)। উচ্চতর ব্যবহারিক মনোবিজ্ঞান। বগুড়া: প্রকাশিকা সা. রহমান।",
+      "সাহা, নিতাই কুমার (২০১৯)। হাতে কলমে মনোবিজ্ঞান প্রথম খণ্ড। ঢাকা: হাসান বুক হাউস।"
+    ]
+  },
+  {
+    "id": "home-economics-219901",
+    "departmentId": "home-economics",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity. By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation. The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities. Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures"],
+        "clos": ["CLO 1", "CLO 2"]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "reading", "assignments"],
+        "clos": ["CLO 1", "CLO 2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All-India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions"],
+        "clos": ["CLO 2", "CLO 3"]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussion"],
+        "clos": ["CLO 2", "CLO 3"]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion; From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "thematic assignments"],
+        "clos": ["CLO 2", "CLO 3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Liberation War of 1971; The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions", "thematic assignments"],
+        "clos": ["CLO 1", "CLO 3", "CLO 4"]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions"],
+        "clos": ["CLO 4"]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture; From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation; Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "documentary screening", "thematic assignments"],
+        "clos": ["CLO 1", "CLO 2", "CLO 3", "CLO 4"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy, Dhaka: University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengali frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. New York, NY: Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). Dhaka: University Press Limited. (Original work published 1980)",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla"
+    ]
+  },
+  {
+    "id": "home-economics-219903",
+    "departmentId": "home-economics",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work. Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information, Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education, Information Processing Cycle. Classification of Computers, The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices, Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit, Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software, Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": ["Classroom lectures and Lab"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation. Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border. Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border. Layout: Page setup, print",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Lab, and Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook), Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Lab and Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg;, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes. Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Lab and Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDoS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software, Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Lab and Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam- Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application. Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Lab and Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn,etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML. Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Lab and Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures, Practical Demos, Assignments, Discussions"],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "home-economics-219904",
+    "departmentId": "home-economics",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO 2"]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO 2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic; Formatting the slides & using different tools; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO 3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "7",
+        "topic": "Use of email; Access information from the internet, use a search engine; Use of virtual drive for collaboration; Google Meet",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO6"]
+      },
+      {
+        "unit": "9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": ["Lab", "Hands-on", "Group Work", "Discussion"],
+        "clos": ["CLO7"]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

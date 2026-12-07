@@ -1,0 +1,2560 @@
+[
+  {
+    "id": "sanskrit-8221351",
+    "departmentId": "sanskrit",
+    "yearId": "2",
+    "code": "8221351",
+    "title": "Sanskrit language and Grammar - 2",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course is comprised of various Sanskrit grammatical components like substitution rules Rules of active and Passive (Atmanepada and Parasmaipada Bidhan), Incomplete Verb (Asamapika Kriya), Causative Verb (Nijanta Kriya), Voice, Suffixes, Samasa, Avyaya, Translation and Transliteration. These topics are very much important to learn the Sanskrit Grammar properly. Through this course the students will be acquainted with the various terms of Sanskrit Grammar.",
+    "objectives": [
+      "To learn the importance rules of Sanskrit Grammar",
+      "To acquire knowledge on various Sanskrit grammatical components",
+      "To gather knowledge on Suffixes",
+      "To know the Rules of Active and Passive (Atmanepada and Parasmaipada Vidhana)",
+      "To learn the rules of Translation",
+      "To be able to translate from Sanskrit to Bengali or English and Sanskrit to Bengali.",
+      "To be able to transliterate from Bengali to DEvnagari"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Acquire knowledge on Sanskrit Grammar.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Describe the rules of Active and Passive (Parasmaipada and Atmanepada Vidhana).",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Explain with example the Incomplete Verb and make sentences using Gerund and Infinitive.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Analyze the Causative Verb (Nijanta Kriya) and make sentences with Causative Verb.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Define the Denominative Verb (Namadhatu) and make sentences using Denominative Verb or Namadhatu.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Change sentences from Active to Passive and Passive to Active (Voice Transformation).",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO-7",
+        "text": "Clarify the derivation of Suffixes (Krit and Taddhit Pratyaya) and make new words and sentences using suffixes.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO-8",
+        "text": "Explain with example the Compound (Samasa) and define the compounds.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO-9",
+        "text": "Make sentences with Avyaya (Indeclinable words).",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3"
+        ]
+      },
+      {
+        "id": "CLO-10",
+        "text": "Translate from Bengali to Sanskrit and Sanskrit to Bengali, and transliterate from Bengali Alphabet to Devanagari and Devanagari to Bengali Alphabet.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 7",
+          "PLO 8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Rules of Active (Parasmaipada Vidhana)",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Rules of Passive (Atmanepada Vidhana)",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion and Q & A"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Weeks 6-8",
+        "topic": "Incomplete Verb: Gerund and Infinitive (Asamapika Kriya)",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q and A",
+          "Home Task (make sentences using Incomplete Verb)"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Weeks 8-10",
+        "topic": "Causative Verb (Nijanta Kriya), and Denominative (Namadhatu)",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and teacher feedback",
+          "Home Task (make sentences using Causative Verb)"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Weeks 10-13",
+        "topic": "Voice",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Weeks 13-17",
+        "topic": "Krit Suffixes (Tavya, Aniyar, Nyat, Yat, Kyap, EKtva, tvach, EKtva-vatu, Lyap, Satr, Saanach)",
+        "hours": null,
+        "teachingStrategies": [
+          "Group Discussion",
+          "Q & A and teacher feedback",
+          "Task: Makes words with Krit Suffixes"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 17-20",
+        "topic": "Taddhit Suffixes (Apatyarthaka, Bividharthaka: Taddhite Tadveda, Tena Pratya, Shese Devata, Tatra Sadhu, Matup)",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions and Q & A",
+          "Task: Making words with Taddhit Suffixes"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 20-23",
+        "topic": "Compounds (Samasa)",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Peer review",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 23-25",
+        "topic": "Avyaya",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions, and teacher feedback",
+          "Task: Make Sentences using Avya"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 25-27",
+        "topic": "Transliteration",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment: From Bengali to Devanagari Alphabet"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Weeks 27-28",
+        "topic": "Translation",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "চক্রবর্তী, সত্যনারায়ণ। (২০০৭)। পাণিনীয় শব্দশাস্ত্র। সংস্কৃত পুস্তক ভান্ডার।",
+      "গোস্বামী, কৃষ্ণগোপাল। (১৯৮৬)। নবরূপে সংস্কৃত ব্যাকরণ কৌমুদী। কলকাতা বিশ্ববিদ্যালয়: সংস্কৃত পুস্তক ভান্ডার।",
+      "বসু, শ্রীশচন্দ্র। (১৯০৪–১৯০৭)। সিদ্ধান্তকৌমুদী। দ্য পাণিনি।",
+      "ভট্টাচার্য্য, দিলীপ কুমার। (অ.তা.)। ভট্টোজিদীক্ষিতের সিদ্ধান্তকৌমুদী। সেবা প্রকাশনী।",
+      "বিদ্যারত্ন, শ্রীদেবেন্দ্র কুমার। (অ.তা.)। অনন্যা।",
+      "বেদান্ততীর্থ, দুর্গাচরণ। (২০০৫)। সমগ্র ব্যাকরণ কৌমুদী। দেব কুটির প্রাইভেট লিমিটেড।",
+      "রায়, সারদারঞ্জন। (১৯২৬)। সিদ্ধান্ত কৌমুদী।",
+      "রায়, হরিলাল। (১৯৯০)। সমগ্র ব্যাকরণ কৌমুদী। আধুনিক পুস্তক প্রকাশনী।",
+      "শাস্ত্রী, অযোধ্যানাথ সান্যাল। (অ.তা.)। সিদ্ধান্তকৌমুদী। জাগৃতি প্রকাশনী।",
+      "সচ্চিদানন্দ, মুখোপাধ্যায়। (অ.তা.)। সিদ্ধান্তকৌমুদী। অন্যপ্রকাশ।",
+      "সাংখ্য-বেদান্ততীর্থ, ললিতমোহন। (অ.তা.)। বৈয়াকরণ সিদ্ধান্তকৌমুদী। প্রথমা প্রকাশন।",
+      "সরকার, অসীম। (২০০০)। সংস্কৃত ভাষা শিক্ষা। বিডি পাবলিকেশন্স।"
+    ]
+  },
+  {
+    "id": "sanskrit-8221353",
+    "departmentId": "sanskrit",
+    "yearId": "2",
+    "code": "8221353",
+    "title": "Sanskrit Poetry",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course consists of two books. These are Kiratarjuniyam (canto-1 and 2), which is written by Bharavi and Meghadutam composed by Kalidasa. From this course, the students will be able to know about Sanskrit Mahakavya (epic) and dutakavya. At the same time they will be able to know the history and social life of two different periods. Also, they will be able to acquaint with the poetic genius of Bharavi and Kalidasa.",
+    "objectives": [
+      "To gather knowledge on Sanskrit Kavya and Mahakavya along with its formation, characteristics etc.",
+      "To learn the definition and formation of Kavya and Mahakavya; differences between Kavya and Mahakavya and subject matter of Meghadutam.",
+      "To know the literary and historical values of Kiratarjuniyam, evaluation of Kiratarjuniyam as Epic, and justification of subject matter with special reference to Canto 1 & 2.",
+      "To know the definition and characteristics of Dutakavya or Gitikavya.",
+      "To know about the life and poetic genius of Kalidasa and Bharavi."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Gather knowledge on Sanskrit-kavya and Mahakavya (Epic) along with their formation, characteristics etc.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Explain the definition and nature or characteristics of Dutakavya or Gitikavya.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Describe Kiratarjuniyam and its historical as well as literary value.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Explain the poetic skill of Bharavi.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Analyze the Political System of ancient society and its significance in the light of Kiratarjuniyam.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Critically Analyze the Poetic genius of Kalidasa with special reference to Meghadutam and Kiratarjuniyam.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 4",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO-7",
+        "text": "Explain with example the natural beauty of ancient India in the light of Meghadutam and Kiratarjuniyam.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 5"
+        ]
+      },
+      {
+        "id": "CLO-8",
+        "text": "Describe the life and works of Kalidasa and Bharavi.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO-9",
+        "text": "Compare the then society with the present society in the light of Meghadutam and Kiratarjuniyam.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4",
+          "PLO 5"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Definition and Characteristics of Sanskrit Kavya and Mahakavya",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 4-6",
+        "topic": "Characteristics of Dutakavya of Gitikavya",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Historical and Literary value of Kiratarjuniyam",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussion",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "Weeks 9-10",
+        "topic": "Kiratarjuniyam: Canto 1",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation",
+          "Peer review",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 11-12",
+        "topic": "Kiratarjuniyam: Canto 2",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "Weeks 13-15",
+        "topic": "Poetic Skill of Bharavi",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "Weeks 16-18",
+        "topic": "Historical and Literary value of Meghadutam",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussion",
+          "Peer review",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "Weeks 19-21",
+        "topic": "Subject matter of Meghadutam",
+        "hours": null,
+        "teachingStrategies": [
+          "Idea Lineup",
+          "Group discussion, and teacher feedback",
+          "Video Presentation"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 22-23",
+        "topic": "Poetic Skill of Kalidasa",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Weeks 24-25",
+        "topic": "Natural beauty of ancient India in the light of Meghadutam and Kiratarjuniyam",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Minute paper",
+          "Q & A"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Compare ancient society and present society in the light of Meghadutam and Kiratarjuniyam",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussion",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Life and works of Bharavi and Kalidasa",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussion",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-9"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "গুহ, অজিত কুমার ও বেগম, ফয়জুন্নেছা। (১৯৬৮)। মেঘদূত। স্টুডেন্ট ওয়েজ।",
+      "গুহা, রাজান। (১৯৮৯)। The Loom of Time- Kalidasa। Penguin Books।",
+      "চক্রবর্তী, পার্বতীচরণ। (১৯৬৯)। মেঘদূত পরিচয়। সংস্কৃত পুস্তক ভান্ডার।",
+      "বন্দ্যোপাধ্যায়, উদয় চন্দ্র ও বন্দ্যোপাধ্যায়, অনিতা। (২০২৩)। মেঘদূত ও পরিক্রমা। সংস্কৃত বুক ডিপো।",
+      "বসুন, প্রসুন (সম্পা.)। (১৯৮২)। সংস্কৃত সাহিত্যসম্ভার (২য় ও ৩য় খণ্ড)। নবপত্র প্রকাশন।",
+      "বসু, বুদ্ধদেব। (১৯৫৭)। মেঘদূত। এম সি সরকার অ্যান্ড সন্স।",
+      "বেগম, ফয়জুন্নেছা। (১৯৯৪)। ভারবের কিরাতার্জুনীয়ম্ (২য় সর্গ)। বাংলা একাডেমি।",
+      "খানম, জাহেদা। (২০০০)। মহাকবি কালিদাসের মেঘদূতম্। আগামী প্রকাশনী।",
+      "রায়, কানাই লাল। (১৯৯২)। ভারবের কিরাতার্জুনীয়ম্ (১ম সর্গ)। বাংলা একাডেমি।",
+      "রায়, কানাই লাল। (১৯৯৪)। কালিদাসের মেঘদূত। বাংলা একাডেমি।",
+      "রায়, সারদারঞ্জন। (১৯১৯)। মেঘদূতম্। রায় চৌধুরী অ্যান্ড কোং।"
+    ]
+  },
+  {
+    "id": "sanskrit-8221355",
+    "departmentId": "sanskrit",
+    "yearId": "2",
+    "code": "8221355",
+    "title": "Sanskrit Prose",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course is comprised of two Sanskrit prose literature named Dashakumaracharitam of Dandin and Kadambari of Banabhatta. Dashakumaracharitam is an Akhyayika type of Sanskrit prose. Purvapithika, Prathama and Dwitiya Uchchhvasa are included in the curriculum from Dashakumarcharitam. On the other hand, from the beginning to Shukanasopadesha is included from Kadambari. Through this course the students will be acquainted with the characteristic and style of Sanskrit prose. Students will be also informed about the society depicted in these two books and the beauty of language of Sanskrit prose.",
+    "objectives": [
+      "To learn the writing style of sanskrit prose;",
+      "Acquire knowledge on life and woks of dandin and banabhatta",
+      "To understand the history of the dynasty of magadha and harshavardhana;",
+      "To know ancient society of india along with geography and topography;",
+      "To learn difference between katha kavya and akhyayika kavya in the light of sanskrit poetics;",
+      "To realize the importance of the advice of shukanasa."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Gather knowledge on Sanskrit Prose.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Classify the Sanskrit Prose Literature.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Describe the characteristics and subject-matter of Dashakumaracharitam and Kadambari.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Evaluate the literary value of Dashakumaracharitam and Kadambari.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 4",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Analyze the literary skill of Banabhatta and Dandin.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Critically explain the ancient Indian society as depicted in Dashakumaracharitam and Kadambari.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4",
+          "PLO 5"
+        ]
+      },
+      {
+        "id": "CLO-7",
+        "text": "Collect information on history, geography and topography of ancient India from Dashakumaracharitam and Kadambari.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO-8",
+        "text": "Explain with example the importance of the advice of Shukanasopadeso to build a moral character.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 4",
+          "PLO 5",
+          "PLO 7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Sanskrit Prose",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A And Brainstorming"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-4",
+        "topic": "Classification of Sanskrit prose",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion and Minute paper"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Week 5",
+        "topic": "Subject-matter: Dashakumaracharitam",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-4",
+          "CLO-5",
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "Weeks 6-7",
+        "topic": "Subject-matter: Kadambari",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation",
+          "Peer review",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-5",
+          "CLO-8",
+          "CLO-9"
+        ]
+      },
+      {
+        "unit": "Weeks 8-10",
+        "topic": "Literary skill of Banabhatta",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-5",
+          "CLO-8",
+          "CLO-9"
+        ]
+      },
+      {
+        "unit": "Weeks 11-13",
+        "topic": "Literary skill of Dandin",
+        "hours": null,
+        "teachingStrategies": [
+          "discussions and Q & A"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-6",
+          "CLO-7",
+          "CLO-8"
+        ]
+      },
+      {
+        "unit": "Weeks 14-16",
+        "topic": "Ancient Indian society as depicted in Dashakumaracharitam and Kadambari",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Peer review",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-9",
+          "CLO-10"
+        ]
+      },
+      {
+        "unit": "Weeks 17-19",
+        "topic": "literary value of Dashakumaracharitam",
+        "hours": null,
+        "teachingStrategies": [
+          "Idea Lineup",
+          "Group discussions and teacher feedback",
+          "Video Presentation"
+        ],
+        "clos": [
+          "CLO-9",
+          "CLO-10"
+        ]
+      },
+      {
+        "unit": "Weeks 20-22",
+        "topic": "Literary value of Kadambari",
+        "hours": null,
+        "teachingStrategies": [
+          "Minute paper",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-5",
+          "CLO-8",
+          "CLO-9"
+        ]
+      },
+      {
+        "unit": "Weeks 23-24",
+        "topic": "History, geography and topography of ancient India from Dashakumaracharitam and Kadambari",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussion",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-5",
+          "CLO-8",
+          "CLO-9"
+        ]
+      },
+      {
+        "unit": "Weeks 25-28",
+        "topic": "Importance of the advice of Shukanasopadeso",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-9",
+          "CLO-10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Basu, H. (1990). Kadambari O Gadya Sahitye Shilpabichar. Sanskrit Pustak Bhandar. / বসু, হৃষীকেশ। (১৯৯০)। কাদম্বরী ও গদ্য সাহিত্যে শিল্পবিচার। সংস্কৃত পুস্তক ভান্ডার।",
+      "Basu, P. (Ed.). (1978). Sanskrit Sahitya-Sambhar (Vols. 2, 7 & 8). Nabapatra Prakashan. / বসু, প্রসুন (সম্পা.)। (১৯৭৮)। সংস্কৃত সাহিত্য-সম্ভার (খণ্ড-২য়, ৭ম ও ৮ম)। নবপত্র প্রকাশন।",
+      "Choudhury, M. (Ed.). (2010). Dashakumaracharita (Rajavahanacharitam & Upaharavarmacharitam). Shikhar De's Publishing. / চৌধুরী, মঞ্জুলা (সম্পা.)। (২০১০)। দশকুমারচরিত (রাজবাহনচরিতম্ ও উপহারবর্মচরিতম্)। শিখর দে'স পাবলিশিং।",
+      "De, S. K. (1947). The Prose Kavyas of Dandin, Subandhu and Bana. University of Calcutta.",
+      "Kane, P. V. (1921). Kadambari. Motilal Banarsidass.",
+      "Ridding, C. M. (1974). Kadambari of Banabhatta. Oriental Books.",
+      "Ryder, A. W. (1927). The Ten Princes. University of Chicago Press.",
+      "Thakur, P. (1983). Kadambari. Paschimbanga Rajya Pustak Parshad. / ঠাকুর, প্রবোধবন্ধু। (১৯৮৩)। কাদম্বরী। পশ্চিমবঙ্গ রাজ্য পুস্তক পর্ষদ।"
+    ]
+  },
+  {
+    "id": "sanskrit-8221357",
+    "departmentId": "sanskrit",
+    "yearId": "2",
+    "code": "8221357",
+    "title": "Sanskrit Poetics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This is an introductory course on Sanskrit Poetics based on Sahityadarpana of Vishvanatha Kaviraja. The course is comprised with Kavyaswarupa-nirupanam, Vakyaswarupa nirupanam, Rasadi-nirupanam, Drishya-shravya-kavya-nirupanam and different types of Abhinaya (Aangik, Vachik, Aaharya and Satvika) and Alamkara-nirupanam etc.",
+    "objectives": [
+      "The general objectives of the course are to know the patterns and rules of kavya, vakya (sentence), rasa, rupaka, division of shravya kavya etc.",
+      "To know the definition and classification of kavya and vakya;",
+      "To learn the threefold meaning of words-- primary, secondary and tertiary (abhidha, lakshana, vyanjana);",
+      "To understand the classification of rasa and the nature of poetic emotion;",
+      "To acquire knowledge on the classification of nayaka (hero) and nayika (heroine);",
+      "To gather knowledge on different types of abhinaya (aangik, vachik, aaharya and satvika);",
+      "To know the alamkara of kavya and the method of using it."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Learn the definition and classification of vakya and kavya in the light of Sanskrit poetics.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Gather knowledge on the threefold meaning of words— primary, secondary and tertiary (abhidha, lakshana, vyanjana).",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Distinguish the rupaka and uparupaka in the light of Sanskrit poetics.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Critically explain the characteristics of Nayaka (Hero) and the Nayika (Heroine) in Sanskrit Poetics.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 4",
+          "PLO 6"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Explain the classification of rasa and the nature of poetic emotion.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Analyze the classification of nayaka (hero) and nayika (heroine).",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO-7",
+        "text": "Clarify the different types of abhinaya.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO-8",
+        "text": "Discuss the alamkara of kavya and the method of using it.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Definition and classification of vakya and kavya",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion",
+          "Q & A and Brainstorming"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-7",
+        "topic": "The threefold meaning of words-- primary, secondary and tertiary (abhidha, lakshana, vyanjana)",
+        "hours": null,
+        "teachingStrategies": [
+          "Discussion and Minute paper"
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Drsyakavya: rupaka and uparupaka",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Weeks 10-13",
+        "topic": "Definition, classification and Characteristics of Nayaka (Hero) and the Nayika (Heroine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation",
+          "Peer review",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 13-16",
+        "topic": "Classification of rasa and nature of poetic emotion",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions",
+          "Q & A and teacher feedback"
+        ],
+        "clos": [
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Weeks 16-19",
+        "topic": "Different types of abhinaya",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussion",
+          "Q & A and Minute paper"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 19-23",
+        "topic": "Alamkara and the method of using it.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussions",
+          "Peer review and Q & A"
+        ],
+        "clos": [
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Weeks 23-28",
+        "topic": "Subject-matter of: Sahityadarpana (1st to 3rd, 6th and 10th Parichhad)",
+        "hours": null,
+        "teachingStrategies": [
+          "Idea Lineup",
+          "Group discussions, and teacher feedback",
+          "Video Presentation"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "De, S. K. (1960). History of Sanskrit poetics (2nd rev. ed., Vols. 1–2). Firma K. L. Mukhopadhyay.",
+      "Kane, P. V. (1971). History of Sanskrit poetics (4th ed.). Motilal Banarsidass.",
+      "Kavi, R. (Ed.). (1956). Nāṭyaśāstra of Bharatamuni: With the commentary Abhinavabhāratī by Abhinavaguptācārya (2nd rev. ed.). Oriental Institute.",
+      "Lahiri, P. C. (1937). Concepts of rīti and guṇa in Sanskrit poetics in their historical development. University of Dacca.",
+      "আচার্য, সীতানাথ ও দাস, দেবকুমার (সম্পা.)। (অ.তা.)। দশরূপক।",
+      "ঘোষ, মনমোহন (সম্পা.)। (অ.তা.)। অভিনয়দর্পণম্।",
+      "চক্রবর্তী, শ্যামাপদ। (অ.তা.)। অলঙ্কার চন্দ্রিকা।",
+      "চক্রবর্তী, সত্যনারায়ণ (সম্পা.)। (অ.তা.)। সাহিত্যদর্পণ।",
+      "চন্দ, মাধবী রানী ও তালুকদার, ময়না (সম্পা.)। (২০০৭)। সাহিত্যদর্পণে অলংকার। ঢাকা বিশ্ববিদ্যালয় গ্রন্থ সংস্থা।",
+      "চট্টোপাধ্যায়, সিদ্ধেশ্বর (সম্পা.)। (অ.তা.)। নাটক লক্ষণরত্নকোষ।",
+      "দাস, করুণাসিন্ধু। (অ.তা.)। সংস্কৃত নাট্যতত্ত্বের রূপরেখা।",
+      "ইন্দ্রদেবা, সুরেশ চন্দ্র। (অ.তা.)। ভরতের নাট্যশাস্ত্র।",
+      "ভট্টাচার্য, ঝর্ণা। (অ.তা.)। অলঙ্কার প্রদীপ।",
+      "ভট্টাচার্য্য, বিষ্ণুপদ। (অ.তা.)। কাব্যমীমাংসা।",
+      "মুখোপাধ্যায়, বিমলাকান্ত (সম্পা.)। (অ.তা.)। সাহিত্যদর্পণ।",
+      "বিশ্বাস, নরেন। (অ.তা.)। অলঙ্কার অন্বেষা।",
+      "বিশ্বাস, নরেন। (অ.তা.)। ভারতীয় কাব্যতত্ত্ব।",
+      "শর্মা, বটুকনাথ ও উপাধ্যায়, বলদেব (সম্পা.)। (অ.তা.)। নাট্যশাস্ত্রোম্।"
+    ]
+  },
+  {
+    "id": "sanskrit-8222059",
+    "departmentId": "sanskrit",
+    "yearId": "2",
+    "code": "8222059",
+    "title": "Sociology of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Sociology of Bangladesh offers a comprehensive exploration of the structural foundations, cultural diversity, and dynamic transformations of Bangladeshi society. Designed to bridge academic theory with everyday reality, the course examines how ecological factors, colonial legacies, and the 1971 Liberation War have shaped the nation’s social institutions. Students will critically analyze rural and urban class structures, changing family dynamics, economic shifts driven by the RMG sector and remittances, and the rich tapestry of ethnic coexistence. Through the lens of foundational sociological theories, the curriculum addresses contemporary challenges—including gender inequality, poverty, and climate change vulnerability—empowering students to collaborate effectively and relate sociological insights to national development and real-world issues.",
+    "objectives": [
+      "Develop an understanding of the major features, concepts, and characteristics of Bangladeshi society, including its social, cultural, economic, and political conditions.",
+      "Explain the historical development of Bangladesh society, including the impacts of ecological factors, colonial experiences, the Language Movement, and the Liberation War.",
+      "Understand the structure and functions of major social institutions, including family, culture, education, economy, politics, and governance systems in Bangladesh.",
+      "Analyze contemporary social issues of Bangladesh, including inequality, poverty, gender issues, migration, urbanization, and climate change vulnerability from a sociological perspective.",
+      "Apply basic sociological concepts and theories to understand social problems and social transformation processes in Bangladeshi society.",
+      "Develop awareness of cultural diversity, ethnic coexistence, and changing patterns of identity within Bangladesh.",
+      "Relate sociological knowledge to everyday life, national development, and real-world social challenges.",
+      "Develop collaborative learning skills through discussion, case studies, presentations, and analysis of social issues in Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Appreciate the importance of cultural diversity and ethnic coexistence in Bangladesh.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 5"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Analyze several changing social issues of Bangladesh from sociological perspective.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Explain the basic concepts, institutions and characteristics of society of Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply fundamental sociological theories to be informed about social problems in Bangladesh.",
+        "mappedPlos": [
+          "PLO 3",
+          "PLO 4",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Illustrate the historical evolution, social background, family system, not only economy but also political system of Bangladesh.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Collaborate with peers’ sociological ideas effectively for Bangladeshi society.",
+        "mappedPlos": [
+          "PLO 3",
+          "PLO 5",
+          "PLO 7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–3",
+        "topic": "Chapter 1: Sociological Background and Historical Context: The physical and environmental factors shaping village society; Impact of British Colonialism, the internal colonialism of the Pakistan era, the Language Movement, and the Liberation War.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Timeline Mapping",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 4–6",
+        "topic": "Chapter 2: Population Dynamics and Ethnicity: Population composition including age-sex ratios, marital status, literacy rates, and labor force distribution; Patterns of fertility, mortality, migration, and national population control policies; Cultural profile and societal roles of different ethnic groups in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demographic Data Analysis",
+          "Case Studies on Migration",
+          "Documentary Screening"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 7–10",
+        "topic": "Chapter 3: Socialization, Family, Culture, and Identity: Evolution and changing structures of marriage, divorce, family configurations, and kinship ties; Nature of socialization, religious beliefs, rituals, language groups, and local cultural patterns; Dilemmas of cultural identity, modernization, globalization of culture, and cultural dependency.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflective Essays",
+          "Small Group Debates",
+          "Peer-to-Peer Dialogue"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 11–13",
+        "topic": "Chapter 4: Macroeconomic Structure and Industrialization: Overview of farm and non-farm economic activities and the complexities of agrarian transformation; Industrial growth patterns, the expansion of the working class/underclass, and the role of the informal economy; Global workforce migration and its role in fostering a remittance-reliant economy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture-Discussion",
+          "Concept Mapping",
+          "Economic Report Reviews"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 14–17",
+        "topic": "Chapter 5: Rural Society and Urbanization: Land tenure mechanisms and rural class stratifications; Power Dynamics: Traditional rural community systems, conflict resolution bodies, and social hierarchies (Samaj, Salish, and Patron-Client networks); Dynamics and challenges surrounding rural-to-urban domestic migration.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-Playing (Salish system)",
+          "Guest Speaker Lectures",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 18–20",
+        "topic": "Chapter 6: Social Inequality, Class Structure, and Poverty: Dimensions of systemic social, income, gender, ethnic, and status inequalities; Middle Class & Poverty: The growth, socio-economic nature, and traits of the emerging middle class alongside historical and current poverty trends.",
+        "hours": null,
+        "teachingStrategies": [
+          "Critical Literature Review",
+          "Comparative Analysis",
+          "Student Presentations"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 21–23",
+        "topic": "Chapter 7: Politics, State, and Governance: Structural nature of the state, civil bureaucracy, and political parties; Prevailing political culture, institutional governance issues, and the structural setup of local government bodies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar Presentations",
+          "Case Studies on Governance",
+          "Group Brainstorming"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 24–28",
+        "topic": "Chapter 8: Crime, Education, and Social Control: Prevailing patterns of crime, penal frameworks, correctional philosophies, policing styles, and civil society's role in crime prevention; Primary, secondary, and higher education systems; institutional expansion, enrollment/dropout patterns, and curriculum updates; Class variations in education access, social mobility channels, educational policies, systemic barriers, and comprehensive course synthesis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Panel Discussions",
+          "Policy Critique Workshops",
+          "Collaborative Projects"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chowdhury, A. (1982). Agrarian social relations and rural development in Bangladesh. Oxford & IBH Publishing.",
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2002). Bangladesh at the threshold of the twenty-first century. Asiatic Society of Bangladesh.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Rahman, A. (1986). Bangladesher krishi kathamo [Agricultural structure of Bangladesh]. University Press Limited.",
+      "Siddiqui, K. (2000). Jagatpur. University Press Limited."
+    ]
+  },
+  {
+    "id": "sanskrit-8221061",
+    "departmentId": "sanskrit",
+    "yearId": "2",
+    "code": "8221061",
+    "title": "History of Bengali Literature",
+    "titleBn": "বাংলা সাহিত্যের ইতিহাস",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "বাংলা সাহিত্যের ইতিহাস কোর্সটি বাংলা ভাষা ও সাহিত্যের উদ্ভব, বিকাশ, ক্রমপরিবর্তন এবং বিভিন্ন যুগের সাহিত্যিক প্রবণতা সম্পর্কে শিক্ষার্থীদের সুস্পষ্ট ধারণা প্রদান করে। এই কোর্সে প্রাচীন যুগের চর্যাপদ থেকে শুরু করে মধ্যযুগ, আধুনিক যুগ এবং সমকালীন বাংলা সাহিত্য পর্যন্ত প্রধান সাহিত্যিক ধারা, কবি-সাহিত্যিক, সাহিত্যকর্ম, ভাষাশৈলী, রচনাশৈলী এবং ঐতিহাসিক-সামাজিক প্রেক্ষাপট আলোচনা করা হয়। কোর্সটিতে বাংলা সাহিত্যের বিভিন্ন যুগের সাহিত্যিক বৈশিষ্ট্য, ধর্মীয় ও সাংস্কৃতিক প্রভাব, ঔপনিবেশিক পরিবর্তন, বাংলা গদ্যের বিকাশ, উপন্যাস, নাটক, কবিতা ও কথাসাহিত্যের বিবর্তন বিশ্লেষণ করা হয়। এছাড়া বাংলা সাহিত্যের সঙ্গে সমাজ, রাজনীতি, সংস্কৃতি ও জাতীয় পরিচয়ের সম্পর্ক অনুধাবনের মাধ্যমে শিক্ষার্থীদের সাহিত্য বিশ্লেষণ, সমালোচনামূলক চিন্তা এবং গবেষণামূলক দক্ষতা উন্নয়নে সহায়তা করা হয়। এই কোর্স শিক্ষার্থীদের বাংলা সাহিত্য ও সংস্কৃতির ঐতিহাসিক ধারাবাহিকতা উপলব্ধি করতে এবং জাতীয় ও বৈশ্বিক প্রেক্ষাপটে সাহিত্যকে মূল্যায়ন করতে সক্ষম করে।",
+    "objectives": [
+      "শিক্ষার্থীদেরকে বাংলা সাহিত্যের ইতিহাস সম্পর্কে জ্ঞাতকরণ।",
+      "সাহিত্যচর্চায় বিভিন্ন যুগের লেখকগণের রচনাশৈলী, ভাষাশৈলী, ছন্দ ও অলংকার ব্যবহার সম্পর্কে অবহিতকরণ।",
+      "বাংলা সাহিত্যের উদ্ভব, ক্রমবিকাশ ও বিভিন্ন যুগের সাহিত্য পর্যালোচনা করা।",
+      "চর্যাপদ থেকে শুরু করে আধুনিক ও সমকালীন বাংলা সাহিত্য পর্যন্ত প্রধান প্রধান কবি-সাহিত্যিক, সাহিত্যকর্ম, ঐতিহাসিক-সামাজিক পরিপ্রেক্ষিত এবং সাহিত্য-আন্দোলন বিশ্লেষণ করা।",
+      "বাংলা সাহিত্যের ঐতিহাসিক, সামাজিক, রাজনৈতিক, সাংস্কৃতিক ও নান্দনিক পরিবর্তনের বিচার বিশ্লেষণ করা।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "শিক্ষার্থীরা বাংলা সাহিত্যের ইতিহাস সম্পর্কে পরিচ্ছন্ন ধারণা লাভ করবে।",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "বাংলা সাহিত্যের বিভিন্ন যুগ বিভাগ সম্পর্কে সুস্পষ্ট ধারণা লাভ করবে।",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "বাংলা সাহিত্যের বিভিন্ন প্রকরণ সম্পর্কে অবহিত হবে।",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "মানসম্মত কবিতা ও গদ্য লিখতে ও সম্পাদনা করতে পারবে।",
+        "mappedPlos": [
+          "PLO 3",
+          "PLO 6",
+          "PLO 8"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "বাংলা সাহিত্যের বিশ্লেষণ ও চর্চার মাধ্যমে জাতীয় ও আন্তর্জাতিক বাস্তবতা গভীরভাবে উপলব্ধি করার ক্ষমতা লাভ করতে সমর্থ হবে।",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4",
+          "PLO 5",
+          "PLO 7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–4",
+        "topic": "ক: প্রাচীন যুগ — বাংলা ভাষা ও সাহিত্যের উদ্ভব ও ক্রমবিকাশ। চর্যাপদ: চর্যাপদের আবিষ্কার ও ঐতিহাসিক গুরুত্ব, চর্যাপদের কবি, চর্যাপদের ভাষা, সমাজ ও ধর্মচেতনা, চর্যাপদের সাহিত্যিক বৈশিষ্ট্য।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5–9",
+        "topic": "খ: মধ্যযুগ — মধ্যযুগের বাংলা সাহিত্য। শ্রীকৃষ্ণকীর্তন: বড়ু চণ্ডীদাস, শ্রীকৃষ্ণকীর্তনের বিষয় ও বৈশিষ্ট্য। বৈষ্ণব পদাবলী: বিদ্যাপতি, চণ্ডীদাস, জ্ঞানদাস, গোবিন্দদাস, বৈষ্ণব পদাবলীর প্রেমতত্ত্ব। মঙ্গলকাব্য: মনসামঙ্গল, চণ্ডীমঙ্গল, ধর্মমঙ্গল, মঙ্গলকাব্যের সামাজিক ও অর্থনৈতিক পটভূমি। মুকুন্দরাম চক্রবর্তী, বিজয় গুপ্ত, ভারতচন্দ্র। অনুবাদ সাহিত্য: রামায়ণ, মহাভারত; কৃত্তিবাস, কবীন্দ্র পরমেশ্বর, কাশীরাম দাস।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 10–12",
+        "topic": "মুসলিম কবি ও বাংলা সাহিত্য — শাহ মুহম্মদ সগীর, সৈয়দ সুলতান, দৌলত কাজী, আলাওল, আব্দুল হাকিম। মধ্যযুগের মুসলিম বাংলা সাহিত্য।",
+        "hours": null,
+        "teachingStrategies": [
+          "লেকচার",
+          "গ্রুপ আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 13–16",
+        "topic": "গ. আধুনিক যুগ — আধুনিক যুগের সূচনা। ইউরোপীয় প্রভাব, ইংরেজ শাসন ও বাংলা সাহিত্য, ফোর্ট উইলিয়াম কলেজ, শ্রীরামপুর মিশন। বাংলা গদ্যের বিকাশ: রাজা রামমোহন রায়, ঈশ্বরচন্দ্র বিদ্যাসাগর, অক্ষয়কুমার দত্ত। বাংলা সাময়িকপত্র ও সংবাদপত্র।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "কর্মশালা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 17–18",
+        "topic": "ঘ. উনিশ শতকের বাংলা সাহিত্য — মাইকেল মধুসূদন দত্ত: মেঘনাদবধ কাব্য, পাশ্চাত্য প্রভাব ও দেশীয় ঐতিহ্যের সমন্বয়।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 19–21",
+        "topic": "ঙ. বঙ্কিমচন্দ্র চট্টোপাধ্যায় — বাংলা উপন্যাসের বিকাশ, ঐতিহাসিক উপন্যাস, সামাজিক উপন্যাস, বঙ্কিমের সাহিত্যদর্শন। দীনবন্ধু মিত্র ও নীলদর্পণ, বাংলা নাটক ও সামাজিক বাস্তবতা। বিহারীলাল চক্রবর্তী, মীর মশাররফ হোসেন ও কায়কোবাদ। উনিশ শতকের বাংলা সাময়িকপত্র।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "কর্মশালা",
+          "অ্যাসাইনমেন্ট"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 22–23",
+        "topic": "চ. রবীন্দ্রনাথ ঠাকুরের সাহিত্যিক বিকাশ — কবিতা, গান, ছোটগল্প, উপন্যাস, নাটক, প্রবন্ধ।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "আলোচনা",
+          "পাঠ বিশ্লেষণ"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 24–25",
+        "topic": "ছ. কল্লোল যুগ — রবীন্দ্র-বিরোধিতা ও রবীন্দ্র-উত্তরতা। ত্রিশের কবি ও আধুনিক বাংলা কবিতা: জীবনানন্দ দাশ, বুদ্ধদেব বসু, বিষ্ণু দে, সুধীন্দ্রনাথ দত্ত ও অমিয় চক্রবর্তী। আহসান হাবীব, ফররুখ আহমদ, তালিম হোসেন।",
+        "hours": null,
+        "teachingStrategies": [
+          "আলোচনা",
+          "দলগত উপস্থাপনা",
+          "কর্মশালা"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 26–27",
+        "topic": "জ. মুক্তিযুদ্ধ ও সাহিত্য — মুক্তিযুদ্ধের কবিতা, মুক্তিযুদ্ধের উপন্যাস, স্মৃতিকথা, নাটক ও কথাসাহিত্য।",
+        "hours": null,
+        "teachingStrategies": [
+          "বক্তৃতা",
+          "দলগত আলোচনা",
+          "পাঠ বিশ্লেষণ"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "ঝ. আধুনিক বাংলা সাহিত্যের নির্বাচিত সাহিত্যিকগণ — শামসুর রাহমান, আল মাহমুদ, সৈয়দ শামসুল হক, হাসান আজিজুল হক, আহমদ ছফা, আখতারুজ্জামান ইলিয়াস, সেলিনা হোসেন, হুমায়ূন আহমেদ, রশীদ করীম, শহীদুল জহির।",
+        "hours": null,
+        "teachingStrategies": [
+          "আলোচনা",
+          "সেমিনার",
+          "উপস্থাপনা"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "আনিসুজ্জামান (সম্পা.)। (1987)। বাংলা সাহিত্যের ইতিহাস (১ম খণ্ড)। বাংলা একাডেমি।",
+      "চৌধুরী, ভূদেব। (1984)। বাংলা সাহিত্যের ইতিকথা (২য় খণ্ড)। দে’জ পাবলিশিং।",
+      "মুরশিদ, গোলাম। (1992)। কালান্তরে বাংলা গদ্য: ঔপনিবেশিক আমলের বাংলা গদ্য। আনন্দ পাবলিশার্স।",
+      "মুহম্মদ, কাজী দ্বীন। (1968)। বাংলা সাহিত্যের ইতিহাস (প্রথম খণ্ড)। স্টুডেন্টস ওয়েজ।",
+      "মুহম্মদ, কাজী দ্বীন। (1968)। বাংলা সাহিত্যের ইতিহাস (দ্বিতীয় খণ্ড)। স্টুডেন্টস ওয়েজ।",
+      "মুহম্মদ, কাজী দ্বীন। (1968)। বাংলা সাহিত্যের ইতিহাস (তৃতীয় খণ্ড)। স্টুডেন্টস ওয়েজ।",
+      "মুহম্মদ, কাজী দ্বীন। (1969)। বাংলা সাহিত্যের ইতিহাস (চতুর্থ খণ্ড)। স্টুডেন্টস ওয়েজ।",
+      "বন্দ্যোপাধ্যায়, অসিতকুমার। (1991)। বাংলা সাহিত্যের সংক্ষিপ্ত ইতিবৃত্ত। মডার্ণ বুক এজেন্সী।",
+      "শরীফ, আহমদ। (1978)। বাঙালী ও বাংলা সাহিত্য (প্রথম খণ্ড)। নিউ এজ পাবলিকেশন্স।",
+      "শরীফ, আহমদ। (1983)। বাঙালী ও বাংলা সাহিত্য (দ্বিতীয় খণ্ড)। নিউ এজ পাবলিকেশন্স।",
+      "শহীদুল্লাহ, মুহম্মদ। (1953)। বাংলা সাহিত্যের কথা (প্রথম খণ্ড)। রেনেসাঁস প্রিন্টার্স।",
+      "শহীদুল্লাহ, মুহম্মদ। (1965)। বাংলা সাহিত্যের কথা (দ্বিতীয় খণ্ড)। রেনেসাঁস প্রিন্টার্স।",
+      "সেন, সুকুমার। (1940)। বাঙ্গালা সাহিত্যের ইতিহাস (প্রথম খণ্ড)। মডার্ণ বুক এজেন্সী।",
+      "সেন, সুকুমার। (1940)। বাঙ্গালা সাহিত্যের ইতিহাস (দ্বিতীয় খণ্ড)। মডার্ণ বুক এজেন্সী।",
+      "সেন, সুকুমার। (1960)। বাঙ্গালা সাহিত্যের ইতিহাস (তৃতীয় খণ্ড)। আনন্দ পাবলিশার্স।",
+      "সেন, সুকুমার। (1996)। বাঙ্গালা সাহিত্যের ইতিহাস (চতুর্থ খণ্ড)। আনন্দ পাবলিশার্স।",
+      "সেন, সুকুমার। (1999)। বাঙ্গালা সাহিত্যের ইতিহাস (পঞ্চম খণ্ড)। আনন্দ পাবলিশার্স।",
+      "হক, মুহম্মদ এনামুল। (1998)। মুসলিম বাংলা সাহিত্য। মাওলা ব্রাদার্স।",
+      "De, S. K. (1919). History of Bengali literature in the nineteenth century 1800–1825. University of Calcutta."
+    ]
+  },
+  {
+    "id": "sanskrit-8222165",
+    "departmentId": "sanskrit",
+    "yearId": "2",
+    "code": "8222165",
+    "title": "Bangladesh Society and Culture",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive sociological and anthropological analysis of Bangladesh society and culture. Students will explore the historical evolution, social structures, cultural patterns, and contemporary transformations of the country.",
+    "objectives": [
+      "To provide students with a comprehensive understanding of the historical, social, and cultural evolution of Bangladesh from ancient Bengal to the post-independence era.",
+      "To analyze the core social structures, institutions, and forms of stratification, including class, gender, caste, and power relations in rural and urban settings.",
+      "To explore the pluralistic nature of Bangladeshi culture, covering religious traditions, secular celebrations, folk philosophies, and diverse artistic expressions.",
+      "To examine the socio-economic challenges and cultural dynamics of ethnic minorities and marginalized communities within Bangladesh.",
+      "To critical evaluate the impacts of globalization, urbanization, climate change, and economic transformations on contemporary Bangladeshi society."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Trace and explain the historical trajectories, turning points, and cultural shifts that shaped the national identity of Bangladesh.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Critically analyze structural inequalities, power dynamics, and institutional transitions within rural and urban families and communities.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate a nuanced understanding of cultural syncretism, literary heritages, and folk traditions unique to the Bengal delta.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess the distinct socio-legal and economic vulnerabilities faced by indigenous peoples and marginalized groups in the country.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4",
+          "PLO 5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate how global vectors like the Readymade Garment (RMG) industry, international migration, and climate vulnerability drive social change in Bangladesh.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1–3",
+        "topic": "Chapter 1: Historical Foundations and Emerging Identity: Ancient roots: Bengal's early history and archaeological heritage. Religious shifts: Expansion of Buddhism, Hinduism, Islam, and Christianity. Colonial impact: British rule, permanent settlement, and social stratification. Language movement: The 1952 struggle as a cultural turning point. Independence: The 1971 Liberation War and birth of Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Video Screenings",
+          "Guided Group Discussions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 4–7",
+        "topic": "Chapter 2: Social Structure and Stratification: Class dynamics: Agrarian structures, elite groups, and urban working class. Caste system: Historical remnants and manifestation among Hindu communities. Power relations: Patron-client politics in rural and urban settings. Inequality: Income distribution, resource access, and social mobility gaps.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-Based Learning (PBL)",
+          "Case Studies on Power Dynamics",
+          "Sociological Concept Mapping"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 8–11",
+        "topic": "Chapter 3: Rural and Urban Society: Village life: The traditional Gram structure, Samaj, and local leadership. Agrarian economy: Changing faces of farming, sharecropping, and land reforms. Urbanization: Rapid growth of Dhaka, Chittagong, and secondary cities. Slum dynamics: Migration, informal economies, and urban poverty challenges.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative Group Analysis",
+          "Documentary Analysis",
+          "Guest Speaker (Urban Planner/NGO)"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 12–14",
+        "topic": "Chapter 4: Family, Kinship, and Marriage: Family types: Transition from joint families to nuclear households. Kinship networks: Ghoti and Bangal identities, lineage, and social capital. Marriage practices: Dowry systems, arranged vs. romantic marriages, and divorce trends. Gender roles: Patriarchy, decision-making power, and changing family expectations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflexive Dialogue Workshops",
+          "Genogram (Family Tree) Exercises",
+          "Think-Pair-Share Activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 15–17",
+        "topic": "Chapter 5: Religion, Festivals, and Rituals: Religious pluralism: Syncretism, Sufism, and secularist principles in Bengal. Major celebrations: Eid, Durga Puja, Christmas, and Buddha Purnima. Secular festivals: Pohela Boishakh, Nabanna, and national memorial days. Folk religion: Baul philosophy, local shrines (Mazars), and popular myths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field-Observation Presentation",
+          "Textual Analysis of Baul Songs",
+          "Group-led Cultural Panels"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 18–20",
+        "topic": "Chapter 6: Cultural Expressions: Art, Literature, and Media: Literary giants: Legacies of Rabindranath Tagore, Kazi Nazrul Islam, and Zainul Abedin. Folk culture: Lalon Geeti, Bhatiali, Jatra, and traditional embroidery (Nakshi Kantha). Food culture: Rice, fish, Pitha festivals, and regional culinary variations. Media landscape: Cinema, television dramas, and the rise of digital social media.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia Presentations",
+          "Visual & Textual Artifact Analysis",
+          "Class Debate on Digital Media Impacts"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 21–23",
+        "topic": "Chapter 7: Ethnicity and Marginalized Communities: Chittagong Hill Tracts: Chakma, Marma, Tripura, and other indigenous groups. Plains tribes: Santal, Garo, Khasi, and Oraon communities. Minority challenges: Land rights, cultural preservation, and state integration. Other margins: The Bihari camp community and Hijra third-gender rights.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study Reviews",
+          "Human Rights Framework Analysis",
+          "Guided Empathy Mapping"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 24–26",
+        "topic": "Chapter 8: Globalization and Contemporary Social Change: RMG sector: Women’s empowerment, labor rights, and economic transformation. Remittance economy: Impact of Middle East and Western migration on rural life. Climate vulnerability: Social displacement, river erosion, and adaptation strategies. Youth culture: Tech adoption, consumerism, and shifting traditional values.",
+        "hours": null,
+        "teachingStrategies": [
+          "Research Paper Workshops",
+          "Policy Brief Drafting",
+          "Simulation",
+          "Socratic Seminars"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 27-28",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture and open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, I. (Ed.). (2013). The cultural characteristics of Bangladeshis. University Press Limited.",
+      "Chowdhury, A. M., & Fakrul, A. (Eds.). (2016). Bangladesh: History, politics, economy, society and culture. Essays in honour of Professor Emeritus Anisuzzaman. University Press Limited.",
+      "Jansen, E. G. (1987). Rural Bangladesh: Competition for scarce resources. University Press Limited.",
+      "Kabeer, N. (2000). The power to choose: Bangladeshi women and labour market decisions in London and Dhaka. Verso.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Lewis, D. (2011). Bangladesh: Politics, economy and civil society. Cambridge University Press.",
+      "Siddiqui, K., Ahmed, J., Kaniz, F., Shafi, S., Islam, M. S., & Asaduzzaman, M. (2010). Social formation in Dhaka City: A study in third world urban sociology. University Press Limited.",
+      "van Schendel, W. (2020). A history of Bangladesh. Cambridge University Press."
+    ]
+  },
+  {
+    "id": "sanskrit-8222259",
+    "departmentId": "sanskrit",
+    "yearId": "2",
+    "code": "8222259",
+    "title": "Economy of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces Political Science Honours students to the structure, performance, and policy management of the Bangladesh economy, with emphasis on how economic decisions are shaped by, and in turn shape, political and administrative processes. It begins with an overview of macroeconomic trends in growth, savings, and investment before moving into the fiscal, monetary, and external sectors that underpin national economic management. Particular attention is given to the agriculture and industrial sectors, the role of state-owned enterprises, and the ongoing shift toward private sector-led development. The course also examines employment, wages, and poverty trends alongside government efforts in human development and social protection, and closes with a look at infrastructure, environmental challenges, and Bangladesh's climate vulnerability. Rather than treating economics as a technical subject in isolation, the course consistently draws out its political dimensions: budget-making as a political act, regulatory reform as a contest of interests, and development planning as a reflection of governance priorities. By the end, students should be able to follow Bangladesh's economic policy debates with confidence and understand economic performance as part of the larger picture of governance.",
+    "objectives": [
+      "Build a working understanding of Bangladesh's macroeconomic structure, growth performance, and the institutional framework within which economic policy is formulated and implemented.",
+      "Examine the role and performance of the agriculture, industrial, and external sectors in Bangladesh's development, along with the government policies that shape them.",
+      "Assess the fiscal and monetary management practices of Bangladesh, including public revenue and expenditure, taxation, budgetary management, banking, and financial sector reforms.",
+      "Analyze trends in employment, wages, prices, and poverty in Bangladesh, and evaluate the effectiveness of government programs addressing these areas.",
+      "Develop the ability to critically connect Bangladesh's economic performance with questions of governance, public policy, and political decision-making, so that economic issues can be read through a political science lens."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate a clear and working understanding of Bangladesh's macroeconomic performance, national income, savings, and investment trends, and the institutional structure guiding economic policy.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the contribution, performance, and challenges of the agriculture, industrial, and external (trade) sectors to Bangladesh's overall economic development.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate the fiscal and monetary management systems of Bangladesh, including public finance, taxation, budgetary practices, banking, and financial sector reforms.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 4",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess trends in employment, wages, prices, and poverty in Bangladesh, along with the design and effectiveness of related government programs.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 3",
+          "PLO 5",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Critically appraise the political economy dimensions of Bangladesh's development policy, linking economic outcomes with governance, planning, and public administration.",
+        "mappedPlos": [
+          "PLO 2",
+          "PLO 4",
+          "PLO 6",
+          "PLO 7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1–3",
+        "topic": "Chapter 1: Overview of the Bangladesh Economy: growth performance, savings and investment trends, and the institutional and policy framework guiding macroeconomic management, including the medium-term macroeconomic framework and ongoing reform programs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "discussion on recent Bangladesh Economic Review data"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Week 4–7",
+        "topic": "Chapter 2: National Income and Price Trends: sector-wise growth of GDP, savings and investment; consumer price index and inflation; wage trends, labor force, employment, overseas employment, and remittances.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "data reading exercises",
+          "class discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 8–10",
+        "topic": "Chapter 3: Fiscal Policy and Public Finance Management: government receipts and tax management, revenue collection, public expenditure and the Annual Development Programme, budget balance and financing, and public debt management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "case-based discussion",
+          "budget document review"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 11–14",
+        "topic": "Chapter 4: Monetary Management and Financial Market Development: monetary policy, money and credit situation, the banking and non-banking financial sector, interest rate movements, financing of agriculture, industry and SMEs, and capital market development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion",
+          "guided reading assignments"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 15–19",
+        "topic": "Chapter 5: The External Sector: world trade scenario, export and import policy, tariff structure, Bangladesh's position in the WTO and regional trade arrangements, balance of payments, exchange rate policy, and foreign exchange reserves.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 20–21",
+        "topic": "Chapter 6: Agriculture, Industry and State-Owned Enterprises: management of food grain production and agricultural credit; growth and performance of the manufacturing sector and SMEs; the production, financial performance, and reform of state-owned enterprises.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "sector case studies",
+          "group presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 22–23",
+        "topic": "Chapter 7: Power, Energy, Transport, Communication and Human Development: power generation and transmission, transport and communication infrastructure, and human development outlays covering education, health, women and children's affairs, and social welfare.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 24–26",
+        "topic": "Chapter 8: Poverty Alleviation, Private Sector Development and Environment: poverty trends and reduction strategies, employment generation programs, a private-investment-friendly environment, privatization and public-private partnership, and environmental and climate change challenges facing Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "thematic assignments",
+          "policy debate"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 27–30",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture and open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bangladesh Bank. (n.d.). Annual report.",
+      "Islam, N. (2003). Making of a nation, Bangladesh: An economist's tale. University Press Limited.",
+      "Islam, S. M. M. (n.d.). Bangladesh economy. Bangladesh Publishers.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Mahmud, W. (Ed.). (n.d.). Bangladesh's development experience: Some selected issues. University Press Limited.",
+      "Ministry of Finance, Government of Bangladesh. (n.d.). Bangladesh economic review. Finance Division.",
+      "Sen, B., & Ali, Z. (Eds.). (n.d.). Bangladesh development studies. Bangladesh Institute of Development Studies (BIDS).",
+      "Sobhan, R. (2016). Untranquil recollections: Nation building in post-liberation Bangladesh. SAGE Publications.",
+      "অর্থ মন্ত্রণালয়, গণপ্রজাতন্ত্রী বাংলাদেশ সরকার। (২০২৫)। বাংলাদেশ অর্থনৈতিক সমীক্ষা। অর্থ বিভাগ।",
+      "ইসলাম, ন. (২০০৩)। মেকিং অফ এ নেশন, বাংলাদেশ: অ্যান ইকোনমিস্টস টেল। ইউনিভার্সিটি প্রেস লিমিটেড।",
+      "ইসলাম, র. (২০১৫)। উন্নয়ন ভাবনায় কর্মসংস্থান ও শ্রমবাজার। ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "ইসলাম, র. (২০২৩)। উন্নয়নের অর্থনীতি। ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "ইসলাম, এস. এম. মুজাহিদুল। (প্রকা.কা.অ.)। বাংলাদেশ ইকোনমি। বাংলাদেশ পাবলিশার্স।",
+      "উল্লাহ, ম. (২০০৩)। বাংলাদেশ অর্থনীতি। বাংলাদেশ পাবলিশার্স।",
+      "খান, আ. আ. (১৯৯৬)। ডিসকভারি অফ বাংলাদেশ। ইউনিভার্সিটি প্রেস লিমিটেড।",
+      "খান, আ. আ. (২০২০)। দারিদ্র্যের অর্থনীতি: অতীত, বর্তমান ও ভবিষ্যৎ। প্রথমা প্রকাশন।",
+      "বাংলাদেশ ব্যাংক। (প্রকা.কা.অ.)। অ্যানুয়াল রিপোর্ট।",
+      "বায়েস, আ., এবং হোসেন, ম. (২০১৩)। গল্পে গল্পে অর্থনীতি। এ এইচ ডেভেলপমেন্ট পাবলিশিং হাউস।",
+      "মাহমুদ, ও. (সম্পা.)। (প্রকা.কা.অ.)। বাংলাদেশস ডেভেলপমেন্ট এক্সপেরিয়েন্স: সাম সিলেক্টেড ইস্যুজ। ইউনিভার্সিটি প্রেস লিমিটেড।",
+      "মুহাম্মদ, আ. (২০১০)। অর্থশাস্ত্র পরিচয়। সংহতি প্রকাশন।",
+      "রহমান, র. ই. (২০১২)। বাংলাদেশের অর্থনীতি ও উন্নয়ন। সাহিত্য প্রকাশ।",
+      "সেন, বি., এবং আলী, জ. (সম্পা.)। (প্রকা.কা.অ.)। বাংলাদেশ ডেভেলপমেন্ট স্টাডিজ। বাংলাদেশ ইনস্টিটিউট অফ ডেভেলপমেন্ট স্টাডিজ (বিআইডিএস)।",
+      "সোবহান, রে. (২০১৬)। আনট্রাঙ্কুইল রিকলেকশনস: নেশন বিল্ডিং ইন পোস্ট-লিবারেশন বাংলাদেশ। সেজ পাবলিকেশন্স।"
+    ]
+  },
+  {
+    "id": "sanskrit-8221360",
+    "departmentId": "sanskrit",
+    "yearId": "2",
+    "code": "8221360",
+    "title": "Viva-voce (Sanskrit)",
+    "titleBn": "মৌখিক পরীক্ষা (সংস্কৃত)",
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": 4,
+    "orientation": "Practical",
+    "description": "মৌখিক পরীক্ষা (Viva-voce) কোর্সটি শিক্ষার্থীদের সংস্কৃত ভাষা, সাহিত্য, সাহিত্য-ইতিহাস, সংস্কৃতি ও সংশ্লিষ্ট বিষয়সমূহে অর্জিত সামগ্রিক জ্ঞান, যোগাযোগ দক্ষতা, আত্মবিশ্বাস এবং বিশ্লেষণ ক্ষমতা মূল্যায়নের উদ্দেশ্যে প্রণীত। এই কোর্সের মাধ্যমে শিক্ষার্থীরা তাদের একাডেমিক জীবনে অর্জিত জ্ঞান মৌখিক পরীক্ষার মাধ্যমে উপস্থাপনের সুযোগ পাবে। এই মৌখিক পরীক্ষায় শিক্ষার্থীদের সংস্কৃত ভাষা ও সাহিত্যের বিভিন্ন শাখা, সাহিত্যিক ধারণা, সাহিত্যকর্মের বিশ্লেষণ, সাহিত্য আন্দোলন, ঐতিহাসিক ও সাংস্কৃতিক প্রেক্ষাপট সম্পর্কে আলোচনা করার সক্ষমতা মূল্যায়ন করা হবে। পাশাপাশি শিক্ষার্থীদের সমালোচনামূলক চিন্তা, যুক্তিপূর্ণ বক্তব্য উপস্থাপন এবং পেশাগত যোগাযোগ দক্ষতাও যাচাই করা হবে।",
+    "objectives": [
+      "সংস্কৃত ভাষা, সাহিত্য, সাহিত্য-ইতিহাস ও সংস্কৃতি সম্পর্কে শিক্ষার্থীদের জ্ঞান মূল্যায়ন করা।",
+      "সংস্কৃত সাহিত্যের বিভিন্ন যুগ, ধারা, সাহিত্যিক, সাহিত্যকর্ম ও সাহিত্যতাত্ত্বিক ধারণা ব্যাখ্যা করার সক্ষমতা যাচাই করা।",
+      "শিক্ষার্থীদের আত্মবিশ্বাস ও কার্যকর মৌখিক যোগাযোগ দক্ষতা উন্নয়ন করা।",
+      "মৌখিক আলোচনার মাধ্যমে শিক্ষার্থীদের বিশ্লেষণী ও সমালোচনামূলক চিন্তার ক্ষমতা মূল্যায়ন করা।",
+      "সংস্কৃত ভাষা ও সাহিত্য সম্পর্কিত সামাজিক, ঐতিহাসিক, সাংস্কৃতিক ও নান্দনিক প্রেক্ষাপট সম্পর্কে শিক্ষার্থীদের উপলব্ধি যাচাই করা।",
+      "উচ্চশিক্ষা, গবেষণা, শিক্ষকতা ও অন্যান্য পেশাগত ক্ষেত্রে শিক্ষার্থীদের প্রস্তুত করা।"
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "সংস্কৃত ভাষা ও সাহিত্যের গুরুত্বপূর্ণ ধারণা, পরিভাষা, সাহিত্যধারা, যুগবিভাগ, সাহিত্যিক ও উল্লেখযোগ্য সাহিত্যকর্ম সম্পর্কে জ্ঞান প্রদর্শন করতে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "সংস্কৃত ভাষা ও সাহিত্যের প্রাচীন, মধ্যযুগ, আধুনিক ও সমকালীন ধারার বিকাশ ও বৈশিষ্ট্য ব্যাখ্যা করতে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "সাহিত্যিক জ্ঞান ও সমালোচনামূলক দৃষ্টিভঙ্গি প্রয়োগ করে বিভিন্ন সাহিত্যকর্ম, বিষয় ও সাহিত্যিক ধারণা বিশ্লেষণ করতে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "মৌখিক আলোচনা, উপস্থাপনা ও একাডেমিক কথোপকথনের মাধ্যমে স্পষ্ট ও কার্যকরভাবে নিজের বক্তব্য প্রকাশ করতে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "সংস্কৃত ভাষা ও সাহিত্য অধ্যয়নের সঙ্গে সম্পর্কিত সামাজিক, ঐতিহাসিক, সাংস্কৃতিক ও জাতীয় প্রেক্ষাপট সম্পর্কে সচেতনতা প্রদর্শন করতে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "উচ্চশিক্ষা ও পেশাগত পরিবেশের জন্য আত্মবিশ্বাস, পেশাগত আচরণ, একাডেমিক সততা ও জীবনব্যাপী শিক্ষার মনোভাব অর্জন করতে।",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "sanskrit-8221171",
+    "departmentId": "sanskrit",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "sanskrit-8226601",
+    "departmentId": "sanskrit",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "sanskrit-8226602",
+    "departmentId": "sanskrit",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

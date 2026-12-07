@@ -1,0 +1,1462 @@
+[
+  {
+    "id": "arabic-211201",
+    "departmentId": "arabic",
+    "yearId": "1",
+    "code": "211201",
+    "title": "Study of Al-Quran and Al-Hadith",
+    "titleBn": "دراسة القرآن والحديث",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "acquire foundational knowledge of the Holy Quran and its Tafsir.",
+      "demonstrate skill in understanding Hadith, including riwayah and dirayah, and its classifications.",
+      "understand the history of Quranic compilation and key terminologies used in the holy Quran.",
+      "cultivate an informed understanding of Islamic teachings by critically removing myths and misconceptions."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the content, vocabulary, and moral teachings of selected sections of the Quran and Hadith.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze Tafsir interpretations and Hadith explanations concerning classical and modern scholars.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Identify and classify Hadiths from Tajrid al-Bukhari based on riwayah and dirayah.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Describe the historical development and key terminology of the compilation of the Quran and Hadith.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Critically respond to misconceptions about Islam using scriptural evidence.",
+        "mappedPlos": [
+          "PLO8",
+          "PLO9",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Quranic Studies: Definition and significance of the Quran; Revelation and collection of the Quran; Key terminology of 'Ulum al-Quran (e.g., Makki/Madani, Asbab al-Nuzul, Muhkam/Mutashabih)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Interactive discussion",
+          "Q&A",
+          "Visual aids (timelines, charts)"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Surah Nur: Textual & Contextual Study: Recitation and memorization of selected verses; Vocabulary and literal meaning; Asbab al-Nuzul (occasions of revelation); Key themes: Social ethics, chastity, slander, privacy, light (Nur)",
+        "hours": null,
+        "teachingStrategies": [
+          "Recitation practice",
+          "Vocabulary drills",
+          "Guided reading",
+          "Interactive analysis of verses",
+          "Small group discussions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Surah al-Nur: Tafsir & Moral Teachings: Analysis of Tafsir interpretations (classical and modern scholars); Deriving moral lessons and practical applications; Addressing misconceptions related to social justice and gender roles in Islam (as covered in Surah al-Nur)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture on Tafsir schools",
+          "Comparative analysis of interpretations",
+          "Role-playing scenarios",
+          "Open discussion on contemporary issues"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Surah Buruj: Textual & Contextual Study: Recitation and memorization of selected verses; Vocabulary and literal meaning; Asbab al-Nuzul (e.g., story of the People of the Ditch); Key themes: Persecution of believers, divine retribution, power of Allah",
+        "hours": null,
+        "teachingStrategies": [
+          "Recitation practice",
+          "Vocabulary exercises",
+          "Historical context lecture",
+          "Thematic analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Surah al-Buruj: Tafsir & Moral Teachings: Analysis of Tafsir interpretations; Lessons on perseverance, faith, and justice; Addressing misconceptions about divine punishment and justice in Islam",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case studies of modern persecution",
+          "Critical thinking exercise"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Introduction to Hadith Studies: Definition and significance of Hadith; Compilation and preservation of Hadith; Key terminology of Mustalah al-Hadith (e.g., Sahih, Hasan, Da'if, Isnad, Matn, Riwayah, Dirayah)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Group activity: Distinguishing Hadith types"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Overview of Tajrid al-Bukhari: Introduction to Imam Bukhari and Al-Zabidi; Significance of Sahih al-Bukhari and Tajrid al-Bukhari; Methodology of Hadith classification in Tajrid al-Bukhari",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case study of a simple Hadith chain",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Hadith Study: Kitab al-Iman (from Tajrid al-Bukhari): Selected Hadiths on faith (Iman): text, vocabulary, literal meaning; Explanation (Sharh al-Hadith) from classical and modern scholars; Identification of riwayah and dirayah elements; Moral teachings and practical applications of Iman",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided reading of Hadiths",
+          "Vocabulary drills",
+          "Lecture on Hadith explanations",
+          "Workshop on Hadith classification"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Hadith Study: Kitab al-'Ilm (from Tajrid al-Bukhari): Selected Hadiths on knowledge ('Ilm): text, vocabulary, literal meaning; Explanation (Sharh al-Hadith) from classical and modern scholars; Identification of riwayah and dirayah elements; Moral teachings and practical applications of seeking knowledge",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided reading",
+          "Vocabulary exercises",
+          "Discussion on the importance of knowledge",
+          "Group activity: Analyzing a Hadith's chain"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Hadith Study: Kitab al-Buyu (from Tajrid al-Bukhari): Selected Hadiths on transactions (Buyu'): text, vocabulary, literal meaning; Explanation (Sharh al-Hadith) from classical and modern scholars; Identification of riwayah and dirayah elements; Moral teachings and practical applications of Islamic economics/transactions; Addressing misconceptions about Islamic finance/trade",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided reading",
+          "Case studies of transactions",
+          "Role-playing ethical scenarios",
+          "Lecture on Islamic economic principles"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Course Review & Misconceptions: Comprehensive review of all topics; Open forum for Q&A and clarification; Dedicated session on critically responding to various misconceptions about Islam using scriptural evidence from the Quran and Hadith",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive review session",
+          "Q&A",
+          "Debate/Discussion on misconceptions",
+          "Peer teaching"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ibn-Kathir, I. I. U. (2003). Tafsir al-Quran al-azim.",
+      "Sabuni, M. A. (2020). Safwatut tafasir.",
+      "ইসলামিক ফাউণ্ডেশন। (১৯৬৮). আল-কুরআন আল-কারীম।",
+      "শফী, মুফতী মোহাম্মদ। (১৯৮০). (অনু, খান, মাওলানা মুহিউদ্দিন), মা'রিফুল কুরআন।",
+      "রহমান, মুহাম্মদ মুস্তাফিজুর। (২০০৫). কুরআন পরিচিতি।",
+      "সুয়ূতী, জালালউদ্দীন, এবং মহল্লী, জালালউদ্দীন। (১৫০৫) তাফসীরে জালালাইন।",
+      "বুখারী, ইমাম। (২০১২). বুখারী শরীফ, ইসলামিক ফাউন্ডেশন।",
+      "মুহাম্মদ, শাইখ ওয়ালীউদ্দীন। (২০০৮). (অনু, আজমী, নূর মুহাম্মদ). মিশকাতুল মাসাবীহ।",
+      "আন-নাবাবী, ইমাম মহিউদ্দীন ইয়াহয়া। (2015). (অনু. আলী, সাইয়েদ মুহাম্মদ; মুসা, মুহাম্মদ; খান, শামসুল আলম). রিয়াদুস সালেহীন বাংলাদেশ ইসলামিক সেন্টার।"
+    ]
+  },
+  {
+    "id": "arabic-211203",
+    "departmentId": "arabic",
+    "yearId": "1",
+    "code": "211203",
+    "title": "History of Arabic Literature (500-750) AD",
+    "titleBn": "تاريخ الأدب العربي",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "develop the knowledge of the history of Arabic literature, from the pre-Islamic period to the Umayyad period",
+      "know about the contribution of the prominent literary genres and literary figures of the periods.",
+      "earn knowledge of the course and trends of Arabic Literature up to the medieval period.",
+      "know the features of the literature of this period and its contemporary atmosphere."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Historical Knowledge: Trace the evolution of Arabic literature from the pre-Islamic Jahiliyyah period through the Umayyad era, identifying the key characteristics and trends of each period.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Genre and Figure Identification: Identify and explain the significance of major literary genres (e.g., qasida, khutbah, naqaid) and prominent literary figures (Mu'allaqat poets, Umayyad poets and prose writers) of the periods covered.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Contextual Analysis: Analyze the relationship between the literature of the period and its contemporary socio-political, religious, and cultural atmosphere, explaining how these factors influenced literary production.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Source Evaluation: Discuss the literary and linguistic impact of foundational texts like the Qur'an and Hadith on the development of Arabic language and literature.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO9",
+          "PLO10",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to the Course: Course overview, objectives, and assessment; Introduction to the period 500-750 AD; Understanding the socio-political and cultural context of pre-Islamic Arabia.",
+        "hours": null,
+        "teachingStrategies": [
+          "- Lecture and discussion.",
+          "Group discussion on the importance of pre-Islamic poetry."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Pre-Islamic Poetry: \"Poetry is the Register of the Arabs.\"; The Rawi system and the oral tradition; The Qasida: form, contents, and general features.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with textual examples.",
+          "Analysis of selected verses from pre-Islamic poets.",
+          "Peer-to-peer discussion on poetic structure."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "The Mu'allaqat and their Poets: Detailed study of the Mu'allaqat; Introduction to poets of Mu'allaqat like Imru' al-Qais, Labid, and Zuhayr.",
+        "hours": null,
+        "teachingStrategies": [
+          "In-depth lecture on each poet's life and work.",
+          "Reading and translation of key Mu'allaqat excerpts.",
+          "Socratic dialogue on the themes of the Mu'allaqat."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Pre-Islamic Prose: Beginning of Arabic prose; Saja and Mursal styles; Al-Amthal (proverbs), al-Hikam (wisdom literature); Al-Khutbah (speeches) and al-Wasiyya (testaments); Introduction to important orators and their works.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture on the origins and forms of prose and speeches.",
+          "Workshop on identifying different prose styles in texts.",
+          "- Analysis and comparative studey of famous proverbs speeches and testaments."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "The Holy Qur'an: A Literary Landmark: Al-Quran al-Karim: its collection, preservation, and arrangement; Its unique literary style and influence on the Arabic language.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture on the history of the Qur'an's compilation.",
+          "Close reading and analysis of selected Qur'anic verses.",
+          "Discussion on the linguistic and stylistic features."
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "The Holy Hadith: A Source of Literary Tradition: Collection and compilation of Hadith literature; Introduction to al-Sihah al-Sitta and their compilers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture on the methodology of Hadith compilation.",
+          "Analysis of a Hadith's chain of transmission (isnad) and text (matn).",
+          "Discussion on the literary style of prophetic sayings."
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Literature during the Prophet's Era and the Rightly Guided Caliphs: Arabic literature during the time of the Holy Prophet (PBUH) and Khulafa al-Rashidun (R); Transition from the Jahiliyyah to the Islamic literary period.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture on the emergence of Islamic poetry and prose.",
+          "Analysis of poetry by Hassan ibn Thabit.",
+          "Discussion on the shift in poetic themes."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Introduction to the Umayyad Period: Socio-political and religious atmosphere of the Umayyad era; The development of different aspects of Arabic literature.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and visual presentation on the Umayyad dynasty.",
+          "Group work: mind-mapping the key characteristics of Umayyad literature."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Umayyad Poetry and its Themes: Chief poets: al-Akhtal, al-Farazdaq, Jarir; The Naqaid (flytings) genre; Love ballads and lyrics (ghazal); The emergence of different schools of ghazal (e.g., Udhri and Hijjazi).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture on the lives and works of the poets.",
+          "Comparative analysis of Naqaid between poets.",
+          "Debate on the different forms of ghazal."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Umayyad Prose: Development of prose during the Umayyad period; Chief prose writers and their contributions; Oratory, epistles, and historical writing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture on the evolution of Umayyad prose.",
+          "Analysis of letters and speeches by prominent writers.",
+          "Student presentations on a selected prose writer."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "North Africa & Spain (Umayyad Period): The conquest and literary development in North Africa and Al-Andalus; The beginnings of a new literary tradition away from the Mashriq.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture on the historical context of Islamic Spain.",
+          "Group research and presentation on the early literary figures of Al-Andalus.",
+          "Discussion on the unique literary atmosphere."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "12",
+        "topic": "Special Topic: Literary Criticism and Anthologies: Introduction to early literary criticism; The role of anthologies like Al-Mufaddaliyyat; The development of biographical and historical texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and seminar-style discussion.",
+          "Analysis of selections from early anthologies.",
+          "Discussion on the criteria of literary judgment."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "13",
+        "topic": "Course Review and Final Preparation: Comprehensive review of all course content; Q&A session covering the entire syllabus; Guidance on final exam structure and content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive review sessions.",
+          "Practice questions and mock exam.",
+          "-Individual consultations with the instructor."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Al-Fakhuri, H. (1995). Tarikh al-adab al-arabi.",
+      "Al-Zayyat, A. H. (2006). Tarikh al-adab al-arabi.",
+      "Dayf, S. (1960 & 1992). Tarikh al-adab al-arabi: Al-'asr al-jahili; Tarikh al-adab al-arabi: Al-'asr al-umawi.",
+      "Farrukh, O. (2014). Tarikh al-adab al-arabi.",
+      "Nicholson, R. A. (1907). A literary history of the Arabs.",
+      "Zaydan, J. (1992). Tarikh al-adab al-lugah al-arabia.",
+      "উদ্দিন, আবু তাহের মুহাম্মদ মুসলেহ (২০১৯), আরবী সাহিত্যের ইতিহাস।",
+      "হোসাইন, মোহাম্মদ সামাদ (১৯৭৫). আরবী সাহিত্যের ইতিবৃত্ত।",
+      "সাত্তার, আব্দুস (১৯৭৪). আধুনিক আরবী সাহিত্য।",
+      "কোরায়শী, গাউছুস সামাদ ১৯৯১). আরবী সাহিত্যের সংক্ষিপ্ত ইতিহাস।"
+    ]
+  },
+  {
+    "id": "arabic-211205",
+    "departmentId": "arabic",
+    "yearId": "1",
+    "code": "211205",
+    "title": "Communicative Arabic I",
+    "titleBn": "اللغة العربية الإتصالية (أ)",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to equip students with the essential vocabulary, grammar, and conversational skills needed to navigate common daily situations in an Arabic-speaking environment. Through a series of themed units, students will develop their proficiency in speaking, listening, reading, and writing, with a strong emphasis on practical communication.",
+    "objectives": [
+      "To develop the skill of language acquisition through direct methodology.",
+      "To create situations of language learning through different approaches.",
+      "To be able to live and work in an Arabic-speaking atmosphere.",
+      "To be capable in the four skills of the Arabic language."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Speaking: Initiate and maintain simple conversations in Arabic on a range of familiar topics (e.g., greetings, introductions, making simple inquiries).",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Listening: Comprehend the main points of short dialogues and spoken texts related to common daily scenarios (e.g., in a classroom, at a train station, in a store).",
+        "mappedPlos": [
+          "PLO1",
+          "PLO8",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Reading: Read and understand basic Arabic sentences and short paragraphs related to the course's situational themes.",
+        "mappedPlos": [
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Writing: Produce short, coherent written responses or dialogues based on the course content and vocabulary.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Pragmatic & Cultural: Use appropriate linguistic expressions and social customs for common greetings, farewells, and polite interactions in an Arab cultural context.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "تحيات في حرم الجامعة (Greetings on the University Campus): This unit focuses on foundational social interactions in a familiar academic setting. Conversational Goals: Formal and informal greetings and farewells (e.g. السلام عليكم أهلاً وسهلاً); Introducing oneself and others; Asking and answering basic questions about personal information (name, nationality, major); Common expressions used in a university environment (e.g., student, professor, classroom, library). Skills Developed: Speaking, listening, and basic sentence construction.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "تعارف في محطة القطار (Introductions at the Train Station): This unit expands on conversational skills by placing them in a public setting. Conversational Goals: Making inquiries about travel and destinations; Asking for and giving directions; Using numbers for tickets, times, and platforms; Polite expressions for asking for help or information. Skills Developed: Listening comprehension, asking questions, and providing simple answers.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "الحوار بين طالبين في السكن (A Conversation Between Two Students in a Dorm): This unit allows students to practice more detailed, personal conversations in a private setting. Conversational Goals: Describing a room or a living space; Talking about daily routines and hobbies; Making plans with a friend; Using polite language for making requests or offers. Skills Developed: Sustained conversation, describing things in detail, and using a wider range of verbs.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "الطلاب في مكتب المدير (Students in the Principal's Office): This unit introduces students to more formal and respectful language, preparing them for official or serious settings. Conversational Goals: Using polite greetings and addressing authority figures respectfully; Explaining a problem or a request clearly and concisely; Apologizing or expressing gratitude in a formal tone; Understanding instructions and formal directives. Skills Developed: Using Formal and Respectful Language, Explaining a Situation Clearly and Concisely, Active Listening and Comprehension of Formal Instructions, Handling an Uncomfortable or Unfamiliar Situation with Poise.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "في دكان الفواكه (At the Fruit Stand): This unit focuses on vocabulary and dialogue related to shopping and transactions. Conversational Goals: Naming common fruits and vegetables; Asking about prices and negotiating (if appropriate); Expressing preferences (I want, I like); Using currency-related vocabulary. Skills Developed: Practical vocabulary, numerical skills, and transactional dialogue.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "في حديقة الحيوانات (At the Zoo): This unit expands students' descriptive abilities by focusing on a wide range of animal vocabulary and how to describe their characteristics. Conversational Goals: Naming and identifying different animals; Describing an animal's appearance, size, or behavior (e.g., \"The lion is strong and fast\"); Expressing opinions about animals (e.g., \"I like the giraffes,\" \"The monkey is funny\"); Asking and answering questions about the zoo itself (e.g., \"Where is the elephant?\"). Skills Developed: Descriptive Language and Vocabulary Expansion, Asking and Answering Informational Questions, Expressing Personal Opinions and Preferences, Using Plurals and Noun-Adjective Agreement.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "في شاطئ البحر (At the Beach): This unit focuses on conversational skills and vocabulary related to nature, leisure, and outdoor activities. Conversational Goals: Describing Weather and Environment; Talking about things one can do at the beach; Describing people, their clothing, objects; Commenting on the sea, beach and the sand; Proposing activities and responding suggestions; Talking about food and drink; Inquiring and responding about the safety of the water and beach; Expressing a general feeling about being at the beach (e.g., \"It's so relaxing here\"). Skills Developed: Descriptive Language and Vocabulary Expansion, Making Plans and Expressing Preferences, Asking and Answering Situational Questions, Using Prepositions of Place and Motion.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "نصوص من كتب اللغة العربية (Texts from Arabic Language Books): This unit moves beyond pure conversation and introduces reading comprehension from more structured sources. Conversational Goals: Reading and understanding short, simple texts related to the previous units' themes; Extracting key information from a paragraph; Identifying new vocabulary in context; (Optional) The instructor can select a variety of short texts to supplement the other units, like a dialogue between students in a library or a short passage about a trip to the zoo. Skills Developed: Reading comprehension, vocabulary acquisition, writing short summaries, and answering the relevant questions.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "الفوزان، د. عبد الرحمن وآخران (1424) من الهجرة العربية بين يديك. كتاب الطالب الأول Core text.",
+      "سلسلة الفائزين لتعليم العربية للمبتدئين . ( 2023 ) سلامة ، فوز يا حمد",
+      "كتاب فهما المسموع . (1988) سليمان ، مصطفي & مصطفي ، ناصف",
+      "العربية أصواتها وحروفها سليمان مصطفي ( غ. ت. ) & مصطفي ، ناصف",
+      "العربية للناشئين . (1983) صيني، محمود إسماعيل",
+      "العربية للمبتدئين الدويش، راشد ، وآخرون. (غ. ت.)",
+      "العربية بين يديك . ( 2002 ) الفوزان ، فوزا . مؤسسة الوقف الإسلامي",
+      "المحادثات العربية في الحياة اليومية ( عربي - إنكليزي - بنغالية ) . ( 2021) الرحمن، محمد فضل",
+      "كيف نتعلم العربية ( عربي - بنغالة ) . ( 2020 ) المدني، أبو نعمان",
+      "Uddin, G., & Azad, A. K. (1992). Al-Arabia lil-Hayat al-Yaomiyyah (7th ed.). Bangladesh Open University.",
+      "Kabir, M. A. (2012). Get going learn Arabic تعال نتعلم اللغة العربية . F.L.T.C."
+    ]
+  },
+  {
+    "id": "arabic-211207",
+    "departmentId": "arabic",
+    "yearId": "1",
+    "code": "211207",
+    "title": "Arabic Grammar (Sarf)",
+    "titleBn": "القواعد العربية : الصرف",
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To give the students advanced knowledge of Arabic Grammar and morphology.",
+      "To be able to equip practical application of the grammatical rules.",
+      "To be able to apply the standard Arabic in their written and oral communications.",
+      "To know how to use the appropriate form of 'Sarf in the reading and writing activities."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Analyze and identify verb forms: Distinguish between different types of verbs, including past, present, and imperative forms (ماضي، مضارع، أمر) and classify them as simple or augmented (مجرد، مزید), sound or weak (صحيح، معتل), and transitive or intransitive (لازم، متعدي).",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply morphological rules to produce correct word forms: Accurately form and manipulate various noun and adjective patterns, such as the verbal noun (المصدر), agent noun (اسم الفاعل), and superlative forms (أفعل التفضيل), and intensive forms (أوزان المبالغة) based on the rules of Sarf.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Demonstrate the practical application of Sarf in written and oral communication: Use the correct forms of verbs, nouns, and their derivations to construct grammatically sound sentences in both written and spoken Arabic.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Recognize and correct morphological errors in texts: Identify instances of morphological changes like elision (الإعلال), substitution (الإبدال), and assimilation (الإدغام), apply the rules of Sarf to analyze and correct these forms in Arabic texts.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Identify and explain the function of various particles and derived forms: Differentiate between different types of particles (حروف المعاني) and understand the formation and function of derived forms like the diminutive (التصغير) and the relative adjective (النسبة).",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Sarf: تعريف الصرف، وظيفة الصرف (Definition and Function); Root letters and patterns; The verb (الفعل) and its types: past, present, and imperative (ماضي، مضارع، أمر)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture and Q&A to define key concepts.",
+          "Board work to demonstrate root-pattern morphology.",
+          "In-class exercises to identify verb types.",
+          "Guided translation of simple sentences."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Verb Classification: Simple and augmented verbs (مجرد ومزيد); Augmented forms of the triliteral and multiliteral root (مزيد الثلاثي والمتعدد)",
+        "hours": null,
+        "teachingStrategies": [
+          "Detailed lectures on verb augmentations with examples.",
+          "Group exercises to conjugate verbs in augmented forms.",
+          "Analysis of simple Arabic sentences to find augmented verbs."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Correct and Weak Verbs: Sound, hamzated, and weak verbs (الصحيح والمعتل والمهموز); Transitive and intransitive verbs (اللازم والمتعدي)",
+        "hours": null,
+        "teachingStrategies": [
+          "Illustrative examples for each verb type.",
+          "Interactive drills to distinguish verb types.",
+          "Discussion on the difference between transitive and intransitive verbs and their impact on sentence structure."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Morphological Changes: Elision (الإعلال) and Substitution (الإبدال); Assimilation (الإدغام)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with historical and phonetic explanations of changes.",
+          "Practical exercises of tracing a word's original form.",
+          "Group discussions on how these rules apply to a given text.",
+          "Guided practice in correcting errors."
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Nouns and Their Derivatives: The verbal noun (المصدر) and the derived verbal noun (المصدر الميمي); The agent noun (اسم الفاعل) and patient noun (اسم المفعول)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture on noun derivations from verb roots.",
+          "Practical application: students create various noun forms from a single root.",
+          "Reading short texts to identify these noun patterns."
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Advanced Noun Forms: The superlative (أفعل التفضيل) and intensive forms (أوزان المبالغة); Nouns of time, place, and instrument (اسم الزمان، المكان، الآلة); The feminine and masculine form (التأنيث والتذكير)",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-playing and scenario-based learning to practice using these forms in conversation.",
+          "Group work on creating sentences with these noun types.",
+          "Analysis of descriptive poetry or prose to find examples."
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Special Nominal Forms: The relative adjective (النسبة); The diminutive (التصغير); Attributive adjectives (الصفة المشبهة)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture on the specific rules of forming these nouns.",
+          "Interactive exercises to create a relative adjective from a noun.",
+          "Discussion on the purpose and connotation of the diminutive form in Arabic."
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Particles and Auxiliaries: Particles (حروف المعاني); The conditional particle (حرف الشرط) and other key particles; The derived adjective (الصفة المشبهة)",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lessons on the function of each particle with real-life examples.",
+          "Role-playing conversations that require the use of specific particles.",
+          "Text analysis to identify and explain the function of particles."
+        ],
+        "clos": [
+          "CLO 5",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Comprehensive Review and Application: Review of all verb and noun forms; Review of morphological changes; Practical application of Sarf in complex texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Intensive review sessions and student-led Q&A.",
+          "Group projects: analyzing an unvoweled text and vocalizing it based on morphological knowledge.",
+          "Workshop on common morphological errors."
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "الحملاوي، أحمد . (2021) شذا العرف في فن الصرف.",
+      "العزى (2021) شرح تصريف العزى.",
+      "الشرتوني، رشید . (1924) مبادي العربي 4.",
+      "السيد، إبراهيم & الرفاعي ، الشيخ . (2011) القواعد العربية المسيرة الجزء الثاني.",
+      "النجار، فهمي . ( 2007 ) القواعد اللغة العربية المسيرة.",
+      "منيسي، رضو انعبد الله . (2007) الفكر اللغوي عند العرب في ضوء علم اللغة الحديث .",
+      "الكاكوري ، عنايت أحمد . (2010) . علما الصيغة .",
+      "الحملاوي، أحمد. (غ. ت. ) الصرف الوافي.",
+      "یاقوت، محمود. (غ. ت.) العلم الصرفي الحديث .",
+      "চরথাওলি, মাওলানা মুশতাক আহমদ (অনুবাদক: জুবায়ের, মাওলানা মুহাম্মদ). (তারিখবিহীন), সাফওয়াতুল মাসাদির।"
+    ]
+  },
+  {
+    "id": "arabic-211711",
+    "departmentId": "arabic",
+    "yearId": "1",
+    "code": "211711",
+    "title": "Muslim Philosophy",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The students will be able to gather knowledge about the different aspects of Muslim religious, philosophical, literary, and scientific activities since the very inception of Islam till the end of the fifteenth century. Hence, the course covers four main areas: the classical heritage and Islamic culture; classical Arabic science and philosophy; and Muslim traditional sciences.",
+      "They show the interconnectedness between the Islamic intellectual tradition and its historical predecessors of Greek and Persian provenance, ranging from poetry to science and philosophy. But the independent Muslim scholarship and the rich inner Muslim debates brought a flourishing scholastic culture in the sciences, philosophy, literature, and religious sciences.",
+      "This bears the testimony of the intellectual traditions of Islamic civilization. Hence, in Islam, philosophy, theology, and science have interacted intimately almost from the beginning and played an important part in the intellectual history of Islam. For the historian of science and for the student of philosophy, the rich literature of Islamic philosophy, theology, and science has preserved much unique material. Philosophy was at the basis of much intellectual life in the Islamic Middle Ages; the study of philosophy developed considerably, as did theology and sciences. These have, in turn, been crucial to the development of intellectual history in Islamic countries till today.",
+      "The students will also be able to evaluate the activities of a number of medieval thinkers and scientists living under Islamic rule who played a role in transmitting Islamic science to the Christian West."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explore religious development in Islam, the revelation and compilation of the Quran, and the collection of Hadith, fundamental principles, including institutions in Islam.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Explain Muslim philosophical development, including the theo-philosophical schools of Muslim thought.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Manifest all sorts of scientific development under the Muslim rulers till the end of the fifteenth century.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Explicit the trend and nature of all types of literary development under the Muslim rule from the early Islam till 1492.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Review of Sources: Religious Development- Iman and Islam- source of Islam: Al-Hadith and Al-Ijtihad- Fundamental principles of Islam- Concept of Allah, of Nabuwat, revealed books, angels, al-Akhirah and Taqdir- Fundamental Institutions of Islam- Salat, Saum, Hajj and Zakat.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "assignment"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Philosophical Development: Muslim Philosophy- its nature and services- Rise and development of various theo-philosophical schools of Muslim thought, Rationalism vs. Scholasticism- Sufism, Muslim Philosophers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "group discussion",
+          "assignment"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Scientific Development: Intellectual Development under the Umayyads- Period of translation under the early Abbasids- Muslim contributions to various branches of Science under the Abbasids and the Umayyads of Spain- Transmission of Muslim Science to Europe.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "assignment"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Literary Development: History of the development of Arabic literature and allied sciences during the pre-Islamic, the early Islamic and the Umayyad, and the Abbasid periods.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "group discussion",
+          "assignment"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ali, M. M. (1950). The religion of Islam. Lahore, Pakistan.",
+      "Ali, S. A. (1962). The spirit of Islam. London.",
+      "Arnold, T. W. (Ed.). (1960). The legacy of Islam. Oxford.",
+      "Baksha, D. S. K. (1954). Politics in Islam. Ashraf Press Ltd.",
+      "Baksha, K. (1959). Islamic civilization (Vols. 1-2). Calcutta.",
+      "Gaudefroy, E. (1950). Muslim institutions. London.",
+      "Hai, S. A. (1985). Muslim philosophy. Islamic Foundation.",
+      "MacDonald, D. B. (1960). Development of Muslim theology: Jurisprudence and constitutional theory. Premier Book House.",
+      "Nicholson, R. A. (1953). A literary history of the Arabs. Cambridge.",
+      "Rosenthal, E. I. J. (1962). Political thought in medieval Islam. Cambridge University Press.",
+      "Shushtery, A. M. A. (1954). Outline of the Islamic culture. Bangalore Printing & Publishing Co. Ltd.",
+      "আবু মুহাম্মদ, গিয়াস উদ্দিন. (1999). গণহত্যার মুসলিম ইতিহাস ও সংস্কৃতি, বাংলাদেশ সরকারি প্রকাশনা.",
+      "বাবু বেক, গওহর গিয়াসউদ্দিন. (1993). মুসলিম রাষ্ট্রবিজ্ঞানের কৌশল, আওয়ামীক প্রকাশন."
+    ]
+  },
+  {
+    "id": "arabic-219901",
+    "departmentId": "arabic",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity.",
+      "By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation.",
+      "The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities.",
+      "Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "reading",
+          "assignments"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussion"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion; From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and thematic assignments"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman, and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture; From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1-4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & H. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge: The Adivasis of Bangladesh. University Press Limited.",
+      "Bose, S. (2011). Dead reckoning: Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier, 1204-1760. University of California Press.",
+      "Gilmour, D. (2019). The British in India: Three centuries of ambition and experience. Penguin.",
+      "Habib, L. (1982). The Cambridge economic history of India. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. I. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. University Press Limited.",
+      "Hashmi, T. (2021). Fifty years of Bangladesh, 1971-2021: Crises of culture, development, governance and identity. Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Bangladesh Asiatic Society.",
+      "Husain, I. (2014). Karl Marx on India. Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). University Press Limited. (Original work published 1980)",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The emergency of Bangladesh: A history of East Pakistan. Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "arabic-219903",
+    "departmentId": "arabic",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work.",
+      "Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education, Information Processing Cycle. Classification of Computers, The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices, Communication devices; Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit; Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software, Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera; Proprietary and Open Source Software.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures and Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation. Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Subscript, Superscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border, Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border. Layout: Page setup, print.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab",
+          "Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook), Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes, Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDoS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software, Ethics in the digital world.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam- Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application, Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML, Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Practical Demos",
+          "Assignments",
+          "Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "arabic-219904",
+    "departmentId": "arabic",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work.",
+      "It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic.; Formatting the slides & using different tools.; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Use of email; Access information from the internet, use a search engine.; Use of virtual drive for collaboration; Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab",
+          "Hands-on",
+          "Group Work",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

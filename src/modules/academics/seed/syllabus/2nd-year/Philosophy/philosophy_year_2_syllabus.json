@@ -1,0 +1,2726 @@
+[
+  {
+    "id": "philosophy-8221751",
+    "departmentId": "philosophy",
+    "yearId": "2",
+    "code": "8221751",
+    "title": "History of Western Philosophy (Modern)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive study of the development of modern Western philosophy from the Renaissance to German Idealism. It examines the emergence of modern philosophical thought through the Renaissance and the Age of Reason, followed by the Rationalist tradition represented by René Descartes, Baruch Spinoza, and Gottfried Wilhelm Leibniz; the Empiricist tradition represented by John Locke, George Berkeley, and David Hume; the critical philosophy of Immanuel Kant; Friedrich Schelling, Johann Gottlieb Fichte, and Hegel. The course emphasizes the historical evolution of philosophical ideas, critical analysis of philosophical arguments, and the relevance of modern philosophical thought to contemporary intellectual inquiry.",
+    "objectives": [
+      "Explain the historical development of modern Western philosophy.",
+      "Examine the principal ideas of Rationalism and Empiricism.",
+      "Analyze the philosophical contributions of Kant and the German Idealists.",
+      "Compare major philosophical systems and evaluate their significance.",
+      "Apply critical philosophical reasoning in analyzing contemporary intellectual issues."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the historical background, major movements, and central concepts of modern Western philosophy.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the philosophical arguments of the Rationalist and Empiricist traditions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Critically evaluate the contributions of Kant and the German Idealists to modern philosophy.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Compare different schools of modern Western philosophy using logical and philosophical reasoning.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Communicate philosophical ideas effectively and conduct independent philosophical inquiry with intellectual integrity.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Introduction to Modern Western Philosophy: Renaissance, Reformation and the Age of Reason",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-4",
+        "topic": "Rise of Modern Philosophy: Scientific Revolution and characteristics of modern philosophical thought",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "multimedia presentation"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5-6",
+        "topic": "René Descartes: Method of Doubt, Cogito, Theory of Substance, Mind–Body Relation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "textual analysis"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Baruch Spinoza: Substance, Attributes and Modes, Geometrical Method, Intellectual Love of God",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 9-10",
+        "topic": "Gottfried Wilhelm Leibniz: Monadology, Pre-established Harmony, Theory of Knowledge, Optimism",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "group presentation"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 11-12",
+        "topic": "John Locke: Refutation of Innate Ideas, Origin of Ideas, Primary and Secondary Qualities, Political Philosophy",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "case discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 13-14",
+        "topic": "George Berkeley and David Hume: Subjective Idealism, Theory of Perception, Causality, Skepticism",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "debate"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "In-Course Examination",
+        "topic": "In-Course Examination and Review",
+        "hours": null,
+        "teachingStrategies": [
+          "Examination and feedback"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Immanuel Kant: Copernican Revolution, Critique of Pure Reason, Theory of Knowledge",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 17-18",
+        "topic": "Kant: Sensibility, Understanding, Reason, Moral Philosophy",
+        "hours": null,
+        "teachingStrategies": [
+          "Text analysis",
+          "discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 19-20",
+        "topic": "Johann Gottlieb Fichte: Idealism and Self-Consciousness",
+        "hours": null,
+        "teachingStrategies": [
+          "Student presentation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 21-22",
+        "topic": "Friedrich Schelling: Nature Philosophy and Absolute Idealism",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 23-24",
+        "topic": "G. W. F. Hegel: Dialectical Method and Absolute Spirit",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 25-26",
+        "topic": "Comparative Study of Rationalism, Empiricism and German Idealism",
+        "hours": null,
+        "teachingStrategies": [
+          "Group discussion",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 27-28",
+        "topic": "Contemporary Relevance of Modern Western Philosophy; Student Seminar and Course Review",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "reflective discussion"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Copleston, F. (1985). A history of philosophy. Image Books.",
+      "Falkenberg, R. (1921). History of modern philosophy. Macmillan.",
+      "Kemp, J. (1968). The philosophy of Kant. Macmillan.",
+      "MacNabb, D. G. C. (1966). David Hume: His theory of knowledge and morality. Macmillan.",
+      "O'Connor, D. J. (Ed.). (1964). A critical history of Western philosophy. Free Press.",
+      "Prichard, H. A. (1909). Kant's theory of knowledge. Oxford University Press.",
+      "Radhakrishnan, S. (Ed.). (1953). History of philosophy: Eastern and Western. George Allen & Unwin.",
+      "Russell, B. (1946). History of Western philosophy. George Allen & Unwin.",
+      "Smith, N. K. (1966). The philosophy of David Hume. Macmillan.",
+      "Scruton, R. (1995). A short history of modern philosophy (2nd ed.). Routledge.",
+      "Thilly, F. (1941). A history of philosophy. Henry Holt.",
+      "আমিনুল ইসলাম. (২০০০). আধুনিক পাশ্চাত্য দর্শন (৫ম সংস্করণ). ঢাকা.",
+      "ইমাম, পারভেজ. (২০০৭). হেগেল: জীবনদর্শন. অনুষ্টুপ প্রকাশনী.",
+      "হোসেইন, সৈয়দ অমর উদ্দিন. (১৯৮৬). কান্টের দর্শন. বাংলা একাডেমি.",
+      "তালুকদার, আব্দুল হাই. (২০০৪). আধুনিক পাশ্চাত্য দর্শনের ইতিবৃত্ত. দিব্যপ্রকাশ.",
+      "রায়, প্রদীপ কুমার. (২০০৬). পাশ্চাত্য দর্শনের ইতিহাস (দ্বিতীয় খণ্ড). ঢাকা: অবসর প্রকাশনা সংস্থা.",
+      "রায়, তারকচন্দ্র. (১৯৬২). পাশ্চাত্য দর্শনের ইতিহাস: নব্য দর্শন (দ্বিতীয় খণ্ড). কলিকাতা বিশ্ববিদ্যালয়."
+    ]
+  },
+  {
+    "id": "philosophy-8221753",
+    "departmentId": "philosophy",
+    "yearId": "2",
+    "code": "8221753",
+    "title": "Muslim Philosophy",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the origin, nature, scope, and development of Muslim philosophy. It explores the philosophical teachings of the Qur'an, the development of Islamic theology (Kalam), Sufism, and the contributions of major Muslim philosophers from the classical and modern periods. Particular emphasis is placed on the emergence of different schools of thought in Islam, including the Sunnis, Shi'as, Kharijites, Murji'ites, Sifatiyyah, Qadariyyah, Jabariyyah, Mu'tazilah, Ash'ariyyah, Zahiriyyah, Ikhwan al-Safa, and Sufism. The course also examines Islam's relationship with modern science, human rights, and women's rights from philosophical perspectives. It develops students' analytical, ethical, communication, and research competencies through the study of Islamic philosophical traditions.",
+    "objectives": [
+      "Explain the origin, nature, scope, sources, and historical development of Muslim philosophy.",
+      "Examine the philosophical teachings of the Qur'an and major Islamic intellectual traditions.",
+      "Analyze the emergence, doctrines, and significance of the principal schools of thought in Islam.",
+      "Evaluate the contributions of classical and modern Muslim philosophers to philosophy and civilization.",
+      "Apply Muslim philosophical principles to contemporary issues relating to science, ethics, human rights, and women's rights."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the origin, nature, scope, sources, historical development, and major schools of Muslim philosophy.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the philosophical teachings of the Qur'an, Islamic theology (Kalam), and Sufism using logical and critical reasoning.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Critically evaluate the ideas and contributions of major Muslim philosophers and schools of thought.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply Muslim philosophical perspectives to contemporary issues relating to science, ethics, human rights, and women's rights and communicate philosophical arguments effectively.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate ethical awareness, intellectual honesty, and independent philosophical inquiry through research and reflective learning.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Nature, scope, characteristics and sources of Muslim Philosophy",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-4",
+        "topic": "Evaluation of objection against the Possibility of Muslim Philosophy",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "timeline analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5-6",
+        "topic": "Historical Development and Causes of Emergence of Muslim Philosophy",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Sunni, Shi'a, Kharijie",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "student presentation"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 9-10",
+        "topic": "Murgia, Ṣifātiyyah",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative discussion",
+          "debate"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-12",
+        "topic": "Qadariyyah, Jabariyyah",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "textual analysis"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 13-14",
+        "topic": "Zahiriyyah and Ikhwan al-Safa",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "presentation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Mu'tazilah: Reason and Revelation (ʿAql and Naql), Divine Unity (Tawḥīd), Divine Justice (ʿAdl), Human Free Will and Moral Responsibility, Createdness of the Qur'an, Knowledge of God through Reason, The Five Principles (al-Uṣūl al-Khamsah), Commanding Good and Forbidding Evil",
+        "hours": null,
+        "teachingStrategies": [
+          "Written examination and feedback"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "In-Course Examination",
+        "topic": "In-course Examination and Feedback",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 17-18",
+        "topic": "Ash'ariyyah",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "case analysis"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 19-20",
+        "topic": "Sufism: Its Development, Its Paths and Order",
+        "hours": null,
+        "teachingStrategies": [
+          "Student seminar"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 21-22",
+        "topic": "Sufism and Its Philosophical foundation in Islam.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "reflective discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 23-24",
+        "topic": "Harmony of Reason and Revelation, Islamic Political Thought",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 25-26",
+        "topic": "Epistemology and theory of Self in Islam",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "problem-based learning"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 27",
+        "topic": "Theological debates on Free will and Attributes; Doctrines of love, spirituality, and Kashb.",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation",
+          "reflective learning"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Debates on Causality and Eternality, Islamic Ethics (Adl, Ihasan and Takwa)",
+        "hours": null,
+        "teachingStrategies": [
+          "Final presentation",
+          "reflective review"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "De Boer, T. J. (1965). The history of philosophy in Islam (E. R. Jones, Trans.). Luzac & Co.",
+      "Fakhry, M. (1970). A history of Islamic philosophy. Columbia University Press.",
+      "Hai, S. A. (1982). Muslim philosophy. Islamic Foundation Bangladesh.",
+      "Hakim, K. A. (1974). Islamic ideology: The fundamental beliefs and principles of Islam and their application to practical life (7th ed.). Institute of Islamic Culture.",
+      "Iqbal, M. (1950). The secrets of the self (Asrar-e-Khudi) (R. A. Nicholson, Trans.). Sh. Muhammad Ashraf.",
+      "Mustafa, K. (2003). Al-Ghazali's theory of knowledge. Remon Publishers.",
+      "Quasem, M. A. (1979). The ethics of Al-Ghazali. Caravan Books.",
+      "Rahman, S. (1970). An introduction to Islamic culture and philosophy. Mullick Brothers.",
+      "Sharif, M. M. (Ed.). (1963). A history of Muslim philosophy (Vols. 1–2). Otto Harrassowitz.",
+      "Sharif, M. M. (1959). Muslim thought and its origin and achievements. Sh. Muhammad Ashraf.",
+      "Watt, W. M. (1979). Islamic philosophy and theology. Edinburgh University Press.",
+      "আলম, রশিদুল. (২০০০). মুসলিম দর্শনের ভূমিকা. বগুড়া: সাহিত্য কুটির.",
+      "ইসলাম, আমিনুল. (২০০১). মুসলিম দর্শন ও সংস্কৃতি (৪র্থ প্রকাশ). বাংলা একাডেমি.",
+      "হালিম, মোহাম্মদ আব্দুল. (২০০২). মুসলিম দর্শন: চেতনা ও প্রবাহ (২য় সংস্করণ). বাংলা একাডেমি.",
+      "রহমান, মোহাম্মদ বদিউর. (২০০৫). মুসলিম দর্শনের ইতিহাস (প্রথম খণ্ড). নওরোজ কিতাবিস্তান.",
+      "হালি, আব্দুল হাই. (১৯৯৭). মুসলিম দর্শন পরিচিতি. পুঁথিঘর লিমিটেড."
+    ]
+  },
+  {
+    "id": "philosophy-8221755",
+    "departmentId": "philosophy",
+    "yearId": "2",
+    "code": "8221755",
+    "title": "Indian Philosophy: Atheistic School",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the origin, nature, scope, and development of Indian philosophy. It examines the fundamental concepts and characteristics of Indian philosophical traditions and explores the major orthodox and heterodox schools of thought. Special emphasis is given to Cārvāka, Jaina, and Buddhist philosophies, including their metaphysics, epistemology, logic, ethics, and theories of liberation. The course also compares Indian and Western philosophical traditions and develops students' ability to critically analyze philosophical arguments, evaluate diverse perspectives, and apply philosophical reasoning to contemporary intellectual and ethical issues.",
+    "objectives": [
+      "Explain the origin, nature, scope, sources, and development of Indian philosophy.",
+      "Examine the major schools and fundamental concepts of Indian philosophical traditions.",
+      "Analyze the philosophical doctrines of Cārvāka, Jaina, and Buddhist schools.",
+      "Compare Indian and Western philosophical traditions.",
+      "Evaluate Indian philosophical perspectives on knowledge, reality, ethics, and liberation.",
+      "Develop critical thinking, communication, and independent research skills through philosophical inquiry."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the origin, nature, scope, characteristics, and development of Indian philosophy and its major schools.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the philosophical doctrines of Cārvāka, Jaina, and Buddhist traditions with reference to epistemology, metaphysics, ethics, and logic.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Compare Indian philosophical traditions with Western philosophy and evaluate their philosophical significance.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply Indian philosophical ideas to analyze contemporary ethical and intellectual issues and communicate philosophical arguments effectively.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate ethical awareness, critical thinking, and independent philosophical inquiry through research and reflective learning.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Indian Philosophy: Meaning, nature, scope and sources",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-4",
+        "topic": "Common features of Indian Philosophy; objections against Indian philosophy and replies; fundamental concepts",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5-6",
+        "topic": "Development of different schools of Indian philosophy",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "timeline analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Comparison between the nature of Indian philosophy and Western philosophy",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative discussion",
+          "seminar"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 9-10",
+        "topic": "Cārvāka Philosophy: Epistemology, logic, ethics and metaphysics",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "text analysis"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 11-12",
+        "topic": "Cārvāka materialism and Western materialism",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative discussion",
+          "presentation"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 13-14",
+        "topic": "Jaina Philosophy: Metaphysics, logic, theory of judgment, ethics and doctrine of liberation",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "student presentation"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "In-Course Examination",
+        "topic": "In-Course Examination",
+        "hours": null,
+        "teachingStrategies": [
+          "Written examination and feedback"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Buddhist Philosophy: Four Noble Truths, anti-metaphysical outlook and metaphysical implications",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 17-18",
+        "topic": "Buddhist epistemology and logic",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 19-20",
+        "topic": "Development of Buddhist schools: Madhyamika, Yogācāra, Sautrāntika and Vaibhāṣika",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "group presentation"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 21-22",
+        "topic": "Comparative analysis of Cārvāka, Jaina and Buddhist philosophies",
+        "hours": null,
+        "teachingStrategies": [
+          "Debate",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 23-24",
+        "topic": "Indian philosophical concepts of knowledge, reality, ethics and liberation",
+        "hours": null,
+        "teachingStrategies": [
+          "Case discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 25-26",
+        "topic": "Contemporary relevance of Indian philosophy",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "seminar"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 27-28",
+        "topic": "Student presentations, reflective discussion and course review",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation",
+          "reflective learning"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chatterjee, S. C., & Datta, D. M. (1969). An introduction to Indian philosophy. University of Calcutta.",
+      "Chatterjee, S. C. (1950). The Nyaya theory of knowledge. University of Calcutta.",
+      "Dasgupta, S. N. (1952). A history of Indian philosophy (Vols. 1–5). Cambridge University Press.",
+      "Hiriyanna, M. (1932). Outlines of Indian philosophy. George Allen & Unwin.",
+      "Islam, A. N. (1987). Self, suffering and salvation: With special reference to Buddhism and Islam. Allahabad.",
+      "Chakma, N. K. (2008). Buddhism and other papers in Bangladesh. Absor.",
+      "Popper, K. H. (1965). A constructive survey of Indian philosophy. New Delhi.",
+      "Radhakrishnan, S. (1977). Indian philosophy (Vols. 1–2). George Allen & Unwin.",
+      "Sharma, S. D. (1964). A critical survey of Indian philosophy. Motilal Banarsidass.",
+      "ঘোষ, রামেন্দ্রনাথ. (১৯৮২). ভারতীয় দর্শন. বাংলা একাডেমি.",
+      "চট্টোপাধ্যায়, দেবী প্রসাদ. (২০০২). লোকায়ত দর্শন. ন্যাশনাল বুক এজেন্সি প্রাইভেট লিমিটেড.",
+      "দাস, কালী প্রসন্ন. (২০১৩). ভারতীয় ও পাশ্চাত্য জ্ঞানবিদ্যা: চার্বাক ও হিউম. অবসর প্রকাশনা সংস্থা.",
+      "রহমান, এম. মতিউর. (২০০৮). ভারতীয় দর্শন ও সংস্কৃতি. জাতীয় সাহিত্য প্রকাশ.",
+      "হাই, সাইয়েদ আব্দুল. (২০০৭). ভারতীয় দর্শন. ইউনিভার্সিটি প্রেস লিমিটেড."
+    ]
+  },
+  {
+    "id": "philosophy-8221757",
+    "departmentId": "philosophy",
+    "yearId": "2",
+    "code": "8221757",
+    "title": "General Logic",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the fundamental principles and methods of logical reasoning. It examines the nature and subject matter of logic, the structure of arguments, truth and validity, language and meaning, informal fallacies, definitions, propositions, categorical syllogisms, induction, Mill's experimental methods, and the principles of formal reasoning. The course develops students' ability to construct, analyze, and evaluate arguments using both deductive and inductive reasoning. Emphasis is placed on applying logical principles to philosophical inquiry, academic research, and everyday decision-making.",
+    "objectives": [
+      "Explain the nature, scope, and significance of logic.",
+      "Analyze arguments using deductive and inductive reasoning.",
+      "Identify logical fallacies and evaluate the validity of arguments.",
+      "Apply logical principles to philosophical, academic, and practical problems.",
+      "Develop effective reasoning, communication, and critical thinking skills.",
+      "Conduct logical inquiry with intellectual honesty and analytical precision."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the nature, scope, principles, and methods of logic, including the structure of arguments and propositions.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze deductive and inductive arguments by applying the principles of validity, syllogism, and logical inference.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate arguments by identifying informal fallacies, testing logical consistency, and applying Mill's experimental methods.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply logical reasoning to solve philosophical and real-life problems and communicate arguments effectively in oral and written forms.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate critical thinking, intellectual honesty, and independent inquiry in logical analysis and reasoning.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Nature and subject matter of Logic; significance and scope of logic",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-4",
+        "topic": "Arguments: premises and conclusion; truth and validity",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "guided exercises"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 5-6",
+        "topic": "Language: nature and functions; different uses of language",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Informal fallacies",
+        "hours": null,
+        "teachingStrategies": [
+          "Case analysis",
+          "classroom exercises"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 9-10",
+        "topic": "Definition: purposes, types and techniques of definition",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "practical exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 11-12",
+        "topic": "Propositions: kinds of propositions and existential import",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "problem-solving"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 13-14",
+        "topic": "Syllogism: rules of categorical syllogism, classification of syllogisms and Venn diagrams",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "tutorial"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "In-Course Examination",
+        "topic": "In-Course Examination",
+        "hours": null,
+        "teachingStrategies": [
+          "Written examination and feedback"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Induction: nature and kinds of induction",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 17-18",
+        "topic": "Grounds of induction: Observation and Experiment",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "case discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 19-20",
+        "topic": "Mill's Experimental Methods: Method of Agreement, Method of Difference and Joint Method",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "worked examples"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 21-22",
+        "topic": "Mill's Methods: Method of Concomitant Variation and Method of Residue",
+        "hours": null,
+        "teachingStrategies": [
+          "Tutorial",
+          "group work"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 23-24",
+        "topic": "Formal Grounds: Law of Uniformity of Nature and Law of Causation",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 25-26",
+        "topic": "Application of logical reasoning to philosophical inquiry and everyday decision-making",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "presentation"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 27-28",
+        "topic": "Student presentations, revision and course review",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation",
+          "reflective discussion"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Carney, J. D., & Scheer, P. K. (1974). Fundamentals of logic (2nd ed.). Macmillan.",
+      "Cohen, M. R., & Nagel, E. (1978). An introduction to logic and scientific method. Routledge.",
+      "Copi, I. M. (1970). Introduction to logic (5th ed.). Macmillan.",
+      "Copi, I. M., & Jackson, K. B. (1992). Informal logic (2nd ed.). Macmillan.",
+      "Jeffrey, R. C. (1967). Formal logic: Its scope and limits. McGraw-Hill.",
+      "Joseph, H. W. B. (1958). An introduction to logic. Oxford University Press.",
+      "Lemon, E. J. (1965). Beginning logic. Thomas Nelson & Sons.",
+      "Stebbing, L. S. (1963). Modern elementary logic. Methuen.",
+      "হোসেইন, সৈয়দ কামরুদ্দিন. (২০০১). যুক্তিবিদ্যার পরিচয়. প্রভাতী লাইব্রেরী.",
+      "রায়, রাম দুলাল. (২০০৭). সাধারণ যুক্তিবিদ্যা. সুরভি পাবলিকেশন্স.",
+      "শামসুদ্দিন, মো. (১৯৯৭). যুক্তিবিদ্যা পরিচিতি. রাজশাহী.",
+      "শামসুদ্দিন, মো. (২০০২). সহজ যুক্তিবিদ্যা পরিচিতি. রাজশাহী."
+    ]
+  },
+  {
+    "id": "philosophy-8222059",
+    "departmentId": "philosophy",
+    "yearId": "2",
+    "code": "8222059",
+    "title": "Sociology of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Sociology of Bangladesh offers a comprehensive exploration of the structural foundations, cultural diversity, and dynamic transformations of Bangladeshi society. Designed to bridge academic theory with everyday reality, the course examines how ecological factors, colonial legacies, and the 1971 Liberation War have shaped the nation’s social institutions. Students will critically analyze rural and urban class structures, changing family dynamics, economic shifts driven by the RMG sector and remittances, and the rich tapestry of ethnic coexistence. Through the lens of foundational sociological theories, the curriculum addresses contemporary challenges—including gender inequality, poverty, and climate change vulnerability—empowering students to collaborate effectively and relate sociological insights to national development and real-world issues.",
+    "objectives": [
+      "Develop an understanding of the major features, concepts, and characteristics of Bangladeshi society, including its social, cultural, economic, and political conditions.",
+      "Explain the historical development of Bangladesh society, including the impacts of ecological factors, colonial experiences, the Language Movement, and the Liberation War.",
+      "Understand the structure and functions of major social institutions, including family, culture, education, economy, politics, and governance systems in Bangladesh.",
+      "Analyze contemporary social issues of Bangladesh, including inequality, poverty, gender issues, migration, urbanization, and climate change vulnerability from a sociological perspective.",
+      "Apply basic sociological concepts and theories to understand social problems and social transformation processes in Bangladeshi society.",
+      "Develop awareness of cultural diversity, ethnic coexistence, and changing patterns of identity within Bangladesh.",
+      "Relate sociological knowledge to everyday life, national development, and real-world social challenges.",
+      "Develop collaborative learning skills through discussion, case studies, presentations, and analysis of social issues in Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Appreciate the importance of cultural diversity and ethnic coexistence in Bangladesh.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze several changing social issues of Bangladesh from sociological perspective.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the basic concepts, institutions and characteristics of society of Bangladesh.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply fundamental sociological theories to be informed about social problems in Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Illustrate the historical evolution, social background, family system, not only economy but also political system of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Collaborate with peers sociological ideas effectively for Bangladeshi society.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Chapter 1: Sociological Background and Historical Context: The physical and environmental factors shaping village society; Impact of British Colonialism, the internal colonialism of the Pakistan era, the Language Movement, and the Liberation War",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Timeline Mapping",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 4-6",
+        "topic": "Chapter 2: Population Dynamics and Ethnicity: Population composition including age-sex ratios, marital status, literacy rates, and labor force distribution; Patterns of fertility, mortality, migration, and national population control policies; Cultural profile and societal roles of different ethnic groups in Bangladesh",
+        "hours": null,
+        "teachingStrategies": [
+          "Demographic Data Analysis",
+          "Case Studies on Migration",
+          "Documentary Screening"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Chapter 3: Socialization, Family, Culture, and Identity: Evolution and changing structures of marriage, divorce, family configurations, and kinship ties; Nature of socialization, religious beliefs, rituals, language groups, and local cultural patterns; Dilemmas of cultural identity, modernization, globalization of culture, and cultural dependency",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflective Essays",
+          "Small Group Debates",
+          "Peer-to-Peer Dialogue"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 11-13",
+        "topic": "Chapter 4: Macroeconomic Structure and Industrialization: Overview of farm and non-farm economic activities and the complexities of agrarian transformation; Industrial growth patterns, the expansion of the working class/underclass, and the role of the informal economy; Global workforce migration and its role in fostering a remittance-reliant economy",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture-Discussion",
+          "Economic Report Reviews",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 14-17",
+        "topic": "Chapter 5: Rural Society and Urbanization: Land tenure mechanisms and rural class stratifications; Power Dynamics: Traditional rural community systems, conflict resolution bodies, and social hierarchies (Samaj, Salish, and Patron-Client networks); Dynamics and challenges surrounding rural-to-urban domestic migration",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-Playing (Salish system)",
+          "Guest Speaker Lectures",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 18-20",
+        "topic": "Chapter 6: Social Inequality, Class Structure, and Poverty: Dimensions of systemic social, income, gender, ethnic, and status inequalities; Middle Class & Poverty: The growth, socio-economic nature, and traits of the emerging middle class alongside historical and current poverty trends",
+        "hours": null,
+        "teachingStrategies": [
+          "Critical Literature Review",
+          "Comparative Analysis",
+          "Student Presentations"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 21-23",
+        "topic": "Chapter 7: Politics, State, and Governance: Structural nature of the state, civil bureaucracy, and political parties; Prevailing political culture, institutional governance issues, and the structural setup of local government bodies",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar Presentations",
+          "Case Studies on Governance",
+          "Group Brainstorming"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 24-28",
+        "topic": "Chapter 8: Crime, Education, and Social Control: Prevailing patterns of crime, penal frameworks, correctional philosophies, policing styles, and civil society's role in crime prevention; Primary, secondary, and higher education systems; institutional expansion, enrollment/dropout patterns, and curriculum updates; Class variations in education access, social mobility channels, educational policies, systemic barriers, and comprehensive course synthesis",
+        "hours": null,
+        "teachingStrategies": [
+          "Panel Discussions",
+          "Policy Critique Workshops",
+          "Collaborative Projects"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chowdhury, A. (1982). Agrarian social relations and rural development in Bangladesh. Oxford & IBH Publishing.",
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2002). Bangladesh at the threshold of the twenty-first century. Asiatic Society of Bangladesh.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Rahman, A. (1986). Bangladesher krishi kathamo [Agricultural structure of Bangladesh]. University Press Limited.",
+      "Siddiqui, K. (2000). Jagatpur. University Press Limited."
+    ]
+  },
+  {
+    "id": "philosophy-8222159",
+    "departmentId": "philosophy",
+    "yearId": "2",
+    "code": "8222159",
+    "title": "Social Work Practice",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an introductory and comprehensive understanding of Social Work as a knowledge-based, value-oriented and practice-focused discipline. It introduces students to the fundamental concepts, principles, values, ethics, historical development and contemporary fields of Social Work practice in Bangladesh and global context. The course highlights Social Work as an emerging profession in Bangladesh and examines its applications in hospitals, government social welfare programs, NGOs, community settings, probation and correctional services. It also explores major social problems and social services, basic Social Work methods and skills, social research, climate justice, sustainable development, and the implications of the Fourth and Fifth Industrial Revolutions and Artificial Intelligence for Social Work. Through field-based learning, students will develop basic communication, analytical, problem-solving, digital, AI-assisted and employability skills relevant to contemporary society and public and private service sectors.",
+    "objectives": [
+      "Introduce students to the fundamental concepts, principles, values, ethics, scope and contemporary relevance of Social Work.",
+      "Provide students with a brief understanding of the historical emergence and development of Social Work in Bangladesh and the global context, and its evolution as an emerging profession.",
+      "Familiarize students with major fields of Social Work practice in Bangladesh, including hospitals, government social welfare services, NGOs, community settings, probation and correctional services.",
+      "Develop students’ ability to understand and respond to contemporary social problems through basic Social Work methods, communication, helping, advocacy, networking, problem-solving, climate justice and sustainable development perspectives.",
+      "Develop awareness of the implications of the Fourth and Fifth Industrial Revolutions, Artificial Intelligence and digital transformation for Social Work practice, professional development and employment.",
+      "Develop students’ basic research, field-based and employability skills through evidence-based learning, responsible use of AI tools, field observation, teamwork, communication, analytical reasoning and reflective practice."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, principles, values, ethics, scope, and historical foundations of Social Work, Social Welfare, and related social development practices.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Describe and analyze the emergence, development, and contemporary practice of Social Work in Bangladesh and the global context.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze major social problems, social services, Social Work interventions, basic methods, research approaches, and emerging social risks from individual, community, and societal perspectives.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply basic Social Work knowledge, communication, helping, advocacy, networking, and problem-solving skills to contemporary social issues and field-based situations.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate and develop personal digital, AI-assisted, analytical, communication, teamwork, adaptability, and employability skills to respond effectively to the challenges of the Fourth and Fifth Industrial Revolutions.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Develop evidence-informed and socially responsible responses to social problems, climate vulnerability, social inequality, and sustainable development challenges through Social Work perspectives.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-3",
+        "topic": "Chapter 1: Basic concepts and Issues relating to Social Work: Social Work, Social Welfare, Social Reform, Social Legislation, Social Security, Social Development, Good Governance, Relevancy to social work with allied disciplines.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "short case analysis",
+          "classroom discussion",
+          "real-life examples from Bangladesh."
+        ],
+        "clos": [
+          "CLO1",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 4-6",
+        "topic": "Chapter 2: Social Work: Global and Bangladesh Perspective: Origin and evolution of Social Work; major stages of development in the UK and USA, social reform, reformers and humanitarian movements in undivided India; Development of Social Work in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "timeline activity",
+          "visual presentation",
+          "comparative discussion",
+          "documentary/video-based learning."
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Chapter 3: Social Work Profession and Its Practice: Profession, occupation, characteristics of a profession; Social Work as an emerging profession in Bangladesh: problem and prospects, probation, parole and correctional services, counselling and positive parenting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "practitioner interaction",
+          "role play",
+          "field-based examples",
+          "problem-based learning."
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 9-10",
+        "topic": "Chapter 4: Social Problems and Social Services in Bangladesh: Concept, characteristics, major social problems in Bangladesh and its interventions, social policy and planning for social problem mitigation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "case analysis",
+          "group discussion",
+          "service-mapping exercise",
+          "short presentations."
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 11-13",
+        "topic": "Chapter 5: Social Work Methods and Skills: Types, methods and practicing skills in Social Work; rapport building, advocacy, networking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "role play",
+          "simulation",
+          "peer learning",
+          "skills practice",
+          "case exercises."
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 14-16",
+        "topic": "Chapter 6: Industrial Transformation and Emerging Technologies: Renaissance, Industrial Revolution, globalization; 4th IR and emerging social risks; AI and Social Work; digital literacy, analytical ability; communication; problem-solving; adaptability; ethical use of AI; 5th IR and need of human-centered technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "AI-assisted learning",
+          "digital tools demonstration",
+          "scenario analysis",
+          "group problem-solving",
+          "presentation."
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 17-19",
+        "topic": "Chapter 7: Climate Justice and Sustainable Development: Climate change and justice; migration and livelihood insecurity; community resilience; Sustainable Development Goals (SDGs), Social Work responses to climate-related problems, Green Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "community mapping",
+          "SDG activity",
+          "problem-solving exercise",
+          "field observation."
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 20-22",
+        "topic": "Chapter 8: Social Research and AI Tools: Social Research: types, methods, techniques and tools; sampling, qualitative and quantitative data; research proposal; ethics in research; basic use of AI tools in social research.",
+        "hours": null,
+        "teachingStrategies": [
+          "Mini research exercise",
+          "questionnaire design",
+          "sampling exercise",
+          "data interpretation",
+          "AI/digital demonstration",
+          "group assignment."
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 23-25",
+        "topic": "Chapter 9: Social Work Practice and Field-Based Learning: Social Work practice in hospital, GO and NGOs, field work, report writing; presentation and teamwork.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field visit (mandatory)",
+          "observation",
+          "structured field notes",
+          "interview with practitioner/service provider",
+          "reflective report",
+          "group presentation",
+          "viva/field assessment."
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 26-28",
+        "topic": "Chapter 10: Social Philosophy and Religion: Social Philosophy, Individualism, Socialism, Practice of Welfare State in Bangladesh, Religions and Humanitarian Basis of Social Work.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "short case analysis",
+          "classroom discussion",
+          "real-life examples from Bangladesh."
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Barker, R. L. (1995). The Social Work Dictionary. Washington DC: NASW Press.",
+      "Dominelli, L. (2012). Green social work: From environmental crises to environmental justice. Polity Press.",
+      "Friedlander, W.A. (1977). An Introduction to Social Welfare. New York: Prentice Hall.",
+      "Houssian, M.N. & Alauddin, M. (1990). Introduction to Social Work Methods. Dhaka: Bangladesh, Anwari publication.",
+      "Morales, A. & Sheafor, B. W. (1977). Social Work: A Profession of Many Faces. Boston: USA.",
+      "Skidmore, R. A. & others. (1993). Introduction to social work. New Jersey: USA, Prentice Hall.",
+      "ইসলাম, ড. মোঃ নূরুল (২০১৪)। সমাজকর্ম পরিচিতি। তাসমিয়া পাবলিকেশন্স।",
+      "ইসলাম, মোঃ শহীদুল এবং হাসান, মোঃ খালিদ (২০২৫)। সমাজকর্ম পরিচিতি। মাইলস্টোন পাবলিকেশন্স।",
+      "উদ্দিন, আহমেদ আয়েশ (১৯৭৮)। রাষ্ট্রচিন্তা পরিচিতি: প্লেটো থেকে মার্ক্স (২য় সংস্করণ)। আইডিয়াল লাইব্রেরী।",
+      "করিম, রেজাউল (২০০৬)। সমাজকর্ম: ধারণা, ইতিহাস ও দর্শন। জ্ঞানকোষ প্রকাশনী।",
+      "রহমান, হাবিবুর; দাস, তুলসী; ইসলাম, মোঃ ফখরুল এবং ইসলাম, মোঃ রেজাউল (অনূদিত) (১৯৯৭)। সমাজকর্ম অনুশীলন। গতিধারা।"
+    ]
+  },
+  {
+    "id": "philosophy-8222259",
+    "departmentId": "philosophy",
+    "yearId": "2",
+    "code": "8222259",
+    "title": "Bangladesh Economy",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the structure, performance, and policy management of the Bangladesh economy, with emphasis on how economic decisions are shaped by, and in turn shape, political and administrative processes. It begins with an overview of macroeconomic trends in growth, savings, and investment before moving into the fiscal, monetary, and external sectors that underpin national economic management. Particular attention is given to the agriculture and industrial sectors, the role of state-owned enterprises, and the ongoing shift toward private sector-led development. The course also examines employment, wages, and poverty trends alongside government efforts in human development and social protection, and closes with a look at infrastructure, environmental challenges, and Bangladesh's climate vulnerability. Rather than treating economics as a technical subject in isolation, the course consistently draws out its political dimensions: budget-making as a political act, regulatory reform as a contest of interests, and development planning as a reflection of governance priorities. By the end, students should be able to follow Bangladesh's economic policy debates with confidence and understand economic performance as part of the larger picture of governance.",
+    "objectives": [
+      "Build a working understanding of Bangladesh's macroeconomic structure, growth performance, and the institutional framework within which economic policy is formulated and implemented.",
+      "Examine the role and performance of the agriculture, industrial, and external sectors in Bangladesh's development, along with the government policies that shape them.",
+      "Assess the fiscal and monetary management practices of Bangladesh, including public revenue and expenditure, taxation, budgetary management, banking, and financial sector reforms.",
+      "Analyze trends in employment, wages, prices, and poverty in Bangladesh, and evaluate the effectiveness of government programs addressing these areas.",
+      "Develop the ability to critically connect Bangladesh's economic performance with questions of governance, public policy, and political decision-making, so that economic issues can be read through a political science lens."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate a clear and working understanding of Bangladesh's macroeconomic performance, national income, savings, and investment trends, and the institutional structure guiding economic policy.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the contribution, performance, and challenges of the agriculture, industrial, and external (trade) sectors to Bangladesh's overall economic development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate the fiscal and monetary management systems of Bangladesh, including public finance, taxation, budgetary practices, banking, and financial sector reforms.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess trends in employment, wages, prices, and poverty in Bangladesh, along with the design and effectiveness of related government programs.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Critically appraise the political economy dimensions of Bangladesh's development policy, linking economic outcomes with governance, planning, and public administration.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-4",
+        "topic": "Chapter 1: Overview of the Bangladesh Economy: growth performance, savings and investment trends, and the institutional and policy framework guiding macroeconomic management, including the medium-term macroeconomic framework and ongoing reform programs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "discussion on recent Bangladesh Economic Review data"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5-7",
+        "topic": "Chapter 2: National Income and Price Trends: sector-wise growth of GDP, savings and investment; consumer price index and inflation; wage trends, labor force, employment, overseas employment, and remittances.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "data reading exercises",
+          "class discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 7-11",
+        "topic": "Chapter 3: Fiscal Policy and Public Finance Management: government receipts and tax management, revenue collection, public expenditure and the Annual Development Programme, budget balance and financing, and public debt management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "case-based discussion",
+          "budget document review"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 12-16",
+        "topic": "Chapter 4: Monetary Management and Financial Market Development: monetary policy, money and credit situation, the banking and non-banking financial sector, interest rate movements, financing of agriculture, industry and SMEs, and capital market development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion",
+          "guided reading assignments"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 17-21",
+        "topic": "Chapter 5: The External Sector: world trade scenario, export and import policy, tariff structure, Bangladesh's position in the WTO and regional trade arrangements, balance of payments, exchange rate policy, and foreign exchange reserves.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 22-24",
+        "topic": "Chapter 6: Agriculture, Industry and State-Owned Enterprises: management of food grain production and agricultural credit; growth and performance of the manufacturing sector and SMEs; the production, financial performance, and reform of state-owned enterprises.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "sector case studies",
+          "group presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 25-26",
+        "topic": "Chapter 7: Power, Energy, Transport, Communication and Human Development: power generation and transmission, transport and communication infrastructure, and human development outlays covering education, health, women and children's affairs, and social welfare.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 27-28",
+        "topic": "Chapter 8: Poverty Alleviation, Private Sector Development and Environment: poverty trends and reduction strategies, employment generation programs, a private-investment-friendly environment, privatization and public-private partnership, and environmental and climate change challenges facing Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "thematic assignments",
+          "policy debate"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bangladesh Bank. (Current issue). Annual report. Dhaka, Bangladesh: Bangladesh Bank.",
+      "Islam, Nurul. (2003). Making of a nation, Bangladesh: An economist's tale. Dhaka, Bangladesh: University Press Limited.",
+      "Islam, S. M. Mujahidul. (Latest edition). Bangladesh economy. Dhaka, Bangladesh: Bangladesh Publishers.",
+      "Khan, Akbar Ali. (1996). Discovery of Bangladesh. Dhaka, Bangladesh: University Press Limited.",
+      "Mahmud, Wahiduddin (Ed.). (n.d.). Bangladesh's development experience: Some selected issues. Dhaka, Bangladesh: University Press Limited.",
+      "Ministry of Finance, Government of Bangladesh. (Latest edition). Bangladesh economic review. Dhaka, Bangladesh: Finance Division.",
+      "Sen, Binayak, & Ali, Zaidi. (Eds.). (n.d.). Bangladesh development studies (Journal, current issues). Dhaka, Bangladesh: Bangladesh Institute of Development Studies (BIDS).",
+      "Sobhan, Rehman. (2016). Untranquil recollections: Nation building in post-liberation Bangladesh. New Delhi, India: SAGE Publications.",
+      "অর্থ মন্ত্রণালয়, গণপ্রজাতন্ত্রী বাংলাদেশ সরকার। (২০২৫)। বাংলাদেশ অর্থনৈতিক সমীক্ষা। ঢাকা: অর্থ বিভাগ।",
+      "ইসলাম, রিজওয়ানুল। (২০১৫)। উন্নয়ন ভাবনায় কর্মসংস্থান ও শ্রমবাজার। ঢাকা: ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "ইসলাম, রিজওয়ানুল। (২০২৩)। উন্নয়নের অর্থনীতি। ঢাকা: ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "উল্লাহ, মাহবুব। (২০০৩)। বাংলাদেশ অর্থনীতি। ঢাকা: বাংলাদেশ পাবলিশার্স।",
+      "খান, আকবর আলী। (২০২০)। দারিদ্র্যের অর্থনীতি: অতীত, বর্তমান ও ভবিষ্যৎ। ঢাকা: প্রথমা প্রকাশন।",
+      "বায়েস, আবদুল ও হোসেন, মাহবুব। (২০১৩)। গল্পে গল্পে অর্থনীতি। ঢাকা: এ এইচ ডেভেলপমেন্ট পাবলিশিং হাউজ।",
+      "মুহাম্মদ, আনু। (২০১০)। অর্থশাস্ত্র পরিচয়। ঢাকা: সংহতি প্রকাশন।",
+      "রহমান, রুশিদান ইসলাম। (২০১২)। বাংলাদেশের অর্থনীতি ও উন্নয়ন। ঢাকা: সাহিত্য প্রকাশ।"
+    ]
+  },
+  {
+    "id": "philosophy-8221863",
+    "departmentId": "philosophy",
+    "yearId": "2",
+    "code": "8221863",
+    "title": "Economic History of Islam",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course examines the historical development of economic institutions, ideas, and practices in the Muslim world from the emergence of Islam to the modern period. It introduces students to the economic principles of Islam and explores the development of agriculture, trade, commerce, taxation, public finance, banking, charitable institutions, and market institutions in different periods of Islamic history. The course also considers the economic contributions of Muslim scholars and the relevance of Islamic economic thought to contemporary economic issues.",
+    "objectives": [
+      "Explain the origin, principles, and historical development of the Islamic economic system.",
+      "Examine major economic institutions and practices developed in Muslim societies.",
+      "Analyze the contributions of major Muslim thinkers to economic thought.",
+      "Evaluate the development of trade, taxation, public finance, agriculture, markets, and charitable institutions in Islamic history.",
+      "Apply historical and Islamic economic perspectives to contemporary economic and social issues.",
+      "Develop critical thinking, research, and communication skills through the study of Islamic economic history."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental principles, historical development, and major features of the Islamic economic system.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the development of economic institutions and practices in Muslim societies, including agriculture, trade, taxation, markets, and public finance.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Critically evaluate the economic ideas and contributions of major Muslim scholars and their historical significance.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply principles and historical experiences of Islamic economic thought to contemporary economic and social issues.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Conduct independent inquiry and communicate research-based arguments on issues relating to Islamic economic history with intellectual integrity.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Introduction to Economic History of Islam: meaning, nature, scope, sources, and methodology",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 3-4",
+        "topic": "Economic principles of Islam: property, ownership, work, production, consumption, and distribution",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "text analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 5-6",
+        "topic": "Economic conditions of Arabia before Islam and economic transformation after the emergence of Islam",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "historical analysis"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Agriculture, land ownership, irrigation, and agricultural development in early Muslim societies",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "case study"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 9-10",
+        "topic": "Trade and commerce in the Islamic world: markets, merchants, trade routes, and international trade",
+        "hours": null,
+        "teachingStrategies": [
+          "Map-based learning",
+          "discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 11-12",
+        "topic": "Islamic market institutions: Hisbah, market regulation, weights and measures, fair pricing, and prohibition of exploitation",
+        "hours": null,
+        "teachingStrategies": [
+          "Case analysis",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 13-14",
+        "topic": "Islamic taxation and public finance: Zakat, Kharaj, Jizya, Ushr, Fay' and Ghanimah",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "In-Course Examination and Review",
+        "hours": null,
+        "teachingStrategies": [
+          "Written examination"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 17-18",
+        "topic": "Waqf, charity, Sadaqah, and social welfare institutions in Islamic civilization",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "case study"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 19-20",
+        "topic": "Money, currency, banking, credit, and financial practices in Islamic history",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 21-22",
+        "topic": "Economic ideas of Abu Yusuf, Al-Kindi, Al-Farabi, Al-Ghazali, and Ibn Sina",
+        "hours": null,
+        "teachingStrategies": [
+          "Textual analysis",
+          "presentation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 23-24",
+        "topic": "Ibn Khaldun's economic thought: labour, value, production, taxation, population, and economic growth",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "seminar"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 25-26",
+        "topic": "Economic development of major Muslim civilizations: Umayyad, Abbasid, Andalusian, Ottoman, and South Asian experiences",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative historical analysis"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Week 27",
+        "topic": "Colonialism, decline and transformation of Muslim economies; emergence of modern Islamic economic thought",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Contemporary relevance: Islamic finance, poverty, inequality, zakat, waqf, ethical markets, and sustainable development",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "student presentation"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Al-Daghistani, S. (2021). The making of Islamic economic thought. Cambridge University Press.",
+      "Islahi, A. A. (2014). History of Islamic economic thought: Contributions of Muslim scholars to economic thought and analysis. Edward Elgar Publishing.",
+      "Kennedy, H., & Bessard, F. (Eds.). (2025). Land and trade in early Islam: The economy of the Islamic Middle East, 750–1050 CE. Oxford University Press.",
+      "Reda, A. (2018). Prophecy, piety, and profits: A conceptual and comparative history of Islamic economic thought. Palgrave Macmillan.",
+      "Sadr, S. K. (2016). The economic system of the early Islamic period: Institutions and policies. Palgrave Macmillan.",
+      "ইসলাম, ম. ন. (২০১৬). ইসলামের অর্থনৈতিক ইতিহাস (২য় সংস্করণ). এম. আবদুল্লাহ্ এন্ড সন্স."
+    ]
+  },
+  {
+    "id": "philosophy-8221762",
+    "departmentId": "philosophy",
+    "yearId": "2",
+    "code": "8221762",
+    "title": "Viva-Voce (Philosophy)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-voce course is designed to evaluate students’ overall academic achievement, philosophical knowledge, analytical ability, communication skills, and professional readiness acquired during the Philosophy program. This course provides students with an opportunity to demonstrate their understanding of major areas of philosophy through oral examination. The viva examination assesses students’ knowledge of philosophical theories, traditions, arguments, logic, ethical reasoning, social and contemporary issues, and their ability to communicate philosophical ideas effectively. It also evaluates students’ capacity for critical thinking, intellectual inquiry, independent learning, and academic discussion.",
+    "objectives": [
+      "Evaluate students’ understanding of major philosophical theories, traditions, concepts, and arguments.",
+      "Assess students’ ability to explain and analyze philosophical ideas from different branches of philosophy.",
+      "Develop students’ oral communication, presentation skills, confidence, and academic expression.",
+      "Evaluate students’ critical thinking, logical reasoning, and analytical abilities through philosophical discussions.",
+      "Assess students’ understanding of ethical, social, political, and contemporary philosophical issues.",
+      "Prepare students for higher studies, research, teaching, professional careers, and responsible citizenship."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate comprehensive knowledge of major philosophical theories, traditions, concepts, and arguments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and analyze philosophical texts, ideas, and arguments using logical and critical reasoning.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply philosophical reasoning to ethical, social, political, and contemporary issues.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Communicate philosophical ideas clearly and effectively through oral discussion and academic presentation.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate ethical awareness, intellectual honesty, confidence, and professional attitude during academic interactions.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Show readiness for higher education, independent research, lifelong learning, and professional development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "philosophy-8221171",
+    "departmentId": "philosophy",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "philosophy-8226601",
+    "departmentId": "philosophy",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "philosophy-8226602",
+    "departmentId": "philosophy",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

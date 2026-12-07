@@ -1,0 +1,2046 @@
+[
+  {
+    "id": "economics-8222251",
+    "departmentId": "economics",
+    "yearId": "2",
+    "code": "8222251",
+    "title": "Agricultural and Rural Economics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course intends to provide graduate Economics students with a comprehensive grasp of the theoretical underpinnings, institutional frameworks, and policy aspects of agricultural and rural economics. Learners will acquire the ability to articulate the characteristics, extent, and interconnectedness of agricultural and rural economics, analyze the framework and evolution of conventional agriculture, and evaluate agriculture's contributions to economic development and industrialization in terms of products, factors, and markets. They will analyze agricultural systems, encompassing tenurial structures, sharecropping, cooperatives, collectives, subsistence, and capitalist farming, while investigating the impact of technological advancements on production. The program additionally empowers students to evaluate agricultural financing, rural financial markets, and investments in rural areas; scrutinize the aims and obstacles of land reform execution; and comprehend agricultural marketing roles, market frameworks, and deficiencies in developing nations. Learners will utilize analytical instruments to assess and elucidate agricultural supply reactions and commodity pricing using empirical data, as well as evaluate the justification for governmental involvement, encompassing income protection for farmers, price support, and input subsidies. Ultimately, the program enhances students' analytical, research, and policy-assessment abilities, equipping them to devise evidence-driven methods for agricultural advancement, rural progress, and poverty alleviation.",
+    "objectives": [
+      "Agriculture and the rural economy remain central to Bangladesh's growth, employment, food security, and poverty reduction, making their study essential for economists.",
+      "This course links agricultural theory with developing-country evidence, enabling graduate students to analyze farming systems, rural finance, land reform, marketing, and supply response, and to evaluate government intervention.",
+      "Using empirical evidence, students will formulate sound strategies for agricultural growth, rural development, and poverty alleviation."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the nature, scope, and interrelationship of agricultural and rural economics, and the features of traditional agriculture in developed and developing countries.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Evaluate the product, factor, and market contributions of agriculture to economic development and industrialization.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Compare farming systems and tenurial arrangements, and analyze the effect of technical change on productivity.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze agricultural credit sources, rural money markets, and investment in the rural economies of less developed countries.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Critically assess the objectives, features, and implementation difficulties of land reform, including Khas land in Bangladesh.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Appraise agricultural marketing functions, market structures, market intelligence, and market imperfections in less developed countries.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Apply analytical and empirical tools to estimate and interpret agricultural supply response and commodity pricing.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Formulate evidence-based policy proposals on price support, input subsidies, and farmers' income protection for rural development and poverty reduction.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction: 1.1 Definition and nature of agricultural economics; need for a separate study. 1.2 Concept and importance of rural economics. 1.3 Interrelationship between agricultural economics and rural economics. 1.4 Agriculture in developing and developed countries.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Structure and Characteristics of Traditional Agriculture: 2.1 Basic features of traditional agriculture. 2.2 Development in traditional agriculture. 2.3 Lessons from traditional agriculture.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case study"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Contribution of Agriculture to Economic Development: 3.1 Product contribution. 3.2 Factor contribution. 3.3 Market contribution and their relative importance. 3.4 Importance of agriculture for industrial development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Data analysis"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Types of Farming: 4.1 Farm structure; tenurial relationship. 4.2 Technical changes and productivity. 4.3 Commercial, cooperative, and collective farming. 4.4 Sharecropping. 4.5 Subsistence farming vs. capitalist farming.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case study",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Agricultural Finance: 5.1 Importance of agricultural credit. 5.2 Sources of agricultural credit: institutional and non-institutional. 5.3 Functions of rural money markets in the LDCs. 5.4 Investment in the rural economy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case study"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Land Reform: 6.1 Definition and objectives of land reform. 6.2 Features of past and modern land reforms. 6.3 Difficulties of implementing land reform.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Case study"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Agricultural Marketing: 7.1 Role of agricultural marketing. 7.2 Marketing functions and market structure. 7.3 Market intelligence. 7.4 Imperfections of agricultural marketing in LDCs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Field-based case study"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Agricultural Supply Response: 8.1 Pricing of agricultural commodities. 8.2 Concept of supply response. 8.3 Analysis of supply response. 8.4 Evidence of supply response in the LDCs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Practical (estimation using data)"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Role of Government: 9.1 Rationale for government intervention in agriculture. 9.2 Protection of farmers' income. 9.3 Price support and input subsidy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Policy discussion",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Colman, D., & Young, T. (1989). Principles of agricultural economics: Markets and prices in less developed countries. Cambridge University Press.",
+      "Ghatak, S., & Ingersent, K. (1984). Agriculture and economic development. Wheatsheaf Books.",
+      "Harriss, J. (Ed.). (1982). Rural development: Theories of peasant economy and agrarian change. Hutchinson University Library for Africa.",
+      "Hill, B., & Ingersent, K. (1977). An economic analysis of agriculture. Heinemann Educational Books.",
+      "Lele, U. (1975). The design of rural development: Lessons from Africa. Johns Hopkins University Press.",
+      "Mellor, J. W. (1966). The economics of agricultural development. Cornell University Press.",
+      "Southworth, V. R., & Johnston, B. F. (Eds.). (1967). Agricultural development and economic growth. Cornell University Press."
+    ]
+  },
+  {
+    "id": "economics-8222253",
+    "departmentId": "economics",
+    "yearId": "2",
+    "code": "8222253",
+    "title": "Economics of Development",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course aims to provide graduate Economics students with a comprehensive understanding of the theoretical foundations, socioeconomic dimensions, and policy implications of economic development, particularly in developing countries such as Bangladesh. Students will examine the nature and scope of development economics, distinguish economic growth from development, and explore traditional and contemporary development perspectives, including Amartya Sen's capability approach and Kuznets' characteristics of modern economic growth. They will analyze comparative development indicators, human development indices, and the structural characteristics of developed and developing economies. The course enables students to critically examine major theories and models of economic growth and development, including Rostow's stages of growth, the Harrod-Domar model, the Lewis and Fei-Ranis structural change models, neoclassical dependence theory, and the Solow growth model. Students will evaluate alternative development strategies, including the Big Push, balanced and unbalanced growth, the low-level equilibrium trap, export-led growth, and import-substitution industrialization. They will apply quantitative tools to measure poverty and inequality, investigate the relationships among population growth, human capital, urbanization, gender disparities, and development, and assess environmental challenges associated with economic progress. Furthermore, students will evaluate the Millennium Development Goals (MDGs), Sustainable Development Goals (SDGs), development planning, and the contributions of local governments and nongovernmental organizations (NGOs). Ultimately, the course strengthens students' analytical, quantitative, research, and policy-evaluation skills, enabling them to formulate evidence-based recommendations for inclusive and sustainable economic development.",
+    "objectives": [
+      "Understanding economic development is essential for analyzing the structural, institutional, social, and environmental challenges confronting developing economies, particularly Bangladesh.",
+      "This course integrates development theories with empirical evidence to explain differences in economic growth, human development, poverty, inequality, and structural transformation.",
+      "It enables graduate students to critically analyze growth models and development strategies, apply quantitative measures to socioeconomic problems, and evaluate the effects of population dynamics, human capital formation, urbanization, and environmental change.",
+      "Through comparative analysis and policy-oriented learning, students will assess development planning, institutional interventions, and international development initiatives, including the MDGs and SDGs.",
+      "The course ultimately develops advanced analytical, research, and policy-formulation competencies necessary for promoting inclusive growth, poverty reduction, and sustainable economic development."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, dimensions, and core values of economic development, including traditional and contemporary development perspectives, and interpret comparative development indicators.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Critically analyze major economic growth and development theories, including stages of growth, structural change, neoclassical dependence, and neoclassical growth models.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate alternative economic growth and development strategies, including the Big Push, balanced and unbalanced growth, low-level equilibrium trap, export-led growth, and import-substitution industrialization.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply quantitative and analytical tools to measure and interpret poverty, income inequality, and their relationships with economic growth and development.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze the relationships among population growth, demographic transition, urbanization, human capital formation, gender disparities, and socioeconomic development.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Critically evaluate environmental degradation, climate change, and mitigation and adaptation strategies in relation to sustainable economic development.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Formulate evidence-based policy recommendations for development planning, institutional interventions, and the achievement of sustainable development goals, with particular reference to Bangladesh.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Concepts of Development: 1.1 Nature, scope, and importance of Development Economics. 1.2 Economic growth versus economic development. 1.3 Traditional and contemporary economic views of development. 1.4 Amartya Sen's capability approach to development. 1.5 Kuznets' characteristics of modern economic growth. 1.6 Development and happiness; subjective well-being. 1.7 Core values of development: sustenance, self-esteem, and freedom.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Case study"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Comparative Economic Development: 2.1 Basic indicators of economic development: income, growth, and socioeconomic indicators. 2.2 Human Development Index (HDI): concepts, components, and measurement. 2.3 Traditional and contemporary human development indices, including IHDI, GDI, GII, and MPI. 2.4 Characteristics and structural features of developing economies. 2.5 Differences between developed and developing countries. 2.6 Comparative development experiences of Bangladesh and selected developing economies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Comparative data analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Theories of Economic Growth and Development: 3.1 Rostow's stages of economic growth: assumptions, stages, and criticisms. 3.2 Harrod-Domar growth model: savings, investment, capital-output ratio, and growth. 3.3 Structural change models: concepts and significance. 3.4 Lewis dual-sector model: surplus labor and structural transformation. 3.5 Fei-Ranis model: agricultural surplus and labor transfer. 3.6 Neoclassical dependence model: theoretical foundations and criticisms. 3.7 Solow neoclassical growth model: capital accumulation, technological progress, and steady-state growth. 3.8 Comparative analysis and applicability of growth and development theories in developing countries.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Model analysis",
+          "Diagrammatic explanation",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Growth Strategies: 4.1 Concepts and importance of economic growth strategies. 4.2 Big Push theory: indivisibilities, external economies, and coordinated investment. 4.3 Balanced growth strategy: concepts, arguments, and limitations. 4.4 Unbalanced growth strategy: strategic investment and linkage effects. 4.5 Comparative evaluation of balanced and unbalanced growth strategies. 4.6 Nelson's low-level equilibrium trap theory. 4.7 Export-led growth strategy: concepts, advantages, and limitations. 4.8 Import-substitution industrialization: rationale, instruments, and limitations. 4.9 Comparative assessment of growth strategies in Bangladesh and other developing economies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Comparative analysis",
+          "Case study"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Poverty, Inequality, and Development: 5.1 Concepts and dimensions of poverty: absolute, relative, and multidimensional poverty. 5.2 Measurement of poverty: poverty line, headcount ratio, poverty gap, and squared poverty gap. 5.3 Concepts and measurement of income inequality. 5.4 Lorenz curve: construction and interpretation. 5.5 Gini coefficient: calculation, interpretation, and limitations. 5.6 Relationship between economic growth and inequality; Kuznets' inverted-U hypothesis. 5.7 Relationship between economic growth and poverty reduction. 5.8 Women and poverty: gender inequality, economic vulnerability, and social exclusion. 5.9 Poverty and inequality in Bangladesh: trends, challenges, and policy responses.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Numerical exercises",
+          "Data analysis",
+          "Case study"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Population Growth and Economic Development: 6.1 Population growth and its implications for economic development. 6.2 Demographic transition theory: stages and characteristics. 6.3 Malthusian population model: assumptions, implications, and criticisms. 6.4 Urbanization and rural-urban migration: causes and socioeconomic consequences. 6.5 Investment in education and health: human capital approach. 6.6 Human capital formation, productivity, and economic growth. 6.7 Gender gaps and discrimination in education and health. 6.8 Population dynamics, urbanization, and human development challenges in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Demographic data analysis",
+          "Case study"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Environment and Development: 7.1 Relationship between the global environment and economic development. 7.2 Environmental degradation, resource depletion, and economic sustainability. 7.3 Urban development and environmental problems: pollution, waste management, and infrastructure pressures. 7.4 Global warming and climate change: causes and socioeconomic consequences. 7.5 Climate change mitigation strategies: renewable energy, energy efficiency, and emission reduction. 7.6 Climate change adaptation strategies and their relevance to developing economies. 7.7 Environmental sustainability and climate-related development challenges in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Environmental case study",
+          "Policy discussion"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Applied Concepts of Development: 8.1 Millennium Development Goals (MDGs): objectives, achievements, and limitations. 8.2 Sustainable Development Goals (SDGs): objectives, targets, and implementation challenges. 8.3 Comparative assessment of MDGs and SDGs. 8.4 Development planning: concepts, objectives, and rationale. 8.5 Development roles of local government institutions. 8.6 Contributions of nongovernmental organizations (NGOs) to socioeconomic development. 8.7 Development planning and implementation in Bangladesh. 8.8 Formulation of evidence-based policy recommendations for inclusive and sustainable development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Policy analysis",
+          "Case study",
+          "Group discussion",
+          "SDG presentation"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Meier, G. M., & Rauch, J. E. (Eds.). (2005). Leading issues in economic development (8th ed.). Oxford University Press.",
+      "Ray, D. (1998). Development economics. Princeton University Press.",
+      "Sen, A. (1999). Development as freedom. Alfred A. Knopf.",
+      "Todaro, M. P., & Smith, S. C. (2012). Economic development (11th ed.). Addison-Wesley.",
+      "United Nations. (2015). Transforming our world: The 2030 agenda for sustainable development. https://sdgs.un.org/2030agenda",
+      "United Nations Development Programme. (2024). Human development report 2023/2024: Breaking the gridlock: Reimagining cooperation in a polarized world. https://hdr.undp.org/content/human-development-report-2023-24"
+    ]
+  },
+  {
+    "id": "economics-8222255",
+    "departmentId": "economics",
+    "yearId": "2",
+    "code": "8222255",
+    "title": "Mathematics-II",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Mathematics-II is a 56-hour course worth four credits, aimed at enhancing students' mathematical reasoning and their capacity to carefully analyze economic issues. It presents fundamental quantitative methods employed in microeconomic and macroeconomic modeling, allowing students to convert real-world economic scenarios into mathematical representations, resolve them precisely, and analyze the ensuing economic consequences. The curriculum commences with the study of matrix and vector algebra, encompassing matrix operations, rank, determinants, inverse matrices, Jacobian determinants, and bordered Hessian determinants. Learners utilize these instruments for national income and market frameworks. It subsequently explores input-output analysis, including the Leontief technology matrix, Hawkins-Simon conditions, Samuelson's substitution theorem, and both open and closed, as well as decomposable and indecomposable input-output systems. The curriculum further enhances students' understanding of integration and its economic implications, encompassing investment and capital development, marginal and total functions, as well as consumer and producer surplus. Differential and difference equations are utilized to examine dynamic economic phenomena including price adjustment, equilibrium, stability, cobweb models, inventory models, and lagged-income assessment. The concluding segment emphasizes linear programming, encompassing problem formulation, feasible and basic solutions, slack variables, graphical and simplex techniques, duality, and the economic significance of the duality theorem. Students cultivate rational, scientific, and systematic methodologies for quantitative problem-solving through lectures, practical exercises, class assessments, Q&A sessions, and assignments. Upon finishing, they will possess the ability to choose and implement suitable mathematical methods to examine markets, consumer and corporate conduct, national income assessment, resource distribution, and many economic issues.",
+    "objectives": [
+      "Students learn to apply algebraic and calculus tools to solve microeconomic and macroeconomic problems, enhancing their quantitative reasoning and analytical skills.",
+      "Build a foundation of logical, scientific, and organized thinking that allows students to approach real-world economic and societal dilemmas quantitatively."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Apply matrix algebra, determinants (including Jacobian and Bordered Hessian), and matrix-based national income and market models to economic analysis.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze open and closed input-output models, utilizing technological matrices, structural conditions (Hawkins-Simon), and substitution principles.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply rules of integral calculus to solve quantitative economic problems.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Formulate and apply first-order differential equations and difference equations to dynamic economic systems.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Solve first-order linear differential equations and evaluate stability and equilibrium conditions across various economic scenarios.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply the Simplex method to solve linear programming optimization problems and interpret their economic significance through duality theory.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Matrix Algebra: 1.1 Notations and Definition: Operations of matrix algebra: addition, subtraction and multiplications. 1.2 Determinants, Non-singularity; Minors; Co-factors; Adjoint matrix; Inverse matrix; Properties of Inverse matrix. 1.3 Special Determinants: Jacobian, Hessian, and Bordered Hessian determinants. 1.4 Cramer's Rule. 1.5 Application of matrices in national income model and market model.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Practical"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Input-Output Model: 2.1 Main idea and assumptions of input-output model; Structure of I-O model. 2.2 Input coefficient matrix, Leontief or Technology matrix, Finding optimal level of output, Hawkins-Simon Conditions. 2.3 Open and closed input-output models.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Practical"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Integration: 3.1 Rules of integration: Integration by substitution and by parts. 3.2 Economic applications of integration: Marginal function to total function, investment and capital formation; Area under the curve; Consumer's and producer's surplus.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Practical"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Differential Equation: 4.1 First order and second order linear differential equations and solutions. 4.2 Homogeneous and non-homogeneous equations; Exact differential equations. 4.3 Convergence of equilibrium; Dynamics of market model. 4.4 Application of differential equation in economics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Practical"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Difference Equation: 5.1 First order and second order linear difference equations and solutions. 5.2 Equilibrium in difference equations: Dynamic stability of equilibrium; Convergence to equilibrium and the nature of time path. 5.3 Application of difference equation in economics: Cobweb market model, Lagged income determination model.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Practical"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Linear Programming: 6.1 Components of linear programming, Formulating a linear programming problem. 6.2 Solutions of Linear Programming: feasible and basic solutions; Graphical and Simplex method. 6.3 Duality: Transformation from Primal to Dual, duality theorem. 6.4 Economic interpretation of the Dual.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Practical"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bowen, E. K. and Pritchett, G. D. (1987). Mathematics with Applications in Management and Economics, Richard D. Irwin INC. Homewood, Illinois, USA",
+      "Chiang, A. C. and Wainwright, K. (2005). Fundamental Methods of Mathematical Economics (4th ed.) McGraw Hill, New York, USA",
+      "Dowling, E. T. (2012). Schaum's outline of introduction to mathematical economics (3rd ed.). McGraw-Hill Education.",
+      "Gujarati, D. N. (1995). Rudiments of matrix algebra. In Basic econometrics (3rd ed., Appendix B). McGraw-Hill.",
+      "Hoy, M., Livernois, J., McKenna, C., Rees, R. and Stengos, T (2011) Mathematics for Economists, 3rd Edition. The MIT Press. Massachusetts, USA"
+    ]
+  },
+  {
+    "id": "economics-8222257",
+    "departmentId": "economics",
+    "yearId": "2",
+    "code": "8222257",
+    "title": "Statistics-II",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Statistics-II is a four-credit, 56-hour course aimed at enhancing students' statistical thinking, quantitative analysis, and capacity to derive significant conclusions from data. It presents the fundamentals and uses of probability theory, probability distributions, sampling methods, statistical inference, hypothesis testing, analysis of variance, and time-series analysis. The curriculum commences with classical, empirical, and axiomatic methodologies in probability, encompassing random variables, probability functions, expected values, variance, covariance, conditional probability, and Bayes' theorem. Learners analyze significant probability distributions such as binomial, Poisson, uniform, normal, and exponential distributions, alongside the Central Limit Theorem. The curriculum subsequently examines sampling techniques, survey formulation, questionnaire development, sampling and non-sampling inaccuracies, sample size assessment, and sampling distributions. Learners cultivate inferential abilities via point and interval estimation, characteristics of estimators, maximum-likelihood estimation, least-squares estimation, and confidence intervals. They acquire the skills to construct and assess hypotheses, analyze Type I and Type II errors, and implement both parametric and non-parametric tests. The curriculum additionally covers one-way and two-way analysis of variance. The concluding segment analyses the elements and dynamics of time-series data, trend and seasonal assessment, and commercial forecasting. Students acquire the ability to choose suitable statistical techniques, execute precise computations, analyze results critically, and convey evidence-based conclusions through lectures, group discussions, assignments, class assessments, and practical data challenges. The program offers a robust quantitative basis for economics, business, public policy, data analysis, research, and further academic pursuits.",
+    "objectives": [
+      "This course will help the students to analyze data appropriately and interpret and draw conclusions from those analyses.",
+      "The central objective of the undergraduate major in Statistics is to equip students with the requisite quantitative skills that they can employ and build on in flexible ways.",
+      "Students are expected to learn concepts and tools for working with data and have experience in analyzing real data.",
+      "The course will equip the students to understand the fundamentals of probability theory, statistical reasoning and inferential methods, statistical computing, statistical modeling and its limitations, and have skill in description, interpretation, and exploratory analysis of data by graphical and other means; graduates are also expected to learn to communicate effectively."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Apply probability theory, fundamental laws, and probability functions to calculate event probabilities.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Examine the characteristics, properties, and applications of various probability distributions.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Design appropriate data collection strategies, including foundational sampling techniques and structured questionnaire design.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze sampling distribution fundamentals and derive key parameters such as sample mean, standard deviation, and sample size.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate estimation concepts alongside estimator properties, and compute Maximum Likelihood and Least Squares estimates.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Formulate null and alternative hypotheses, identify Type I and Type II errors, and execute hypothesis testing and inference for single and two-sample parameters.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Comprehend the foundational principles, power, and practical applications of diverse statistical testing frameworks.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Compute analysis of variance (ANOVA) using one-way and two-way classification models.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Analyze time series data by evaluating its components, characteristic movements, classifications, and computational methods.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Probability: 1.1 Classical and empirical definitions of probability. 1.2 Event, Sample space, and simple problems of Probability. 1.3 Addition rule; Multiplication rule; Conditional probability. 1.4 Discrete and Continuous random variables. 1.5 Probability function and probability density function, Joint probability function. 1.6 Marginal and conditional distributions, Statistical independence. 1.7 Expected Value and Variance, and their Properties; Covariance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Different Probability Distributions and Their Application: 2.1 Binomial, Poisson, and Normal Probability Distribution. 2.2 Central Limit Theorem.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Sampling Distribution and Its Application: 4.1 Types of sampling; Sampling error; Non-sampling error. 4.2 Population and Sampling Distributions. 4.3 Properties of Sampling Distribution. 4.4 Derivation of Sampling Distributions. 4.5 Sampling Distribution of Sample Mean. 4.6 Determining the Sample Size; Z-distribution and t-distribution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Estimation: 5.1 Estimation: Point and interval estimations. 5.3 Properties of a good estimator. 5.4 Small Sample Properties, Asymptotic Properties. 5.6 Construction of confidence intervals.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Hypothesis Testing: 6.1 Null and Alternative Hypotheses. 6.2 Test Criterion: Type I and Type II Errors, One tailed and two tailed tests, Power of a Test. 6.4 Hypothesis Testing and Inference about a Single mean, Difference of two means 6.5 t and chi-square tests.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Analysis of Variance (ANOVA): 8.1 Meaning, assumptions and computation of ANOVA. 8.2 One-way classification model and Two-way classification model; F test.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture"
+        ],
+        "clos": [
+          "CLO7",
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Time Series Analysis: 9.1 Role of Time Series Analysis. 9.2 Components of time-series. 9.3 Characteristic movement of time series, classification, estimation movement, trend of time series.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture"
+        ],
+        "clos": [
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "Unit 10",
+        "topic": "Two Variable Simple Linear Regression Model: 10.1 Correlation vs. Regression; Estimation technique (OLS). 10.2 Properties of OLS estimator. 10.3 BLUE. 10.4 Application of Regression.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Levin, R. I. and Rubin, D. (2019). Statistics for Management, Prentice Hall, New Jersey, USA",
+      "Lind, D. A., Marchal, W. G. and Wathen, S. (2011). Statistical Techniques in Business and Economics, McGraw Hill, New York, USA",
+      "Mann, P. S. (2006). Introductory Statistics. John Wiley and Sons, New Jersey, USA",
+      "Newbold, P. Carlson, W. L. and Thorne, B. M. (2013). Statistics for Business and Economics. 8th ed., Prentice Hall, New Jersey, USA",
+      "Spiegel, M. R. and Stephens, L.J. (2008). Theory and Problems of Statistics. 4th ed., Schaum's Outline Series, McGraw Hill, New York, USA"
+    ]
+  },
+  {
+    "id": "economics-8221969",
+    "departmentId": "economics",
+    "yearId": "2",
+    "code": "8221969",
+    "title": "Fundamentals of Political Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the fundamental concepts, theories, and institutions of Political Science as a systematic field of social inquiry. It covers the discipline's nature and scope; core concepts such as power, authority, legitimacy, sovereignty, liberty, equality, justice, rights, and citizenship; theories of the state; major political ideologies; forms and institutions of government; political processes; and the political development of Bangladesh. The course is designed for allied-discipline students and aims to develop conceptual vocabulary, analytical skills, and civic literacy in accordance with the BNQF Level 7 descriptor.",
+    "objectives": [
+      "To introduce learners to the nature, scope, historical evolution, and principal approaches of Political Science.",
+      "To establish accurate command of core concepts of political analysis: power, authority, legitimacy, sovereignty, liberty, equality, justice, rights, and citizenship.",
+      "To familiarize learners with competing theories of the state, major political ideologies, and principal forms and institutions of government.",
+      "To develop the capacity to analyze political processes: parties, elections, interest groups, civil society, and social movements with reference to Bangladesh and South Asia.",
+      "To enable learners to evaluate competing explanations of democratization, authoritarian persistence, and democratic backsliding, and to communicate structured political arguments observing academic integrity."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the nature, scope, and historical evolution of Political Science and distinguish among traditional, behavioral, post-behavioral, institutional, and rational-choice approaches.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Apply core concepts of political analysis - power, authority, legitimacy, sovereignty, liberty, equality, justice, rights, and citizenship to describe and analyze concrete political situations accurately.",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Compare principal theories of the state and major forms of government, relating them to the constitutional and institutional architecture of Bangladesh.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate competing explanations of democratization, hybrid-regime persistence, and democratic backsliding in Bangladesh, defending a reasoned judgment using appropriate evidence, and communicate structured arguments in written or oral form observing academic integrity.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "The Discipline and Core Concepts of Political Analysis: Meaning, nature, and scope of Political Science; politics as activity and discipline. Classical inheritance to modern discipline; is Political Science a science? Behavioral, post-behavioral, institutional, and rational-choice approaches. Power: decision-making, agenda-setting, third face; influence, force, coercion. Authority and Weberian typology (traditional, charismatic, legal-rational). Legitimacy and sources of political obligation; sovereignty (internal/external). Liberty (negative/positive), equality (opportunity/outcome), justice (Rawls). Rights, duties, and citizenship.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided reading",
+          "concept mapping",
+          "structured classroom debate"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "The State, Nation, and Political Ideologies: Definition and elements of the state; distinctions among state, nation, government, civil society. Theories of state origin: divine right, force, social contract, evolutionary. Theories of the state: liberal-pluralist, elite, Marxist, feminist, post-colonial. Nation, nationalism, and imagined communities (Anderson). Liberalism, conservatism, socialism, Marxism, social democracy. Nationalism (civic vs. ethnic), feminism, environmentalism, populism. Ideological landscape of Bangladeshi party politics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "small-group case analysis",
+          "ideology-placement exercise",
+          "manifesto comparison"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Constitution, Forms, and Institutions of Government: Constitution and constitutionalism; classification of constitutions. Rule of law; separation of powers and checks & balances. Unitary vs. federal; parliamentary, presidential, and semi-presidential forms. Legislature (functions, composition, committees); executive (cabinet, PM). Judiciary (independence, judicial review); bureaucracy and local government. Constitution of Bangladesh: fundamental principles, rights, amendment trajectory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "constitutional article reading",
+          "institutional mapping of Bangladesh"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Political Processes and Participation: Political culture (Almond & Verba); political socialization and agents. Public opinion and mass media; political participation vs. non-participation. Political parties: origins, typologies, organization, functions, institutionalization. Party systems (Duverger, Sartori); pressure/interest groups. Elections and electoral systems (plurality, PR, mixed); electoral integrity. Civil society, NGOs, social movements; student politics and youth mobilization in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "short field-observation task",
+          "electoral simulation",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Democracy, Political Change, and Bangladesh in the World: Models of democracy: direct, representative, liberal, deliberative, participatory. Authoritarianism and totalitarianism (Linz); military rule and civil-military relations. Hybrid regimes and competitive authoritarianism; democratic backsliding. Democratization: waves, transition, consolidation, breakdown. Bangladesh trajectory 1971 to present (including July-August 2024 uprising). Bangladesh foreign policy: constitutional mandate, relations with India, China, US, climate diplomacy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar",
+          "student presentations",
+          "evidence-based argument workshop",
+          "synthesis review"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anderson, B. (2006). Imagined communities: Reflections on the origin and spread of nationalism (Rev. ed.). Verso. (Original work published 1983)",
+      "Hague, R., Harrop, M., & McCormick, J. (2019). Comparative government and politics: An introduction (11th ed.). Red Globe Press.",
+      "Heywood, A. (2019). Politics (5th ed.). Red Globe Press.",
+      "Lasswell, H. D. (1936). Politics: Who gets what, when, how. McGraw-Hill.",
+      "Levitsky, S., & Ziblatt, D. (2018). How democracies die. Crown.",
+      "Migdal, J. S. (1988). Strong societies and weak states: State-society relations and state capabilities in the Third World. Princeton University Press.",
+      "Rawls, J. (1971). A theory of justice. Harvard University Press.",
+      "Riaz, A. (2016). Bangladesh: A political history since independence. I.B. Tauris.",
+      "Roskin, M. G., Cord, R. L., Medeiros, J. A., & Jones, W. S. (2017). Political science: An introduction (14th ed.). Pearson.",
+      "Weber, M. (1946). Politics as a vocation. In H. H. Gerth & C. W. Mills (Eds. & Trans.), From Max Weber: Essays in sociology (pp. 77-128). Oxford University Press."
+    ]
+  },
+  {
+    "id": "economics-8222059",
+    "departmentId": "economics",
+    "yearId": "2",
+    "code": "8222059",
+    "title": "Sociology of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Sociology of Bangladesh offers a comprehensive exploration of the structural foundations, cultural diversity, and dynamic transformations of Bangladeshi society. Designed to bridge academic theory with everyday reality, the course examines how ecological factors, colonial legacies, and the 1971 Liberation War have shaped the nation's social institutions. Students will critically analyze rural and urban class structures, changing family dynamics, economic shifts driven by the RMG sector and remittances, and the rich tapestry of ethnic coexistence. Through the lens of foundational sociological theories, the curriculum addresses contemporary challenges including gender inequality, poverty, and climate change vulnerability empowering students to collaborate effectively and relate sociological insights to national development and real-world issues.",
+    "objectives": [
+      "Develop an understanding of the major features, concepts, and characteristics of Bangladeshi society, including its social, cultural, economic, and political conditions.",
+      "Explain the historical development of Bangladesh society, including the impacts of ecological factors, colonial experiences, the Language Movement, and the Liberation War.",
+      "Understand the structure and functions of major social institutions, including family, culture, education, economy, politics, and governance systems in Bangladesh.",
+      "Analyze contemporary social issues of Bangladesh, including inequality, poverty, gender issues, migration, urbanization, and climate change vulnerability from a sociological perspective.",
+      "Apply basic sociological concepts and theories to understand social problems and social transformation processes in Bangladeshi society.",
+      "Develop awareness of cultural diversity, ethnic coexistence, and changing patterns of identity within Bangladesh.",
+      "Relate sociological knowledge to everyday life, national development, and real-world social challenges.",
+      "Develop collaborative learning skills through discussion, case studies, presentations, and analysis of social issues in Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Appreciate the importance of cultural diversity and ethnic coexistence in Bangladesh.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze several changing social issues of Bangladesh from a sociological perspective.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the basic concepts, institutions, and characteristics of Bangladeshi society.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply fundamental sociological theories to understand social problems in Bangladesh.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Illustrate the historical evolution, social background, family system, economy, and political system of Bangladesh.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Collaborate with peers to apply sociological ideas effectively to Bangladeshi society.",
+        "mappedPlos": [
+          "PLO8",
+          "PLO9",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter 1",
+        "topic": "Sociological Background and Historical Context: The physical and environmental factors shaping village society; Impact of British Colonialism, the internal colonialism of the Pakistan era, the Language Movement, and the Liberation War.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Timeline Mapping",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Chapter 2",
+        "topic": "Population Dynamics and Ethnicity: Population composition including age-sex ratios, marital status, literacy rates, and labor force distribution; Patterns of fertility, mortality, migration, and national population control policies; Cultural profile and societal roles of different ethnic groups in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demographic Data Analysis",
+          "Case Studies on Migration",
+          "Documentary Screening"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 3",
+        "topic": "Socialization, Family, Culture, and Identity: Evolution and changing structures of marriage, divorce, family configurations, and kinship ties; Nature of socialization, religious beliefs, rituals, language groups, and local cultural patterns; Dilemmas of cultural identity, modernization, globalization of culture, and cultural dependency.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflective Essays",
+          "Small Group Debates",
+          "Peer-to-Peer Dialogue"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Chapter 4",
+        "topic": "Macroeconomic Structure and Industrialization: Overview of farm and non-farm economic activities and the complexities of agrarian transformation; Industrial growth patterns, the expansion of the working class/underclass, and the role of the informal economy; Global workforce migration and its role in fostering a remittance-reliant economy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture-Discussion",
+          "Economic Report Reviews",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Chapter 5",
+        "topic": "Rural Society and Urbanization: Land tenure mechanisms and rural class stratifications; Power Dynamics: Traditional rural community systems, conflict resolution bodies, and social hierarchies (Samaj, Salish, and Patron-Client networks); Dynamics and challenges surrounding rural-to-urban domestic migration.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-Playing (Salish system)",
+          "Guest Speaker Lectures",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Chapter 6",
+        "topic": "Social Inequality, Class Structure, and Poverty: Dimensions of systemic social, income, gender, ethnic, and status inequalities; Middle Class & Poverty: The growth, socio-economic nature, and traits of the emerging middle class alongside historical and current poverty trends.",
+        "hours": null,
+        "teachingStrategies": [
+          "Critical Literature Review",
+          "Comparative Analysis",
+          "Student Presentations"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Chapter 7",
+        "topic": "Politics, State, and Governance: Structural nature of the state, civil bureaucracy, and political parties; Prevailing political culture, institutional governance issues, and the structural setup of local government bodies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar Presentations",
+          "Case Studies on Governance",
+          "Group Brainstorming"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Chapter 8",
+        "topic": "Crime, Education, and Social Control: Prevailing patterns of crime, penal frameworks, correctional philosophies, policing styles, and civil society's role in crime prevention; Primary, secondary, and higher education systems; institutional expansion, enrollment/dropout patterns, and curriculum updates; Class variations in education access, social mobility channels, educational policies, systemic barriers, and comprehensive course synthesis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Panel Discussions",
+          "Policy Critique Workshops",
+          "Collaborative Projects"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chowdhury, A. (1982). Agrarian social relations and rural development in Bangladesh. Oxford & IBH Publishing.",
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2002). Bangladesh at the threshold of the twenty-first century. Asiatic Society of Bangladesh.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Rahman, A. (1986). Bangladesher krishi kathamo [Agricultural structure of Bangladesh]. University Press Limited.",
+      "Siddiqui, K. (2000). Jagatpur. University Press Limited."
+    ]
+  },
+  {
+    "id": "economics-8222165",
+    "departmentId": "economics",
+    "yearId": "2",
+    "code": "8222165",
+    "title": "Bangladesh Society and Culture",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive sociological and anthropological analysis of Bangladesh society and culture. Students will explore the historical evolution, social structures, cultural patterns, and contemporary transformations of the country.",
+    "objectives": [
+      "To provide students with a comprehensive understanding of the historical, social, and cultural evolution of Bangladesh from ancient Bengal to the post-independence era.",
+      "To analyze the core social structures, institutions, and forms of stratification, including class, gender, caste, and power relations in rural and urban settings.",
+      "To explore the pluralistic nature of Bangladeshi culture, covering religious traditions, secular celebrations, folk philosophies, and diverse artistic expressions.",
+      "To examine the socio-economic challenges and cultural dynamics of ethnic minorities and marginalized communities within Bangladesh.",
+      "To critically evaluate the impacts of globalization, urbanization, climate change, and economic transformations on contemporary Bangladeshi society."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Trace and explain the historical trajectories, turning points, and cultural shifts that shaped the national identity of Bangladesh.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Critically analyze structural inequalities, power dynamics, and institutional transitions within rural and urban families and communities.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate a nuanced understanding of cultural syncretism, literary heritages, and folk traditions unique to the Bengal delta.",
+        "mappedPlos": [
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess the distinct socio-legal and economic vulnerabilities faced by indigenous peoples and marginalized groups in the country.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate how global vectors like the Readymade Garment (RMG) industry, international migration, and climate vulnerability drive social change in Bangladesh.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter 1",
+        "topic": "Historical Foundations and Emerging Identity: Ancient roots: Bengal's early history and archaeological heritage. Religious shifts: Expansion of Buddhism, Hinduism, Islam, and Christianity. Colonial impact: British rule, permanent settlement, and social stratification. Language movement: The 1952 struggle as a cultural turning point. Independence: The 1971 Liberation War and birth of Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Video Screenings",
+          "Guided Group Discussions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Chapter 2",
+        "topic": "Social Structure and Stratification Class dynamics: Agrarian structures, elite groups, and urban working class. Caste system: Historical remnants and manifestation among Hindu communities. Power relations: Patron-client politics in rural and urban settings. Inequality: Income distribution, resource access, and social mobility gaps.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-Based Learning (PBL)",
+          "Case Studies on Power Dynamics",
+          "Sociological Concept Mapping"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Chapter 3",
+        "topic": "Rural and Urban Society: Village life: The traditional Gram structure, Samaj, and local leadership. Agrarian economy: Changing faces of farming, sharecropping, and land reforms. Urbanization: Rapid growth of Dhaka, Chittagong, and secondary cities. Slum dynamics: Migration, informal economies, and urban poverty challenges.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative Group Analysis",
+          "Documentary Analysis",
+          "Guest Speaker (Urban Planner/NGO)"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Chapter 4",
+        "topic": "Family, Kinship, and Marriage: Family types: Transition from joint families to nuclear households. Kinship networks: Ghoti and Bangal identities, lineage, and social capital. Marriage practices: Dowry systems, arranged vs. romantic marriages, and divorce trends. Gender roles: Patriarchy, decision-making power, and changing family expectations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflexive Dialogue Workshops",
+          "Genogram (Family Tree) Exercises",
+          "Think-Pair-Share Activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 5",
+        "topic": "Religion, Festivals, and Rituals: Religious pluralism: Syncretism, Sufism, and secularist principles in Bengal. Major celebrations: Eid, Durga Puja, Christmas, and Buddha Purnima. Secular festivals: Pohela Boishakh, Nabanna, and national memorial days. Folk religion: Baul philosophy, local shrines (Mazars), and popular myths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field-Observation Presentation",
+          "Textual Analysis of Baul Songs",
+          "Group-led Cultural Panels"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 6",
+        "topic": "Cultural Expressions (Art, Literature, and Media): Literary giants: Legacies of Rabindranath Tagore, Kazi Nazrul Islam, and Zainul Abedin. Folk culture: Lalon Geeti, Bhatiali, Jatra, and traditional embroidery (Nakshi Kantha). Food culture: Rice, fish, Pitha festivals, and regional culinary variations. Media landscape: Cinema, television dramas, and the rise of digital social media.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia Presentations",
+          "Visual & Textual Artifact Analysis",
+          "Class Debate on Digital Media Impacts"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 7",
+        "topic": "Ethnicity and Marginalized Communities: Chittagong Hill Tracts: Chakma, Marma, Tripura, and other indigenous groups. Plains tribes: Santal, Garo, Khasi, and Oraon communities. Minority challenges: Land rights, cultural preservation, and state integration. Other margins: The Bihari camp community and Hijra third-gender rights.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study Reviews",
+          "Human Rights Framework Analysis",
+          "Guided Empathy Mapping"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Chapter 8",
+        "topic": "Globalization and Contemporary Social Change: RMG sector: Women's empowerment, labor rights, and economic transformation. Remittance economy: Impact of Middle East and Western migration on rural life. Climate vulnerability: Social displacement, river erosion, and adaptation strategies. Youth culture: Tech adoption, consumerism, and shifting traditional values.",
+        "hours": null,
+        "teachingStrategies": [
+          "Research Paper Workshops",
+          "Brief Policy Drafting Simulation",
+          "Socratic Seminars"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Chapter 9",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture and open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, I. (Ed.). (2013). Cultural characteristics and culture: Essays in honour of Professor Emeritus Anisuzzaman. University Press Limited.",
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2016). Bangladesh: History, politics, economy, society. University Press Limited.",
+      "Jansen, E. G. (1987). Rural Bangladesh: Competition for scarce resources. University Press Limited.",
+      "Kabeer, N. (2000). The power to choose: Bangladeshi women and labour market decisions in London and Dhaka. Verso.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Lewis, D. (2011). Bangladesh: Politics, economy and civil society. Cambridge University Press.",
+      "Siddiqui, K., Ahmed, J., Siddiqui, K. F., Shafi, S. A., Islam, M. S., & Asaduzzaman, M. (2010). Social formation in Dhaka City: A study in third world urban sociology. University Press Limited.",
+      "van Schendel, W. (2020). A history of Bangladesh (2nd ed.). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "economics-8222266",
+    "departmentId": "economics",
+    "yearId": "2",
+    "code": "8222266",
+    "title": "Viva-voce (Economics)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-voce is a comprehensive oral examination designed to evaluate students' overall academic achievement, subject knowledge, communication skills, critical thinking ability, and professional competence acquired during the Second Year Economics program. Conducted after the completion of written examinations, this course provides students with an opportunity to demonstrate their understanding of core areas covered during the year, including agricultural and rural economics, development economics, mathematical methods, statistical analysis, political science, and sociology of Bangladesh. The examination also assesses students' ability to explain economic and social concepts clearly, apply quantitative and analytical methods in practical contexts, analyze academic questions critically, and demonstrate ethical values, confidence, and readiness for higher studies and professional life.",
+    "objectives": [
+      "Evaluate students' knowledge of major areas of Economics and allied subjects through oral examination.",
+      "Assess students' understanding of agricultural systems, development theories, mathematical models, statistical inference, political structures, and socioeconomic dynamics of Bangladesh.",
+      "Develop students' communication skills, confidence, and ability to present economic and social concepts effectively.",
+      "Evaluate students' analytical thinking and ability to relate economic theories to contemporary social and policy issues.",
+      "Assess students' professional attitude, ethical values, and problem-solving ability.",
+      "Prepare students for higher education, research, professional interviews, and career development related to Economics and social sciences."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate comprehensive knowledge of fundamental concepts, principles, and quantitative tools in Economics and allied disciplines.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and analyze major themes related to agricultural economics, development models, mathematical techniques, and statistical evaluation.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Communicate economic ideas and empirical findings clearly and confidently through effective oral presentation.",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze contemporary economic and social issues using quantitative reasoning, ethical values, and academic approaches.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate critical thinking, professional ethics, leadership qualities, and decision-making skills.",
+        "mappedPlos": [
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Show readiness for higher studies, research, professional development, and lifelong learning in economic analysis and related fields.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO6",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "economics-8221171",
+    "departmentId": "economics",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "economics-8226601",
+    "departmentId": "economics",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "economics-8226602",
+    "departmentId": "economics",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

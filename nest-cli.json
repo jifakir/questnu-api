@@ -4,7 +4,10 @@
   "sourceRoot": "src",
   "compilerOptions": {
     "deleteOutDir": true,
-    "assets": ["modules/academics/seed/course-lists/*.json"],
+    "assets": [
+      "modules/academics/seed/course-lists/*.json",
+      "modules/academics/seed/syllabus/**/*.json"
+    ],
     "watchAssets": true
   }
 }

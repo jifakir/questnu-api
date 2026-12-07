@@ -1,0 +1,2940 @@
+[
+  {
+    "id": "psychology-8223451",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8223451",
+    "title": "Child and Adolescent Psychology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Child and Adolescent Psychology is designed to provide students with knowledge about the developmental processes that occur from conception through adolescence. It provides a comprehensive overview of normative development and empirically derived milestones in physical, cognitive and socio-emotional developmental domains. This course also presents an overview of major developmental theories, research methods used in developmental psychology and the application of knowledge of child and adolescent development in the real world.",
+    "objectives": [
+      "Provide a foundational understanding of developmental concepts, patterns, genetic influences, and research methodologies across the lifespan.",
+      "Examine major theoretical frameworks of child development and trace biological milestones from conception through birth.",
+      "Analyze normative physical, cognitive, linguistic, emotional, and social progressions during infancy and childhood.",
+      "Evaluate the bio-psychosocial transformations, challenges, and risk behaviors characteristic of adolescence."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, goals, principles, patterns and stages and determinants of human development from prenatal period through adolescence.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and compare major theories of child development including Freud’s Psychoanalytic theory, Erikson’s psycho-social stages of development, Piaget’s theory of cognitive development and major perspectives on moral development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze physical, motor, cognitive, language, emotional, social, and moral development during infancy, childhood, and adolescence in relation to biological and environmental influences.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO8",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply appropriate developmental psychology research methods and designs, including self-report, observational, case study, ethnographic, psycho-physiological, correlational, experimental, cross-sectional, longitudinal, etc. approaches.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze the major developmental changes and tasks associated with adolescence, including puberty, sexuality, family and peer relationships, vocational choices, and cross-cultural approaches.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO8",
+          "PLO10",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Graduate developmental challenges and practical issues, including prenatal risks, birth complications, speech disorders, juvenile delinquency, substance abuse, school drop-out and suicide using relevant psychological theories and empirical evidences.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1. Introduction (Weeks 1-2)",
+        "topic": "Introduction: 1.1. Definition of Developmental Psychology; 1.2. Divisions of the Life Span; 1.3. Patterns of Development; 1.4. Goals of Developmental Psychology; 1.5. Practical application of developmental psychology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "multimedia presentations",
+          "class discussion",
+          "question–answer sessions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2. Developmental Determinants (Weeks 3-5)",
+        "topic": "Developmental Determinants: 2.1. Biological determinants: 2.1.1. Maturation; 2.1.2. Genetics; 2.1.3. Physical factors; 2.1.4. Brain development; 2.1.5. Hormones. 2.2. Environmental determinants: 2.2.1. Family dynamics; 2.2.2. Culture.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "class discussion",
+          "question–answer sessions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3. Research Methods (Weeks 6-8)",
+        "topic": "Research Methods: 3.1. Self-Report: 3.1.1. Interviews and Questionnaires, Dairy study, the Clinical method. 3.2. Observation Method: 3.2.1. Naturalistic Observation; 3.2.2. Structured Observations; 3.2.3. Others: Case studies, Ethnography, Psychophysiological methods, Twin studies. 3.3. Research Designs: 3.3.1. The Correlational design; 3.3.2. The Experimental design; 3.3.3. The Cross-cultural design; 3.3.4. The Cross-sectional design; 3.3.5. The Longitudinal design; 3.3.6. The Sequential design.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "video demonstrations",
+          "case analysis",
+          "classroom discussion",
+          "question–answer sessions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "4. Theories of Child Development (Weeks 9-11)",
+        "topic": "Theories of Child Development: 4.1. Psychoanalytic theory of personality development; 4.2. Erikson’s theory of personality development; 4.3. Piaget’s theory of developmental stages.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "PowerPoint presentations",
+          "video content",
+          "group presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5. Prenatal Development (Weeks 12-14)",
+        "topic": "Prenatal Development: 5.1. How life begins; 5.2. Three stages of pre-natal development; 5.3. Factors influencing prenatal development: 5.3.1. Maternal factors; 5.3.2. Environmental factors.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group activities",
+          "case discussions",
+          "question–answer sessions"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "6. Birth (Weeks 15-16)",
+        "topic": "Birth: 6.1. Nature and Types of birth; 6.2. The birth processes; 6.3. Birth complications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "video analysis",
+          "case discussions"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "7. Neonate (Weeks 17-19)",
+        "topic": "Neonate: 7.1. Physical appearance and assessment; 7.2. Physiological functioning; 7.3. Behavioral capacities; 7.4. Sensory capacities.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions",
+          "students’ presentations",
+          "question-answer sessions"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "8. Infancy and Childhood (Weeks 20-24)",
+        "topic": "Infancy and Childhood: 8.1. Physical Development: Body growth; 8.2. Motor Development: 8.2.1. The Sequence of motor development; 8.2.2. Gross motor development; 8.2.3. Fine motor development; 8.3. Handedness; 8.4. Play: 8.4.1. Types of play; 8.4.2. Importance of play; 8.5. Components of Language: 8.5.1. Phonological, semantical, syntactical; 8.6. How language develops: 8.6.1. Speech disorder; 8.7. Emotional Development: 8.7.1. Basic emotions; 8.7.2. Factors influencing emotional development; 8.8. Social Development: Processes in social development, Family influences, Societal influence; 8.9. Moral Development: Piaget’s theory, Kohlberg’s theory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group presentations",
+          "PowerPoint presentations",
+          "question–answer sessions"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "9. Adolescence (Weeks 25-28)",
+        "topic": "Adolescence: 9.1. Physical Changes in Adolescence; 9.2. Stage of Puberty: 9.2.1. Growth spurt in height and weight; 9.2.2. Changes in proportion and shape; 9.2.3. Hormonal controls, primary sex characteristics, secondary sex characteristics, early versus late matures; 9.2.4. Psychological effects of physical changes, developmental tasks of adolescence; 9.2.5. Adolescent sexuality: cultural influences on sexuality, sexual attitudes, sexual behavior; 9.2.6. Adolescence Social Relationship: family-peer relationships; 9.2.7. Vocational Choice: Factors influencing vocation choice: personal and social factors; 9.2.8. Problems in adolescence: juvenile delinquency, drug abuse, school dropout, suicide.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "problem-based learning",
+          "group discussions",
+          "PowerPoint presentations",
+          "student presentations",
+          "question–answer sessions"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ambron, S. R., & Brodzinsky, D. (1979). Lifespan Human Development. New York: Holt, Rinehart & Winston.",
+      "Clarke-Stewart, A., Friedman, S. & Coch, J. (1985). Child Development: A Topical Approach. John Wiley & Sons.",
+      "Hetherington, E. M., Parke, R. D., & Locke, V. O. (1999). Child Psychology: A Contemporary Viewpoint (5th ed.). McGraw-Hill.",
+      "Hurlock, E. B. (1972). Child Development. New York: McGraw-Hill Book Company Inc.",
+      "Hurlock, E. B. (1982). Developmental Psychology: A Lifespan Approach (5th ed.). New York: McGraw Hill Book Co.",
+      "Johnson, R.C, & Medinnus, G.R. (1974). Child Psychology: Behavior and Development. New York: John Wiley and Sons.",
+      "Maier, H. (1978). Three Theories of Child Development, 3rd Edn. New York: Harper & Row.",
+      "Mussen, P. H., Conger, J. J. & Kagan, J. (1974). Child Development and personality. New York: Harper & Row Publishers.",
+      "Papalia, D. E., Olds, S. W., Feldman, R. D. (2009). Human Development. New York: McGraw-Hill.",
+      "Santrock, J. W. (2019). Life-Span Development. New York: McGraw-Hill.",
+      "Sarafino, E. P. & Armstrong, J. W. (1980). Child and Adolescent Development. Scott, Foresman and Company. P.5.",
+      "Tomlinson, C. & Keasey. (1985). Child Development. Homewood. Illinois: The Dorsey Press.",
+      "Watson, R.T, and Lindgren, H.C. (1973). Psychology of the Child. New York: John Willey and Sons Inc.",
+      "ছিদ্দিক, আবু বক্কর (২০২০)। বিকাশ মনোবিজ্ঞান। ঢাকা: প্রত্যয় পাবলিকেশন্স।",
+      "বানু, সুলতানা (১৯৯২)। বিকাশ মনোবিজ্ঞান ১ম খন্ড। ঢাকা: বাংলা একাডেমি।",
+      "হক, মোঃ আমিনুল (২০২০)। বিকাশ মনোবিজ্ঞান। ঢাকা: হাসান বুক হাউস।"
+    ]
+  },
+  {
+    "id": "psychology-8223453",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8223453",
+    "title": "Psychological Test and Measurement",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces the theory and practice of psychological testing and psychometric assessment. It covers the nature, purpose, and applications of psychological tests, including intelligence, aptitude, personality, interest, and values assessments. Students will learn the principles of test construction, item writing, response design, data collection, item analysis, reliability, validity, and the development and interpretation of norms. The course emphasizes ethical test development and the practical application of psychometric methods in educational, clinical, organizational, and research settings.",
+    "objectives": [
+      "Introduce the fundamental principles, theoretical frameworks, and classifications of psychological tests and psychometric questionnaires.",
+      "Develop practical competence in test construction, including item writing, response formatting, pilot testing, and item analysis.",
+      "Impart statistical and methodological techniques to rigorously estimate and interpret the reliability and validity of assessment tools.",
+      "Provide practical skills for standardizing test scores, establishing psychometric norms, and ethically applying testing principles across diverse professional settings."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain concepts, purposes, types, and applications of psychological tests and psychometric questionnaires.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Develop psychological test items and conduct pilot testing, data collection, and item analysis using standard psychometric techniques.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO7",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate reliability and validity of psychological tests using appropriate statistical and psychometric methods.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO9",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Interpret test scores and norms to make informed decisions and apply psychological tests in educational, clinical, organizational, and research contexts.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO6",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Ensure ethical standard in using psychological tests.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1. Nature and use of psychological test (Weeks 1-3)",
+        "topic": "Nature and use of psychological test: 1.1. Definition of psychological tests and testing; 1.2. Current uses of psychological test; 1.3. Tests versus questionnaires; 1.4. Types of psychological tests: 1.4.1. Tests of Attainment; 1.4.2. Test of General Intelligence; 1.4.3. Test of Special Ability and Aptitude; 1.4.4. Test Batteries; 1.4.5. Types of Questionnaires: Personality Questionnaires, Interest Questionnaires, Values Questionnaires.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "multimedia presentations",
+          "classroom discussions",
+          "case studies",
+          "demonstrations of psychological tests",
+          "question–answer sessions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2. Designing and writing Items (Weeks 4-6)",
+        "topic": "Designing and writing Items: 2.1. Empirical, Theoretical and Rational approaches to item construction; 2.2. Guiding rules for item construction - literature search, subject matter experts, etc., number of items.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "workshops on item writing",
+          "group exercises",
+          "collaborative learning",
+          "peer review",
+          "practical assignments"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3. Designing and scoring responses (Weeks 7-8)",
+        "topic": "Designing and scoring responses: Open-ended response, Closed ended response.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "hands-on practice",
+          "classroom exercises",
+          "problem-solving activities",
+          "guided discussions"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4. Collecting Data (Weeks 9-11)",
+        "topic": "Collecting Data: 4.1. Sample size determination; 4.2. Pilot testing of items; 4.3. Field testing; 4.4. Cognitive reviewing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "field exercises",
+          "pilot testing activities",
+          "practical demonstrations",
+          "group projects",
+          "supervised data collection"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5. Analyzing Items (Weeks 12-15)",
+        "topic": "Analyzing Items: 5.1. Item Difficulty Index; 5.2. Item Endorsement Index; 5.3. Item Discrimination: Item Discrimination Index, Upper Lower Index (ULI), Item Discrimination Coefficient.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "numerical problem-solving",
+          "computer-based practice (SPSS/Excel)",
+          "workshops",
+          "case analysis"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6. Assessing Reliability (Weeks 16-19)",
+        "topic": "Assessing Reliability: 6.1. Defining reliability; 6.2. Test-Retest Reliability; 6.3. Alternative Forms Reliability; 6.4. Internal Consistency Reliability (Split-half, Kuder-Richardson, Cronback Alfa).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "worked examples",
+          "statistical exercises",
+          "computer laboratory sessions (SPSS/R)",
+          "group discussions",
+          "assignments"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "7. Assessing Validity (Weeks 20-23)",
+        "topic": "Assessing Validity: 7.1. Defining Validity; 7.2. Aspects of Validity: Face Validity, Content Related evidence for validity, Criterion Related evidence for validity, Construct Related evidence for validity, Relationship between Reliability and validity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "case studies",
+          "journal article review",
+          "group presentations",
+          "classroom discussions",
+          "problem-based learning"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "8. Norms and the Meaning of test scores (Weeks 24-26)",
+        "topic": "Norms and the Meaning of test scores: Statistical concepts, Developmental norms, Within group norms, Relativity of norms.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "practical exercises on score interpretation",
+          "statistical analysis",
+          "case studies",
+          "seminars",
+          "student presentations"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "9. Ethical Issues in Psychological Testing (Weeks 27-28)",
+        "topic": "Ethical Issues in Psychological Testing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "classroom discussions",
+          "student presentations"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anastasi, A. (1976). Psychological Testing (2nd Ed). New York: Macmillan.",
+      "Anastasi, A. Urbina, S. (1997). Psychological Testing. Delhi: Pearson Education.",
+      "Cohen, R. J., & Swerdlik, M. E. (2005). Psychological Testing and Assessment: An Introduction to Tests and Measurement (6th ed.). New York: McGraw-Hill.",
+      "Cronbach, L. J. (1966). Essentials of Psychological Testing. New York: Harper & Row Publishers.",
+      "Kaplan, R, M., Saccuzzo, D.P. (2001). Psychological Testing (5th Ed). New Delhi: Replica Press Pvt Ltd.",
+      "Kline, T. J. B. (2005). Psychological Testing. New Delhi: Vistaar Publications.",
+      "Thorndike, R. L & Hagen, E. P. (1977). Measurement and Evaluation in Psychology and Education (4th ed). New York: Wiley.",
+      "সরকার, বৈদ্যনাথ (২০২৬)। মনোবৈজ্ঞানিক অভীক্ষা। ঢাকা: প্রত্যয় পাবলিকেশন্স।"
+    ]
+  },
+  {
+    "id": "psychology-8223455",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8223455",
+    "title": "Social Psychology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces the fundamental concepts, theories, and applications of Social Psychology, focusing on how individuals’ thoughts, feelings, and behaviors are influenced by social interactions and cultural contexts. It covers key topics including socialization, social perception, attitudes, group behavior, communication, interpersonal attraction, leadership, and mass communication. Students will examine social psychological processes through theoretical perspectives, research methods, and real-life applications to develop analytical, communication, and problem-solving skills for understanding individual and group behavior in society.",
+    "objectives": [
+      "Introduce core theories, foundational concepts, and empirical research methods of social psychology.",
+      "Examine the mechanisms of socialization, social cognition, and attitude formation and change.",
+      "Analyze group dynamics, interpersonal attraction, leadership styles, and communication processes across diverse settings.",
+      "Investigate mass communication and collective behavior to address social challenges using ethical, evidence-based practices."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, theories, research methods, and processes of social psychology, including socialization, social perception, and attitude formation.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze individual and group behavior by applying concepts related to attitudes, group dynamics, communication, and interpersonal attraction in diverse social contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO7",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate leadership, communication, and collective behavior using social psychological theories and empirical evidence to address real-world social issues.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply social psychological principles ethically to understand and solve social, organizational and community problems while demonstrating effective communication, critical thinking, and professional responsibility.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1. Introduction (Weeks 1-3)",
+        "topic": "Introduction: 1.1. The Science of Social Psychology; 1.2. Historical Development; 1.3. Research methods; 1.4. Fields in social psychology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "multimedia presentations",
+          "brainstorming",
+          "class discussion",
+          "question–answer sessions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2. Socialization (Weeks 4-6)",
+        "topic": "Socialization: 2.1. Definition; 2.2. Socialization Process; 2.3. Agents of socialization; 2.4. Culture and socialization.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "case studies",
+          "group discussions",
+          "role-play",
+          "collaborative learning"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3. Social Perception (Weeks 7-9)",
+        "topic": "Social Perception: 3.1. Process of Perceptual response; 3.2. Perceptual defense; 3.3. Person perception, factors related to person perception.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "video demonstrations",
+          "case analysis",
+          "classroom discussion",
+          "reflective activities"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4. Attitude (Weeks 10-12)",
+        "topic": "Attitude: 4.1. Definition; 4.2. Formation of attitude; 4.3. Change of attitude; 4.4. Measurement of attitude - Thurstone scale, Likert scale, Gatman’s scale.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "debates",
+          "attitude measurement exercises",
+          "group presentations",
+          "case studies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5. Group (Weeks 13-15)",
+        "topic": "Group: 5.1. Nature of Groups, types of Group; 5.2. Methods of studying group processes - Observation, Self-report method.",
+        "hours": null,
+        "teachingStrategies": [
+          "Cooperative learning",
+          "group activities",
+          "simulations",
+          "case discussions",
+          "project-based learning"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "6. Communication (Weeks 16-18)",
+        "topic": "Communication: 6.1. Communication process, Communication and language, Non-Verbal communication, Culture and thinking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "role-play",
+          "communication skill exercises",
+          "video analysis",
+          "peer learning"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "7. Interpersonal Attraction (Weeks 19-21)",
+        "topic": "Interpersonal Attraction: 7.1. Classic explanation, Factors of attraction, Measurement of attraction.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case studies",
+          "role-playing",
+          "group discussions",
+          "reflective learning",
+          "student presentations"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "8. Leadership (Weeks 22-24)",
+        "topic": "Leadership: 8.1. Definition and Characteristics; 8.2. Styles of leadership; 8.3. Functions of a leader; 8.4. Effectiveness of leadership.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "leadership simulations",
+          "case studies",
+          "seminars",
+          "group projects",
+          "presentations"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "9. Mass Communication & Collective Behavior (Weeks 25-28)",
+        "topic": "Mass Communication & Collective Behavior: 9.1. Collective Behavior: Public Opinion, Crowding, Rumour, Propaganda, Prejudice, Personal Space.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "analysis of media content",
+          "case studies",
+          "debates",
+          "problem-based learning",
+          "group discussions",
+          "student presentations"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Krech, D., Crutchfield, R.S. & Ballachey, E. L. (1962). Individual in Society. New York: McGraw Hill Publishing Company Limited.",
+      "Lindgren, A.C. (1972). An Introduction to Social Psychology. New York: Wiley and Sons.",
+      "Myers, D.G. (1993). Social Psychology (10th Edition). New York: McGraw Hill Inc.",
+      "Sargent, S.S. & Willamson, R.C. (1996). Social Psychology. New York: Ronald Press.",
+      "ফখরুজ্জামান, মীর ও সাহা, অশোক কুমার (২০১৪)। সমাজ মনোবিজ্ঞান। ঢাকা: মোস্তফা প্রকাশনী।",
+      "বেগম, হামিদা আখতার (১৯৯৬)। আধুনিক সমাজ মনোবিজ্ঞান। ঢাকা: রাফায়েল শাহরিয়ার।",
+      "সরকার, বৈদ্যনাথ (২০২৬)। সমাজ মনোবিজ্ঞান। ঢাকা: প্রত্যয় পাবলিকেশন্স।"
+    ]
+  },
+  {
+    "id": "psychology-8223456",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8223456",
+    "title": "Practical: Experimentation",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "This laboratory course introduces students to the fundamental methods and techniques of experimental psychology through a series of practical experiments. It provides hands-on experience in designing, conducting, recording, analyzing, and interpreting psychological experiments related to perception, learning, memory, motivation, problem solving, sensory processes, and cognitive functioning. Students gain practical knowledge of psychological measurement, data collection, and scientific reporting while developing skills in observation, critical thinking, ethical research practices, and statistical interpretation. The course bridges theoretical concepts with practical application, enabling students to understand human behavior through empirical investigation and prepare for advanced study and research in psychology.",
+    "objectives": [
+      "Provide hands-on laboratory experience in conducting classical experimental psychology experiments across sensation, perception, memory, and cognitive processes.",
+      "Train students in precise psychophysical and behavioral measurement methods, data recording, and rigorous threshold determination.",
+      "Develop empirical analytical skills to evaluate human performance, cognitive sets, sensory limitations, and interference phenomena.",
+      "Foster ethical research conduct, accurate laboratory notebook maintenance, and standard scientific report writing."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "To examine how mental readiness (set) influence a person's ability to solve problems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO6",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "To investigate how previously learned information interferes with learning and recalling new paired associations.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO7",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "To compare reaction times when participants respond freely versus when responses are restricted by specific instructions.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "To study how feedback about performance affects the goal a person sets for future tasks.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "To examine whether continued practice after mastery improves long-term memory and retention.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO8",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "To study whether distinctive or isolated items are remembered better than ordinary items in a series.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "To investigate whether unfinished or interrupted tasks are remembered better than completed tasks.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO8",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "To determine the smallest detectable difference between two lifted weights using the method of limits.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO8",
+          "PLO9",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "To measure the minimum distance at which two points touching the skin are perceived as separate sensations.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO10",
+        "text": "To demonstrate how visual perception can be distorted by contextual cues using the Müller-Lyer illusion.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO7",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Experiment 1",
+        "topic": "To study the effect of set on problem solving behaviors.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "demonstration",
+          "group problem-solving activities",
+          "supervised experiment",
+          "class discussion and interpretation of results"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Experiment 2",
+        "topic": "To study the effect of Knowledge of results on level of aspiration.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "demonstration",
+          "conduct the experiment individually",
+          "analyze scores",
+          "discussion and interpretation of scores"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Experiment 3",
+        "topic": "To study the effect of proactive inhibition on paired associate learning.",
+        "hours": null,
+        "teachingStrategies": [
+          "Introductory lecture",
+          "demonstration",
+          "hands-on experimentation",
+          "compare recall performance",
+          "discuss the effects of interference"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Experiment 4",
+        "topic": "To investigate the phenomenon of Muller-Lyer illusion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "demonstration",
+          "observe and record judgments",
+          "discuss perceptual errors and influencing factors"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Experiment 5",
+        "topic": "To study the associative reaction time under free versus controlled situation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Explain reaction time and cognitive processing",
+          "demonstrate the apparatus/procedure",
+          "conduct individual trials",
+          "compare reaction times",
+          "interpret findings through class discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Experiment 6",
+        "topic": "To measure DL for lifted weights by the method of limit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Introduce psychophysics and Weber's law",
+          "demonstrate the method of limits",
+          "provide hands-on practice with weights",
+          "calculate DL",
+          "discuss sensory discrimination"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Experiment 7",
+        "topic": "To study two-point tactual discrimination by the methods of limit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Explain tactile sensation and sensory receptors",
+          "demonstrate the use of an aesthesiometer",
+          "conduct paired practical work",
+          "record thresholds",
+          "discuss variations across body regions"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Experiment 8",
+        "topic": "To study von-Restorff effect on serial learning.",
+        "hours": null,
+        "teachingStrategies": [
+          "Explain memory and distinctiveness",
+          "present serial learning tasks",
+          "conduct recall activities",
+          "analyze results",
+          "discuss the isolation effect and its educational implications"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Experiment 9",
+        "topic": "To study the Zeigarnik effect.",
+        "hours": null,
+        "teachingStrategies": [
+          "Brief lecture and concept clarification",
+          "perform interrupted and completed tasks",
+          "compare recall performance",
+          "encourage reflective discussion on the findings"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Experiment 10",
+        "topic": "To Study the effect of over learning on retention.",
+        "hours": null,
+        "teachingStrategies": [
+          "Explain learning",
+          "practice",
+          "and retention",
+          "demonstrate overlearning procedures",
+          "conduct retention tests after practice",
+          "compare results",
+          "discuss applications in education and skill acquisition"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Any 6 of the following 10 experiments to be conducted."
+      ],
+      "exam": {
+        "format": "Marks Distribution: Laboratory Note Book = 10, Conduction = 20, Report/Script = 50, Viva = 20. Assessment and Evaluation Strategy: 1. Formative or Continuous Assessment (20): Demonstration – 5, Classroom Experiment Conduction – 5, Report Writing – 10. 2. Summative or Final Assessment (80): Conduction – 20, Report Writing – 35, Viva – 25.",
+        "experimentMarks": null,
+        "vivaMarks": 20,
+        "total": 100
+      }
+    },
+    "books": [
+      "Katz, S. Woods, G. T. & Carrithers, J. H. (1966). On Reinforcement after Effects. Journal of Experimental Psychology, 63, 624-626.",
+      "Gupta, B. S. & Nagpal, M. (1978). Sociability and Reinforcement in Verbal Operant Conditioning. British Journal of Psychology, 203-206.",
+      "Levine, M. (1962). Cue Neutralization: the Effect of Random Reinforcement (RRS) Upon Discrimination Learning. Journal of Experimental Psychology. 59, 438-443.",
+      "রহমান, মোঃ আবদুর (২০১৪)। উচ্চতর ব্যবহারিক মনোবিজ্ঞান। বগুড়া: প্রকাশিকা সা. রহমান।",
+      "সাহা, নিতাই কুমার (২০১৯)। হাতে কলমে মনোবিজ্ঞান প্রথম খন্ড। ঢাকা: হাসান বুক হাউস।"
+    ]
+  },
+  {
+    "id": "psychology-8222059",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8222059",
+    "title": "Sociology of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Sociology of Bangladesh offers a comprehensive exploration of the structural foundations, cultural diversity, and dynamic transformations of Bangladeshi society. Designed to bridge academic theory with everyday reality, the course examines how ecological factors, colonial legacies, and the 1971 Liberation War have shaped the nation’s social institutions. Students will critically analyze rural and urban class structures, changing family dynamics, economic shifts driven by the RMG sector and remittances, and the rich tapestry of ethnic coexistence. Through the lens of foundational sociological theories, the curriculum addresses contemporary challenges—including gender inequality, poverty, and climate change vulnerability—empowering students to collaborate effectively and relate sociological insights to national development and real-world issues.",
+    "objectives": [
+      "Develop an understanding of the major features, concepts, and characteristics of Bangladeshi society, including its social, cultural, economic, and political conditions.",
+      "Explain the historical development of Bangladesh society, including the impacts of ecological factors, colonial experiences, the Language Movement, and the Liberation War.",
+      "Understand the structure and functions of major social institutions, including family, culture, education, economy, politics, and governance systems in Bangladesh.",
+      "Analyze contemporary social issues of Bangladesh, including inequality, poverty, gender issues, migration, urbanization, and climate change vulnerability from a sociological perspective.",
+      "Apply basic sociological concepts and theories to understand social problems and social transformation processes in Bangladeshi society.",
+      "Develop awareness of cultural diversity, ethnic coexistence, and changing patterns of identity within Bangladesh.",
+      "Relate sociological knowledge to everyday life, national development, and real-world social challenges.",
+      "Develop collaborative learning skills through discussion, case studies, presentations, and analysis of social issues in Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Appreciate the importance of cultural diversity and ethnic coexistence in Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze several changing social issues of Bangladesh from sociological perspective.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the basic concepts, institutions and characteristics of society of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO7",
+          "PLO10",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply fundamental sociological theories to be informed about social problems in Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Illustrate the historical evolution, social background, family system, not only economy but also political system of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO7",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Collaborate with peers sociological ideas effectively for Bangladeshi society.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO9",
+          "PLO10",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter 1: Sociological Background and Historical Context (Weeks 1–3)",
+        "topic": "Sociological Background and Historical Context: The physical and environmental factors shaping village society; Impact of British Colonialism, the internal colonialism of the Pakistan era, the Language Movement, and the Liberation War.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Timeline Mapping",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Chapter 2: Population Dynamics and Ethnicity (Weeks 4–6)",
+        "topic": "Population Dynamics and Ethnicity: Population composition including age-sex ratios, marital status, literacy rates, and labor force distribution; Patterns of fertility, mortality, migration, and national population control policies; Cultural profile and societal roles of different ethnic groups in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demographic Data Analysis",
+          "Case Studies on Migration",
+          "Documentary Screening"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 3: Socialization, Family, Culture, and Identity (Weeks 7–10)",
+        "topic": "Socialization, Family, Culture, and Identity: Evolution and changing structures of marriage, divorce, family configurations, and kinship ties; Nature of socialization, religious beliefs, rituals, language groups, and local cultural patterns; Dilemmas of cultural identity, modernization, globalization of culture, and cultural dependency.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflective Essays",
+          "Small Group Debates",
+          "Peer-to-Peer Dialogue"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Chapter 4: Macroeconomic Structure and Industrialization (Weeks 11–13)",
+        "topic": "Macroeconomic Structure and Industrialization: Overview of farm and non-farm economic activities and the complexities of agrarian transformation; Industrial growth patterns, the expansion of the working class/underclass, and the role of the informal economy; Global workforce migration and its role in fostering a remittance-reliant economy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture-Discussion",
+          "Economic Report Reviews",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Chapter 5: Rural Society and Urbanization (Weeks 14–17)",
+        "topic": "Rural Society and Urbanization: Land tenure mechanisms and rural class stratifications; Power Dynamics: Traditional rural community systems, conflict resolution bodies, and social hierarchies (Samaj, Salish, and Patron-Client networks); Dynamics and challenges surrounding rural-to-urban domestic migration.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-Playing (Salish system)",
+          "Guest Speaker Lectures",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Chapter 6: Social Inequality, Class Structure, and Poverty (Weeks 18–20)",
+        "topic": "Social Inequality, Class Structure, and Poverty: Dimensions of systemic social, income, gender, ethnic, and status inequalities; Middle Class & Poverty: The growth, socio-economic nature, and traits of the emerging middle class alongside historical and current poverty trends.",
+        "hours": null,
+        "teachingStrategies": [
+          "Critical Literature Review",
+          "Comparative Analysis",
+          "Student Presentations"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Chapter 7: Politics, State, and Governance (Weeks 21–23)",
+        "topic": "Politics, State, and Governance: Structural nature of the state, civil bureaucracy, and political parties; Prevailing political culture, institutional governance issues, and the structural setup of local government bodies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar Presentations",
+          "Case Studies on Governance",
+          "Group Brainstorming"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Chapter 8: Crime, Education, and Social Control (Weeks 24–28)",
+        "topic": "Crime, Education, and Social Control: Prevailing patterns of crime, penal frameworks, correctional philosophies, policing styles, and civil society's role in crime prevention; Primary, secondary, and higher education systems; institutional expansion, enrollment/dropout patterns, and curriculum updates; Class variations in education access, social mobility channels, educational policies, systemic barriers, and comprehensive course synthesis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Panel Discussions",
+          "Policy Critique Workshops",
+          "Collaborative Projects"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chowdhury, A. (1982). Agrarian Social Relations and Rural Development in Bangladesh. Oxford & IBH Publishing.",
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2002). Bangladesh at the Threshold of the Twenty-first Century. Asiatic Society of Bangladesh.",
+      "Karim, A. K. N. (1980). The Dynamics of Bangladesh Society. Vikas Publishing House.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Rahman, A. (1986). Bangladesher Krishi Kathamo [Agricultural structure of Bangladesh]. University Press Limited.",
+      "Siddiqui, K. (2000). Jagatpur. University Press Limited."
+    ]
+  },
+  {
+    "id": "psychology-8222165",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8222165",
+    "title": "Bangladesh Society and Culture",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive sociological and anthropological analysis of Bangladesh society and culture. Students will explore the historical evolution, social structures, cultural patterns, and contemporary transformations of the country.",
+    "objectives": [
+      "To provide students with a comprehensive understanding of the historical, social, and cultural evolution of Bangladesh from ancient Bengal to the post-independence era.",
+      "To analyze the core social structures, institutions, and forms of stratification, including class, gender, caste, and power relations in rural and urban settings.",
+      "To explore the pluralistic nature of Bangladeshi culture, covering religious traditions, secular celebrations, folk philosophies, and diverse artistic expressions.",
+      "To examine the socio-economic challenges and cultural dynamics of ethnic minorities and marginalized communities within Bangladesh.",
+      "To critical evaluate the impacts of globalization, urbanization, climate change, and economic transformations on contemporary Bangladeshi society."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Trace and explain the historical trajectories, turning points, and cultural shifts that shaped the national identity of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Critically analyze structural inequalities, power dynamics, and institutional transitions within rural and urban families and communities.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO8",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate a nuanced understanding of cultural syncretism, literary heritages, and folk traditions unique to the Bengal delta.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess the distinct socio-legal and economic vulnerabilities faced by indigenous peoples and marginalized groups in the country.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO8",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate how global vectors like the Readymade Garment (RMG) industry, international migration, and climate vulnerability drive social change in Bangladesh.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO8",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter 1: Historical Foundations and Emerging Identity (Weeks 1–3)",
+        "topic": "Historical Foundations and Emerging Identity: Ancient roots: Bengal's early history and archaeological heritage. Religious shifts: Expansion of Buddhism, Hinduism, Islam, and Christianity. Colonial impact: British rule, permanent settlement, and social stratification. Language movement: The 1952 struggle as a cultural turning point. Independence: The 1971 Liberation War and birth of Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Video Screenings",
+          "Guided Group Discussions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Chapter 2: Social Structure and Stratification (Weeks 4–7)",
+        "topic": "Social Structure and Stratification: Class dynamics: Agrarian structures, elite groups, and urban working class. Caste system: Historical remnants and manifestation among Hindu communities. Power relations: Patron-client politics in rural and urban settings. Inequality: Income distribution, resource access, and social mobility gaps.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-Based Learning (PBL)",
+          "Case Studies on Power Dynamics",
+          "Sociological Concept Mapping"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Chapter 3: Rural and Urban Society (Weeks 8–11)",
+        "topic": "Rural and Urban Society: Village life: The traditional Gram structure, Samaj, and local leadership. Agrarian economy: Changing faces of farming, sharecropping, and land reforms. Urbanization: Rapid growth of Dhaka, Chittagong, and secondary cities. Slum dynamics: Migration, informal economies, and urban poverty challenges.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative Group Analysis",
+          "Documentary Analysis",
+          "Guest Speaker (Urban Planner/NGO)"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Chapter 4: Family, Kinship, and Marriage (Weeks 12–14)",
+        "topic": "Family, Kinship, and Marriage: Family types: Transition from joint families to nuclear households. Kinship networks: Ghoti and Bangal identities, lineage, and social capital. Marriage practices: Dowry systems, arranged vs. romantic marriages, and divorce trends. Gender roles: Patriarchy, decision-making power, and changing family expectations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflexive Dialogue Workshops",
+          "Genogram (Family Tree) Exercises",
+          "Think-Pair-Share Activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 5: Religion, Festivals, and Rituals (Weeks 15–17)",
+        "topic": "Religion, Festivals, and Rituals: Religious pluralism: Syncretism, Sufism, and secularist principles in Bengal. Major celebrations: Eid, Durga Puja, Christmas, and Buddha Purnima. Secular festivals: Pohela Boishakh, Nabanna, and national memorial days. Folk religion: Baul philosophy, local shrines (Mazars), and popular myths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field-Observation Presentation",
+          "Textual Analysis of Baul Songs",
+          "Group-led Cultural Panels"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 6: Cultural Expressions: Art, Literature, and Media (Weeks 18–20)",
+        "topic": "Cultural Expressions: Art, Literature, and Media: Literary giants: Legacies of Rabindranath Tagore, Kazi Nazrul Islam, and Zainul Abedin. Folk culture: Lalon Geeti, Bhatiali, Jatra, and traditional embroidery (Nakshi Kantha). Food culture: Rice, fish, Pitha festivals, and regional culinary variations. Media landscape: Cinema, television dramas, and the rise of digital social media.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia Presentations",
+          "Visual & Textual Artifact Analysis",
+          "Class Debate on Digital Media Impacts"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 7: Ethnicity and Marginalized Communities (Weeks 21–23)",
+        "topic": "Ethnicity and Marginalized Communities: Chittagong Hill Tracts: Chakma, Marma, Tripura, and other indigenous groups. Plains tribes: Santal, Garo, Khasi, and Oraon communities. Minority challenges: Land rights, cultural preservation, and state integration. Other margins: The Bihari camp community and Hijra third-gender rights.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study Reviews",
+          "Human Rights Framework Analysis",
+          "Guided Empathy Mapping"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Chapter 8: Globalization and Contemporary Social Change (Weeks 24–26)",
+        "topic": "Globalization and Contemporary Social Change: RMG sector: Women’s empowerment, labor rights, and economic transformation. Remittance economy: Impact of Middle East and Western migration on rural life. Climate vulnerability: Social displacement, river erosion, and adaptation strategies. Youth culture: Tech adoption, consumerism, and shifting traditional values.",
+        "hours": null,
+        "teachingStrategies": [
+          "Research Paper Workshops",
+          "Policy Brief Drafting Simulation",
+          "Socratic Seminars"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Revision (Weeks 27–28)",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture and open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, I. (Ed.). (2013). The Cultural Characteristics of Bangladeshis. University Press Limited.",
+      "Ahmed, I. (Ed.). (2013). Culture and Culture: Essays in honour of Professor Emeritus Anisuzzaman. University Press Limited.",
+      "Chowdhury, A. M., & Fakrul, A. (Eds.). (2016). Bangladesh: History, Politics, Economy, Society Formation in Dhaka City: A study in third world urban sociology. University Press Limited.",
+      "Jansen, E. G. (1987). Rural Bangladesh: Competition for scarce resources. University Press",
+      "Kabeer, N. (2000). The Power to Choose: Bangladeshi Women and Labour Market Decisions",
+      "Karim, A. K. N. (1980). The Dynamics of Bangladesh Society. Vikas Publishing House.",
+      "Lewis, D. (2011). Bangladesh: Politics, Economy and Civil Society. Cambridge University Press. Limited. London and Dhaka. Verso.",
+      "Siddiqui, K., Ahmed, J., Kaniz, F., Shafi, S., Islam, M. S., & Asaduzzaman, M. (2010). Social",
+      "Van Schendel, W. (2020). A History of Bangladesh. Cambridge University Press."
+    ]
+  },
+  {
+    "id": "psychology-8221959",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8221959",
+    "title": "Political Organization and the Political System of UK and USA",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "The course provides a concise understanding of political organization, constitutional principles, forms of government, and major organs of government. It examines democracy, dictatorship, parliamentary, presidential, unitary, and federal systems, along with the separation of powers, political parties, pressure groups, and public opinion. Special emphasis is placed on the political systems of the United Kingdom and the United States, including their constitutions, legislatures, executives, judiciaries, electoral systems, and party structures, enabling students to develop a comparative understanding of their institutional frameworks and functioning.",
+    "objectives": [
+      "Develop a fundamental understanding of the concepts, significance, classification, and principles of constitutions and constitutional systems.",
+      "Explain and analyze different forms of government, including democracy, dictatorship, parliamentary, presidential, unitary, and federal systems.",
+      "Understand the theory of separation of powers and analyze the roles and functions of major organs of government, including the legislature, executive, judiciary, and electorate.",
+      "Develop knowledge of political behavior by examining the roles of political parties, pressure groups, and public opinion in political systems.",
+      "Analyze the constitutional structures, institutions, and operational mechanisms of the British political system, including the monarchy, Parliament, Prime Minister, Cabinet, and party system.",
+      "Analyze the constitutional framework and institutional features of the American political system, including checks and balances, the President, Congress, judiciary, and political parties.",
+      "Develop comparative analysis, critical thinking, communication, and teamwork skills through discussions, debates, presentations, and comparative studies of political systems."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the meaning, significance, classification, methods of establishing constitutions, and the requisites of a good constitution.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and analyze the major forms of government, including democracy, dictatorship, parliamentary, presidential, unitary, and federal systems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO8",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze the meaning, significance, and working of the theory of separation of powers and the roles of the major organs of government.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO8",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain and analyze political behavior with reference to political parties, pressure groups, and public opinion.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze the nature, features, sources, and functioning of the British political system, including conventions, monarchy, Parliament, the Prime Minister, Cabinet, and party system.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze the nature and features of the American political system, including the Constitution, checks and balances, President, Congress, Judiciary, and political parties.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Demonstrate critical thinking, comparative analysis, effective communication, and teamwork through discussion, debate, presentations, and comparative study of the political systems of the UK and USA.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Constitution (Weeks 1–4)",
+        "topic": "Constitution: Meaning and significance, Classification, Methods of Establishing Constitution, Requisites of a good Constitution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "group discussion",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Forms of Government (Weeks 5–8)",
+        "topic": "Forms of Government: The Concept of Traditional and Modern Forms, Democracy, Dictatorship, Parliamentary, Presidential, Unitary and Federal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "comparative discussion",
+          "group work",
+          "case study"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Unit 3: Theory of Separation of Power (Weeks 9–11)",
+        "topic": "Theory of Separation of Power: Meaning, Significance and Working.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "conceptual discussion",
+          "diagrammatic presentation",
+          "case analysis"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Unit 4: Organs of Government (Weeks 12–15)",
+        "topic": "Organs of Government: Legislature, Executive, Judiciary and Electorate.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "institutional analysis",
+          "group discussion",
+          "case study"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Unit 5: Political Behavior (Weeks 16–18)",
+        "topic": "Political Behavior: Political Parties, Pressure Groups and Public Opinion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "group discussion",
+          "debate",
+          "role play",
+          "case study"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Unit 6: British Political System (Weeks 19–23)",
+        "topic": "British Political System: Nature, Features and Sources of the Constitution, Conventions, Monarchy, Parliament, The Prime Minister and the Cabinet, Party System.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "institutional analysis",
+          "case study",
+          "group discussion",
+          "debate"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Unit 7: American Political System (Weeks 24–28)",
+        "topic": "American Political System: Nature and Features of the Constitution, The System of Checks and Balances, The President and Congress, Judiciary and Political Parties.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "constitutional analysis",
+          "case study",
+          "group discussion",
+          "comparative learning"
+        ],
+        "clos": [
+          "CLO6",
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "MacIver, R. M. (1960). The Web of Government (7th ed.). Macmillan.",
+      "Strong, C. F. (1952). Modern Political Constitutions: An introduction to the comparative study of their history and existing form (4th ed.). Sidgwick & Jackson.",
+      "Wheare, K. C. (1963). Federal Government (4th ed.). Oxford University Press.",
+      "Wheare, K. C. (1966). Modern Constitutions (2nd ed.). Oxford University Press.",
+      "Willoughby, W. F. (1936). The Government of Modern States (2nd rev. ed.). D. Appleton-Century Company.",
+      "ঘোষ, নির্মল কান্তি. (n.d.). আধুনিক রাষ্ট্রবিজ্ঞানের ভূমিকা।",
+      "নাথ, বিপুল রঞ্জন. (n.d.). রাষ্ট্রীয় সংগঠন।",
+      "ভূঁইয়া, ও. (n.d.). রাষ্ট্রবিজ্ঞান।",
+      "রহমান, ম. ম. (1991). রাষ্ট্রীয় সংগঠনের রূপরেখা. রাজশাহী বুকস প্যাভিলিয়ন।"
+    ]
+  },
+  {
+    "id": "psychology-8221759",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8221759",
+    "title": "Bangladesh Philosophy",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides an overview of the origin, development, nature, scope, and characteristics of Bangladesh Philosophy. It explores the historical background of Bengali philosophical thought and its relationship with Western philosophy, including the influence of European and American ideas. The course covers ancient Bengali philosophical traditions through the contributions of thinkers such as Shantideva, Kamalashila, Shantarakshita, and Atisha Dipankara. It also examines medieval philosophical movements, including Islamic philosophy in Bengal, Baul philosophy, and Vaishnava philosophy. Furthermore, the course discusses nineteenth and twentieth-century Bengali philosophical thought through the works of Raja Rammohan Roy, Debendranath Tagore, Akshay Kumar Datta, Ishwar Chandra Vidyasagar, Keshab Chandra Sen, Rabindranath Tagore, Kazi Nazrul Islam, Muhammad Barkatullah, Abul Hossain, Kazi Abdul Wadud, Abul Fazal, Dr. G.C. Dev, Begum Rokeya, Ahmed Sharif, and Araj Ali Matubbar. Emphasis is placed on humanism, rationalism, national consciousness, identity, and the evolution of philosophical ideas in Bangladesh.",
+    "objectives": [
+      "Provide a Foundational Overview: Introduce students to the origin, nature, scope, and distinctive characteristics of Bangladesh Philosophy within its socio-cultural and historical contexts.",
+      "Trace Chronological Evolution: Explore the transition of philosophical thought in Bengal across ancient Buddhist scholarship, medieval syncretism (Sufi/Islamic, Baul, Vaishnava), and modern movements.",
+      "Analyze Comparative Dimensions: Examine the intellectual dialogue and cross-currents between Bengali philosophical thought and Western (European and American) traditions.",
+      "Evaluate Modern Thinkers and Reform Movements: Critically assess the contributions of key nineteenth and twentieth-century thinkers toward humanism, secularism, rationalism, gender discourse, and national identity.",
+      "Cultivate Critical Enquiry: Enable students to connect historical philosophical frameworks with contemporary issues of ethics, national consciousness, and societal progress in Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the origin, development, scope, nature, and major characteristics of Bangladesh Philosophy with reference to its historical and cultural background.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the evolution of Bengali philosophical thought from ancient to modern periods, including Buddhist, Islamic, Baul, Vaishnava, and contemporary philosophical traditions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate the contributions of major Bengali philosophers and thinkers of the nineteenth and twentieth centuries and their ideas on humanism, rationalism, social reform, and national identity.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Compare Bangladesh Philosophy with Western philosophical traditions and assess the influence of global philosophical ideas on the development of Bengali philosophical thought.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO8",
+          "PLO10",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1. Introduction to Bangladesh Philosophy (Weeks 1-3)",
+        "topic": "Introduction to Bangladesh Philosophy: Origin, nature, scope of Bangladesh Philosophy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and multimedia presentations"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2. History and Characteristics of Bangladesh Philosophy (Weeks 4-8)",
+        "topic": "History and Characteristics of Bangladesh Philosophy: Origin and development of Bangladesh Philosophy, Historical background of Bengali philosophical thought, Nature and characteristics of Bangladesh Philosophy, Relationship between Bangladesh Philosophy and Western philosophy, Influence of European and American philosophy, National consciousness and identity in philosophical thought, humanistic and rationalistic trends in Bangladesh Philosophy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "group discussions",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "3. Ancient Bengali Philosophical Thought (Weeks 9-12)",
+        "topic": "Ancient Bengali Philosophical Thought: Shantideva, Kamalashila, Shantarakshita, Atisha Dipankara.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lectures",
+          "timeline activities",
+          "discussions"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4. Medieval Bengali Philosophical Thought (Weeks 13-16)",
+        "topic": "Medieval Bengali Philosophical Thought: Islamic philosophy in Bengal, Baul philosophy, Vaishnava philosophy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "group activities",
+          "guided Q&A"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5. Bengali Philosophical Thought in the Nineteenth Century (Weeks 17-21)",
+        "topic": "Bengali Philosophical Thought in the Nineteenth Century: Raja Rammohan Roy, Debendranath Tagore, Akshay Kumar Datta, Ishwar Chandra Vidyasagar, Nawab Abdul Latif, Keshab Chandra Sen.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "seminars",
+          "presentations"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6. Bengali Philosophical Thought in the Twentieth Century (Weeks 22-28)",
+        "topic": "Bengali Philosophical Thought in the Twentieth Century: Rabindranath Tagore, Kazi Nazrul Islam, Mohammad Barkatullah, Abul Hossain, Kazi Abdul Wadud, Abul Fazal, Dr. G.C. Dev, Begum Rokeya, Ahmed Sharif, Araj Ali Matubbar.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case studies",
+          "discussions",
+          "presentations"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chowdhury, S.L. (1983), Introducing Nazrul Islam, Dhaka.",
+      "আনিসুজ্জামান, মো. (২০২২), বিংশ শতাব্দিতে বাঙালি মুসলমানের দর্শন চিন্তা, ঢাকা: জাতীয় সাহিত্য প্রকাশ।",
+      "ইসলাম, আমিনুল (২০০২), বাঙালির দর্শন: প্রাচীনকাল থেকে সমকাল (৩য় মুদ্রণ), ঢাকা: মাওলা ব্রাদার্স।",
+      "ইসলাম, আমিনুল (২০০৫), বাংলাদেশে দর্শন ও অন্যান্য প্রবন্ধ, ঢাকা: ঢাকা বিশ্ববিদ্যালয়।",
+      "মাতুব্বর, আরজ আলী (২০০০), আরজ আলী মাতুব্বরের রচনা সংগ্রহ, ১ম ও ২য় খণ্ড, ঢাকা: পাঠক সমাবেশ।",
+      "রহমান, এম. মতিউর (২০১৪), রবীন্দ্র দর্শন: মানুষ ও সমাজ, ঢাকা: নবযুগ।",
+      "রহমান, এম. মতিউর (২০১৫), বাঙালির দর্শন: প্রাচীন যুগ, ঢাকা: অবসর।",
+      "রাইন, রায়হান (২০০৯), বাংলার ধর্ম ও দর্শন, ঢাকা: সংবেদ।",
+      "রায়, রাজা রামমোহন (১৯৭৩), রচনাবলী, কলকাতা: হরফ প্রকাশনী।",
+      "শরীফ, আহমদ (২০০২), দর্শনচিন্তা, ঢাকা: উত্তরণ।"
+    ]
+  },
+  {
+    "id": "psychology-8223257",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8223257",
+    "title": "Geography of Landforms",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course introduces the scientific principles of geomorphology, focusing on the origin, evolution, and spatial distribution of landforms and the geomorphic processes that shape the Earth's surface. It examines the interactions between endogenic and exogenic processes, including tectonism, weathering, mass movement, fluvial, aeolian, glacial, periglacial, coastal, and karst processes. The course also explores major geomorphological theories, landscape evolution models, palaeo-geomorphology, and contemporary approaches to geomorphic analysis. Particular emphasis is placed on the geomorphology of Bangladesh, including its physiographic evolution, river systems, deltaic and coastal environments, and geomorphic hazards. Through case studies, maps, diagrams, satellite imagery, and field-based interpretation, students will apply geomorphological concepts to environmental management, hazard assessment, land-use planning, and sustainable development.",
+    "objectives": [
+      "Develop a comprehensive understanding of the fundamental concepts, principles, methods, theories, and approaches of geomorphology and landscape evolution.",
+      "Analyze the processes and interactions of endogenic and exogenic forces, including tectonism, weathering, mass wasting, fluvial, aeolian, glacial, coastal, periglacial, and karst processes, in shaping landforms.",
+      "Interpret and evaluate major geomorphological theories, models, landforms, and geomorphic environments using maps, diagrams, satellite imagery, case studies, and palaeo-geomorphological evidence.",
+      "Apply geomorphological knowledge and analytical techniques to understand Bangladesh’s physiography, river and deltaic systems, coastal environments, and geomorphic hazards, with emphasis on environmental management, land-use planning, and sustainable development."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, scope, principles, methods, and evolution of geomorphology, including major geographic features and process, geomorphological theories and geomorphic systems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the role of endogenic and exogenic processes, geomorphological structures, tectonic activities, weathering, and mass wasting in landform development and landscape evolution.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Interpret the geomorphic processes, characteristics, and landforms associated with fluvial, arid, glacial, periglacial, coastal, and karst environments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze major geomorphological theories, models, and approaches, including those of William Morris Davis, Walther Penck, L. C. King, morphoclimatic concepts, and palaeo-geomorphic reconstruction.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Examine the geomorphology of Bangladesh and the relationships among landforms, geomorphic hazards and disasters, human settlements, environmental management, and sustainable development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8",
+          "PLO9",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply geomorphological concepts and techniques, including maps, diagrams, satellite imagery, and geomorphic interpretation, to analyze geographical and environmental problems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Demonstrate teamwork, scientific communication, critical thinking, and problem-solving skills through geomorphic interpretation, field observations, case studies, and collaborative learning activities.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1. Introduction to Geomorphology (Weeks 1-2)",
+        "topic": "Introduction to Geomorphology: Definition, concepts, scope, nature, methods of geomorphological explanation; form, processes and patterns; applications of geomorphology in environmental studies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture (PPT)",
+          "concept mapping",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2. Development of Geomorphological Thoughts and Modern Approaches (Weeks 3-5)",
+        "topic": "Development of Geomorphological Thoughts and Modern Approaches: Historical development; Uniformitarianism and Catastrophism; Davisian Cycle of Erosion; Penck's Slope Development Theory; King's Pediplanation Theory; Morphometric and Morphoclimatic concepts; contemporary geomorphic approaches and impact of climate change on geomorphic processes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "Video Clip Presentation",
+          "comparative model analysis",
+          "timeline activity",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "3. Palaeo-geomorphology (Weeks 6-7)",
+        "topic": "Palaeo-geomorphology: Principles of palaeo-geomorphic interpretation; methods of landscape reconstruction; applications in understanding past environmental changes and landscape evolution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "geological time scale demonstration",
+          "landscape reconstruction exercise",
+          "case study discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "4. Geomorphological Processes and Landforms (Weeks 8-10)",
+        "topic": "Geomorphological Processes and Landforms: Endogenic Process and landforms; Exogenetic Process and landforms.",
+        "hours": null,
+        "teachingStrategies": [
+          "Diagram demonstration",
+          "Multimedia lectures",
+          "case study discussion",
+          "process-based interpretation"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5. Geomorphic Environment and its Classification (Weeks 11-12)",
+        "topic": "Geomorphic Environment and its Classification.",
+        "hours": null,
+        "teachingStrategies": [
+          "concept mapping",
+          "environmental classification exercise",
+          "thematic map interpretation"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6. The Humid Geomorphic Environment (Weeks 13-15)",
+        "topic": "The Humid Geomorphic Environment: Characteristics of humid environments; fluvial processes; origin and evolution of rills, gullies and drainage patterns; channel types; erosion, transportation and deposition; stream flow, velocity and discharge.",
+        "hours": null,
+        "teachingStrategies": [
+          "Video demonstration",
+          "problem-solving exercise",
+          "group presentation",
+          "hydrograph interpretation"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7. The Arid and Semi-arid Geomorphic Environment (Weeks 16-17)",
+        "topic": "The Arid and Semi-arid Geomorphic Environment: Characteristics of arid and semi-arid environments; wind action and aeolian processes; erosional and depositional aeolian landforms.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "map interpretation",
+          "image analysis",
+          "class discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "8. The Glacial and Periglacial Geomorphic Environment (Weeks 18-19)",
+        "topic": "The Glacial and Periglacial Geomorphic Environment: Characteristics of glacial and periglacial environments; glacial processes and products; erosional and depositional glacial landforms; periglacial processes and features.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "landform identification exercise",
+          "image interpretation",
+          "collaborative learning"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "9. Karst Topography (Weeks 20-21)",
+        "topic": "Karst Topography: Conditions for karst development; karst processes; solution and deposition processes; surface and subsurface karst landforms; caves, sinkholes, limestone pavements and other karst features.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "diagram demonstration",
+          "landform identification exercise",
+          "case study discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "10. Coastal Geomorphic Environment (Weeks 22-24)",
+        "topic": "Coastal Geomorphic Environment: Coastal classification and shoreline delineation; coastal geomorphic processes and products; waves, tides, winds and ocean currents; erosional and depositional coastal landforms; coral environments; delta formation, classification, types and structures; coastal landscape evolution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Satellite image interpretation",
+          "coastal case studies",
+          "collaborative learning",
+          "map analysis"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "11. Geomorphology of Bangladesh (Weeks 25-28)",
+        "topic": "Geomorphology of Bangladesh: Geomorphological evolution of Bangladesh; quaternary geology and sedimentary sequences; physiographic regions; river dynamics; coastal and deltaic geomorphology; geomorphology and human settlement.",
+        "hours": null,
+        "teachingStrategies": [
+          "Bangladesh case studies",
+          "field-based examples",
+          "seminar presentation"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO6",
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bierman, P. R., & Montgomery, D. R. (2020). Key Concepts in Geomorphology. W. H. Freeman.",
+      "Chorley, R. J., Schumm, S. A., & Sugden, D. E. (1984). Geomorphology. Methuen.",
+      "Christopherson, R. W., & Birkeland, G. H. (2018). Geosystems: An Introduction to Physical Geography (10th ed.). Pearson.",
+      "Embleton, C., & Thornes, J. B. (1979). Process in Geomorphology. Edward Arnold.",
+      "Huggett, R. J. (2017). Fundamentals of Geomorphology (4th ed.). Routledge.",
+      "Islam, M. S. (2001). Sea Level Changes in Bangladesh: Last ten thousand years. Asiatic Society of Bangladesh.",
+      "Knighton, D. (1998). Fluvial Forms and Processes: A new perspective. Arnold.",
+      "Leopold, L. B., Wolman, M. G., & Miller, J. P. (1964). Fluvial Processes in Geomorphology. W. H. Freeman.",
+      "Schumm, S. A. (1977). The Fluvial System. Wiley.",
+      "Singh, S. (2018). Geomorphology (Latest ed.). Prayag Pustak Bhawan.",
+      "Small, R. J. (1978). The Study of Landforms (2nd ed.). Cambridge University Press.",
+      "Strahler, A. N., & Strahler, A. H. (2013). Introducing Physical Geography (6th ed.). Wiley.",
+      "Summerfield, M. A. (1991). Global Geomorphology. Longman.",
+      "Tarbuck, E. J., Lutgens, F. K., & Tasa, D. (2021). Earth Science (15th ed.). Pearson.",
+      "Thornbury, W. D. (1969). Principles of Geomorphology (2nd ed.). Wiley."
+    ]
+  },
+  {
+    "id": "psychology-8223157",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8223157",
+    "title": "Chordates, Evolutionary and Applied Zoology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an integrated understanding of chordate diversity, comparative anatomy, evolution, palaeontology, zoogeography, ecology, genetics, animal breeding, and applied zoology. It emphasizes taxonomic classification, structural and functional adaptations, biodiversity and conservation, genetic principles, breeding techniques, and the applications of zoological knowledge in fisheries, poultry, agriculture, and sustainable resource management.",
+    "objectives": [
+      "To provide students with a comprehensive understanding of chordate diversity, comparative anatomy, and evolutionary biology, alongside foundational knowledge in palaeontology, zoogeography, ecology, genetics, and applied zoology. This course aims to develop taxonomic expertise, analytical skills in animal breeding and genetics, and practical awareness of conservation, fisheries, poultry, and pest management relevant to Bangladesh's socio-economic and environmental context."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Classify chordate taxa (Chondrichthyes to Mammalia) up to the order level by applying diagnostic morphological characteristics, and evaluate the evolutionary significance of transitional groups through palaeontological evidence.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Compare and contrast the organ systems (skeletal, digestive, circulatory, respiratory, excretory, nervous, reproductive, and endocrine) across 9 type study organisms (Ascidia* to Cavia) to explain anatomical adaptations to diverse habitats and modes of life.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze zoogeographical regions of the world, marine ecological zonations, and biodiversity concepts to assess conservation challenges and sustainable management of natural resources.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply principles of Mendelian genetics, multiple alleles, mutations, and chromosomal sex determination to solve inheritance problems and explain animal breeding strategies.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate the principles and practices of applied zoology—including agricultural pest management, integrated fish farming, and poultry farming—and propose solutions for enhancing productivity and socio-economic conditions in Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10",
+          "PLO11",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Group – A: Chordates (50 Marks) (Weeks 1-14)",
+        "topic": "Chordates: 1. Broad classification of the following up to order with general and diagnostic characteristics of each taxonomic category with examples (preferably local) and affinities - Chondrichthyes, Osteichthyes, Amphibia, Reptilia, Aves and Mammalia. 2. Type study of the following with their systematic position, habitats, distribution, external morphology, anatomy including skeletal, digestive, circulatory, respiratory, excretory, nervous, reproductive and endocrine systems; food & feeding habits and mode of life - a. Urachordata: Ascidia; b. Cephalochordata: Branchiostoma; c. Cephalaspimorpha: Petromyzon; d. Chondrichthyes: Scoliodon; e. Osteichthyes: Labeo rohita; f. Amphibia: Bufo; g. Reptilia: Hemidactylus; h. Aves: Columba livia; i. Mammalia: Cavia porcellus.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures and Group discussions",
+          "Fossil Timeline Jigsaw",
+          "Virtual Dissection Lab",
+          "Organ System Expert Jigsaw"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Group – B: Palaeontology, Zoogeography, Ecology, Genetics & Animal Breeding and Applied Zoology (50 Marks) (Weeks 15-28)",
+        "topic": "Palaeontology, Zoogeography, Ecology, Genetics & Animal Breeding and Applied Zoology: Palaeontology: Geological time table; extinction events of Mesozoic reptiles and dinosaurs; palaeontological history of Horse & Man; microfossil types and their structures. Zoogeography: Zoogeographical regions and sub-regions of the world, their boundaries, physical characteristics, climatic conditions, flora and fauna. Ecology: Marine ecology; Zonation and Animal Adaptation to Different Zonations; Concept of Biodiversity; Concept and Classification of Resources; Conservation of Natural Resources; Renewable and Non-Renewable Resources. Animal Genetics: Laws of inheritance, gene interactions and frequency, genotype frequency, Hardy-Weinberg Law, Mutation, genetic drift, Continuous variation, heritability, and repeatability of traits. Animal Breeding: Pedigree, progeny testing; Inbreeding, outbreeding, crossbreeding, and grading up; Selection response, selection index, and breeding value estimation (EBV); Marker-assisted selection and genomic selection in livestock. Applied Zoology: 1. Major Branches: Entomology, Fisheries, Wildlife Biology, Parasitology and others. 2. Agricultural Pests: Major Pests of Rice, Jute, Sugarcane & stored grain. 3. Integrated Fish Farming: Types; Poultry, Livestock and Paddy-cum-Fish Culture. 4. Poultry farming: System of poultry farming, diseases management, economic impacts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignments and tutorial sessions",
+          "Zoogeographical Mapping",
+          "Marine Zonation Poster",
+          "Punnett Square Problem-Solving",
+          "Mutation Case Studies",
+          "Integrated Farming System Design",
+          "Pest Identification & Management Plans"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Begon, M., & Townsend, C. R. (2021). Ecology: From individuals to ecosystems (5th ed.). Wiley-Blackwell.",
+      "Benton, M. J. (2014). Vertebrate palaeontology (4th ed.). Wiley-Blackwell.",
+      "Gupta, S. K. (2019). Applied zoology. Narendra Publishing House.",
+      "Hafez, E. S. E., & Hafez, B. (2013). Reproduction in farm animals (7th ed.). Wiley-Blackwell.",
+      "Hickman, C. P., Jr., Keen, S. L., Eisenhour, D. J., Larson, A., & I'Anson, H. (2024). Integrated principles of zoology (19th ed., International student ed.). McGraw Hill.",
+      "Jordan, E. L., & Verma, P. S. (2022). Chordate zoology (14th ed.). S. Chand and Company.",
+      "Kardong, K. V. (2019). Vertebrates: Comparative anatomy, function, evolution (8th ed.). McGraw-Hill Education.",
+      "Klug, W. S., Cummings, M. R., Spencer, C. A., Palladino, M. A., & Killian, D. J. (2021). Concepts of genetics (12th ed.). Pearson.",
+      "Pough, F. H., Janis, C. M., & Heiser, J. B. (2013). Vertebrate life (9th ed.). Pearson."
+    ]
+  },
+  {
+    "id": "psychology-8223460",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8223460",
+    "title": "Viva Voce (Psychology)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": null,
+    "objectives": [],
+    "outcomes": [],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "psychology-8221171",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "psychology-8226601",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "psychology-8226602",
+    "departmentId": "psychology",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

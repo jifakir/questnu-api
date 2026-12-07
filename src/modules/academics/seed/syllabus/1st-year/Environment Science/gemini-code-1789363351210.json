@@ -1,0 +1,1616 @@
+[
+  {
+    "id": "environment-science-214401",
+    "departmentId": "environment-science",
+    "yearId": "1",
+    "code": "214401",
+    "title": "Introduction to Environmental science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course aims to introduce students to the fundamental concepts, scope, and interdisciplinary nature of environmental sciences.",
+      "It develops an understanding of ecosystems, biodiversity, natural resources, and sustainability.",
+      "Students will explore major environmental issues and their implications through real-world examples and field-based activities.",
+      "The course also fosters awareness and individual responsibility toward environmental conservation and sustainable living."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Knowledge of the general issues of environmental sciences",
+        "mappedPlos": ["PLO1", "PLO3", "PLO7"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Understanding of the multidisciplinary nature of environmental science",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO7", "PLO8"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Understanding of the basic concept of natural resources and sustainability.",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze the causes, impacts, and mitigation strategies of various types of environmental pollution and natural disasters.",
+        "mappedPlos": ["PLO1", "PLO4"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply appropriate strategies for conservation of biodiversity and ecosystem management at local, national, and global levels.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO6", "PLO7"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Develop collaborative and individual action plans to address environmental challenges in Bangladesh and South Asia.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO5", "PLO7", "PLO8", "PLO9", "PLO12"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Basic concept of Environmental Sciences: History, definition, scope and goal of environmental sciences, its relation to other disciplines of science, state of environmental awareness in society, environmental issues: Greenhouse gases, global warming, acid rain, climate change and ozone layer depletion, sustainable development and action-oriented programs in Bangladesh and South Asia",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "short videos",
+          "Q&A",
+          "group discussion",
+          "case-based learning"
+        ],
+        "clos": ["CLO1", "CLO6"]
+      },
+      {
+        "unit": "2",
+        "topic": "Multidisciplinary nature of environmental Sciences: Historical and philosophical basis, concept of Gaia: the interconnectedness of lithosphere, hydrosphere, atmosphere and biosphere, biogeochemical cycles of some important elements",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "collaborative group work",
+          "real-world scenario analysis"
+        ],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Ecosystems, biodiversity and its conservation: Structure and function of an ecosystem, Ecological succession, Food chains, food webs and ecological pyramids, value of biodiversity, biodiversity at local, national and global levels, Conservation of biodiversity",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia presentation",
+          "field-based observation",
+          "ecosystem simulation",
+          "project-based learning"
+        ],
+        "clos": ["CLO1", "CLO2", "CLO5"]
+      },
+      {
+        "unit": "4",
+        "topic": "Natural Resources and sustainability: Renewable and non-renewable resources, Natural resources and associated problems, Role of an individual in conservation of natural resources, Equitable use of resources for sustainable lifestyles.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-solving tasks",
+          "discussion-based lecture",
+          "individual action plan preparation",
+          "field visits"
+        ],
+        "clos": ["CLO3", "CLO6"]
+      },
+      {
+        "unit": "5",
+        "topic": "Environmental Pollution: Causes, effects and control measures of Air Pollution, Water pollution, Soil pollution, Marine pollution, Noise pollution, Thermal pollution and nuclear hazards, causes and effects of urban and industrial wastes, Role of an individual in prevention of pollution, Concept of Disaster (Floods, earthquakes, cyclones and landslides).",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "seminar presentation",
+          "group poster-making",
+          "role-play",
+          "audio-visual demonstrations"
+        ],
+        "clos": ["CLO4", "CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Botkin, D. B., & Keller, E. A. (1998). Environmental science: Earth as a living planet (3rd ed.). John Wiley & Sons.",
+      "Manahan, S. E. (2000). Environmental chemistry (8th ed.). Lewis Publishers.",
+      "Miller, G. T., Jr. (n.d.). Environmental science."
+    ]
+  },
+  {
+    "id": "environment-science-214403",
+    "departmentId": "environment-science",
+    "yearId": "1",
+    "code": "214403",
+    "title": "Fundamental of Earth Sciences",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To introduce the fundamental concepts of Earth Sciences, including Earth's structure, composition, and its relationship with environmental systems.",
+      "To explore geological processes such as plate tectonics, rock and mineral formation, and paleoenvironmental changes, emphasizing their relevance in understanding Earth's dynamic nature.",
+      "To foster awareness of natural resources, human-environment interactions, and the need for responsible environmental stewardship in the context of Earth's physical systems."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understand the structure and composition of the Earth system, including its atmosphere, oceans, and space environment.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO12"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Recognize the importance of Earth's physical environment in the context of a rapidly changing world.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO7", "PLO8", "PLO9", "PLO10", "PLO11", "PLO12"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze human-environment interactions to understand how human activities are influenced by and impact Earth's systems.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO6", "PLO7", "PLO8", "PLO10", "PLO11", "PLO12"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Develop informed and responsible citizenship through foundational knowledge of the Earth and its physical processes.",
+        "mappedPlos": ["PLO1"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Earth Sciences: Definitions of Earth Sciences (Geological Sciences) and Environmental Science. The scope and subdivisions of geography and Geological Sciences. Relationship between geography, geology and Environmental Sciences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with visuals",
+          "concept mapping",
+          "interactive discussion",
+          "short quizzes"
+        ],
+        "clos": ["CLO1", "CLO2"]
+      },
+      {
+        "unit": "2",
+        "topic": "The Universe, Solar System and the Planet Earth: Big-Bang theory, solar system, different planets, origin of the solar system, Interior of the earth, compositions and physical properties of different layers, geothermal gradient.",
+        "hours": null,
+        "teachingStrategies": [
+          "Visual presentation",
+          "model demonstration",
+          "video documentary",
+          "group discussio"
+        ],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "3",
+        "topic": "Minerals and Rocks: Mineral's chemistry, definition, physical properties, common minerals silicate minerals, carbonate, phosphate, and sulfate minerals, ore minerals; Classification, formation, origin and characteristics of different types of rocks.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab observation (rock/mineral samples)",
+          "practical demonstration",
+          "chart-based classification",
+          "interactive lecture"
+        ],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "4",
+        "topic": "Paleoenvironmental study: fossil, types of preservation, preservation conditions of fossils, types of evolution, reasons of extinction and methods of paleoenvironmental analysis (geologic time, absolute vs relative time, radiometric and relative dating techniques, and geologic time scale).",
+        "hours": null,
+        "teachingStrategies": [
+          "Fossil visuals/models",
+          "timeline building activity",
+          "lecture",
+          "group analysis task"
+        ],
+        "clos": ["CLO1", "CLO3"]
+      },
+      {
+        "unit": "5",
+        "topic": "Plate Tectonics: Continental drift, plate tectonics, plate margin, continental collision, cause of plate tectonics, relation amongst plate tectonics, continental crust and mountain building",
+        "hours": null,
+        "teachingStrategies": [
+          "Animated simulations",
+          "case studies",
+          "group presentations",
+          "mapping exercises"
+        ],
+        "clos": ["CLO1", "CLO2"]
+      },
+      {
+        "unit": "6",
+        "topic": "Minerals Resources: Types, amount, and origin of mineral deposits in Bangladesh, prospect and useful mineral substances, natural gas and petroleum reserve in Bengal basin.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case-based learning",
+          "resource mapping",
+          "group discussion",
+          "data interpretation activities"
+        ],
+        "clos": ["CLO1", "CLO3", "CLO4"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Judson, S., & Kauffman, M. E. (1990). Physical geology. Prentice-Hall.",
+      "Miller, R. W., & Donahue, R. L. (1997). Soils in our environment. Prentice-Hall.",
+      "Skinner, B. J., & Porter, S. C. (1995). The dynamic Earth (3rd ed.). John Wiley & Sons."
+    ]
+  },
+  {
+    "id": "environment-science-214405",
+    "departmentId": "environment-science",
+    "yearId": "1",
+    "code": "214405",
+    "title": "Fundamental of Biotic Environment",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To introduce students to the structure, function, and hierarchical organization of biotic components in the natural environment.",
+      "To explain the origin, evolution, and ecological roles of living organisms within ecosystems and the biosphere.",
+      "To develop students' understanding of biological classification, taxonomy principles, nomenclature rules, and herbarium practices.",
+      "To analyze the ecological and economic significance of microorganisms, plants, and animals in sustaining environmental balance."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understand about biotic components of environment.",
+        "mappedPlos": ["PLO1", "PLO2", "PLO6", "PLO12"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the role and significance of biotic components in environment",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3", "PLO6", "PLO7", "PLO8", "PLO9", "PLO10", "PLO11", "PLO12"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate knowledge of biological classification systems, including the principles of taxonomy, nomenclature, and herbarium techniques.",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3", "PLO4", "PLO5", "PLO6", "PLO7", "PLO8", "PLO9", "PLO10", "PLO11", "PLO12"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze the ecological and economic roles of microorganisms, lower and higher plants, and animals in maintaining environmental balance.",
+        "mappedPlos": ["PLO1", "PLO2", "PLO4", "PLO6", "PLO7", "PLO9", "PLO10", "PLO11", "PLO12"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Concept of Biotic Environment: Biological structure and function of living organism in natural environment; Understanding of hierarchical biotic organization.",
+        "hours": null,
+        "teachingStrategies": [
+          "interactive lecture",
+          "diagram-based explanation",
+          "group discussion",
+          "brainstorming activity"
+        ],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Life: Characteristics, Origin of Life, Evolution of Life; Ecosystem people and Biosphere people.",
+        "hours": null,
+        "teachingStrategies": [
+          "Visual lecture",
+          "storytelling method (origin/evolution)",
+          "animation/video resources"
+        ],
+        "clos": ["CLO1", "CLO2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Classification of plants: Artificial, Natural and Phylogenetic systems of classification of plants; Outline of Whittaker's system of classification.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with classification charts",
+          "comparison table",
+          "visual taxonomy tree",
+          "group analysis"
+        ],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "4",
+        "topic": "Taxonomy, Systematic and Herbarium: Taxonomy and Systematic and their objectives, Principles of nomenclature, author citation, conserved name; Herbarium herbarium techniques, major herbaria of the world; Bangladesh National Herbarium; Species concept and Taxonomic categories.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on herbarium activity",
+          "specimen identification",
+          "field practice",
+          "taxonomy demonstration"
+        ],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "5",
+        "topic": "Bacteria and Virus: Archaebacteria and Eubacteria, Gram negative and Gram-positive bacteria, Growth of Bacteria, Mycoplasma, Bacteriophage and its multiplication, Economic and Ecological importance of bacteria and virus.",
+        "hours": null,
+        "teachingStrategies": [
+          "Microscopic image analysis",
+          "lab demo (video)",
+          "role-play on microbial interaction",
+          "case study"
+        ],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "6",
+        "topic": "Fungi, Algae and Plankton: General characteristics, classification, salient features of different classes, economic and ecological importance of fungi, algae and plankton.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab visuals or samples",
+          "real-life examples",
+          "group projects on ecological role",
+          "short quiz"
+        ],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "7",
+        "topic": "Ecological and economic significance of bryophytes and pteridophytes; ecological and economic significance of higher plants and animals.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia presentation",
+          "ecosystem role mapping",
+          "comparative discussion",
+          "field observation"
+        ],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "8",
+        "topic": "General characteristics and classification of animal phyla.",
+        "hours": null,
+        "teachingStrategies": [
+          "Flashcards",
+          "classification charts",
+          "short videos",
+          "model-based learning",
+          "taxonomic tree drawing"
+        ],
+        "clos": ["CLO3", "CLO4"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ashrafuzzaman, H. (1991). A text book of plant pathology. Bangladesh Agricultural Research Council.",
+      "Pandey, B. P. (1985). A text book of botany: Angiosperms. S. Chand & Company Ltd.",
+      "Pelczar, M. J., Chan, E. C. S., & Krieg, N. R. (1993). Microbiology: Concepts and applications. McGraw-Hill, Inc.",
+      "Storer, T. I., & Usinger, R. L. (1979). General zoology (3rd ed.). Oxford University Press."
+    ]
+  },
+  {
+    "id": "environment-science-214406",
+    "departmentId": "environment-science",
+    "yearId": "1",
+    "code": "214406",
+    "title": "Laboratory and Field Work on Environmental Sciences-I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "Develop fundamental laboratory skills for the collection, preservation, and microscopic examination of biological and environmental specimens.",
+      "Apply standard techniques for the identification, characterization, and classification of diverse plant, algal, fungal, bacterial, and aquatic animal groups.",
+      "Integrate field and laboratory practices for accurate documentation, specimen preparation, and long-term preservation in environmental and biodiversity studies.",
+      "To enable students to observe, identify, and analyze various environmental components and ecosystem interactions through structured field investigation.",
+      "To develop practical skills in field mapping, sampling, and community-based environmental assessment within diverse ecological settings."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1 (Section-I)",
+        "text": "Demonstrate proficiency in using microscopes, applying staining techniques, and preparing mounting media for biological specimen analysis.",
+        "mappedPlos": ["PLO4", "PLO5", "PLO7", "PLO8", "PLO12"]
+      },
+      {
+        "id": "CLO2 (Section-I)",
+        "text": "Identify and characterize fungi, algae, aquatic macrophytes, bryophytes, pteridophytes, plankton, bacteria, and selected fish species based on morphological and structural features.",
+        "mappedPlos": ["PLO1", "PLO2", "PLO4", "PLO6", "PLO7", "PLO8", "PLO12"]
+      },
+      {
+        "id": "CLO3 (Section-I)",
+        "text": "Apply proper preservation methods for plant and animal specimens, including herbarium sheet preparation and fauna preservation, in compliance with safety protocols.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO6", "PLO7", "PLO8", "PLO11", "PLO12"]
+      },
+      {
+        "id": "CLO4 (Section-I)",
+        "text": "Compile and present accurate laboratory and field records, integrating observations, drawings, and analytical notes into professional documentation.",
+        "mappedPlos": ["PLO1", "PLO2", "PLO4", "PLO5", "PLO6", "PLO7", "PLO8", "PLO9", "PLO10", "PLO11"]
+      },
+      {
+        "id": "CLO1 (Section-II)",
+        "text": "Demonstrate field-based observation and documentation skills by identifying and analyzing various ecosystems, including their biotic and abiotic components, environmental processes, and interspecies relationships.",
+        "mappedPlos": ["PLO1"]
+      },
+      {
+        "id": "CLO2 (Section-II)",
+        "text": "Apply environmental surveying techniques, including GPS navigation, distance measurement, map plotting, and systematic sampling of soil, water, and biological specimens with accurate labeling and in situ documentation.",
+        "mappedPlos": ["PLO1", "PLO2"]
+      },
+      {
+        "id": "CLO3 (Section-II)",
+        "text": "Evaluate ecosystem functionality and sustainability by interpreting ecological interactions, food chains, geomorphological features, and local resource use through direct observation and stakeholder engagement.",
+        "mappedPlos": ["PLO1", "PLO12"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Section-I: Module 1",
+        "topic": "Introduction to laboratory; Microscopic Technique; Preservatives, Stains and Mounting Media.",
+        "hours": null,
+        "teachingStrategies": ["Demonstration and hands-on"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "Section-I: Module 2",
+        "topic": "Identification and characterization of fungi, algae and aquatic macrophytes",
+        "hours": null,
+        "teachingStrategies": ["Field collection", "microscopy"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "Section-I: Module 3",
+        "topic": "Study of bryophytes and pteridophytes.",
+        "hours": null,
+        "teachingStrategies": ["Field study", "observation"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "Section-I: Module 4",
+        "topic": "Demarcation of phytoplankton and zooplankton.",
+        "hours": null,
+        "teachingStrategies": ["Sampling", "microscopic analysis"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "Section-I: Module 5",
+        "topic": "Study of bacterium: Staining technique.",
+        "hours": null,
+        "teachingStrategies": ["Staining", "microscopic observation"],
+        "clos": ["CLO1", "CLO2"]
+      },
+      {
+        "unit": "Section-I: Module 6",
+        "topic": "Preparation of herbarium sheet and preservation of fauna.",
+        "hours": null,
+        "teachingStrategies": ["Specimen preparation", "preservation"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "Section-I: Module 7",
+        "topic": "Identification and characterization of Chondicthis and Osteicthis.",
+        "hours": null,
+        "teachingStrategies": ["Morphological study", "identification"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "Section-I: Module 8",
+        "topic": "Preparation of field and laboratory note book",
+        "hours": null,
+        "teachingStrategies": ["Note-taking", "record keeping"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "Section-II: Module 1",
+        "topic": "General Observations: The field visit aims to explore various aspects of the environment and understand ecosystem interactions. Students will observe and identify different ecosystems, their characteristics, and both biotic and abiotic components. Key observations include geomorphology, physiographic conditions, geology, structure, climate, soil, water bodies, and biodiversity of the study area. Attention will be given to how ecosystems function, links between species and their habitats, food chains, ecosystem users, and sustainability.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field visit",
+          "observation checklist",
+          "ecosystem sketching",
+          "guided group discussion"
+        ],
+        "clos": ["CLO1", "CLO3"]
+      },
+      {
+        "unit": "Section-II: Module 2",
+        "topic": "Study area: To understand the natural phenomena of environment, the study area should be such an area where we can meet our all aspects as much as possible. In these considerations, it can be Sitakundo, Chittagong district; Teknaf, Cox's bazaar; Jaflong, Sylhet; Rangamati, Chittagong hilltracts etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "GPS training",
+          "map plotting",
+          "sampling demo",
+          "informal community interaction"
+        ],
+        "clos": ["CLO2", "CLO3"]
+      }
+    ],
+    "labDetails": {
+      "instructions": [],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": null
+      }
+    },
+    "books": []
+  },
+  {
+    "id": "environment-science-212807",
+    "departmentId": "environment-science",
+    "yearId": "1",
+    "code": "212807",
+    "title": "Chemistry-I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed for the student to impart and improve fundamental knowledge and aspects related to understand the fundamental physical, Organic and Inorganic chemistry topics.",
+      "To develop and extend student's knowledge on state of matter, structure of atom, radiochemistry, chemical bonding, Liquid and Solution, chemical equilibrium, pH, aliphatic and aromatic hydrocarbons."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain fundamental concepts of matter & atomic structure to describe the states of matter and their transitions, apply Avogadro's number, mole concept, and stoichiometry in chemical calculations and analyze atomic models and electronic configurations using quantum numbers and Aufbau principle.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO6", "PLO12"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Understand chemical bonding & molecular structure to classify types of chemical bonds, predict molecular geometry using VSEPR theory and hybridization and compare valence bond theory (VBT) and molecular orbital theory (MOT).",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO6", "PLO12"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze chemical reactions & equilibrium to differentiate between physical and chemical changes, balance redox reactions and determine oxidation states and apply Le Chatelier's principle to predict equilibrium shifts in reactions.",
+        "mappedPlos": ["PLO1", "PLO6", "PLO12"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply principles of physical chemistry to derive and apply gas laws, calculate colligative properties and interpret Raoult's & Henry's laws and determine pH, buffer capacity, and solubility product (Ksp) in acid-base systems.",
+        "mappedPlos": ["PLO1", "PLO4", "PLO5", "PLO6", "PLO12"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Classify & characterize hydrocarbons (aliphatic & aromatic) to name hydrocarbons using IUPAC nomenclature, compare reactivity of alkanes, alkenes, and alkynes and explain aromaticity, electrophilic substitution, and substituent effects in benzene derivatives.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO6", "PLO7", "PLO10", "PLO11", "PLO12"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "State of Matter in Chemistry: Nature and classification of matter. Classical states of solid, liquid, gas and Liquid crystals, state of aggregation of matter. Changes of state of matter. Intramolecular and intermolecular force and their role for the determination of state of matter. Modern state as plasma. Avogadro's number with application, Concept of mole: calculation and importance. Stoichiometry.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Structure of atom: Fundamental particles of atoms, Nucleus and discovery of nucleus, atomic model of Rutherford, Bohr atom model: postulates, limitations and success, Spectrum of atomic hydrogen, Dual nature of electron, Heisenberg uncertainty principle, Quantum numbers, atomic orbitals, Aufbau principle, Pauli exclusion principle, Hund's rule of maximum multiplicity, electronic configuration of atoms.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "3",
+        "topic": "Radiochemistry: Atomic number and mass number, atomic mass unit, atomic nucleus, Isotopes, Nuclear stability, natural and artificial radioactivity, half-life and average life of radioelements, radioactive decay, nuclear reactions.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "4",
+        "topic": "Periodic table: Periodic law, Periodic table, Periodic properties of the elements such as ionization energies, Electron affinity, Electro negativity, Atomic/ionic radius along a period and down a group, Diagonal relationship.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "5",
+        "topic": "Chemical bond: Definition and causes chemical bonds, octet rule and duplet rule, types of chemical bonds: ionic, covalent bond, polar and non-polar bond, Ionic character of covalent compound and covalent character of ionic compounds VSEPR theory, Valence bond theory, Hybridization, σ and π-bonding in compounds, Molecular orbital theory, coordination, metallic, hydrogen bonds.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "6",
+        "topic": "Chemical Reactions: Physical change and Chemical change, Methods of bringing about chemical reaction, Redox reactions, oxidizing and reducing agents, oxidation state and oxidation number, redox half reactions, rules for balancing redox reactions, acid base reactions.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "7",
+        "topic": "Chemical Equilibrium: Equilibrium in chemical reactions. Stoichiometry, law of mass action, concentration Verus time curves, equilibrium law and equilibrium constant: Kp, Kc, and Kx, effects of temperature, pressure and concentration changes of equilibrium, principle and applications of Le Chatelier and Braun, reaction quotient, extent of reaction, thermodynamic equilibrium constant.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "8",
+        "topic": "Gaseous State: Vapour and gas, measurable properties of gases, determination of gas pressure, the gas laws: derivation, molecular explanation and practical applications, effusion, diffusion, osmosis, ideal and real gases, ideal gas equation with applications, kinetic theory of gas, deviation from ideal behaviour, Van der Walls equation, critical constants. Dalton's law of partial pressure.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "9",
+        "topic": "Liquids and Solutions: Liquids and their characteristics, evaporation, measurement vapour pressure, dependence of vapour pressure ontemperature variation, boiling, distillation, Types of solution, solubility and solubility curve, units of concentration for solution, Raoult's law, ideal and non-ideal solutions. Henry's law. a brief treatment of colligative properties.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "10",
+        "topic": "pH and Buffer: Ostwald dilution law, solubility product with principle and applications, common ion effect, ionic product of water (Kw), pH with applications, buffer solution, buffer mechanism, Henderson-Hasselbach equation. Acid-base titrations, Acid-base indicators. Theories of acids and bases, conjugate acids and bases, neutralization reactions, acid-base strength, Salts: Classification and their applications, neutralization reactions.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "11",
+        "topic": "Aliphatic hydrocarbons: Organic compounds, homologous series, the causes of diversity of organic compounds, Hydrocarbons: classifications and IUPAC nomenclature. Formation of carbocations, carbanion, free radicals and their stabilities. Sources, properties, general methods of preparation of following hydrocarbons: Alkane, Alkene and Alkynes. Classification of organic compounds based on their functional groups.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "12",
+        "topic": "Aromatic hydrocarbons: Definition and classification, nucleus and side chain, Structure, preparation and uses of benzene. Aromaticity, Electrophilic aromatic substitution reactions with reference to nitration, halogenation, sulphonation and alkylation. Orientation of substituents in benzene ring, activating and deactivating group.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO5"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bahl, B. S., & Bahl, A. (2024). Text- Book of Organic Chemistry. S. Chand & Company Ltd Ram Nagar, New Delhi-11005S",
+      "English, J., H.G Cassidy & Baird, R. I. (1949). Principles of Organic Chemistry: An Introductory Text in Organic Chemistry. MeGraw Hill.",
+      "Finar, I. L. (1973). Organic Chemistry, Vol. 1. Pearson Education India.",
+      "Griffin, R. W. (2024). Modern Organic Chemistry. McGraw Hill.",
+      "Morrison, R.T. & Boyd, R. N. (1992). Organic Chemistry. Benjamin-Cummings Pub Co",
+      "Muny, J. Mc. (2010). Organic Chemistry. Thomson Broks-Coole.",
+      "Roberts, J. D., & Caserio, M. C. (1977). Basic Principles of Organic Chemistry. W. A. Benjamin, Inc., Menlo Park, СА.",
+      "Skoog, D. A., & West, M. D. (2022). Fundamentals of analytical chemistry. Publisher, Cengage Learning.",
+      "Solomons, T. W. G. (2008). Fundamental of Organic Chemistry. Wiley."
+    ]
+  },
+  {
+    "id": "environment-science-212808",
+    "departmentId": "environment-science",
+    "yearId": "1",
+    "code": "212808",
+    "title": "Chemistry-I Practical",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "To gain a fundamental knowledge on laboratory safety policy, some inorganic salts and radical analysis, preparation of solution with standerization, titration and precipitation."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Discuss about the general laboratory safety policy, rules and regulations and chemical management process.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO6", "PLO7", "PLO9", "PLO12"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the applications of apparatus and reagents in various experiments, different laboratory glassware and chemicals.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO6", "PLO7", "PLO11", "PLO12"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Prepare stander solution and pH- neutralization curves",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO6", "PLO12"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Qualitative analysis of mixtures of inorganic salts consisting of up to five different radicals",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO5", "PLO6", "PLO11", "PLO12"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Explain to determination of Fe2+, copper (II), nickel as Ni (HDMG) 2 complex 7 using difference methods.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO5", "PLO6", "PLO7", "PLO11", "PLO12"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Safety: Introduction of chemical, equipment's and safety in the laboratory.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "2",
+        "topic": "Preparation: Preparation of FeSO4 Mohr's salt and potash alum.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "3",
+        "topic": "Separation and identification: Separation and identification of four radicals from a mixture of anions and cations The cations are Pb2+, Cu2+, Cd2+, Al3+, Fe2+, Fe3+, Co2+, Ni2+, Zn2+, Ca2+, Ba2+, Na+, K+, and NH4+, the anions are NO3-, CO32-, S2-, SO42-, Cl-, Br- and I-.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "4",
+        "topic": "Standardization: Standardization of NaOH solution using standard oxalic acid solution.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "5",
+        "topic": "Determination: Determination of Fe2+ using standard permanganate solution.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "6",
+        "topic": "Iodometric method: Iodometric determination of copper (II) using standard Na2SO3 solution.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Experimental", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "7",
+        "topic": "Gravimetric Method: Gravimetric determination of nickel as Ni (HDMG)2 complex.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Experiment", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      },
+      {
+        "unit": "8",
+        "topic": "pH-Neutralization Curves: Determination of the pH-neutralization curves of a strong acid by a strong base.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Experiment", "Assignment"],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4", "CLO5"]
+      }
+    ],
+    "labDetails": {
+      "instructions": [],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": null
+      }
+    },
+    "books": [
+      "Alexeyev, V. (2024). Qualitative Analysis. Mir Publishers.",
+      "Braun, D. R. (2024). Introduction to Chemical Analysis. McGraw Hill International.",
+      "Christian, G. D. (2023). Analytical chemistry. John Wiley & Sons.",
+      "Vogel, A. I. (2017). A Text-Book of Macro and Semimicro Qualitative Inorganic Analysis. Longmans, Green and Co. Ltd.",
+      "Welcher, F. J., & Hahn, R. B. (2024). Semimicro Qualitative Analysis. D. Van Nostrand Co. Inc."
+    ]
+  },
+  {
+    "id": "environment-science-213207",
+    "departmentId": "environment-science",
+    "yearId": "1",
+    "code": "213207",
+    "title": "Introduction to Geography and Environment",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course provides the basic concept of geography and earth system science with the definition, meaning, nature and scope. The content of the course is also described the astronomical aspects of the earth. After completion of this course students will learn about the universe, galaxy, solar system and the earth along with the understanding of latitude, longitude and global timing.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Able to understand the introduction of geography and environment, and their relations giving emphasis on astronomical knowledge.",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Able to describe the creation of Universe, formation of galaxy, Solar System and differences between Earth and other planets in the Solar System",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3", "PLO4", "PLO5", "PLO6", "PLO7"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Able to explain earth's co-ordination system, global calendar system and its application in the real life.",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Able to analyze the Earth's movement (rotation and revolution) and its effects on time, day length, seasons, and illumination.",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Able to interpret time zone differences and calendar systems from different cultural and geographic perspectives.",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Able to evaluate the interrelationships between environment, society, and geography with emphasis on human-environment interaction.",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3", "PLO4", "PLO5", "PLO6", "PLO7"]
+      },
+      {
+        "id": "CLO7",
+        "text": "Able to collaborate in group activities and demonstrate critical thinking through map reading, timeline analysis, and concept mapping.",
+        "mappedPlos": ["PLO1", "PLO2", "PLO3", "PLO4", "PLO5", "PLO6", "PLO7", "PLO8", "PLO9", "PLO10", "PLO11", "PLO12"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Geography and Environment: Meaning, fundamental concepts, scope, nature and branches. The relationship between geography and astronomy",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "short video clips",
+          "concept mapping",
+          "group discussion",
+          "Q&A",
+          "think-pair-share"
+        ],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Universe: Big-Bang theory, creation of primary elements, formation of galaxy, and stars.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "group activity on cosmic timeline",
+          "guided Q&A"
+        ],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Solar System: Planets and Satellites, Sun, Earth and Moon.",
+        "hours": null,
+        "teachingStrategies": [
+          "PPT-based lecture",
+          "discussion",
+          "solar system model interpretation",
+          "visual quiz"
+        ],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "4",
+        "topic": "Earth System: Form and shape of the earth including oblate and spheroid curvature of the earth. Common centre of gravity. Polar axis and equatorial axis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Diagram demonstration",
+          "3D globe activity",
+          "interactive lecture",
+          "problem-solving"
+        ],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "5",
+        "topic": "Earth's Circumference and Area: Latitude and Longitude determination. Prime meridian. Length of latitudes and longitudes. Great circle. Rhumb line.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical mapping task",
+          "group exercise",
+          "case examples",
+          "peer feedback discussion"
+        ],
+        "clos": ["CLO3", "CLO7"]
+      },
+      {
+        "unit": "6",
+        "topic": "Rotation and Revolution: Illumination of the globe. Circle of illumination. Almanac and analema. Length of day and night, and altitude of the sun. Solstices and equinoxes. Twilight types, determination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with animation",
+          "diagram-based demonstration",
+          "almanac analysis",
+          "class discussion"
+        ],
+        "clos": ["CLO4", "CLO7"]
+      },
+      {
+        "unit": "7",
+        "topic": "Time: Longitude and time. Local and standard time, division of the earth according to standard time. Standard time of USA, India and Bangladesh. International Date Line. Calendar-Astronomical, Jewish, Mohammedan, Roman, Julian, Gregorian and World. Time Zone Calculation: Mathematics of Time Zone Calculation, International and Local Time Zones.",
+        "hours": null,
+        "teachingStrategies": [
+          "Timeline construction",
+          "comparative charting",
+          "calendar workshop",
+          "case-based learning"
+        ],
+        "clos": ["CLO5", "CLO7"]
+      },
+      {
+        "unit": "8",
+        "topic": "Environment: Meaning, structure, types and components of Environment; Geography and Environment; Environment and Society, Ecology, Sustainability.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture with PPT",
+          "case study analysis on human-environment interaction"
+        ],
+        "clos": ["CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Adhikari, S. (2011). Fundamentals of geographical thought. Chaitanya Publishing House, Allahabad, India.",
+      "Arny, T., & Schneider, S. E. (1994). Explorations: An introduction to astronomy. Mosby.",
+      "Berry, B. J. L. (1973). A paradigm for modern geography. In R. J. Chorley (ed.), Directions in geography. Methuen, London.",
+      "Broek, J. O. (1965). Geography: Its scope and spirit. Charles E. Merrill, Columbus, Ohio.",
+      "Branley, F. M. (1975). Astronomy. Thomas Y. Crowell & Co., New York.",
+      "Singh, S. (2001). Environmental geography. Prayag Pustak Bhawan, India.",
+      "Strahler, A. H., & Strahler, A. N. (2006). Introducing physical geography. Wiley."
+    ]
+  },
+  {
+    "id": "environment-science-213208",
+    "departmentId": "environment-science",
+    "yearId": "1",
+    "code": "213208",
+    "title": "Geography and Environment Practical-I",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course offers practical, map-based lab activities focused on fundamental and advanced cartographic techniques. Students will learn about various types of maps, their features, and applications, including map construction, transformation, scale use, enlargement, and reduction. The course emphasizes thematic mapping qualitative, quantitative, chorochromatic, and choreographic-as well as the interpretation of topographic, cadastral maps, and aerial photographs. Skills will be developed in drawing cross-profiles from contour lines, identifying physical features, applying interpolation techniques, generating isopleths from spot heights, using vertical exaggeration, and conducting inter-visibility analysis.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Able to define the fundamental concepts and basic principles of maps and map making techniques.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO9"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Able to acquire knowledge of basic cartographic techniques and tools, including map scales, and the construction, transformation, and reproduction of maps using topographic maps, cadastral maps, and aerial photographs",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO6", "PLO9", "PLO10", "PLO11"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Able to design/construct map scale for different type of thematic maps.",
+        "mappedPlos": ["PLO1", "PLO4"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Able to be skilled for map design, preparation, reproduction, reduction and enlargement of map.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO6", "PLO7", "PLO9"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Construction of map scale (simple, comparative, and diagonal).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with Demonstration",
+          "Guided Drawing Practice",
+          "Q/A Session",
+          "Class Discussion"
+        ],
+        "clos": ["CLO1", "CLO2", "CLO3"]
+      },
+      {
+        "unit": "2",
+        "topic": "Transformation of map scale and measurement of area",
+        "hours": null,
+        "teachingStrategies": [
+          "Group Work",
+          "Hands-on Exercise",
+          "Field Demonstration",
+          "Use of Graph Paper/Planimeter"
+        ],
+        "clos": ["CLO2", "CLO4"]
+      },
+      {
+        "unit": "3",
+        "topic": "Drawing of thematic maps. Qualitative, quantitative, chorochromatic, and choreographic maps.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field Visit",
+          "Practical Mapping Session",
+          "Role Play (map interpretation)",
+          "Simulation Tools (GIS-based if available)"
+        ],
+        "clos": ["CLO1", "CLO3"]
+      },
+      {
+        "unit": "4",
+        "topic": "Map design, preparation, reproduction, reduction and enlargement of map.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar (on Map Errors & Best Practices)",
+          "Hands-on Practice",
+          "Drawing Lab Sessions",
+          "Use of Photocopying & Scanning Tools"
+        ],
+        "clos": ["CLO3", "CLO4"]
+      },
+      {
+        "unit": "5",
+        "topic": "Getting familiar with topographic maps, cadastral maps, aerial photographs of both from Bangladesh and from other countries",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures with Visual Aids (maps/photographs)",
+          "Hands-on Lab Sessions",
+          "Class Discussions",
+          "Pair Work (Map Reading)"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": {
+      "instructions": [],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": null
+      }
+    },
+    "books": [
+      "Monkhouse, F. J., & Wilkinson, H. R. (1976). Maps and diagrams: Their compilation and construction. Methuen, London.",
+      "Raisz, E. (1948). General cartography. McGraw-Hill, New York.",
+      "Robinson, A. H. (1978). Elements of cartography. John Wiley & Sons, New York.",
+      "Singh, R. L. (1979). Elements of practical geography. Kalyani Publisher, New Delhi."
+    ]
+  },
+  {
+    "id": "environment-science-213607",
+    "departmentId": "environment-science",
+    "yearId": "1",
+    "code": "213607",
+    "title": "Fundamentals of Statistics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "To be able to understand the nature, characteristics, scope, application and abuse of statistics.",
+      "To make familiar with data, nature of data, how to process and condense the data, sources of data and graphical presentation of data, and to apply appropriate statistical tools and techniques to analyze the data.",
+      "To acquaint students with necessary skills for solving probability related problems using appropriate laws.",
+      "To provide knowledge on time series and statistical indices."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Understand the nature, characteristics, scope, application and abuse of statistics. Knowledge on sources of data and how to process, condense and presentation of data. Understand different characteristics of statistical data such as measures of location, dispersion, moments, skewness, kurtosis and their properties.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO12"]
+      },
+      {
+        "id": "CLO2",
+        "text": "Understand the relationship between variables such as simple correlation, rank correlation, correlation ratio, simple regression analysis. standard error of estimators of regression coefficients & their properties and fitting of regression lines.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO12"]
+      },
+      {
+        "id": "CLO3",
+        "text": "Comprehend different approaches of defining probability and useful laws of probability to solve problems. Also learn some commonly used probability distributions.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4"]
+      },
+      {
+        "id": "CLO4",
+        "text": "Gain knowledge about meaning and application of statistical indices.",
+        "mappedPlos": ["PLO1", "PLO3"]
+      },
+      {
+        "id": "CLO5",
+        "text": "Identify the pattern and trends and isolate the influencing factors of the time series data for future planning and control.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO4", "PLO12"]
+      },
+      {
+        "id": "CLO6",
+        "text": "Understand the concept of numerical methods, including interpolation and use of numerical methods in application to real problems.",
+        "mappedPlos": ["PLO1", "PLO3", "PLO12"]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Descriptive Statistics: Statistics-Its nature and some important uses, Qualitative and quantitative data, Classification, Tabulation and frequency distribution, Graphical representation of data, Measures of location, Measures of Dispersion, Skewness and Kurtosis, Mathematical relationship among different measures of location, dispersion, Skewness and kurtosis.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "2",
+        "topic": "Bivariate Data: Correlation coefficient, Correlation analysis, The purpose and uses of regression analysis, Simple regression and methods of least squares and estimation of parameters, Correlation ratio, Rank correlation, Partial and multiple correlation.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Assignment"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Elementary Probability: Meaning of Probability, Classical and empirical definitions of Probability, Axiomatic approach of defining probability, Event, Sample space and simple problems on probability, Addition rule, Conditional probability, Multiplication rule and Bayes theorems, The concept of a random variables, Probability function and probability density function, Joint probability function.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "4",
+        "topic": "Marginal and conditional distributions, Statistical independence, expected value and related theorems, Moment generating function, Common probability distributions, Binomial, Poisson and Normal.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "5",
+        "topic": "Index Number: Concept of an index number and problems in the construction of index number, Types of indices (Price, Quantity, Value and cost of living indices) and their uses, Tests for index numbers.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Workshop and Assignment"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "6",
+        "topic": "Time Series analysis: Elements of time-series analysis, Measurement of trend by moving average, By least square method, Trend curve, Determination of seasonal indices, Cyclical movements.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Assignment"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "7",
+        "topic": "Numerical Mathematics: Differences of a polynomial, Finite difference operator, Difference table, Newton's formula and starling's central difference formula, Inverse interpolation, Numerical integration.",
+        "hours": null,
+        "teachingStrategies": ["Lecture", "Group Discussion", "Workshop and Assignment"],
+        "clos": ["CLO6"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Gupta, S.C. & Kapoor, V.K. (1994). Fundamentals of Applied Statistics. Sultan Chand & Sons.",
+      "Hoel, P.G. (1971). Introduction to Statistics (4th ed.). Wiley and Sons",
+      "Islam, M.N. (2015). An introduction to Statistics and Probability (4th ed.) Mullick & Brothers.",
+      "Jalil, M. A., & Ferdous R. (1999). Basic statistics: Methods and Applications, Robi Publications.",
+      "Mostafa, M.G. (1989). Method of Statistics (4th ed.) Karim press and Publications.",
+      "Shil, R. N., & Debnuth, S.C. (2016). An introduction to the theory of Statistics. Star Publications.",
+      "Simpson, G., & Kapka, F. Basic Statistics. Oxford Ibh Publishing Co.",
+      "Weiss, N. A., & Weiss, C. A. (2012). Introductory statistics. Pearson Education."
+    ]
+  },
+  {
+    "id": "environment-science-213610",
+    "departmentId": "environment-science",
+    "yearId": "1",
+    "code": "213610",
+    "title": "Lab-I: Fundamentals of Statistics",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "Data condensation and tabulation. Formation of frequency distribution from both qualitative and quantitative data. Construction of bivariate table. Graphical representation of data. Measures of location and dispersion, Calculation of moments, Measures of skewness and kurtosis. Simple correlation coefficient and fitting of regression lines. Computation of rank correlation coefficient. Fitting of Binomial, Normal and Poisson's distributions, Finding trend values and seasonal variation from time series data by different methods, Calculation of Index numbers and test of index number, Use of Newton's forward and backward formula, Solution of numerical integration.",
+    "objectives": [],
+    "outcomes": [],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": {
+      "instructions": [],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": null
+      }
+    },
+    "books": []
+  },
+  {
+    "id": "environment-science-219901",
+    "departmentId": "environment-science",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity.",
+      "By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation.",
+      "The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities.",
+      "Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures"],
+        "clos": ["CLO1", "CLO2"]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "reading", "assignments"],
+        "clos": ["CLO1", "CLO2"]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All-India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions"],
+        "clos": ["CLO2", "CLO3"]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussion"],
+        "clos": ["CLO2", "CLO3"]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion; From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "thematic assignments"],
+        "clos": ["CLO2", "CLO3"]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions", "thematic assignments"],
+        "clos": ["CLO1", "CLO3", "CLO4"]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities; Cultural Heritage and Modern Transformations",
+        "hours": null,
+        "teachingStrategies": ["Interactive lectures", "group discussions"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "8",
+        "topic": "The Evolution of Bengali Culture: From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation; Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "thematic assignments"
+        ],
+        "clos": ["CLO1", "CLO2", "CLO3", "CLO4"]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy, Dhaka: University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. New York, NY: Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "environment-science-219903",
+    "departmentId": "environment-science",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work.",
+      "Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information, Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT, Career opportunities in ICT education, Information Processing Cycle.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Classification of Computers, The Vital Components of the Systems Unit. Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices, Communication devices. Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit. Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses of Application Software: Educational software, Games software, Graphics software. Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera. Proprietary and Open Source Software.",
+        "hours": null,
+        "teachingStrategies": ["Classroom lectures and Lab"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Orientation Text. Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border. Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border. Layout: Page setup, print.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook). Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (e.g., Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes. Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video, hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab", "Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDoS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software, Ethics in the digital world.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab and Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam-Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages. Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet, Transferring Information from the Internet to a Different Application. Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab and Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML. Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": ["Classroom Lectures", "Lab and Hands-on Practice"],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Practical Demos",
+          "Assignments",
+          "Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "environment-science-219904",
+    "departmentId": "environment-science",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO1"]
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO2"]
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic; Formatting the slides & using different tools; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO3"]
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO4"]
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "1. Use of email; 2. Access information from the internet, use a search engine; 3. Use of virtual drive for collaboration; 4. Google Meet",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO5"]
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": ["Lab and Hands-on Practice"],
+        "clos": ["CLO6"]
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": ["Lab, Hands-on", "Group Work", "Discussion"],
+        "clos": ["CLO7"]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

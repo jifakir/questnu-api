@@ -1,0 +1,2715 @@
+[
+  {
+    "id": "environment-science-8224451",
+    "departmentId": "environment-science",
+    "yearId": "2",
+    "code": "8224451",
+    "title": "Environmental Earth and Soil Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the fundamental principal of Environmental Earth Sciences with comparison hazardous Earth processes, environmental health, environmental effects on mining, and soil science. It examines natural hazards, geological factors affecting human health, environmental consequences of mining, and the physical, chemical, and biological properties of soil. The course also develops basic skills in soil observation, characterization, and sampling, with emphasis on environmental sustainability and agricultural applications.",
+    "objectives": [
+      "understand an introductory idea about the hazardous earth processes and the geological aspects of environmental health and as emerging field.",
+      "understand the environmental effects of mining.",
+      "provide a fundamental idea on physical, chemical and microbiological aspects of soil.",
+      "focus on the basic foundation of studying a complex dynamic system like soil."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "familiar with the fundamental principles of an emerging subject",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "understand the importance of the subject and extent understand and application the importance",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "get idea about the composition of soil and its relationship with plant growth, evaluate and recommend appropriate soil management for sustainable agricultural production.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "understand the geological aspects of environmental health.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "identify, characterize, and explain hazardous earth processes from local to global.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Identity and perform basic soil sampling using standard scientific methods.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Philosophy and Fundamental Principles of Environmental Earth Sciences: Cultural basis of environmental awareness; fundamental concepts of environmental geology; Earth materials and processes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "short videos",
+          "group discussion",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Hazardous Earth Processes: Natural hazards; disaster prediction and risk assessment; human responses to hazards; river flooding, earthquakes, mass wasting, volcanic activity, coastal and wind hazards their causes, types, impacts and prediction.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "videos",
+          "group discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Geological Aspects of Environmental Health: Health factors; geological controls on environmental health; trace elements and health; chronic diseases and geological environments; asbestos and radon hazards.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "videos",
+          "group discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Environmental Effects of Mining: Mining, ores, protore, metals and metalloids; acid mine drainage; pit lakes; pollution treatment; primary, secondary and tertiary impacts; pre-mining and post-mining contamination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "videos",
+          "group discussion",
+          "case-based learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Concepts of Soil: Soil as an ecosystem component; importance of soil; soil as a medium for plant growth and as a source and sink of pollutants; soil minerals; global distribution of soils.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "concept mapping",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Soil Formation, Profile, Texture and Color: Factors of soil formation; weathering of rocks and minerals; types and controls of weathering; master horizons; soil particles and classification; textural classes and their significance; soil color.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "concept mapping",
+          "field-based observation"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Soil Structure: Genesis and classification of soil structure; relationship of soil structure with air and water; particle density, bulk density and soil porosity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "concept mapping",
+          "field-based observation"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Soil Water and Soil Air: Physical classification of soil water; forces of water retention; soil-water constants; plant-available water; effects of excess water; infiltration, runoff and permeability; composition and importance of soil air.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "concept mapping",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Soil Biota: Plant roots, microflora, mesofauna and macrofauna; earthworms, nematodes, arthropods, protozoa, bacteria and viruses; ecological functions of soil biota.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "concept mapping",
+          "field-based observation"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Brady, N. C., & Weil, R. R. (2017). The nature and properties of soils (15th ed.). Pearson.",
+      "Hillel, D. (1980). Fundamentals of soil physics. Academic Press.",
+      "Keller, E. A. (2010). Environmental geology (9th ed.). Pearson.",
+      "Killham, K. (1994). Soil ecology. Cambridge University Press.",
+      "Sparks, B. W. (1986). Geomorphology (3rd ed.). Longman.",
+      "Tan, K. H. (2011). Principles of soil chemistry (4th ed.). CRC Press.",
+      "Thornbury, W. D. (1969). Principles of geomorphology (2nd ed.). John Wiley & Sons."
+    ]
+  },
+  {
+    "id": "environment-science-8224453",
+    "departmentId": "environment-science",
+    "yearId": "2",
+    "code": "8224453",
+    "title": "Environmental Chemistry",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the fundamental principles of environmental chemistry and their application to aquatic, atmospheric, and soil environments. It examines biogeochemical cycles, environmental pollutants, their behavior and impacts, and scientifically sound approaches to pollution control, environmental protection, and sustainable development.",
+    "objectives": [
+      "explain the fundamental concepts, principles, scope, and interdisciplinary nature of environmental chemistry and its relationship with other branches of chemical sciences.",
+      "develop an understanding of the chemical composition and processes occurring in the atmosphere, hydrosphere, lithosphere, and biosphere, with emphasis on environmental sustainability.",
+      "explain the chemical behavior, transport, transformation, and environmental impacts of pollutants in air, water, and soil.",
+      "develop knowledge of aquatic chemistry, atmospheric chemistry, soil chemistry, and biogeochemical cycles governing environmental quality.",
+      "develop analytical and problem-solving skills to evaluate environmental pollution and recommend appropriate pollution prevention and management strategies."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, principles, scope, and interdisciplinary nature of environmental chemistry.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the chemical processes governing aquatic, atmospheric, and soil environments using environmental chemistry principles.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate the characteristics, behavior, transport, and transformation of environmental pollutants in different environmental compartments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess the significance of biogeochemical cycles and their influence on environmental sustainability.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze environmental pollution problems and recommend scientifically sound pollution control and management strategies.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Environmental Chemistry: Definition, scope, importance of environmental chemistry; relationship with inorganic chemistry, organic chemistry, biochemistry, geochemistry, and biogeochemistry; role of environmental chemistry in sustainable development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "concept mapping",
+          "multimedia presentation",
+          "interactive discussion",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Aquatic Chemistry: Introduction to aquatic chemistry; properties of water; major inorganic and organic constituents; dissolved gases; DO, COD, BOD; acidity, alkalinity, electrical conductivity; chemical equilibrium in aquatic systems; redox reactions; water quality standards.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "numerical problem-solving",
+          "laboratory demonstration",
+          "case study",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Atmospheric Chemistry: Concepts of atmospheric chemistry; atmospheric composition; global, regional and local atmospheric processes; atmospheric carbon dioxide; oxygen and nitrogen chemistry; ambient and indoor air quality standards.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "climate data interpretation",
+          "animation",
+          "case study",
+          "collaborative learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Soil Chemistry: Chemical nature and properties of soil; soil nutrients; soil pH; cation exchange capacity (CEC); oxidation-reduction processes in soil; chemistry of waterlogged soils; chemical transformations during drying.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "laboratory demonstration",
+          "soil sample analysis",
+          "field observation",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Biogeochemical Cycles: Principles and types of biogeochemical cycles; nutrient cycling; carbon, nitrogen, phosphorus, and sulphur cycles; human interference and environmental consequences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "concept mapping",
+          "seminar presentation",
+          "collaborative learning",
+          "case-based discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Environmental Pollution: Concepts, types, and effects of environmental pollution; global and regional pollution issues; ozone; oxides of carbon, nitrogen and sulphur; heavy metals; radionuclides; particulate matter; aerosols; photochemical smog; methane and hydrocarbons; organic solvents; pesticides; PCBs; dioxins; pollution prevention and control strategies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study",
+          "pollution data analysis",
+          "seminar presentation",
+          "multimedia lecture",
+          "problem-based learning"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Baird, C. (2000). Environmental chemistry (2nd ed.). W. H. Freeman and Company.",
+      "Baird, C., & Cann, M. (2021). Environmental chemistry (6th ed.). W. H. Freeman.",
+      "Dara, S. S., & Mishra, D. D. (2006). A textbook of environmental chemistry and pollution control. S. Chand Publishing.",
+      "Harrison, R. M. (2015). Pollution: Causes, effects and control (6th ed.). Royal Society of Chemistry.",
+      "Manahan, S. E. (2010). Environmental chemistry (9th ed.). CRC Press.",
+      "McBride, M. B. (1994). Environmental chemistry of soils. Oxford University Press."
+    ]
+  },
+  {
+    "id": "environment-science-8224455",
+    "departmentId": "environment-science",
+    "yearId": "2",
+    "code": "8224455",
+    "title": "Environmental Biology",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an integrated understanding of cellular processes, genetics, genetic engineering, ecology, evolution, biodiversity, and organismal adaptation. It examines biological communities and ecosystems, ecological interactions, succession, biomes, behavioral ecology, plant animal relationships, and the adaptations of organisms to diverse environmental conditions.",
+    "objectives": [
+      "Apply their knowledge to grow new plant from vegetative parts of the older plant.",
+      "A thorough knowledge will be developed to the student on the basic of the primary behavioral categories relating to reproduction, sustenance, development and survival of biological species."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the structure and functions of cells, including cellular respiration, photosynthesis, DNA, RNA, protein synthesis, cell division, and heredity.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Understand ecosystems and genetic engineering technology.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO7",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze biodiversity: Evaluate the factors that maintain or threaten species richness and genetic variety and plant animal interrelationship.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply scientific methods: Use hypothesis testing, ecological data, and reasoning to study living systems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Interpret behavioral ecology concepts, including life-history strategies, parental care, social behavior, and evolutionary adaptations.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO8",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply biological and ecological principles to analyze environmental issues and propose scientifically sound approaches for biodiversity conservation and sustainable ecosystem management.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Structures and functions of life: mitochondria and the process of cell respiration; Chloroplast and the process of photosynthesis, Significance of photosynthesis; structures of DNA and RNA, protein synthesis; chromosomes and cell division; heredity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "short videos",
+          "group discussion",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Genetic engineering and recombinant DNA technology: tools and methods of recombinant DNA technology; enzymes involved in recombinant DNA technology; Improvement of useful microorganisms – mutations and selection of strains, protoplast fusion technology; uses of recombinant DNA technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "short videos",
+          "group discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Biological communities and ecosystems; characteristics of biological populations; Interactions between diverse populations - neutralism, commensalism, synergism, mutualism, competition, amensalism (antagonism), parasitism and predation; human population dynamics, study of populations; presentation of demographic data; community concept; structure of communities; global distribution of terrestrial communities; patterns of diversity and global diversity; concept of ecosystem, trophic levels and productivity; ecosystem stability.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "short videos",
+          "group discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Succession and biomes; vegetation changes; patterns of succession; human influence on succession; world's terrestrial biomes; wetland and freshwater biomes; coastal and marine biomes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "short videos",
+          "group discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Ecological genetics; sources of variation; patterns of variation, reproductive system - obligate cross-fertilization, facultative cross-fertilization, self-fertilization, seed apomixes; vegetative reproduction; genetic consequences of different reproductive systems.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "concept mapping",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Behavioral ecology and sociology; optimization theory; growth versus reproduction; parental care; r and k species; breeding systems in plants: alternative strategies; games theory; living in groups, their advantages and disadvantages; the unit of selection and social behavior; human socio-biology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "concept mapping",
+          "field-based observation"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Plant-animal interrelationships: pairwise co-evolution; diffuse co-evolution; angiosperm-pollinator relationships; introduced/exotic species.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "concept mapping",
+          "field-based observation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Adaptation of Organism: Adaptation of plant - Introduction and classification of plants on the basis of adaptation, Morphological, anatomical and physiological adaptive characteristics of hydrophytes, xerophytes and halophytes; Adaptation of animal - natural selection and behavior, visual adaptation to unfavorable environment.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "concept mapping",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Dubey, R. C. (1995). A textbook of biotechnology (2nd ed.). S. Chand & Company Ltd.",
+      "Atlas, R. M., & Bartha, R. (2000). Microbial ecology: Fundamentals and applications (4th ed.). Benjamin/Cummings.",
+      "Chapman, J. L., & Reiss, M. J. (1999). Ecology: Principles and applications (2nd ed.). Cambridge University Press.",
+      "McFarland, D. (1985). Animal behaviour: Psychobiology, ethology and evolution. ELBS."
+    ]
+  },
+  {
+    "id": "environment-science-8224457",
+    "departmentId": "environment-science",
+    "yearId": "2",
+    "code": "8224457",
+    "title": "Atmospheric Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the fundamental principles of atmospheric science, weather, and climate. It examines the structure and composition of the atmosphere, solar radiation and heat balance, atmospheric moisture, clouds and precipitation, air pressure and wind systems, atmospheric circulation, monsoons, storms, and climate classification. The course also introduces ENSO, La Niña, and the basic concepts of climate change, with emphasis on weather observation, forecasting, and remote-sensing applications.",
+    "objectives": [
+      "Introduce students to the fundamental concepts, structure, composition, and processes of the atmosphere.",
+      "Develop an understanding of the major elements and controls of weather and climate.",
+      "Explain atmospheric moisture, pressure, wind systems, circulation, clouds, precipitation, and major weather phenomena.",
+      "Develop students’ ability to interpret climatic regions, atmospheric observations, and basic meteorological and climate data.",
+      "Develop an understanding of climate variability, climate change, and the interactions between atmospheric processes and human environment systems."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, structure, composition, and major processes of the atmosphere.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Describe and interpret the major elements of weather, including temperature, humidity, pressure, wind, clouds, and precipitation.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze atmospheric circulation, monsoons, air masses, cyclones, anticyclones, thunderstorms, and other major weather phenomena.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Compare and interpret the major climatic regions and classifications of the world and explain their controlling factors.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply basic meteorological observations and climate data to interpret weather and atmospheric conditions.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze the causes and implications of climate variability and climate change in relation to human–environment systems and sustainable development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Atmospheric Science: definition, scope and sub-classifications, history of atmospheric science, nature, origin and composition of the atmosphere, vertical divisions of the atmosphere; meteorological equipment and weather forecasting: surface measurements, application of remote sensing, satellite observation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "short videos",
+          "group discussion",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Earth's Surface and Atmosphere: solar insolation of the earth and heat budget.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "short videos",
+          "group discussion",
+          "visual quiz"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Water Balance of the Atmosphere: humidity, physical changes of state of water, processes of cooling to produce condensation and sublimation, cloud formation and classification, fog formation and types, precipitation, causes, forms and types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "short videos",
+          "group discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Air Pressure and Winds: pressure, vertical distribution of pressure, pressure gradient and wind, factors affecting wind speed and direction; general atmospheric circulation, seasonal changes in general circulation, oceanic circulation, monsoon, local winds, mountain and valley breeze; stability and instability, air masses, source regions and classification, extratropical cyclones, anticyclones, thunderstorms.",
+        "hours": null,
+        "teachingStrategies": [
+          "3D globe activity",
+          "interactive lecture",
+          "visual quiz",
+          "group discussion",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Climate Controls and Climate: definition, production of climates, climatic classification of the world and world's climatic regions, role of oceans, El Niño–Southern Oscillation (ENSO) events, La Niña events, preliminary concepts of climate change.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "group discussion",
+          "case-study analysis on human–environment and climate",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, R. (2015). Meteorology and climate change (5th ed.). Sujoneshu Publications.",
+      "Barry, R. G., & Chorley, R. J. (2009). Atmosphere, weather and climate (1st ed.). Routledge.",
+      "Cole, F. W. (1980). Introduction to meteorology (3rd ed.). John Wiley & Sons.",
+      "Edward, B. (1997). Climate process and change. Cambridge University Press.",
+      "IPCC. (2023). Climate change 2023: Synthesis report. Intergovernmental Panel on Climate Change.",
+      "Trewartha, G. T., & Horn, L. H. (2017). An introduction to climate (5th ed.). Routledge."
+    ]
+  },
+  {
+    "id": "environment-science-8224460",
+    "departmentId": "environment-science",
+    "yearId": "2",
+    "code": "8224460",
+    "title": "Laboratory and Field Work on Environmental Sciences",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 6,
+    "orientation": "Practical",
+    "description": "This practical course develops laboratory and field-based skills in environmental chemistry, earth and soil sciences, and environmental biology. Students gain hands-on experience in environmental sampling, water and soil analysis, geological and biological specimen identification, ecological surveys, data interpretation, and scientific reporting.",
+    "objectives": [
+      "Develop practical skills in laboratory analysis of water, wastewater, soil, rocks, minerals, and biological specimens.",
+      "Develop field skills in environmental observation, sampling, measurement, specimen collection, and ecological investigation.",
+      "Enable students to apply appropriate laboratory and field techniques for analyzing and interpreting environmental conditions.",
+      "Develop competency in scientific data recording, analysis, documentation, and communication through laboratory notebooks, field reports, and practical presentations."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Perform basic laboratory procedures for the preparation, standardization, and quantitative analysis of environmental samples using appropriate techniques and instruments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Measure and interpret major physical and chemical parameters of water and wastewater and assess their environmental significance.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Collect, characterize, and analyze soil, rock, and mineral samples using appropriate field and laboratory methods.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Identify and characterize selected biological, geological, and environmental specimens using appropriate identification techniques.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO7",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply field-based methods to investigate environmental conditions, ecosystem composition, plant populations, and biological characteristics.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze, document, and communicate laboratory and field observations through scientific notebooks, data tables, calculations, practical reports, and field reports.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO7",
+          "PLO8",
+          "PLO9",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "C1",
+        "topic": "A. Environmental Chemistry: Preparation and standardization of acid and base solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory demonstration",
+          "instructor-guided practice",
+          "hands-on titration",
+          "safety briefing",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "C2",
+        "topic": "A. Environmental Chemistry: Determination of pH, EC, turbidity, TDS, TSS, total solids, total hardness, total alkalinity, total acidity, DO, BOD, and COD of water and wastewater.",
+        "hours": null,
+        "teachingStrategies": [
+          "Instrument demonstration",
+          "laboratory experimentation",
+          "sample preparation",
+          "group practice",
+          "data recording and interpretation"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "C3",
+        "topic": "A. Environmental Chemistry: Determination of Fe, Cu, Pb, Cr, Ni, Ca, and Al in water and wastewater.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory demonstration",
+          "instrumental analysis",
+          "guided experimentation",
+          "sample analysis",
+          "data interpretation"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "C4",
+        "topic": "A. Environmental Chemistry: Complexometric titration using EDTA with Murexide and Eriochrome Black T/Solochrome Black indicators.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "step-by-step laboratory practice",
+          "guided titration",
+          "peer learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "C5",
+        "topic": "A. Environmental Chemistry: Gravimetric determination of chloride, carbonate, sulphate, and phosphate.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory demonstration",
+          "hands-on experimentation",
+          "sample preparation",
+          "guided observation",
+          "discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "E1",
+        "topic": "B. Earth and Soil Sciences: Field visits to environmentally important areas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field-based learning",
+          "direct observation",
+          "instructor demonstration",
+          "group investigation",
+          "field discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "E2",
+        "topic": "B. Earth and Soil Sciences: Description and identification of minerals in outcrops.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field demonstration",
+          "specimen observation",
+          "comparative identification",
+          "guided discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "E3",
+        "topic": "B. Earth and Soil Sciences: Investigation of soil conditions in selected areas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field observation",
+          "soil-profile examination",
+          "field measurement",
+          "group investigation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "E4",
+        "topic": "B. Earth and Soil Sciences: Collection, labeling, preservation, and documentation of soil and rock samples.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field demonstration",
+          "hands-on sampling",
+          "sample-labeling practice",
+          "safety and preservation techniques"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "E5",
+        "topic": "B. Earth and Soil Sciences: Laboratory analysis and interpretation of collected soil and rock samples.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory demonstration",
+          "hands-on analysis",
+          "microscopy",
+          "guided interpretation",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "E6",
+        "topic": "B. Earth and Soil Sciences: Preparation and submission of field-tour report.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field documentation",
+          "scientific report-writing guidance",
+          "data organization",
+          "peer feedback"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "E7",
+        "topic": "B. Earth and Soil Sciences: Determination of soil texture by particle-size analysis using the hydrometer method.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory demonstration",
+          "hands-on experiment",
+          "calculation exercise",
+          "guided data interpretation"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "E8",
+        "topic": "B. Earth and Soil Sciences: Determination of soil bulk density and particle density.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "hands-on measurement",
+          "calculation practice",
+          "discussion of results"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "E9",
+        "topic": "B. Earth and Soil Sciences: Identification of common igneous, sedimentary, and metamorphic rocks in thin section.",
+        "hours": null,
+        "teachingStrategies": [
+          "Microscopic demonstration",
+          "guided slide observation",
+          "comparative identification",
+          "discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "B1",
+        "topic": "C. Environmental Biology: Field survey on Environmental Biology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field observation",
+          "ecological survey",
+          "group investigation",
+          "instructor guidance",
+          "field discussion"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "B2",
+        "topic": "C. Environmental Biology: Collection techniques for phytoplankton and zooplankton.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "hands-on sampling",
+          "specimen handling",
+          "preservation techniques",
+          "group practice"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "B3",
+        "topic": "C. Environmental Biology: Identification and characterization of phytoplankton and zooplankton.",
+        "hours": null,
+        "teachingStrategies": [
+          "Microscopic observation",
+          "taxonomic keys",
+          "specimen comparison",
+          "guided identification",
+          "individual practice"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "B4",
+        "topic": "C. Environmental Biology: Study of adaptive characteristics of hydrophytes, xerophytes, mesophytes, and halophytes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field observation",
+          "specimen examination",
+          "microscopy",
+          "comparative analysis",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "B5",
+        "topic": "C. Environmental Biology: Study of reproductive behavior of selected plant and animal species.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field observation",
+          "video-based learning",
+          "behavioral recording",
+          "case-based discussion"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "B6",
+        "topic": "C. Environmental Biology: Study of plant population using the quadrat method.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field demonstration",
+          "quadrat sampling",
+          "hands-on data collection",
+          "numerical analysis",
+          "group work"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "B7",
+        "topic": "C. Environmental Biology: Study of ecosystem composition in selected areas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field survey",
+          "ecosystem observation",
+          "species/community documentation",
+          "group investigation",
+          "discussion"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "B8",
+        "topic": "C. Environmental Biology: Determination of dissolved oxygen (DO).",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory demonstration",
+          "water-sample preparation",
+          "hands-on analysis",
+          "calculation and interpretation"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "B9",
+        "topic": "C. Environmental Biology: Preparation of permanent slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory demonstration",
+          "specimen preparation",
+          "microscopy",
+          "individual practice",
+          "instructor feedback"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "B10",
+        "topic": "C. Environmental Biology: Preparation and maintenance of field and laboratory notebooks.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration of scientific documentation",
+          "guided recording",
+          "data organization",
+          "instructor feedback"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Section A (Environmental Chemistry, 18 marks): Five questions shall be set from the five modules, of which candidates shall answer any three (3x6=18); each question carries 6 marks and will be segmented into (a/b/c) or (a/b) as applicable.",
+        "Section B (Earth and Soil Science, 24 marks): Five questions shall be set from the selected modules (E3, E4, E5, E7, E8 & E9) of which candidates shall answer any three (3x8=24); each question carries 8 marks and will be segmented into (a/b/c) or (a/b) as applicable.",
+        "From E5 & E9, questions may include definition, origin and occurrence, physical properties, mineral hardness and the Mohs hardness scale, classification, comparison, specimen identification and environmental applications of rocks and minerals, as applicable.",
+        "From E3, E4, E7 & E8, questions may include definition, classification, comparison, Marshal’s texture triangle, profile characteristics and their importance, significance, as applicable.",
+        "Section C (Environmental Biology, 18 marks): Five questions shall be set from the selected (B2, B3, B4, B5, B6, B7, B8 & B9) modules, of which candidates shall answer any three (3x6=18); each question carries 6 marks and will be segmented into (a/b/c) or (a/b) as applicable.",
+        "From B2, B3, B4, B5, B6, B7, B8 & B9, questions may include definition, characteristics, examples, collection techniques, procedure as applicable."
+      ],
+      "exam": {
+        "format": "Examination Duration: 6 (Six) Hours. Final Exam: 60 marks (Section A: Environmental Chemistry 18 marks; Section B: Earth and Soil Science 24 marks; Section C: Environmental Biology 18 marks). Lab Notebook: 10 marks. Lab Viva-voce: 10 marks. Presentation: 10 marks. Field Report: 10 marks (Day-long fieldwork). Total: 100 marks.",
+        "experimentMarks": 60,
+        "vivaMarks": 10,
+        "total": 100
+      }
+    },
+    "books": []
+  },
+  {
+    "id": "environment-science-8223255",
+    "departmentId": "environment-science",
+    "yearId": "2",
+    "code": "8223255",
+    "title": "Physical Geography and Environment: Bangladesh Perspective",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an integrated understanding of the geological, geomorphological, climatic, hydrological, and pedological characteristics of Bangladesh. It examines the geological evolution and landform development of the country, including the Ganges-Brahmaputra-Meghna delta, physiographic regions, riverine and coastal environments, estuaries, islands, beaches, dunes, tidal flats, and offshore features. Emphasis is placed on the interactions among geological processes, landforms, climate, hydrology, soils, and environmental change, with particular attention to the physical diversity and environmental characteristics of Bangladesh.",
+    "objectives": [
+      "Develop a comprehensive understanding of the geological origin, evolution, and physical development of Bangladesh.",
+      "Explain the relationships among geology, geomorphology, climate, hydrology, soil formation, and landscape development in Bangladesh.",
+      "Develop the ability to identify, describe, classify, and interpret the major physiographic, topographic, riverine, estuarine, coastal, and offshore features of Bangladesh.",
+      "Analyze the spatial variations of physical environments and the processes responsible for landscape development and environmental change across Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the geological origin, evolution, and development of the present physical structure of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the relationships between geological history, geomorphological processes, and the development of present-day landforms in Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Describe and interpret the major characteristics and spatial variations of climate, hydrology, and soil formation across Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Identify, classify, and interpret the major physiographic regions, sub-regions, topographic features, and environmental variations of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Explain and interpret the formation and characteristics of riverine, estuarine, coastal, and offshore landforms and associated depositional processes.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply geographical knowledge and map-based analysis to interpret the spatial distribution, diversity, and environmental characteristics of Bangladesh's physical landscapes.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO9",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "01",
+        "topic": "Introduction: Physical geography and environmental connections; scope, location and extent of Bangladesh; regional context and geographical significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "group discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "02",
+        "topic": "Geology: Regional geological setting; geological structure; geological succession; stratigraphy and structural features; tectonic evolution; earthquakes; composition and characteristics of sediments.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with visual presentation",
+          "group discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "03",
+        "topic": "Geomorphology: Overview of geomorphology; history and development of the delta; floodplains; uplifted blocks; hills; river changes; Ganges-Brahmaputra-Meghna Delta.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "short videos",
+          "group discussion",
+          "case-study analysis",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "04",
+        "topic": "Climate: Characteristics of climate; seasons; climatic parameters; climate variability and climate change.",
+        "hours": null,
+        "teachingStrategies": [
+          "3D globe activity",
+          "interactive lecture",
+          "visual quiz",
+          "group discussion",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "05",
+        "topic": "Hydrology: Rivers; flood and flooding processes; groundwater and groundwater resources.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "group discussion",
+          "short videos"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "06",
+        "topic": "Soils: Soil formation; diversity and complexity of soils; soil classification and mapping; soil description and characteristics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "soil map and chart discussion",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "07",
+        "topic": "Physiographic Regions and Sub-regions: Major physiographic regions and sub-regions; characteristics, distribution, relief, and environmental significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "map demonstration",
+          "group discussion",
+          "case-study analysis",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "08",
+        "topic": "Estuarine Environment: Occurrence and distribution; sources and nature of estuarine sediments; estuarine processes; hydrodynamic factors; sediment dispersal and depositional systems; depositional sequences in estuaries.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "visual quiz",
+          "group discussion",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "09",
+        "topic": "Inland Riverine Sandbars and Offshore Islands: Formation, distribution, morphology, sedimentation, and environmental characteristics of riverine sandbars and offshore islands.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with visual presentation",
+          "group discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Beaches, Dunes, Tidal Mudflats and Marshes: Formation, distribution, morphology, sediment characteristics, depositional processes, and environmental significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "group discussion",
+          "short videos",
+          "visual presentation"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Bengal Sea Fan and Swatch of No Ground: Geological and geomorphological characteristics; sedimentation; submarine landforms; environmental and geographical significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with visual presentation",
+          "group discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO5",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Brammer, H. (2012). The physical geography of Bangladesh. The University Press Limited.",
+      "Khan, F. H. (1991). Geology of Bangladesh. The University Press Limited.",
+      "Rasheed, K. B. S. (2016). Bangladesh: Resource and environmental profile (2nd ed.). A. H. Development Publishing House.",
+      "Van Schendel, W. (2020). A history of Bangladesh (2nd ed.). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "environment-science-8224456",
+    "departmentId": "environment-science",
+    "yearId": "2",
+    "code": "8224456",
+    "title": "Environment and Economics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the fundamental principles of environmental and natural resource economics and their application to environmental management and sustainable development. It examines the economic relationships between the environment, natural resources, markets, population, and economic activities. The course covers environmental valuation, externalities, cost benefit and cost-effectiveness analysis, pollution control, population dynamics, ecosystem services, carbon taxation, and the blue economy, with emphasis on applying economic approaches to contemporary environmental challenges and policy decisions.",
+    "objectives": [
+      "Develop an understanding of the fundamental concepts, principles, and scope of environmental and natural resource economics and their relationship with environmental management.",
+      "Apply basic economic theories, models, and analytical tools to environmental and natural resource problems, including externalities, pollution, resource allocation, and environmental quality.",
+      "Analyze population dynamics, population environment relationships, and their implications for natural resource use and sustainable development.",
+      "Evaluate environmental policies and management options using economic approaches such as environmental valuation, cost-benefit analysis, cost-effectiveness analysis, carbon taxation, and ecosystem-service valuation."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental concepts, principles, scope, and interdisciplinary relationships of environmental and natural resource economics.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the economic relationships among markets, natural resources, blue economies, environmental quality, pollution, and ecosystem services.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply basic economic concepts and analytical tools, including supply and demand, externalities, willingness to pay, efficiency, and pollution-control models, to environmental problems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze population dynamics, including fertility, mortality, migration, population growth theories, and population–environment relationships.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate environmental management alternatives using cost–benefit analysis, cost-effectiveness analysis, environmental valuation, and risk/damage assessment.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Interpret and recommend economically informed approaches to contemporary environmental challenges, including ecosystem-service management, carbon taxation, carbon footprints, and the blue economy.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO9",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "01",
+        "topic": "Environmental Economics: Definition, scope and goals; economic analysis; incentives in households, industry and transportation; environmental policy design; environment and economic growth; cost-effectiveness analysis; benefit-cost analysis; international environmental issues; economics and politics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "peer-feedback discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "02",
+        "topic": "The Economy and Environment: Natural resource economics; fundamental economic-environmental balance; environment as an economic and social asset; GDP and environmental indicators; emissions, ambient quality and damages; types of pollutants; short-run and long-run choices.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with visual presentation",
+          "group discussion",
+          "case-based learning"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "03",
+        "topic": "Analytical Tools: Benefits and costs; supply and demand; willingness to pay; aggregate demand; benefits, costs and technology; economic efficiency and markets; efficiency and equity; external costs and benefits; environmental quality; pollution-control models; pollution damages; abatement costs; efficient level of emissions; enforcement costs; equimarginal principle; long-run sustainability.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "diagram-based discussion",
+          "case-based learning",
+          "problem-solving exercises",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "04",
+        "topic": "Environmental Analysis: Analytical framework; impact analysis; cost-effectiveness analysis; damage assessment; benefit–cost analysis; risk analysis; environmental benefits and costs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "diagram-based discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "05",
+        "topic": "Population Dynamics: Fertility measures and determinants; economic model of family size; fertility trends in Bangladesh; mortality measures, determinants and consequences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "peer-feedback discussion",
+          "diagram-based discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "06",
+        "topic": "Theories of Population Growth: Malthusian and optimum population concepts; demographic transition theory; theories and models of migration; Harris–Todaro model; population and environment; population policies and programmes in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "peer-feedback discussion",
+          "case-based learning",
+          "model interpretation",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "07",
+        "topic": "Ecosystem Services: Types, characteristics, functions, economic importance, and valuation of ecosystem services.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "group discussion",
+          "short videos",
+          "visual presentation",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "08",
+        "topic": "Blue Economy, Carbon Tax and Carbon Footprint: Concept and components of the blue economy; economic opportunities and environmental sustainability; carbon tax; carbon footprint; economic instruments for climate and environmental management.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture (PPT)",
+          "group discussion",
+          "visual presentation",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Field, B. C. (1997). Environmental economics: An introduction (2nd ed.). McGraw-Hill.",
+      "Hauser, P. M., Duncan, O. D., & Dudley, D. (1972). The study of population: An inventory and appraisal. University of Chicago Press.",
+      "Wonnacott, P., & Wonnacott, R. (1986). Economics (3rd ed.). McGraw-Hill."
+    ]
+  },
+  {
+    "id": "environment-science-8224459",
+    "departmentId": "environment-science",
+    "yearId": "2",
+    "code": "8224459",
+    "title": "Environmental Biochemistry",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a fundamental understanding of biochemical principles and processes operating within environmental systems, with particular emphasis on soil, water, living organisms, and environmental pollutants. It covers cell structure and division, biomolecules, vitamins and minerals, metabolism, xenobiotic degradation, enzymatic processes, metal toxicity, cellular injury, and biotic and abiotic biochemical interactions. The course enables students to understand how biochemical processes influence environmental quality, organismal health, pollutant transformation, and ecosystem functioning.",
+    "objectives": [
+      "Develop a fundamental understanding of biochemical principles and their interactions within soil, water, organisms, and environmental systems.",
+      "Explain the structure and functions of cells, sub-cellular organelles, and cell division, and relate these processes to environmental and biological functions.",
+      "Develop knowledge of biomolecules, vitamins, minerals, and their biochemical roles in living organisms and environmental systems.",
+      "Explain biochemical metabolism, degradation of environmental contaminants, toxicity, and mechanisms of cellular and tissue damage.",
+      "Develop an understanding of biotic and abiotic biochemical reactions and their significance in environmental processes and environmental health."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the fundamental principles, historical development, scope, and applications of biochemistry in environmental science.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain cell structure, functions of sub-cellular organelles, cellular organization, and the processes of mitosis and meiosis, including their environmental and biological significance.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Describe the structures, classification, properties, functions, and biological significance of carbohydrates, lipids, amino acids, peptides, proteins, vitamins, and minerals in environmental and biological systems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain metabolic processes, xenobiotic metabolism, enzymatic degradation, cytochrome P450-mediated reactions, free-radical formation, lipid peroxidation, and biochemical mechanisms of cellular and tissue injury.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze biotic and abiotic biochemical interactions, metal–biomacromolecule interactions, metal toxicity, and biochemical processes influencing environmental quality and living systems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "History, Scope and Future of Biochemistry: Historical development, scope, future directions, and appreciation of biochemistry in environmental science.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "PPT presentation",
+          "group discussion",
+          "question-and-answer"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "The Cell and Its Evolution: Cell evolution, structure and functions of sub-cellular organelles, isolation and identification of organelles, and brief treatment of meiosis and mitosis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "PPT",
+          "short videos",
+          "group discussion",
+          "case-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Biomolecules: Carbohydrates: Biological functions, classification and nomenclature, optical properties, ring structure of common monosaccharides, proof of ring structure of glucose, mutarotation, general properties and colour tests of reducing sugars, derivatives of monosaccharides, and sugar acids. Disaccharides: Maltose, lactose, sucrose and other disaccharides, isolation from natural sources, structures and biological importance. Polysaccharides: Storage and structural polysaccharides; structures and functions of starch, glycogen, cellulose, and other biologically important polysaccharides. Lipids: Nomenclature, classification, general reactions of fats and fatty acids, sterols, structures and biological functions of different classes of lipids, and isolation of cholesterol and phospholipids from natural sources. Amino Acids and Peptides: Structural features, optical activity, classification, and physicochemical properties. Proteins: General introduction, classification based on biological functions, shape and structure, isolation and purification, primary structure, sequence determination of insulin, sequence homology, and denaturation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "PPT",
+          "molecular/structural representation",
+          "group discussion",
+          "concept mapping",
+          "problem-based learning",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Vitamins and Minerals: Occurrence, classification, physical and chemical properties, physiological functions, deficiency symptoms; metal toxicity; chemical forms; metal–biomacromolecule interactions; toxic burden from the environment; and role of metals in metabolism.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "PPT",
+          "case-based learning",
+          "group discussion",
+          "concept mapping",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Metabolism: Anabolism and catabolism; central metabolic pathways of proteins, lipids and carbohydrates; xenobiotic metabolism; enzymatic degradation by monooxygenases; role of cytochrome P450 and its multiple forms; cellular and tissue injury; altered membrane permeability; free-radical formation; lipid peroxidation; lysosomal degradation; and superoxide dismutase.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "PPT",
+          "concept mapping",
+          "pathway diagrams",
+          "case-based learning",
+          "problem-solving",
+          "Q&A"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Berg, J. M., Tymoczko, J. L., Gatto, G. J., Jr., & Stryer, L. (2019). Biochemistry (9th ed.). W. H. Freeman and Company.",
+      "Karp, G. (2013). Cell and molecular biology: Concepts and experiments (7th ed.). John Wiley & Sons.",
+      "Nelson, D. L., & Cox, M. M. (2021). Lehninger principles of biochemistry (8th ed.). W. H. Freeman and Company.",
+      "Voet, D., Voet, J. G., & Pratt, C. W. (2016). Fundamentals of biochemistry: Life at the molecular level (5th ed.). John Wiley & Sons."
+    ]
+  },
+  {
+    "id": "environment-science-8224464",
+    "departmentId": "environment-science",
+    "yearId": "2",
+    "code": "8224464",
+    "title": "Viva-voce (Environmental Science)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-Voce is a comprehensive oral examination designed to evaluate students' overall academic achievement, professional competence, critical thinking, and communication skills acquired during the B.Sc. (Honours) in Environmental Science program. Conducted at the end of the program after the completion of written and practical examinations, the course provides students with an opportunity to demonstrate their understanding of core environmental concepts, ecology, climate change, biodiversity, pollution control, and natural resource management. The examination also assesses students' ability to integrate interdisciplinary scientific knowledge, apply modern geospatial and analytical tools, solve real-world environmental problems, and communicate scientific findings effectively in academic and professional settings.",
+    "objectives": [
+      "Evaluate students' comprehensive scientific knowledge of environmental science principles, ecology, pollution, climate systems, and natural resource management.",
+      "Assess students' ability to apply interdisciplinary knowledge and modern tools (such as GIS and remote sensing) in addressing environmental monitoring, assessment, and problem-solving.",
+      "Develop effective oral communication, technical presentation, and scientific reporting skills for diverse audiences.",
+      "Evaluate students' critical thinking, data analysis, and evidence-based decision-making abilities regarding ecological conservation and sustainable development goals (SDGs).",
+      "Assess students' professional ethics, environmental responsibility, leadership qualities, and collaborative teamwork skills.",
+      "Prepare students for professional careers in environmental consulting, research institutions, government and non-government organizations, and advanced academic studies."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate comprehensive knowledge of core environmental concepts, including ecology, climate, biodiversity, pollution, and natural resource management.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Apply scientific principles and modern technological tools (e.g., GIS, remote sensing, analytical models) to evaluate and solve environmental challenges.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Design scientific investigations, collect and interpret environmental field/laboratory data, and formulate sustainable, evidence-based solutions.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Communicate scientific ideas, research outcomes, and environmental policies clearly and professionally through oral presentations and technical reports.",
+        "mappedPlos": [
+          "PLO8",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Exhibit strong ethical principles, environmental responsibility, leadership, and effective teamwork in managing multidisciplinary ecological projects.",
+        "mappedPlos": [
+          "PLO7",
+          "PLO8",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Demonstrate career readiness, adaptability, and a commitment to continuous professional development and lifelong learning in environmental fields.",
+        "mappedPlos": [
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "environment-science-8221171",
+    "departmentId": "environment-science",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "environment-science-8226601",
+    "departmentId": "environment-science",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "environment-science-8226602",
+    "departmentId": "environment-science",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

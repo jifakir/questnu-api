@@ -1,0 +1,2446 @@
+[
+  {
+    "id": "statistics-8223651",
+    "departmentId": "statistics",
+    "yearId": "2",
+    "code": "8223651",
+    "title": "Probability Distribution",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course offers a rigorous and comprehensive exploration of the fundamental probability distributions that form the bedrock of modern statistical theory and its applications. It is designed to provide students with a deep, mathematical understanding of both univariate and multivariate probability models, which are indispensable for data analysis, statistical modeling, and inference across a multitude of disciplines. The course begins with a detailed study of crucial discrete distributions, including the Geometric, Hypergeometric, and Multinomial distributions, focusing on their mathematical properties and real-world applications. It then transitions to an in-depth examination of continuous distributions, such as the Uniform, Exponential, Normal, Beta, Gamma, Cauchy, Weibull, Laplace, and Maxwell distributions. For each distribution, students will rigorously derive and interpret its probability mass/density functions, moment generating functions, moments (mean, variance), and characteristic properties. A significant and distinctive component of this course is the dedicated study of Bivariate Distributions. Students will delve into the Bivariate Binomial, Bivariate Poisson, Bivariate Normal, and Bivariate Beta distributions. This module enables students to understand and model the dependence between two random variables, derive marginal and conditional distributions, and calculate measures of association. By the end of this course, students will possess a formidable theoretical foundation, preparing them for advanced studies in statistical inference, multivariate analysis, and for practical applications in fields such as engineering, bioinformatics, finance, and the medical sciences.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Define and recall the properties, probability functions, and parameters of major discrete and continuous probability distributions.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Derive the mathematical properties (e.g., moment generating functions, moments) of various univariate and bivariate probability distributions.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Apply appropriate probability distributions to model and solve real-world problems involving uncertainty and random phenomena.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Analyze and evaluate the interrelationships among distributions (e.g., special cases, limiting forms, and transformations).",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Differentiate between univariate and bivariate distributions and interpret the concepts of joint, marginal, conditional distributions, and dependence (correlation).",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Construct bivariate distributions and derive their marginal and conditional distributions for analyzing relationships between variables.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Module 1",
+        "topic": "Introduction & Review of Discrete Distributions: Review: Basic probability concepts, random variables (discrete & continuous). Discrete Probability Distributions: Geometric Distribution: PMF, CDF, MGF, CGF, graphical representation, mean, variance, memoryless property, and applications. Hypergeometric Distribution: PMF, CDF, MGF, CGF, graphical representation, mean, variance, relationship with Binomial distribution, and applications. Multinomial Distribution: PMF, CDF, MGF, CGF, graphical representation, mean, variance, covariance, and applications.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Lecture: Rigorous derivation of PMF, MGF, and moments.",
+          "Problem Solving: Worked-out examples on applying each distribution.",
+          "Discussion: Real-world scenarios (e.g., quality control for Hypergeometric, waiting times for Geometric)."
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-3"
+        ]
+      },
+      {
+        "unit": "Module 2",
+        "topic": "Continuous Distributions I: Continuous Probability Distributions: Uniform Distribution: PDF, CDF, MGF, CGF, graphical representations, mean, variance, and properties with applications. Exponential Distribution: PDF, CDF, MGF, CGF, graphical representation, mean, variance, memoryless property, properties, relationship with the Poisson process, and applications. Normal Distribution: PDF, CDF, MGF, CGF, graphical representation, properties, mean, variance, standard normal distribution, and importance. Beta Distribution: PDF, CDF, MGF, CGF, mean, variance, properties, shape parameters (α, β), special cases (Uniform), and applications.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Lecture: Theoretical derivation of properties.",
+          "Visualization: Plotting PDFs for different parameter values to understand shape."
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Module 3",
+        "topic": "Continuous Distributions II: Continuous Probability Distributions (Contd.): Gamma Distribution: PDF, CDF, MGF, CGF, graphical representations, mean, variance, shape and scale parameters, properties, and its relationship with Exponential and Chi-square. Weibull Distribution: PDF, CDF, MGF, CGF, graphical representations, mean, variance, reliability function, properties, and applications in survival analysis and engineering. Cauchy Distribution: PDF, CDF, MGF, CGF, graphical representations, properties, mean undefined, applications. Laplace (Double Exponential) Distribution: PDF, CDF, MGF, CGF, graphical representations, mean, variance, and applications.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Lecture: Detailed mathematical derivations.",
+          "Comparative Analysis: Discuss the relationships.",
+          "Case Study: Application of Weibull in failure time data."
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Module 4",
+        "topic": "Maxwell & Advanced Univariate Distributions: Continuous Probability Distributions (Contd.): Maxwell Distribution: PDF, CDF, MGF, CGF, graphical representations, mean, variance, relationship with Normal (speed of molecules), and applications in physics. Limiting and Special Cases: Explore how one distribution arises from another (e.g., Binomial → Poisson, Gamma → Chi-square, t, F).",
+        "hours": 6,
+        "teachingStrategies": [
+          "Lecture: Explanation of the derivation and physical significance of the Maxwell distribution.",
+          "Problem Solving: Exercises on transformations of random variables.",
+          "Discussion: Importance of limiting distributions in statistical inference."
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Module 5",
+        "topic": "Introduction to Bivariate Distributions: Joint, marginal, and conditional probability distributions. Dependence and Independence: Covariance and Correlation (Pearson's ρ). Bivariate Discrete Distributions: Bivariate Binomial Distribution: Joint PMF, marginal and conditional distributions, mean, variance, and correlation. Bivariate Poisson Distribution: Joint PMF, marginal and conditional distributions, mean, variance, covariance, and applications.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Lecture: Concept of joint distribution and how it describes relationships between variables.",
+          "Derivation: Step-by-step derivation of marginal and conditional distributions from joint PMF.",
+          "Numerical Examples: Calculating covariance and correlation for bivariate discrete data."
+        ],
+        "clos": [
+          "CLO-5",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Module 6",
+        "topic": "Bivariate Normal & Beta Distributions: Bivariate Continuous Probability Distributions: Bivariate Normal Distribution: Joint PDF, marginal and conditional distributions (including formulas for conditional mean and variance), and applications. Bivariate Beta Distribution: Joint PDF, marginal and conditional distributions, covariance structure, and applications.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Lecture: In-depth explanation of the Bivariate Normal PDF and its parameters.",
+          "Visualization: Plotting the bivariate normal surface for different correlation values.",
+          "Problem Solving: Exercises on calculating conditional expectations and variances.",
+          "Discussion: Importance of the Bivariate Normal in regression and correlation analysis."
+        ],
+        "clos": [
+          "CLO-5",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Module 7",
+        "topic": "Review and Comprehensive Applications: Revision: Comprehensive review of all univariate and bivariate distributions. Comparative Analysis: Summary of properties, relationships, and applications of all distributions. Integrative Problem Solving: Complex problems that require selecting and applying the correct distribution and deriving its properties.",
+        "hours": 4,
+        "teachingStrategies": [
+          "Lecture/Workshop: Interactive review and problem-solving session.",
+          "Group Activity: Teams solve complex, multi-step problems and present their solutions.",
+          "Q&A Session: Addressing student queries and clarifying concepts."
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-3",
+          "CLO-4",
+          "CLO-5",
+          "CLO-6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Johnson, N. L., Kotz, S., & Balakrishnan, N. (1994). Continuous Univariate Distributions. Vol. 1 & Vol. 2 (2nd ed.). John Wiley & Sons.",
+      "Kotz, S., Balakrishnan, N., & Johnson, N. L. (2000). Continuous Multivariate Distributions (2nd ed.). John Wiley & Sons.",
+      "Mood, A.M., Graybill, F.A., & Boes, D.C. (1973). Introduction to the Theory of Statistics. International Student edition. McGraw-Hill.",
+      "Ross, S. M. (2019). Introduction to Probability Models (12th ed.). Academic Press. (Excellent for applications and includes a detailed chapter on bivariate distributions).",
+      "Ross, S. M. (2020). A First Course in Probability (10th ed.). Pearson Education Limited. Harlow, United Kingdom.",
+      "Roy, M.K. & Roy, D.C. (2014). Fundamentals of Probability & Probability Distributions. Romax Publications."
+    ]
+  },
+  {
+    "id": "statistics-8223653",
+    "departmentId": "statistics",
+    "yearId": "2",
+    "code": "8223653",
+    "title": "Sampling Technique",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive and practical introduction to the theory and application of sample surveys, a cornerstone methodology for efficient data collection in research, industry, and government. It begins by establishing the fundamental rationale for sampling, critically comparing complete enumeration (census) with sample surveys by analyzing their relative advantages, disadvantages, and contextual suitability. Students will learn the essential role of sampling theory in making reliable inferences about populations from samples. The course systematically guides students through the entire survey process, from defining the target population and constructing a robust sampling frame to selecting an appropriate sampling design. It covers both non-probability methods (like convenience and snowball sampling) and, more extensively, the core probability sampling techniques that form the basis of statistical inference. A significant portion is dedicated to the mathematical and practical exploration of Simple Random Sampling (SRS), Stratified Random Sampling, Systematic Sampling, and Cluster Sampling. For each method, students will learn how to draw samples, estimate population parameters (means, totals, proportions), and calculate the standard errors of these estimates. A key practical skill developed is the determination of the optimal sample size for a desired level of precision. Beyond the mechanics of selection and estimation, the course addresses critical methodological issues, including sampling and non-sampling errors, the design of effective questionnaires, and the practical steps involved in conducting a pilot survey. The course culminates in a comparative analysis of different sampling schemes, enabling students to evaluate and select the most efficient and cost-effective design for a given research problem. By the end, students will be well-prepared to design, implement, and analyze sample surveys for real-world problem-solving in academic, professional, and research settings.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Define and Explain the fundamental concepts, principles, and sequential steps involved in designing and executing a scientific sample survey.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Apply various probability (SRS, Stratified, Systematic, Cluster) and non-probability sampling techniques to select representative samples from a given population.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Calculate and interpret unbiased estimates of population parameters (means, totals, proportions) and their associated standard errors for different sampling designs.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Analyze the key factors influencing precision and accuracy, and determine the required sample size to achieve a specified level of precision under different sampling schemes.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Evaluate the relative efficiency of different sampling methods and select the most appropriate design for a given research problem, balancing cost and precision.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 6",
+          "PLO 7"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Design a comprehensive sampling plan, including questionnaire construction and data collection strategy, for a real-world research problem addressing societal needs.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 6",
+          "PLO 7",
+          "PLO 9",
+          "PLO 10",
+          "PLO 11",
+          "PLO 12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Module 1",
+        "topic": "Introduction and Basic Concepts: Introduction: Basic concept of a sample survey. Comparative Analysis: Relative advantages, disadvantages, and suitability of complete and sample enumeration. Uses of sample surveys. Role of sampling theory. Requirements of a good sample design. Principles of Sample Survey. Principal Steps in Sample Survey. Sampling and Non-sampling Error. Advantages of Sampling over Census.",
+        "hours": 6,
+        "teachingStrategies": [
+          "Lecture: Interactive lecture explaining core concepts and principles.",
+          "Discussion: Group discussion on the advantages and disadvantages of sampling vs. census with real-world examples.",
+          "Case Study: Analysis of a published survey to identify its design and objectives."
+        ],
+        "clos": [
+          "CLO-1"
+        ]
+      },
+      {
+        "unit": "Module 2",
+        "topic": "Preliminaries and Types of Sampling: Preliminaries: Units, Population, Sampling units, Sampling frame. Sampling Types: Random (probability) and Non-random (purposive) sampling. Specific Non-Probability Methods: Quota sampling, Judgement Sampling, Convenience sampling, Snowball sampling. Questionnaire Design: Questionnaire and Schedule. Preparation of questionnaire. Open and closed questionnaires.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Lecture: Detailed explanation of sampling methods and data collection techniques.",
+          "Workshop: Hands-on activity on designing a questionnaire for a specific research topic.",
+          "Practical: Differentiating between bias, precision, and accuracy using illustrative examples."
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Module 3",
+        "topic": "Simple Random Sampling (SRS): Definition, properties, advantages, and disadvantages of Simple Random Sampling. Drawing samples: With and without replacement (SRSWR & SRSWOR). Estimation: Estimates of population mean, total, and proportion. Precision: Standard errors of the estimates. Sample Size Determination: Determination of sample size for specified precision.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Lecture: Mathematical derivation of estimators and their standard errors.",
+          "Demonstration: Using random number tables/statistical software to draw an SRS.",
+          "Practice: Numerical problems in calculating estimates, standard errors, and sample size."
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Module 4",
+        "topic": "Stratified Random Sampling: Definition, properties, advantages, and disadvantages of Stratified Random Sampling. Reasons for stratification. Formation and number of strata. Stratified random sampling: Estimator of mean, total, and proportion. Standard error of the estimators. Allocation of samples to strata: Equal, Proportional, and Optimum (Neyman). Comparison with Simple Random Sampling.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Lecture: Theoretical framework and derivations.",
+          "Problem Solving: Worked-out examples on different allocation methods."
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-5",
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Module 5",
+        "topic": "Systematic Sampling: Definition, properties, advantages, and disadvantages of Systematic Sampling. Use and limitations of systematic sampling. Estimates, bias, standard error, and efficiency. Comparisons with Simple Random Sampling. Systematic sampling for populations with a linear trend. Methods for dealing with populations with a linear trend or periodic variation.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Lecture: Explanation of the method and its statistical properties.",
+          "Exercise: Selecting a systematic sample from a given population list.",
+          "Discussion: Situations where systematic sampling is preferred and its potential pitfalls."
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Module 6",
+        "topic": "Cluster Sampling: Definition, properties, advantages, and disadvantages of Cluster Sampling. Reasons for clustering, formation of clusters, and size of clusters. Simple cluster sampling with equal-sized clusters: Estimates and standard error. Comparison with Simple Random Sampling. Two-stage sampling: Introduction and concept.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Lecture: Explanation of the concept of clustering and its practical use in field surveys.",
+          "Demonstration: Using a practical example (e.g., households in a city) to show cluster sampling.",
+          "Discussion: Potential situations and pitfalls of cluster sampling."
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Module 7",
+        "topic": "Sample Survey and Comparative Analysis: Estimation using Auxiliary Variables: Ratio, Regression and their Differences, Method of Estimation and their Comparative Analysis. Review and comparison of all sampling methods.",
+        "hours": 6,
+        "teachingStrategies": [
+          "Lecture: Mathematical derivation of estimators and their standard errors.",
+          "Lecture/Workshop: Integrated review and hands-on practice of all sampling methods."
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4",
+          "CLO-5",
+          "CLO-6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Cochran, W. G. (1977). Sampling Techniques (3rd ed.). John Wiley & Sons.",
+      "Islam, M. N. (2005). An introduction to sampling methods. Dhaka: Mullick & Brothers.",
+      "Lohr, S. L. (2021). Sampling: Design and Analysis (3rd ed.). CRC Press.",
+      "Sarndal, C. E., Swensson, B., & Wretman, J. (2003). Model-Assisted Survey Sampling. Springer.",
+      "Scheaffer, R. L., Mendenhall, W., Ott, R. L., & Gerow, K. G. (2011). Elementary Survey Sampling (7th ed.).",
+      "Singh, D., & Chaudhary, F.S. (1986). Theory and Analysis of Sample Survey Designs, Wiley.",
+      "Thompson, S. K. (2012). Sampling (3rd ed.). John Wiley & Sons."
+    ]
+  },
+  {
+    "id": "statistics-8223655",
+    "departmentId": "statistics",
+    "yearId": "2",
+    "code": "8223655",
+    "title": "Mathematical Methods",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive foundation in essential mathematical tools required for advanced study and application in statistics. Part A: Numerical Mathematics covers finite differences, interpolation (both equal and unequal intervals), numerical differentiation, and numerical integration, along with the solution of algebraic and simultaneous equations. Part B: Advanced Calculus focuses on Beta and Gamma functions, Jacobian transformations, Lagrange multipliers, Fourier series, and an in-depth introduction to Laplace and Inverse Laplace transforms with their applications. The course emphasizes both the theoretical understanding and practical computational skills necessary for data analysis and statistical modeling.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Remember and understand the fundamental concepts of finite differences, factorial notation, difference equations, and various interpolation formulae.",
+        "mappedPlos": [
+          "PLO-1"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Apply Newton's forward/backward, Gauss's, Stirling's, Bessel's, and Lagrange's interpolation methods to solve practical problems involving missing data or function estimation.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-4",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Analyze and apply numerical differentiation and integration techniques (Newton-Cotes, quadrature formulae) to approximate derivatives and definite integrals for equal and unequal intervals.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-4",
+          "PLO-5",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Evaluate the convergence and accuracy of numerical methods (e.g., iteration, Newton-Raphson) for solving equations and systems, while identifying inherent errors.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-4",
+          "PLO-7"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Understand and apply Beta/Gamma functions, Jacobians, and Lagrange multipliers in statistical contexts such as transformations and optimization.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-5",
+          "PLO-7",
+          "PLO-12"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Analyze periodic functions using Fourier series (odd/even functions, Dirichlet conditions) and apply Laplace transforms (forward and inverse) using properties and the convolution theorem to solve differential and integral equations.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-3",
+          "PLO-5",
+          "PLO-7",
+          "PLO-12"
+        ]
+      },
+      {
+        "id": "CLO-7",
+        "text": "Create and interpret solutions to statistical/mathematical problems by synthesizing techniques from both numerical and calculus domains.",
+        "mappedPlos": [
+          "PLO-1",
+          "PLO-2",
+          "PLO-4",
+          "PLO-6",
+          "PLO-7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Module 1",
+        "topic": "Numerical Analysis I (Finite Differences): Differences of a polynomial, Finite difference operator (∆, ∇, E), Factorial notation, Difference equations. Newton's forward and backward interpolation formulae (equal intervals). Central difference formulae: Gauss's, Stirling's, and Bessel's.",
+        "hours": 12,
+        "teachingStrategies": [
+          "Lectures",
+          "Chalk & Talk",
+          "Derivation of formulae",
+          "Problem-solving sessions",
+          "Use of scientific calculators"
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2"
+        ]
+      },
+      {
+        "unit": "Module 2",
+        "topic": "Numerical Analysis II (Interpolation & Inverse): Lagrange's interpolation formulae (unequal intervals). Interpolation with unequal intervals of the argument. Inverse interpolation. Accuracy of interpolation formulae. Double interpolation (functions of two variables) using a single interpolation formula.",
+        "hours": 12,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group problem-solving",
+          "Comparative analysis of methods",
+          "Demonstration of error estimation"
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Module 3",
+        "topic": "Numerical Differentiation & Integration: Numerical differentiation: forward, backward, and central difference formulas. Numerical integration: General quadrature formula, Newton-Cotes formulae (Trapezoidal, Simpson's 1/3, 3/8 rules). Accuracy of quadrature formulae. Numerical integration for unequal intervals of arguments. Stirling's formula for factorial N.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Lectures",
+          "Derivation of error terms",
+          "Comparison of methods",
+          "Practical computational exercises"
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Module 4",
+        "topic": "Equation Solving & Calculus Introduction: Numerical solution of equations: Iteration, Newton-Raphson, Regula-Falsi, and Secant methods. Convergence and inherent errors. Simultaneous equations in several unknowns. Beta and Gamma functions: properties, relations, incomplete functions. Jacobian of transformation and its uses in statistics. Lagrange's multipliers and uses in statistics (optimization).",
+        "hours": 10,
+        "teachingStrategies": [
+          "Projector-based derivations",
+          "Step-by-step algorithm demonstration",
+          "Real-world application examples in statistics"
+        ],
+        "clos": [
+          "CLO-4",
+          "CLO-5",
+          "CLO-7"
+        ]
+      },
+      {
+        "unit": "Module 5",
+        "topic": "Fourier Series: Periodic functions, Dirichlet conditions, Odd and even functions. Fourier series expansion for functions over a range. Half-range series. Introduction to complex form.",
+        "hours": 6,
+        "teachingStrategies": [
+          "Lectures",
+          "Graphical representation of functions",
+          "Analysis of function symmetry"
+        ],
+        "clos": [
+          "CLO-6"
+        ]
+      },
+      {
+        "unit": "Module 6",
+        "topic": "Laplace Transforms & Applications: Definition of integral transformation, Laplace transform of elementary functions. Sufficient conditions for existence. Properties (linearity, shifting, scaling). Laplace transforms of special functions (step, impulse). Inverse Laplace transform: definition and properties. Convolution theorem. Application of Laplace transform to solve ODEs and integral equations.",
+        "hours": 6,
+        "teachingStrategies": [
+          "Lectures",
+          "Derivation of transforms",
+          "Use of transform tables",
+          "Application-focused problem solving"
+        ],
+        "clos": [
+          "CLO-6",
+          "CLO-7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Agarwal, D. (2014). Advanced Integral Calculus. 19th ed., Krishna Prakashan Media.",
+      "Gerald, C. F., & Wheatley, P. O. (2004). Applied Numerical Analysis (7th ed.). Pearson Education.",
+      "Sastry, S. S. (2012). Introductory Methods of Numerical Analysis (5th ed.). PHI Learning Private Limited.",
+      "Scarborough, J. B. (1966). Numerical Mathematical Analysis, 6th ed., Johns Hopkins Press, Baltimore.",
+      "Wrede, R., & Speigel, M. R. (2010). Schaum’s outlines of Advanced Calculus, 3rd ed. McGraw-Hill.",
+      "Zill, D. G., & Cullen, M. R. (2013). Advanced Engineering Mathematics (5th ed.). Jones & Bartlett Learning."
+    ]
+  },
+  {
+    "id": "statistics-8223656",
+    "departmentId": "statistics",
+    "yearId": "2",
+    "code": "8223656",
+    "title": "Lab-3: Numerical Analysis, Probability Distribution, and Sampling Technique",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 42,
+    "examDuration": 5,
+    "orientation": "Practical",
+    "description": "This laboratory course, \"Lab 2 – Probability Distributions, Numerical Analysis, and Sampling Techniques,\" is a hands-on, practical extension of theoretical statistical concepts. It is designed to equip students with the computational and analytical skills necessary to apply complex statistical methods to real-world data. The course is divided into three core modules. Part A focuses on the practical fitting of continuous probability distributions to empirical data and calculating areas under the normal curve. Part B introduces essential numerical analysis techniques for interpolation and equation solving, which are fundamental for data approximation and modeling. Part C provides a comprehensive overview of key sampling techniques, from simple random to cluster sampling, enabling students to design efficient surveys, estimate population parameters, and assess the precision and efficiency of different sampling designs. Through hands-on computations and problem-solving, this course bridges the gap between theory and application, preparing students for advanced research and professional practice.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO-1",
+        "text": "Remember the fundamental concepts and formulae for various probability distributions, interpolation, and sampling techniques.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO-2",
+        "text": "Understand and explain the principles behind numerical methods (e.g., Newton-Raphson) and the rationale for choosing different sampling schemes.",
+        "mappedPlos": [
+          "PLO 1"
+        ]
+      },
+      {
+        "id": "CLO-3",
+        "text": "Apply appropriate probability distributions, interpolation methods, and sampling formulas to solve given statistical and numerical problems.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2"
+        ]
+      },
+      {
+        "id": "CLO-4",
+        "text": "Analyze numerical data to fit distributions, evaluate the efficiency of sampling designs, and compare the accuracy of different numerical methods.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 4"
+        ]
+      },
+      {
+        "id": "CLO-5",
+        "text": "Evaluate the suitability of different sampling techniques, interpolation formulas, and numerical integration methods for specific datasets and research objectives.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3"
+        ]
+      },
+      {
+        "id": "CLO-6",
+        "text": "Create comprehensive reports based on the analysis of sampled data, including parameter estimation, precision analysis, and recommendations for optimal sample design.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 7",
+          "PLO 9",
+          "PLO 10",
+          "PLO 11",
+          "PLO 12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Module 1",
+        "topic": "Probability Distributions: Fitting of Normal, Poisson, and Exponential distributions to given datasets. Calculation of expected frequencies. Problems based on area under the normal curve (e.g., finding probabilities, percentiles). Problems based on ordinate for a specified area. Applications of the normal distribution in real-life scenarios (e.g., quality control, natural phenomena).",
+        "hours": 8,
+        "teachingStrategies": [
+          "Lecture: Brief review of theoretical concepts and formulae.",
+          "Demonstration: Step-by-step solution of fitting problems on the board.",
+          "Hands-on Practice: Students solve problems using given datasets and calculators."
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Module 2",
+        "topic": "Numerical Analysis – Interpolation: Newton's Forward and Backward Interpolation Formulae (for equal intervals). Lagrange's Formula (for unequal intervals). Newton's General Interpolation (Divided Differences). Selection of appropriate interpolation method based on data characteristics.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Lecture: Derivation and explanation of each formula.",
+          "Demonstration: Numerical examples for each method, highlighting their differences and applications.",
+          "Hands-on Practice: Students work on problem sets, choosing the correct method for given data."
+        ],
+        "clos": [
+          "CLO-1",
+          "CLO-2",
+          "CLO-3",
+          "CLO-4"
+        ]
+      },
+      {
+        "unit": "Module 3",
+        "topic": "Numerical Analysis – Integration & Equations: Numerical Integration: Trapezoidal Rule, Simpson's 1/3 Rule, Weddle's Rule, Euler's Rule (for approximating definite integrals). Solution of Numerical Equations: Bisection Method, Method of Iteration, Method of False Position (Regula-Falsi), Newton-Raphson Method, Muller's Method. Graphical method as a preliminary step. Comparison of convergence rates and accuracy of different methods.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Lecture: Explanation of algorithms for integration and root-finding.",
+          "Demonstration: Comparative analysis of methods on the same problem to illustrate efficiency.",
+          "Hands-on Practice: Students solve problems using manual iterative computations."
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Module 4",
+        "topic": "Sampling Techniques – Part 1: Drawing a random sample from a finite population using Random Number Tables. Simple Random Sampling (SRS): Estimation of population mean and standard error. Stratified Random Sampling: Estimation of mean, standard error, and allocation methods (Proportional and Neyman). Systematic Sampling: Estimation of mean and standard error.",
+        "hours": 9,
+        "teachingStrategies": [
+          "Lecture: Conceptual framework and derivation of estimators for each design.",
+          "Demonstration: Working through a detailed example for each sampling method using a common dataset.",
+          "Group Activity: Students work in groups to design sampling schemes for a hypothetical population, draw samples, and calculate estimates."
+        ],
+        "clos": [
+          "CLO-2",
+          "CLO-3",
+          "CLO-4",
+          "CLO-5"
+        ]
+      },
+      {
+        "unit": "Module 5",
+        "topic": "Sampling Techniques – Part 2: Cluster Sampling: Estimation of population mean and standard error (equal clusters). Estimation of Variance of Estimates for all sampling schemes. Determination of Precision of Estimates (Confidence Intervals). Relative Efficiency of different sampling schemes for a given population. Determination of optimum sample size and optimum cost.",
+        "hours": 9,
+        "teachingStrategies": [
+          "Lecture: Detailed derivation of variance estimators and efficiency calculations.",
+          "Case Study: Analysis of a real survey report to demonstrate the concepts of precision and efficiency.",
+          "Hands-on Practice: Problems involving the calculation of relative efficiency and optimal allocation."
+        ],
+        "clos": [
+          "CLO-3",
+          "CLO-4",
+          "CLO-5",
+          "CLO-6"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Continuous Assessment (Lab attendance): 5 Marks.",
+        "The question paper should contain 6 (six) practical problems covering Part A, Part B, and Part C equally. Students have to solve 3 problems, taking one from each Part.",
+        "Practical Notebook carries 5 marks in the Final Examination."
+      ],
+      "exam": {
+        "format": "Final Examination: 45 Marks — (i) Problem solving: 40 marks (6 practical problems covering Part A, Part B, and Part C equally; solve 3, taking one from each Part); (ii) Practical Notebook: 5 marks. Continuous Assessment (Lab attendance): 5 Marks. Exam Duration: 5 Hours.",
+        "experimentMarks": 40,
+        "vivaMarks": null,
+        "total": 50
+      }
+    },
+    "books": [
+      "Cochran, W. G. (1977). Sampling Techniques (3rd ed.). John Wiley & Sons.",
+      "Gerald, C. F., & Wheatley, P. O. (2004). Applied Numerical Analysis (7th ed.). Pearson.",
+      "Lohr, S. L. (2022). Sampling: Design and Analysis (3rd ed.). CRC Press.",
+      "Schaum's Outlines: Statistics, Numerical Analysis (for supplemental problems and practice).",
+      "Singh, D., & Chaudhary, F.S. (1986). Theory and Analysis of Sample Survey Designs, Wiley.",
+      "Snedecor, G. W., & Cochran, W. G. (1989). Statistical Methods (8th ed.). Iowa State University Press.",
+      "Walpole, R. E., Myers, R. H., Myers, S. L., & Ye, K. (2016). Probability & Statistics for Engineers & Scientists (9th ed.). Pearson."
+    ]
+  },
+  {
+    "id": "statistics-8223658",
+    "departmentId": "statistics",
+    "yearId": "2",
+    "code": "8223658",
+    "title": "Lab-4: Microsoft Excel and SPSS",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 42,
+    "examDuration": 5,
+    "orientation": "Practical",
+    "description": "This is a 2-credit, hands-on laboratory course designed to equip students with the practical skills necessary for data management, analysis, and presentation using two industry-standard software packages: Microsoft Excel and SPSS (Statistical Package for the Social Sciences). The course bridges the gap between theoretical statistical knowledge and its real-world application. Students will learn to enter, clean, and manipulate data; create frequency distributions and graphical representations; and compute essential descriptive statistics. The curriculum progresses from basic spreadsheet operations to advanced data handling in SPSS, including correlation and regression analysis. The course emphasizes problem-solving, accurate interpretation of results, and effective data communication, preparing students for careers in research, data management, and various professional fields.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Remember the fundamental concepts of data types, variable properties, and cell referencing in Excel and SPSS.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 5",
+          "PLO 12"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Understand and explain the purpose and application of various statistical tools, data cleaning techniques, and graphical methods.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 5",
+          "PLO 12"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply appropriate data transformation, sorting, filtering, and recoding techniques to prepare raw data for analysis using Excel and SPSS.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 7",
+          "PLO 8",
+          "PLO 11"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze data sets by computing and interpreting descriptive statistics (central tendency, dispersion, skewness, kurtosis) and bivariate relationships (correlation and simple regression).",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 6",
+          "PLO 7",
+          "PLO 10"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Create and interpret professional, publication-quality charts, tables, and graphs (e.g., Pie, Bar, Histogram, Boxplot, Ogive) for effective data presentation.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 3",
+          "PLO 4",
+          "PLO 5",
+          "PLO 7",
+          "PLO 10"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Evaluate statistical output to draw accurate, logical conclusions and make evidence-based recommendations for real-world problems in society and health.",
+        "mappedPlos": [
+          "PLO 1",
+          "PLO 2",
+          "PLO 3",
+          "PLO 4",
+          "PLO 6",
+          "PLO 7",
+          "PLO 8",
+          "PLO 9",
+          "PLO 10",
+          "PLO 11",
+          "PLO 12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Module 1",
+        "topic": "Introduction to EXCEL & SPSS: Excel: Interface overview, entering raw data, understanding data types (qualitative/quantitative, discrete/continuous), cell positions and references (absolute vs. relative). SPSS: Data Editor interface, creating variables, defining variable types (Numeric, String, Date), assigning variable properties (Labels, Values, Missing Data).",
+        "hours": 8,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Live software demonstration",
+          "Hands-on guided practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Module 2",
+        "topic": "Data Transformation & Management: Excel: Conditional formatting, sorting (single/multi-level), filtering (custom filters), Insert/Delete, Format Cells; Data Tools (Remove Duplicates, Wrapping, Merging, Alignments, Splitting, Hiding operations). SPSS: Selecting and sorting cases, splitting and merging files (add variables/add cases), computing new variables, and recoding existing variables (into same/different variables). Transpose data; insert variables/cases.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Flipped classroom (watch pre-recorded tutorials at home) followed by instructor-led problem-solving session",
+          "Group discussion on data cleaning scenarios"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Module 3",
+        "topic": "Data Presentation (Graphs): Excel & SPSS: Generating and customizing Pie Diagrams, Bar Diagrams, Line Diagrams, Histograms (with normal curve), Boxplots, and Ogives (Cumulative Frequency Curves). Interpreting these graphs for data storytelling.",
+        "hours": 8,
+        "teachingStrategies": [
+          "Demonstration followed by \"draw and compare\" lab exercises",
+          "Students will create identical graphs in both Excel and SPSS and contrast their features"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "Module 4",
+        "topic": "Descriptive Statistics: Frequency Tables: Transforming raw data to frequency tables (Discrete & Continuous), Cumulative Frequency Tables. Measures of Central Tendency: Mean (Arithmetic, Geometric, Harmonic), Median, Mode. Measures of Dispersion: Range, Mean Deviation, Quartile Deviation, Standard Deviation. Distribution Shape: Skewness and Kurtosis (interpretation).",
+        "hours": 8,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Students solve numerical problems manually and then verify/calculate using Excel's Analysis ToolPak and SPSS's \"Frequencies\" & \"Descriptives\" procedures"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Module 5",
+        "topic": "Bivariate Data Analysis: Correlation: Scatter plots for bivariate data, Karl Pearson's Coefficient of Correlation (interpretation, assumptions, limitations), Spearman's Rank Correlation (for non-normal data). Regression: Simple Linear Regression analysis (finding the equation, interpreting the slope, intercept, and R-squared). Hypothesis testing for the regression coefficient.",
+        "hours": 10,
+        "teachingStrategies": [
+          "Case-study approach",
+          "Students work in pairs on a research problem (e.g., relationship between study hours and exam scores), perform the analysis in SPSS and write a mini-report"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5",
+          "CLO 6"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Continuous Assessment (Lab attendance): 5 Marks.",
+        "There will be a hands-on problem-solving test in the computer lab. The question paper should contain 5 (five) practical problems, and students have to solve 3 (three) problems.",
+        "Students must write the problem-solving steps/procedures and obtained results in the answer script.",
+        "Practical Notebook carries 5 marks in the Final Examination."
+      ],
+      "exam": {
+        "format": "Final Examination: 45 Marks — (i) Problem solving: 40 marks (hands-on test in the computer lab; 5 practical problems, solve 3); (ii) Practical Notebook: 5 marks. Continuous Assessment (Lab attendance): 5 Marks. Exam Duration: 5 Hours.",
+        "experimentMarks": 40,
+        "vivaMarks": null,
+        "total": 50
+      }
+    },
+    "books": [
+      "De Veaux, R. D., Velleman, P. F., & Bock, D. E. (2021). Stats: Data and Models (5th ed.). Pearson.",
+      "Field, A. (2018). Discovering Statistics Using IBM SPSS Statistics (5th ed.). SAGE Publications.",
+      "George, D., & Mallery, P. (2020). IBM SPSS Statistics 27 Step by Step: A Simple Guide and Reference (17th ed.). Routledge.",
+      "Pollock, P. H., & Edwards, B. C. (2019). An SPSS Companion for Political Science (5th ed.). CQ Press.",
+      "Triola, M. F. (2018). Elementary Statistics Using Excel (7th ed.). Pearson.",
+      "Wegner, T. (2016). Applied Business Statistics: Methods and Excel-Based Applications (4th ed.). Juta & Company."
+    ]
+  },
+  {
+    "id": "statistics-8223662",
+    "departmentId": "statistics",
+    "yearId": "2",
+    "code": "8223662",
+    "title": "Viva-Voce (Statistics)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-Voce is a comprehensive oral examination designed to evaluate students' overall academic achievement, professional competence, critical thinking, and communication skills acquired during the B.Sc. (Honours) in Statistics program. Conducted at the end of the program after the completion of written and practical examinations, the course provides students with an opportunity to demonstrate their understanding of fundamental and advanced statistical theories, probability models, data analysis techniques, and modern statistical software applications. The examination also assesses students' ability to integrate statistical reasoning, solve real-world problems in diverse fields (such as public health, economics, and data science), and communicate analytical findings effectively in academic and professional settings.",
+    "objectives": [
+      "Evaluate students' core knowledge of statistical theory, probability distributions, inference, and applied data analysis techniques.",
+      "Assess students' ability to design research, collect data, and apply appropriate statistical methods to solve real-world problems.",
+      "Develop effective oral communication, technical presentation, and scientific reporting skills.",
+      "Evaluate students' critical thinking, problem-solving, and data interpretation abilities using modern statistical software and tools.",
+      "Assess students' professional ethics, teamwork, leadership qualities, and overall readiness for data-centric careers and higher studies.",
+      "Prepare students for professional employment in research institutions, government and non-government organizations, and advanced academic pursuits."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Demonstrate comprehensive foundational and advanced knowledge of statistical theories, probability models, and data analysis methods.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply statistical techniques and modern software tools to solve real-life problems in pure and applied statistics, public health, and social sectors.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Design scientific research studies, collect and process relevant data, and interpret analytical results with logical conclusions.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Communicate statistical ideas, findings, and complex reports clearly and confidently through oral presentations and professional writing.",
+        "mappedPlos": [
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Exhibit professional ethics, integrity, teamwork, and effective time/project management in handling collaborative statistical tasks.",
+        "mappedPlos": [
+          "PLO8",
+          "PLO9",
+          "PLO11"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Demonstrate career readiness, adaptability, and a commitment to lifelong learning in evolving data science and statistical landscapes.",
+        "mappedPlos": [
+          "PLO7",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "statistics-8223757",
+    "departmentId": "statistics",
+    "yearId": "2",
+    "code": "8223757",
+    "title": "Calculus II and Ordinary Differential Equations",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces the fundamental concepts of multivariable calculus and ordinary differential equations. It develops students' analytical and problem-solving skills through the study of vector-valued functions, functions of several variables, multiple integrals, and ordinary differential equations. The course emphasizes the application of calculus and differential equations to mathematical modelling and problems arising in science, engineering, and related disciplines.",
+    "objectives": [
+      "Develop a sound understanding of multivariable calculus and ordinary differential equations.",
+      "Develop analytical and problem-solving skills for vector functions, partial differentiation, multiple integration, and differential equations.",
+      "Enable students to apply calculus and differential equation techniques to mathematical models and problems in science, engineering, and related disciplines."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain and analyze vector-valued functions of a single variable, including limits, derivatives, integrals, and geometric properties such as tangent lines and arc length.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Determine the curvature and radius of curvature, and identify properties of space curves using Cartesian and parametric equations.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Compute limits, partial derivatives, and differentials of functions of several variables, and apply optimization techniques including Lagrange multipliers.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate double and triple integrals over different regions and coordinate systems to compute areas, volumes, and other applications.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Classify ordinary differential equations and interpret their solutions using direction fields and basic existence and uniqueness concepts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply appropriate methods to solve first-order differential equations, including separable, linear, exact, homogeneous, Bernoulli, Riccati, and Clairaut’s forms.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Solve higher-order linear differential equations, both homogeneous and non-homogeneous, using linear operators, reduction of order, and constant coefficient methods.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1–3 (3 weeks)",
+        "topic": "Vector-valued functions of a single variable: Limits. Derivatives and integrals. Tangent lines to graphs of such functions. Arc length from the vector viewpoint. Arc length parametrization.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Whiteboard Teaching",
+          "Worked Examples"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Weeks 4–6 (3 weeks)",
+        "topic": "Curvature of space curves: Definition. Curves of zero curvature. Curves of constant non-zero curvature. Cartesian equations and parametric equations. Radius of curvature. Centre of curvature.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Worked Examples",
+          "Tutorial"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 7–11 (5 weeks)",
+        "topic": "Functions of several variables: Limits and continuity. Partial derivatives. Differentiability, linearization, and differentials. The chain rule. Partial derivatives with constrained variables. Extreme values and saddle points of functions of several variables. Lagrange multipliers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Whiteboard Teaching",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 12–15 (4 weeks)",
+        "topic": "Multiple Integration: Double integrals and iterated integrals. Double integrals over nonrectangular regions. Double integrals in polar coordinates. Area by double integrals. Triple integrals and iterated integrals: Volume as a triple integral.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Worked Examples",
+          "Tutorial"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 16–18 (3 weeks)",
+        "topic": "Ordinary differential equations and their solutions: Classification of differential equations. Solutions. Implicit solutions. Singular solutions. Initial value problems. Boundary value problems. Basic existence and uniqueness theorems (statement and illustration only). Direction fields. Phase plane.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Whiteboard Teaching",
+          "Interactive Discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 19–23 (5 weeks)",
+        "topic": "Solution of first-order differential equations: Separable equations. Linear equations. Exact equations. Special integrating factors. Substitutions and transformations. Homogeneous equations. Bernoulli equation. Ricatti equation. First-order higher degree equation solvable for x, y, and p. Clairaut's equation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Worked Examples",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Weeks 24–28 (5 weeks)",
+        "topic": "Solution of higher-order linear equations: Linear differential operators. Basic theory of linear differential equations. Solution space of homogeneous linear equations. Fundamental solutions of homogeneous solutions. Reduction of orders, Homogeneous linear equations with constant coefficients. Non-homogeneous equation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Worked Examples",
+          "Problem Solving"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Anton, H. (1995). Calculus (5th ed.). Wiley.",
+      "Ayres, F., & Ayres, J. R. (1999). Theory and problems of differential equations (Schaum's Outline Series). McGraw-Hill.",
+      "Braun, M. (1983). An introduction to differential equations and their applications. Springer-Verlag.",
+      "Gill, D. (1986). Introduction to differential equations. McGraw-Hill.",
+      "Ross, S. L. (1984). Differential equations. John Wiley & Sons.",
+      "Zill, D. G. (2009). A first course in differential equations with applications. Brooks/Cole, Cengage Learning."
+    ]
+  },
+  {
+    "id": "statistics-8223758",
+    "departmentId": "statistics",
+    "yearId": "2",
+    "code": "8223758",
+    "title": "Math Lab (Mathematica)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 42,
+    "examDuration": 2,
+    "orientation": "Practical",
+    "description": "This course introduces students to the use of Mathematica, a powerful Computer Algebra System (CAS), for solving mathematical problems. Students will perform symbolic, numerical, and graphical computations. Emphasis is placed on applying these skills to topics from first-year mathematics courses.",
+    "objectives": [
+      "Familiarize students with Mathematica software.",
+      "Teach students how to use Mathematica for symbolic and numerical calculations, data analysis, visualization, and problem-solving in mathematics and scientific research.",
+      "Enhance students’ proficiency in utilizing Mathematica to improve their understanding and problem-solving abilities in various mathematical domains."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate fundamental skills in operating the Mathematica software interface and executing basic commands.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Apply Mathematica for symbolic and numerical computation, including operations with expressions, equations, and matrices.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply Mathematica to compute and verify derivatives, integrals, limits, and series solutions for problems drawn from Calculus and related mathematical courses.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Create 2D and 3D graphical representations of mathematical functions and data using Mathematica’s visualization tools.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO10",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Solve problems from first- and second-year allied math courses (e.g., Foundations of Mathematics, Calculus I, Calculus II, and Ordinary Differential Equations) using Mathematica's built-in functions and packages.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Utilize Mathematica to explore mathematical patterns, test conjectures, and support experimental mathematics.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Integrate Mathematica into scientific or mathematical reporting, presentations, and research-oriented tasks.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5",
+          "PLO10",
+          "PLO12"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Problem-solving using the Computer Algebra System (CAS) Mathematica: Running the package. Numerical computation. Algebraic computation. Mathematical functions. Derivatives and integrals. Limits and series. Lists and matrices. Graphics. Standard packages. Solving problems in Foundations of Mathematics, Calculus I, Calculus II, and Ordinary Differential Equations that students studied in the first and second years.",
+        "hours": null,
+        "teachingStrategies": [
+          "Class Lecture Lab-based: 21 (Each 2-hour lab class covers first- and second-year problems of allied Mathematics courses)",
+          "Class Test: 1",
+          "Lab Notebook: 1 (Instructors will assign at least 15 lab tasks)"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "21 lab-based classes; each 2-hour lab class covers first- and second-year problems of allied Mathematics courses.",
+        "Instructors will assign at least 15 lab tasks, to be recorded in the Lab Notebook.",
+        "Continuous Assessment (Class Test): 1 hour, 10 marks — internal assessment conducted during the academic year.",
+        "Continuous Assessment (Lab Performance & Notebook): 5 marks — based on laboratory performance and completion of at least 15 laboratory exercises.",
+        "Continuous Assessment (Class attendance): 5 marks — assessed according to the University's attendance policy."
+      ],
+      "exam": {
+        "format": "Final Exam: 2 hours, 30 marks — three questions have to be answered out of the five questions. Continuous Assessment: Class Test (10), Lab Performance & Notebook (5), Class attendance (5).",
+        "experimentMarks": 30,
+        "vivaMarks": null,
+        "total": 50
+      }
+    },
+    "books": [
+      "Don, E. (2009). Schaum’s outline of Mathematica and the Wolfram language (2nd ed.). McGraw-Hill Education.",
+      "Mangano, S. (2009). Mathematica cookbook: Building blocks for science, engineering, finance, music, and more. O’Reilly Media.",
+      "Wolfram Research, Inc. (2024). Mathematica (Student Edition) [Software]. Wolfram Research, Inc."
+    ]
+  },
+  {
+    "id": "statistics-8222261",
+    "departmentId": "statistics",
+    "yearId": "2",
+    "code": "8222261",
+    "title": "Money, Banking and Public Finance",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive introduction to the theories, institutions, and policies of money, banking, and public finance. It explores the nature and functions of money, monetary standards, and the quantity theory of money, alongside the structure and operations of commercial and central banking systems, with particular emphasis on Bangladesh. The course also delves into specialized banking institutions, public expenditure, public revenue, taxation, fiscal policy, and budget formulation. Students will develop the analytical skills necessary to understand monetary and fiscal policy frameworks and their applications in developing economies like Bangladesh.",
+    "objectives": [
+      "Understand the fundamental concepts of money, its functions, classification, and role in different economic systems.",
+      "Comprehend the Quantity Theory of Money and Keynesian approaches to analyze inflation, deflation, and money supply determinants.",
+      "Analyze the structure, functions, and credit creation process of commercial banks, with special reference to Bangladesh.",
+      "Evaluate the role of central banking, monetary policy instruments, and the Bangladesh Bank's objectives and limitations.",
+      "Assess the objectives and roles of specialized banking institutions in Bangladesh.",
+      "Explain the nature, scope, and principles of public finance, including public goods, market failure, and the principle of maximum social advantage.",
+      "Analyze public expenditure patterns, taxation principles, and the characteristics of a good tax system.",
+      "Evaluate fiscal policy components, instruments, objectives, and their role in developed and developing countries.",
+      "Analyze the budget formulation process and study the budgets of Bangladesh over the last five years.",
+      "Develop effective communication, teamwork, and research skills through presentations, reports, and group projects."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the meaning, functions, and classification of money, and describe various monetary standards and the role of money in different economic systems.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Apply the Quantity Theory of Money and Keynesian approaches to analyze inflation, deflation, and determinants of money supply.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO5",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze the functions and credit creation process of commercial banks, and evaluate the evolution and reforms of the banking sector in Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate the role and functions of central banking, monetary policy instruments, and the Bangladesh Bank's objectives and limitations.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Assess the objectives and roles of specialized banking institutions in Bangladesh, including BSB, BSRS, BKB, Islamic Banking, and Grameen Bank.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO5",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Explain the nature, scope, and principles of public finance, including public goods, market failure, and the principle of maximum social advantage.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Analyze the classification, canons, effects, and growth trends of public expenditure in Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Evaluate various sources of public revenue, taxation principles, tax burden division, and the characteristics of a good tax system.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Analyze fiscal policy components, instruments, and objectives, and assess the study of Bangladesh's budgets over the last five years.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO10",
+        "text": "Communicate statistical and economic ideas effectively through written reports, presentations, and team-based projects related to money, banking, and public finance.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO7",
+          "PLO9",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Module 1 (Weeks 1–2)",
+        "topic": "Money and Value of Money: Money: Meaning, Functions and Classification; Gresham's Law; Role of Money in Capitalist, Socialist and Mixed Economies; Monetary Standards: Metallic and Paper Systems of Note Issue.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Case Studies"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Module 2 (Weeks 3–4)",
+        "topic": "Quantity Theory of Money: Cash Transaction and Cash Balance Approaches; The Keynesian Approach; Concept of Inflation and Deflation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem-solving Sessions",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Module 3 (Weeks 5–6)",
+        "topic": "Supply of Money: Definitions; Determinants of Money Supply; High Powered Money and Money Multiplier; Currency System of Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Data Analysis",
+          "Case Study on Bangladesh"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Module 4 (Weeks 7–9)",
+        "topic": "Commercial Banking: Meaning and Types; Functions of Commercial Banks; The Process of Credit Creation: Purpose and Limitations; Liabilities and Assets of Banks; Evolution of Commercial Banking in Bangladesh; A Critical Appraisal of the Progress of Commercial Banking after Nationalization; Recent Reforms in Banking Sector in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Case Study",
+          "Video Documentary"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Module 5 (Weeks 10–12)",
+        "topic": "Central Banking: Functions of a Central Bank; Quantitative and Qualitative Methods of Credit Control: Bank Rate Policy, Open Market Operations, Variable Reserve Ratio and Selective Methods; Role and Functions of the Bangladesh Bank; Objectives and Limitations of Monetary Policy with Special Reference to Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Policy Analysis",
+          "Debate"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Module 6 (Weeks 13–14)",
+        "topic": "Specialized Banking: Objective, Importance; Role of Bangladesh Shilpa Bank (BSB), Bangladesh Shilpa Rin Shangstha (BSRS), Bangladesh Krishi Bank (BKB), Islamic Banking, Grameen Bank.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case Studies",
+          "Field Visit (if possible)",
+          "Guest Lecture"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Module 7 (Weeks 15–16)",
+        "topic": "Public Finance: Definition; Nature and Scope of Public Finance; Distinction between Private and Public Finance; Public Goods Vs. Private Goods; The Principle of Maximum Social Advantage; Market Failure; Role of Public Finance in Developing Countries.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Comparative Analysis"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Module 8 (Weeks 17–19)",
+        "topic": "Public Expenditure: Meaning, Classification and Principle of Public Expenditure; Canons and Effects of Public Expenditure; Trends in Public Expenditure and Causes of Growth of Public Expenditure in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Data Analysis",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "Module 9 (Weeks 20–22)",
+        "topic": "Public Revenue: Sources of Public Revenue; Taxation: Meaning, Canons and Classification of Taxes; Division of Tax Burden; The Benefit and Ability-To-Pay Approaches; Impact and Incidence of Taxes; Taxable Capacity; Effects of Taxation; Characteristics of A Good Tax System; Direct & Indirect Taxes; Value Added Tax.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Problem-solving",
+          "Case Study on VAT in Bangladesh"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "Module 10 (Weeks 23–25)",
+        "topic": "Fiscal Policy: Components, Instruments, Objectives; Role of Fiscal Policy in Developed and Developing Countries.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Policy Analysis",
+          "Debate"
+        ],
+        "clos": [
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "Module 11 (Weeks 26–28)",
+        "topic": "Budget: Concept of Budget; Distinction between Revenue and Capital Budget, Public Debt; Sectoral Allocation; Study of the Budgets of Bangladesh (Last Five Years).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Data Analysis",
+          "Group Project"
+        ],
+        "clos": [
+          "CLO9",
+          "CLO10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ali, M. M. (2020). Monetary Policy and Central Banking in Bangladesh. University Press Limited.",
+      "Bangladesh Bank. (2023). Annual Report 2022-2023. Bangladesh Bank.",
+      "Hyman, D. N. (2019). Public Finance: A Contemporary Application of Theory to Policy (12th ed.). Cengage Learning.",
+      "Ministry of Finance, Government of Bangladesh. (2024). Budget Speech 2024-2025. Government of Bangladesh.",
+      "Mishkin, F. S. (2022). The Economics of Money, Banking, and Financial Markets (13th ed.). Pearson.",
+      "Ritter, L. S., Silber, W. L., & Udell, G. F. (2020). Principles of Money, Banking, and Financial Markets (13th ed.). Pearson.",
+      "Rosen, H. S., & Gayer, T. (2018). Public Finance (10th ed.). McGraw-Hill Education.",
+      "Siddiqui, K. A. (2021). Money, Banking and Public Finance. Royal Publishers.",
+      "Stiglitz, J. E., & Rosengard, J. K. (2015). Economics of the Public Sector (4th ed.). W. W. Norton & Company.",
+      "World Bank. (2023). Bangladesh Development Update. World Bank Group."
+    ]
+  },
+  {
+    "id": "statistics-8222263",
+    "departmentId": "statistics",
+    "yearId": "2",
+    "code": "8222263",
+    "title": "Bangladesh Economy",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 28,
+    "examDuration": 2,
+    "orientation": "Theoretical",
+    "description": "This course introduces Political Science Honours students to the structure, performance, and policy management of the Bangladesh economy, with emphasis on how economic decisions are shaped by, and in turn shape, political and administrative processes. It begins with an overview of macroeconomic trends in growth, savings, and investment before moving into the fiscal, monetary, and external sectors that underpin national economic management. Particular attention is given to the agriculture and industrial sectors, the role of state-owned enterprises, and the ongoing shift toward private sector-led development. The course also examines employment, wages, and poverty trends alongside government efforts in human development and social protection, and closes with a look at infrastructure, environmental challenges, and Bangladesh's climate vulnerability. Rather than treating economics as a technical subject in isolation, the course consistently draws out its political dimensions: budget-making as a political act, regulatory reform as a contest of interests, and development planning as a reflection of governance priorities. By the end, students should be able to follow Bangladesh's economic policy debates with confidence and understand economic performance as part of the larger picture of governance.",
+    "objectives": [
+      "Build a working understanding of Bangladesh's macroeconomic structure, growth performance, and the institutional framework within which economic policy is formulated and implemented.",
+      "Examine the role and performance of the agriculture, industrial, and external sectors in Bangladesh's development, along with the government policies that shape them.",
+      "Analyze trends in employment, wages, prices, and poverty in Bangladesh, and evaluate the effectiveness of government programs addressing these areas.",
+      "Develop the ability to critically connect Bangladesh's economic performance with questions of governance, public policy, and political decision-making, so that economic issues can be read through a political science lens."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate a clear and working understanding of Bangladesh's macroeconomic performance, national income, savings, and investment trends, and the institutional structure guiding economic policy.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO6",
+          "PLO7",
+          "PLO12"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze the contribution, performance, and challenges of the agriculture, industrial, and external (trade) sectors to Bangladesh's overall economic development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate the fiscal and monetary management systems of Bangladesh, including public finance, taxation, budgetary practices, banking, and financial sector reforms.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Assess trends in employment, wages, prices, and poverty in Bangladesh, along with the design and effectiveness of related government programs.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO6",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Critically appraise the political economy dimensions of Bangladesh's development policy, linking economic outcomes with governance, planning, and public administration.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO6",
+          "PLO7",
+          "PLO8",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Chapter 1 (Weeks 1–4)",
+        "topic": "Overview of the Bangladesh Economy: growth performance, savings and investment trends, and the institutional and policy framework guiding macroeconomic management, including the medium-term macroeconomic framework and ongoing reform programs.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Discussion on recent Bangladesh Economic Review data"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Chapter 2 (Weeks 5–9)",
+        "topic": "National Income and Price Trends: sector-wise growth of GDP, savings and investment; consumer price index and inflation; wage trends, labor force, employment, overseas employment, and remittances.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Data reading exercises",
+          "Class discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 5 (Weeks 10–14)",
+        "topic": "The External Sector: world trade scenario, export and import policy, tariff structure, Bangladesh's position in the WTO and regional trade arrangements, balance of payments, exchange rate policy, and foreign exchange reserves.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Group discussion",
+          "Thematic assignments"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Chapter 6 (Weeks 15–19)",
+        "topic": "Agriculture, Industry and State-Owned Enterprises: management of food grain production and agricultural credit; growth and performance of the manufacturing sector and SMEs; the production, financial performance, and reform of state-owned enterprises.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Sector case studies",
+          "Group presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Chapter 7 (Weeks 20–23)",
+        "topic": "Power, Energy, Transport, Communication and Human Development: power generation and transmission, transport and communication infrastructure, and human development outlays covering education, health, women and children's affairs, and social welfare.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Documentary screening",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Chapter 8 (Weeks 24–26)",
+        "topic": "Poverty Alleviation, Private Sector Development and Environment: poverty trends and reduction strategies, employment generation programs, a private-investment-friendly environment, privatization and public-private partnership, and environmental and climate change challenges facing Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "Thematic assignments",
+          "Policy debate"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 27–28",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture and open discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bangladesh Bank. (n.d.). Annual report.",
+      "Islam, N. (2003). Making of a nation, Bangladesh: An economist's tale. University Press Limited.",
+      "Islam, S. M. M. (n.d.). Bangladesh economy. Bangladesh Publishers.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Mahmud, W. (Ed.). (n.d.). Bangladesh's development experience: Some selected issues. University Press Limited.",
+      "Ministry of Finance, Government of Bangladesh. (n.d.). Bangladesh economic review. Finance Division.",
+      "Sen, B., & Ali, Z. (Eds.). (n.d.). Bangladesh development studies. Bangladesh Institute of Development Studies (BIDS).",
+      "Sobhan, R. (2016). Untranquil recollections: Nation building in post-liberation Bangladesh. SAGE Publications.",
+      "অর্থ মন্ত্রণালয়, গণপ্রজাতন্ত্রী বাংলাদেশ সরকার। (২০২৫)। বাংলাদেশ অর্থনৈতিক সমীক্ষা। অর্থ বিভাগ।",
+      "ইসলাম, এস. এম. মুজাহিদুল। (প্রকা.কা.অ.)। বাংলাদেশ ইকোনমি। বাংলাদেশ পাবলিশার্স।",
+      "ইসলাম, ন. (২০০৩)। মেকিং অফ এ নেশন, বাংলাদেশ: অ্যান ইকোনমিস্টস টেল। ইউনিভার্সিটি প্রেস লিমিটেড।",
+      "ইসলাম, র. (২০১৫)। উন্নয়ন ভাবনায় কর্মসংস্থান ও শ্রমবাজার। ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "ইসলাম, র. (২০২৩)। উন্নয়নের অর্থনীতি। ইউনিভার্সিটি প্রেস লিমিটেড (ইউপিএল)।",
+      "উল্লাহ, ম. (২০০৩)। বাংলাদেশ অর্থনীতি। বাংলাদেশ পাবলিশার্স।",
+      "খান, আ. আ. (১৯৯৬)। ডিসকভারি অফ বাংলাদেশ। ইউনিভার্সিটি প্রেস লিমিটেড।",
+      "খান, আ. আ. (২০২০)। দারিদ্র্যের অর্থনীতি: অতীত, বর্তমান ও ভবিষ্যৎ। প্রথমা প্রকাশন।",
+      "বাংলাদেশ ব্যাংক। (প্রকা.কা.অ.)। অ্যানুয়াল রিপোর্ট।",
+      "বায়েস, আ., এবং হোসেন, ম. (২০১৩)। গল্পে গল্পে অর্থনীতি। এ এইচ ডেভেলপমেন্ট পাবলিশিং হাউস।",
+      "মাহমুদ, ও. (সম্পা.)। (প্রকা.কা.অ.)। বাংলাদেশস ডেভেলপমেন্ট এক্সপেরিয়েন্স: সাম সিলেক্টেড ইস্যুজ। ইউনিভার্সিটি প্রেস লিমিটেড।",
+      "মুহাম্মদ, আ. (২০১০)। অর্থশাস্ত্র পরিচয়। সংহতি প্রকাশন।",
+      "রহমান, র. ই. (২০১২)। বাংলাদেশের অর্থনীতি ও উন্নয়ন। সাহিত্য প্রকাশ।",
+      "সেন, বি., এবং আলী, জ. (সম্পা.)। (প্রকা.কা.অ.)। বাংলাদেশ ডেভেলপমেন্ট স্টাডিজ। বাংলাদেশ ইনস্টিটিউট অফ ডেভেলপমেন্ট স্টাডিজ (বিআইডিএস)।"
+    ]
+  },
+  {
+    "id": "statistics-8221171",
+    "departmentId": "statistics",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "statistics-8226601",
+    "departmentId": "statistics",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "statistics-8226602",
+    "departmentId": "statistics",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

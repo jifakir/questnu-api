@@ -1,0 +1,1725 @@
+[
+  {
+    "id": "finance-and-banking-219901",
+    "departmentId": "finance-and-banking",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh: Language, Culture and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity.",
+      "By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation.",
+      "The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities.",
+      "Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal; Bengal Under Muslim Rulers: Society, Culture, and Religion; Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society; Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757)and the Beginning of British Colonialism; Bengal Renaissance; Reforms in Hindu Society; New Forms in Bengali Literature and Culture; The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "reading",
+          "assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905); Hindu-Muslim Disagreements; Formation of the All India Muslim League (AIML); Muslim Shahitya Samaj; Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society; Growth of Religion-based Identity; Politics of Hindutva and the Two-Nation Theory; Spread of Communalism in Society; The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement; Political, Economic, and Cultural Aspects; Growth of Vernacular Nationalism; Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion; From Ancient Times to the Present; The Role of the Bengali Language in Shaping Identity; The Language Movement of 1952 and Its Long-term Impact on National Consciousness; The Influence of Religion on Bengali Identity; The Impact of Socio-political Movements on Identity Formation; The Liberation War of 1971; Contemporary Debates on Bengali Identity; The Role of Youth in Redefining Identity; The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 2",
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan; Six (6) Points Movement, Uprising of 1969; The 1970 General Elections; The Non-cooperation Movement and the Declaration of Independence; The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman; The Liberation War of 1971; Genocide and Resistance; The Role of the Mukti Bahini; Post-independence Challenges; Nation-building; Political Instability; Mass Uprisings and Democratic Movements; The Anti-autocracy Movement of the 1980s; The 1990s Movement for Democracy and Afterwards; The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh; Historical Presence; Cultural Practices; Land Rights and Cultural Assimilation; Contributions and Sacrifices; Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture; From Ancient Traditions to Modern Expressions; The Role of Literature, Music, and Art in Shaping Bengali Identity; Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons; The Impact of Globalization on Bengali Culture; The Revival of Traditional Arts; The Role of Youth in Cultural Innovation Urbanization; Environmental Changes; The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "documentary screening",
+          "thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2",
+          "CLO 3",
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy. The University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "finance-and-banking-219903",
+    "departmentId": "finance-and-banking",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work. Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information, Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education, Information Processing Cycle, Classification of Computers, The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices, Communication devices, Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit, Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software, Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures and Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation, Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Subscript, Superscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border, Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border, Layout: Page setup, print",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab, and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook), Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes, Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDoS Attack, Key Management, Digital Signature and Certifications, privacy, Data Security, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software, Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam- Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application, Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: OpenAI GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML, Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures",
+          "Practical Demos",
+          "Assignments",
+          "Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "finance-and-banking-219904",
+    "departmentId": "finance-and-banking",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "Assemble different hardware; Install different software; Operate the computer - Drive, folder and file management; Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: Prepare a grade sheet; Prepare a family expenditure; Prepare a business expenditure report; Prepare payroll management, with a report; Create graphs on the given data; Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic.; Formatting the slides & using different tools.; Apply animation and transition; Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "1. Use of email; 2. Access information from the internet, use a search engine.; 3. Use of virtual drive for collaboration; 4. Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Data Collection and Visualization (Excel); Simple Prediction (Excel); Pattern recognition (Teachable Machine); Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Free lancing: Marketplace exploration and portfolio creation; Proposal writing; Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab, Hands-on",
+          "Group Work",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO 7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving."
+      ],
+      "exam": {
+        "format": "The lab exam is individual. Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  },
+  {
+    "id": "finance-and-banking-212401",
+    "departmentId": "finance-and-banking",
+    "yearId": "1",
+    "code": "212401",
+    "title": "Principles of Finance (In English)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Principles of Finance is an introductory course for the undergraduate students of the BBA program, which is designed to give an elementary idea about basic concepts of finance. This course carries 4 credits and 60 hours of effective teaching in 30 weeks. The course grades will be assessed through participation, class presentations, quiz, assignments, in course examination and comprehensive examinations.",
+    "objectives": [
+      "This course is aimed at introducing students to finance as a discipline, and to expose to the functions/duties of a financial manager in the business organization.",
+      "People in all areas of responsibility and departments/units, such as: accounting, operations, marketing, human resources management, etc. need a basic understanding of the financial manager's functions.",
+      "The course emphasizes the understanding of finance theories and working knowledge of the financial environment in which firm operates in order to develop appropriate financial strategies. Hence, it covers the whole range of basic finance concepts, financial environment, short-term financing, intermediate-term financing, long-term financing and valuation, time value of money, risk and return, capital budgeting techniques, leverage and working capital management."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Define and understand key concept of finance, financial manager, goals of a firm and functions of finance, career opportunity of finance, agency relationship, agency conflict and resolving agency conflict.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Understand financial environment, forms of business organization, various taxes as well as concept of financial market, financial intermediaries and brokers;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain and identify the sources of financing for a firm and usage of funds such as: short-term sources of financing;",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Understand and select the intermediate-term sources of financing for a firm and usage of funds;",
+        "mappedPlos": [
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Know and use the long-term sources of financing and application of valuation models in case of common stock, preferred stock and bonds, and explain yield-to-maturity (YTM) on bonds;",
+        "mappedPlos": [
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Explain the time value of money, compute the future value, present value and the rate of return on an investment for projects that involve single or multiple cash flow(s) with the help of compounding and discounting techniques;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO7",
+        "text": "Understand the concepts of risk and returns and measures risk by applying various techniques to find out the risk and return trade-off for making a good investment decision;",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO8",
+        "text": "Discuss capital and capital budgeting techniques simultaneously application of capital budgeting techniques to take financial decision about investment alternatives;",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Clear concept of leverage, breakeven point and application types of leverage;",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO10",
+        "text": "Explain the concept of working capital, operating cycle, cash conversion cycle, calculating the cash conversion cycle and inventory management, application of common techniques for managing inventory, accounts receivable management, credit selection and standards, credit terms, and credit monitoring.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Finance: Concept of finance, Definition of finance, Financial manager, Definition of financial manager, Goals of a firm, Functions of finance, Agency issue, Agency problem, Agency cost and Role of finance in a firm.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Financial Environment: Sole proprietorship, Partnership, Corporation, Income tax, corporate tax, capital gain tax, Sales tax, VAT, Import duties, concept of Financial market, purpose of financial market, Types of financial market, Financial intermediaries and Brokers.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Short-Term Financing: Characteristics and sources, spontaneous sources, unsecured and secured short term loan, Assignment and factoring of accounts receivables and inventory financing.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Intermediate-Term Financing: Characteristics and sources, different methods, repayment method and effective interest calculation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Long-Term Financing and Valuation: Concept of common stock and Preferred stock, Characteristics of common stock and Preferred stock, Meaning of bond, Characteristics of bond, Classification of bonds, Bond indenture, Call provision, Sinking fund, Valuation of common stock, Valuation of preferred stock, Yield to maturity, Basic bond valuation model and Equation (numerical) solution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Time value of Money: Concept of time value of money, Time line, Annuity, Types of annuity, Cash flow, Types of cash flow, Present value, Future value, Perpetual annuity, Rule of 72 and Rule of 69, Simple interest rate, Compounding interest rate, Amortization, and some mathematical application on Time value of money.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Risk and Return: Meaning of Risk, Rate of return and Expected value, Risk premium, Types of risk, Total risk, Corporate risk, Systematic risk and Unsystematic risk, Measuring risk: Probability distribution, Standard Deviation (S.D) and Coefficient of Variation (C.V) and some mathematical application on S.D and C.V.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Capital Budgeting Techniques: Meaning of Capital, capital budgeting, capital budget, Motives for Capital Expenditure, Types of Investment decision, Steps in capital budgeting, Techniques of capital budgeting: Payback Period Method, Average Rate of Return, NPV, IRR, Profitability Index Method and Capital Rationing, and Comparing NPV and IRR.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Leverage: Meaning of leverage, Types of leverage: Operating leverage, Financial leverage, Combined or Total leverage, Breakeven point, Degree of operating leverage (DOL), Degree of financial leverage (DFL), Degree of combined or Total leverage (DCL or DTL) and some mathematical application of leverage.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Working Capital Management: Working capital management, Net working capital, Trade-off between profitability and risk, Operating cycle, Cash conversion cycle: Calculating the cash conversion cycle, Funding requirements of the cash conversion cycle, Strategies for managing the cash conversion cycle, Inventory management: Differing viewpoints about inventory level, Common techniques for managing inventory, Accounts receivable management: Credit selection and standards, Credit terms, Credit monitoring, Management of receipts and disbursement: Float, Speeding up collections and Slowing down payments.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Brigham, E.F., & Ehrhardt, M.C. (2020). Financial management: Theory and practice (16th ed.). Boston, MA: Cengage Learning.",
+      "Gitman, L.J., & Zutter, C.J. (2019). Principles of managerial finance (14th ed.). Boston, MA: Pearson Education.",
+      "Schall, L.D., & Haley, C.W. (1980). Introduction to financial management (2nd ed.). New York, NY: McGraw-Hill."
+    ]
+  },
+  {
+    "id": "finance-and-banking-212403",
+    "departmentId": "finance-and-banking",
+    "yearId": "1",
+    "code": "212403",
+    "title": "Introduction to Business",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Introduction to business is an introductory course for the undergraduate students of the BBA program, which is designed to give an elementary idea about business. This course carries 4 credits and 60 hours of effective teaching in 30 weeks. The course grades will be assessed through participation, class presentations, quiz, assignments, in course examination and comprehensive examinations.",
+    "objectives": [
+      "have a complete idea of business in a holistic manner;",
+      "be familiar with all of the characteristics and factors of business, as well as the economic environments in which they operate;",
+      "be able to apply what you've learned in real-world situations;",
+      "use examples from current events, as well as more formal case studies, to apply, illustrate, and discuss different aspects of business."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "identify the related environments of business and economic systems, international business, social responsibility, and business ethics.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "recognize the different forms of business organizational structure, entrepreneurship, small business, business operations, and marketing concepts.",
+        "mappedPlos": [
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "explain start process and identify financial Institutions in Bangladesh",
+        "mappedPlos": [
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Joint Stock Companies (JSC) related outcome",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Cooperative Society related outcome",
+        "mappedPlos": [
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "State Enterprises related outcome",
+        "mappedPlos": [
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Franchising related outcome",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Business Start-Up related outcome",
+        "mappedPlos": [
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO9",
+        "text": "Financial Markets and Institutions in Bangladesh related outcome",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Concepts in Business: Meaning and Definition of Business, Functions, Characteristics and Nature of Business, Components of Business, Pre-Requisites of Business-Owner of a business, The Payoff of Business ownership, The Winning hand of Ownership, Characteristics of successful Business Owner, Form of Business Ownership in Bangladesh, One Person Company.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Sole Proprietorship: Meaning and Definition, Characteristics and Nature of Sole Proprietorship, Advantages and Disadvantages, Formation of Sole Proprietorship.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Partnership: Meaning and Definition, Characteristics and Nature of Sole Proprietorship, Advantages and Disadvantages, Kinds of Partners and Partnership, Partnership Agreement, Provision of Partnership Deed, Rights and Duties of Partners, Liabilities of Partners, Formation of partnership, Dissolution of Partnership Firm.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Joint Stock Companies (JSC): Meaning and Definition-Characteristics and Features of JSC, Advantages and Disadvantages of JSC, Public Vs. Private Limited Company, Formation of a JSC in Bangladesh, Legal Documents Issued by A Company: Memorandum, Articles, Prospectus, Company Meeting: Shareholders' Meetings, Directors' Meeting, Share Capital, Winding up of Company, Public Limited Company (PLC)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Cooperative Society: Meaning and Definition, Principles and Characteristics of Cooperative, Advantages and Disadvantages of Cooperative, Types of Cooperative Society, Formation of Cooperative Society in Bangladesh, Winding up of Cooperative Society.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "State Enterprises: Meaning and Definition, Historical Background of State Enterprises, Importance, Successes and Failures of State Enterprises, Proposals for Improvement.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Franchising: Meaning and Definition, Factors influencing Franchising, Types of Franchising Agreement. Pros and cons of franchising.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Quiz"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Business Start-Up: Identifying Startup Ideas, Creating a New Business from Search, Finding Startup Ideas, Using Internal and External Analysis to evaluate and opportunity, Selecting Strategies that capture opportunities.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Assignment",
+          "Quiz"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Financial Markets and Institutions in Bangladesh: Bank, Non-banking Financial Institutions, Micro Finance Institute, Insurance, Stock Exchanges.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Class Test"
+        ],
+        "clos": [
+          "CLO9"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Joseph, T., & Straub, R.F. (1985). Introduction to business (1st ed.). Kent, OH: Kent Publishing Company.",
+      "McHugh, W.N. (2021). Understanding business (13th ed.). New York, NY: McGraw-Hill.",
+      "Skinner, S.J., & Ivancevich, J.M. (1992). Business for the 21st century (1st ed.). Homewood, IL: R. D. Irwin."
+    ]
+  },
+  {
+    "id": "finance-and-banking-212405",
+    "departmentId": "finance-and-banking",
+    "yearId": "1",
+    "code": "212405",
+    "title": "Business Communication (In English)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Business Communication is an elective course for the undergraduate students of the BBA program of finance and banking department, which carries 4 credits and 60 hours of effective teaching in 30 weeks. The course grades will be assessed through participation, class presentations, quiz, assignments, in course examination and comprehensive examinations.",
+    "objectives": [
+      "To understand different aspects/mechanism of communication.",
+      "To understand its scope and importance in business, and the role of communication and communication principles.",
+      "To know what the most common barriers to successful business communication are and how they can be overcome.",
+      "To learn the effective ways of communication and methods of communication.",
+      "To develop the student's capability of writing English competently, accurately and appropriately in variety of managerial communication scenarios.",
+      "To apply communication skills as a foundation for personal development as well as achieve better result and attain organizational goal through effective communication."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Understand effective ways of communication and its scope and importance in business, and the role of communication.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate critical and innovative thinking and increase competence in oral, written, and visual communication.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Demonstrate critical and innovative thinking and increase competence in oral, written, and visual communication.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Identify the opportunities in the field of communication.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Apply ideas accurately in written and spoken formats through English language proficiency.",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Communication: Definition of Communication, Scope, process, steps, functions, importance and models of communication.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Classification & Methods of Communication: Horizontal and Vertical Communication, upward and downward communication, Formal and informal communication, mass communication, Grapevine: How the grapevine operates, importance & limitations of grapevine, how to use the grapevine effectively, barriers to communication, communication problems in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Media of communication: Oral communication, purpose, Merits & limitation, written communication, Aerial communication, visual and audio visual communication, one way and two-way communication, Gesture, Nods, Body language, Face to face conversation, Interviews, Meeting. Telephonic conversation, limitations, Dos and Don'ts in oral communication.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Principles of Effective communication: The seven C's of Effective communication, Completeness, Conciseness, Consideration, Concreteness, Clarity, Courtesy, Correctness",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Effective Meeting: Preparation, Conduction, strategy and follow up-Agenda Minutes-Effective versus Ineffective groups.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Technology and Business Communication: Role, Effects and Advantages of Technology in Business Communication e.g. Email, Text Messaging, Instant Messaging and Modern Techniques Like, Video Conferencing, Social Networking. Strategic Importance of E-Communication, Goggle workplace.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Communication through Letters: Application and resumes, Cover letter, employment letter, interviews and joining, Resignation letter, Inquiry letter, Reply to Inquiry letter, order letter, complaint letter, Collection letter, claim letter, regret and apology letter.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Communication through memorandum and reports: Types of reports, purpose, Determining the factors, Gathering the information needed, Interpreting the findings, Writing the report, scope and preparation of reports, pattern of report, forms of shorter report and the longer report, The long analytical report, memorandum-meaning, functions, Importance, uses, procedures of writing memorandum.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Report Writing: Identify the Types of Reports, Define the Basic Format of a Report, Identify the Steps of Report Writing, Write a Report Meeting the Format Requirements, Determine the Process of Writing a Report, Importance of Including Visuals such as Tables, Diagrams and Charts in Writing Report, Apply Citation Rules (APA Style Documentation) in Reports",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO9"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Burnett, M.J., & Dollar, A.L. (1989). Business Communication: Strategies for Success. Houston, TX: Dame Publications.",
+      "Bovée, C.L., & Thill, J.V. (2021). Business Communication Today (15th ed.). Upper Saddle River, NJ: Pearson Education.",
+      "Lesikar, R.V., Flatley, M.E., Rentz, K., & Pande, N. (2009). Business Communication: Making Connections in a Digital World (11th ed.). New Delhi, India: McGraw-Hill.",
+      "Ricks, B.R., & Gow, D.F. (1987). Business Communication: Systems and Applications (Illustrated ed.). New York, NY: Wiley.",
+      "Murphy, H. (2008). Effective Business Communication. New Delhi, India: Tata McGraw-Hill Education Private Limited.",
+      "Taylor, S. (2005). Communication for Business: A Practical Approach (4th ed.). London, UK: Pearson Longman."
+    ]
+  },
+  {
+    "id": "finance-and-banking-212407",
+    "departmentId": "finance-and-banking",
+    "yearId": "1",
+    "code": "212407",
+    "title": "Principles of Accounting (In English)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "A principle of Accounting is an introductory course for the undergraduate students of the BBA program, which is designed to give an elementary idea about accounting. This course carries 4 credits and 60 hours of effective teaching in 30 weeks. The course grades will be assessed through participation, class presentations, quiz, assignments, in course examination and comprehensive examinations.",
+    "objectives": [
+      "To familiarize students with the basic concepts and principles of accounting and their application in real-life business and management.",
+      "To provide an overview of accounting record-keeping and statement preparation practices following International Accounting Standards.",
+      "To develop basic analytical abilities using accounting information for managerial decision making.",
+      "To solve various problems, as well as more formal case studies, to apply, illustrate, and discuss different aspects of accounting."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain the historical development, purpose, and nature of accounting information, including the role of accounting principles and professional standards (e.g., GAAP).",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply the accounting equation to analyze the impact of financial transactions on the financial position of a business.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Record business transactions accurately using appropriate source documents, journals, and ledgers.",
+        "mappedPlos": [
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Prepare a trial balance and identify errors that are and are not disclosed by it.",
+        "mappedPlos": [
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Apply accounting procedures for merchandising operations, including inventory systems and invoice processing.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Perform the adjusting and closing processes, including the preparation and use of a worksheet.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 7",
+        "text": "Prepare and interpret basic financial statements, including an income statement and a classified statement of financial position (balance sheet).",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 8",
+        "text": "Apply accounting principles in recording and managing different types of assets such as cash, receivables, and fixed assets.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO 9",
+        "text": "Account for various types of liabilities and owner's equity in accordance with standard financial reporting practices.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO 10",
+        "text": "Accounting for Liabilities related outcome",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction to Accounting: Background of Accounting Development, Definition, Purpose and Nature of Accounting Information, The Work of Accountants, Branches of Accounting, The Need for Accounting Concepts and Principles, Professional Associations and Accounting Principles, Generally Accepted Accounting Principles (GAAP), Accounting equation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Financial Accounting Process: Understanding the accounting equation, understanding financial transaction and their effect on financial position.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Processing Accounting Data: Understanding accounting statements, Various kinds of vouchers, the process of recording business transactions, the need for a journal, Journalizing business transactions, Various kinds of journals.",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "The Ledger: Concept, need for ledger, Posting mechanism, Accounts and their branches.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "The Trial Balance: Understanding trial balance, Trial balance & accounting accuracy, Preparation of trial balance, Errors not detected by trial balance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Accounting for Merchandising Operations: Invoices, Perpetual and periodic systems, Accounting for inventories.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Financial Statements: Understanding financial statements, Purpose and interrelationship of the Financial Statement, Importance, Limitations & Preparation of Financial Statements, Supplementary Statements/Schedules, Preparation of Financial Statements for Sole-proprietorship Organizations, Preparation of classified income statement and statement of financial position (balance sheet).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Financial Statement Analysis: Horizontal analysis and vertical analysis of comparative financial statements, Preparation and use of common-size financial statements, Ratio Analysis-Basic Ratios of Liquidity, Activity, Profitability, and Solvency.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO8"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Accounting for Assets: Accounting for cash, Accounting for receivables, Accounting for fixed assets.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO9"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Accounting for Liabilities: Accounting for short-term and long-term liabilities, Accounting for owners' equity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO10"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Hermanson, R.H., Edwards, J.D., & Rayburn, L.G. (1989.). Financial accounting (4th ed.). Dallas, TX: Business Publications Inc.",
+      "Smith, K.F., & Skousen, J.M. (1987). Intermediate accounting: Comprehensive volume (12th ed.). South-Western Pub Co.",
+      "Weygandt, J.J., Kimmel, P.D., & Kieso, D.E. (2018). Accounting principles (IFRS version). Hoboken, NJ: John Wiley & Sons.",
+      "Williams, W., Pyle, W., & Larson, K.D. (1984). Fundamental accounting principles (10th ed.). Illinois: Richard D. Irwin Inc."
+    ]
+  },
+  {
+    "id": "finance-and-banking-212409",
+    "departmentId": "finance-and-banking",
+    "yearId": "1",
+    "code": "212409",
+    "title": "Business Mathematics (In English)",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Business Mathematics is an elementary course for the undergraduate students of the BBA (Honors) program of the finance and banking department of National University, Bangladesh which carries 4 credits and 60 hours of effective teaching in 30 weeks. The course grades will be assessed through participation, class presentations, quiz, assignments, in course examination and comprehensive examinations.",
+    "objectives": [
+      "The purpose of this course is to provide students with basic mathematic skills useful in solving real-life business problems.",
+      "The course involves concept understanding, problem formulation and solution, quantifying and graphing application in the areas of business mathematics.",
+      "Specifically, students are to use a teamwork approach, applying mathematical tools to obtain quantitative information that is relevant to business decisions.",
+      "Hence, the primary objective of Business Mathematics is to prepare students for subsequent work in the Business College and for their future careers in business."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Develop the prerequisite knowledge and mathematical skills necessary to undertake higher level courses which have a quantitative focus.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Develop knowledge about number system, sets and multiplication problems.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Analyze logarithmic equations, indices and surds, Matrices and determinants and apply into real world problems. Solve business math problems using equations.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Solve problems regarding permutation counting; apply Straight Lines, Mathematics of Finance, permutations and combinations to business problems.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Number System: Introduction, Real Number Systems, Absolute Value of a Number, Special Properties of Zero. Fractions, Complex and Imaginary Number, Sequence and Series, Sigma Notation, Principles of Mathematical Indication, Sum of Natural Number, Relations and Functions, Business Application.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Indices and Logarithms: Introduction, Index and Base of a Number, Law of Indices, Meaning of am Positive and Fractional Indices, Operation with Power Functions. Logarithm, Anti-Logarithm, Laws of Logarithms, Common Logarithm, Natural Logarithm, Characteristics and Mantissa.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Theory of Sets: Definition of a Set, Methods of Describing a Set, Types of Sets, Operation on Sets, Venn Diagram, De-Morgan's Laws, Cartesian Product of Two Sets, Business Applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Quiz"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Linear and Quadratic Equations: Liner Equations: Equation and Identity, Linear Equations, Degree of an Equation, Solution of an Equation, Linear Simultaneous Equations with Two Variables, Linear Inequalities, Business Applications. Quadratic Equations: Nature of the roots of a Quadratic Equation, Relationship between Roots and Coefficients of a Quadratic Equation, Formation of Quadratic Equation with Given Roots. Business Application.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion",
+          "Tutorial"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "The Straight Lines: Abscissa and Ordinate of a Point, Rectangular Coordinates, Distance Between Two Points, Coordinates of Mid-Point, Division or Section Formula, Centroid of a Triangle, Area of a Triangle, Polar Coordinates, Relation between Polar and Cartesian Coordinates of a Point, Straight Line and Standard from of Its Equations, General Equation of a Straight Line, Intersection of Two Straight Lines, Condition for Concurrent of the Three Straight Lines, Angle between Two Straight Lines, Equation of a straight line passing through two points, Cost equation, Business Applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Assignment",
+          "Class Test"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Permutations and Combinations: Fundamental Principles of Permutations, Permutations of Things which are and are not All Different, Circular Permutations. Combinations, Relations, Relation between Permutation and Combination, Business Applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Tutorial",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Mathematics of Finance: Interest, Simple Interest, Compound Interest, Nominal and Effective Rates of Interest, Continuous Compounding, Discounting, Depreciation, Annuity, Derivation of Different Types of Annuity, Amortization and Sinking Funds, Business Applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Matrices and Determinants: Definition of a Matrix, Types of Matrices, Algebra of Matrices, Inverse of a Square Matrix, Solving System of Linear Equations by Matrix Method, Determinants of a Square Matrix, Cramer's Rule to Solve System of Linear Equations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Presentation",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bowen, E.K., Pritchett, G.D., & Saber, J.C. (1987). Mathematics with applications in management and economics (6th ed.). Homewood, IL: R.D. Irwin Inc.",
+      "Islam, M.R., & Gani, M.O. (2017). Business mathematics (5th ed.). Dhaka, Bangladesh: CBO Publications.",
+      "Pritchett, G.D., & Saber, J.C.; Bowen, E.K. (1987). Mathematics with applications in management and economics (6th ed.). Homewood, IL: Irwin.",
+      "Sancheti, D.C., & Kapoor, V.K. (2011). Business mathematics (11th rev. ed.). New Delhi, India: Sultan Chand & Sons."
+    ]
+  },
+  {
+    "id": "finance-and-banking-212411",
+    "departmentId": "finance-and-banking",
+    "yearId": "1",
+    "code": "212411",
+    "title": "Microeconomics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "Microeconomics is a core course for the undergraduate students of the BBA program under finance and banking department, which carries 4 credits and 60 hours of effective teaching in 30 weeks. The course grades will be assessed through participation, group discussion, class presentations, quiz, assignments, in course examination and comprehensive examinations. This is an elementary-level course for applying the economics concept in the field of business.",
+    "objectives": [
+      "The purpose of this course is to provide you with a basic understanding of the microeconomics.",
+      "At its core, the study of economics deals with the choices and decisions that have to be made in order to manage scarce resources available to us.",
+      "In this course, we will learn how and why these decisions are made and how they affect one another in the economy.",
+      "By the end of this course, you will have a strong grasp on the major issues that face micro economists, including consumer and producer behavior, the nature of supply and demand, the different kinds of markets and how they function, and the welfare outcomes of consumers and producers.",
+      "You will also be able to apply the formal principles you learn to real world issues."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Understand how households (demand) and businesses (supply) interact in various market structures to determine price and quantity of a good produced.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Represent demand, in graphical form, including the downward slope of the demand curve and what shifts the demand curve.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Understand the links between production costs and the economic models of supply, represent supply, in graphical form, including the upward slope of the supply curve and what shifts the supply curve.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Understand the efficiency and equity implications of market interference, including government policy.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand how different degrees of competition in a market affect pricing and output and apply economic reasoning to individual and firm behavior.",
+        "mappedPlos": [
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "CLO 6 (from mapping table)",
+        "mappedPlos": [
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 7",
+        "text": "CLO 7 (from mapping table)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 8",
+        "text": "CLO 8 (from mapping table)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 9",
+        "text": "CLO 9 (from mapping table)",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "The Concepts of Economics: Why Study Economics? The Three Problem of Economic Organization, Society's Technological Possibilities",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "2",
+        "topic": "The Modern Mixed Economy: The Market Mechanism, Trade, Money, and Capital, The Visible Hand of Government",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Group Discussion",
+          "Final Examination"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "3",
+        "topic": "Basic Elements of Supply and Demand: The Demand Schedule, The Supply Schedule, Equilibrium of Supply and Demand",
+        "hours": null,
+        "teachingStrategies": [
+          "Presentation",
+          "Mid-term"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "4",
+        "topic": "Supply and Demand: Elasticity and Applications: Price Elasticity of Demand and Supply, Applications to Major Economic Issues, Demand and Consumer Behavior.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "5",
+        "topic": "Production and Business Organization: Theory of Production and Marginal Products, Business Organizations",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "6",
+        "topic": "Analysis and costs: Economic Analysis of Costs, Economic Costs and Business Accounting, Opportunity Costs",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "7",
+        "topic": "Analysis of Perfectly Competitive Markets: Supply Behavior of the Competitive Firm, Supply Behavior in Competitive Industries, Special Cases of Competitive Markets, Efficiency and Equity of Competitive Markets",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Tutorial",
+          "Assignment",
+          "Group Discussion"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "8",
+        "topic": "Imperfect Competition and Monopoly: Patterns of Imperfect Competition, Monopoly Behavior",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Presentation"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "9",
+        "topic": "Competition Among The Few: Behavior of Imperfect Competitors, Game Theory, Public Policies to Combat Market Power",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "10",
+        "topic": "The Labor Market: Fundamentals of Wage Determination, Labor Market Issues and Policies",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment",
+          "Quiz"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "11",
+        "topic": "Government Taxation and Expenditure: Government Control of the Economy, Government Expenditures, Economic Aspects of Taxation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Assignment"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Dewett, K.K., & Navalur, M.H. (2010). Modern economic theory (Revised ed.). New Delhi, India: S. Chand Publishing.",
+      "Mansfield, E., & Yohe, G.W. (2003). Microeconomics: Theory and applications (11th ed.). New York, NY: W. W. Norton & Company.",
+      "Samuelson, P. A., & Nordhaus, W. D. (2010). Economics (18th ed.). New York, NY: McGraw-Hill Education.",
+      "Wonnacott, P., & Wonnacott, R. (1982). An introduction to microeconomics (2nd ed.). Homewood, IL: McGraw-Hill Companies."
+    ]
+  }
+]

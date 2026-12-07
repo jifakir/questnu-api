@@ -1,0 +1,2165 @@
+[
+  {
+    "id": "soil-science-213301",
+    "departmentId": "soil-science",
+    "yearId": "1",
+    "code": "213301",
+    "title": "Introductory soils-I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "1. Understand the foundation and evolution of Soil Science: Explain Soil Science as an independent discipline, its historical development, and its relationship with other scientific fields.",
+      "2. Comprehend the nature and concept of soil as a natural body: Analyze the concept of soil in relation to the Earth's structure, biotic and abiotic components, and its role in environmental segments and ecosystems.",
+      "3. Identify and describe soil composition: Understand the solid, liquid, and gaseous phases of soil, including the chemical composition of soil solids.",
+      "4. Recognize the geological basis of soil formation: Identify types of soil-forming rocks and minerals, their classification, genesis, properties, and their roles in pedogenesis.",
+      "5. Explore the fundamental processes of soil formation: Examine the processes of weathering, silicate structures, and the synthesis of silicate clays, and assess the factors influencing soil formation.",
+      "6. Understand soil profile development and horizons: Describe soil horizons (Master horizons), the formation of soil profiles, and identify characteristics of an ideal soil profile.",
+      "7. Analyze the physical nature of soil as a three-phase system: Understand mass-volume relationships of soil components and their relevance in soil behavior and management.",
+      "8. Examine soil texture and structure: Classify soil texture and structure, conduct practical size analysis, and explain their genesis and agricultural significance.",
+      "9. Evaluate basic soil physical properties: Measure and interpret soil bulk density, particle density, porosity, and soil temperature in relation to plant growth and soil management."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Describe the nature and historical development of Soil Science as an independent discipline.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Explain the concept of soil as a natural body and its role within the Earth's biotic and abiotic environments.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Analyze the role of soil as a component of the ecosystem and its environmental functions.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Identify and interpret the physical composition of soil including solid, liquid, and gaseous phases.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Explain the chemical composition of soil solids and their implications in soil behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Classify soil-forming rocks and minerals and evaluate their genesis, properties, and significance in soil formation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Explain the fundamental processes and mechanisms of soil formation, including weathering and synthesis of silicate clays.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 8",
+        "text": "Analyze the factors affecting soil formation and the development of soil horizons and profiles.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 9",
+        "text": "Describe the physical organization of soil as a dispersed three-phase system and explain its mass and volume relationships.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 10",
+        "text": "Classify soil texture and structure, and explain their genesis, classification, and importance in soil behavior., genesis, and importance",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 11",
+        "text": "Measure and interpret soil physical properties including density and temperature, and explain their significance in soil functioning.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Definition of Soil Science, Historical development as a discipline, Branches and scope",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group discussion",
+          "Timeline chart presentation"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Soil as a natural body: Soil vs. Earth crust, Biotic & abiotic environments",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Case examples",
+          "Diagram-based explanation"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Soil in the ecosystem: Functions of soil (ecological, biological, hydrological, etc.), Soil composition (solid, liquid, gas), Soil as a three-phase system, Chemical composition: minerals, organic matter, Importance in soil behavior (CEC, pH, etc.)",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Concept mapping",
+          "Group work",
+          "Lecture with diagrams",
+          "Hands-on modeling (clay-water-air)",
+          "Lecture",
+          "Visual aids (charts, models)",
+          "Video demo"
+        ],
+        "clos": [
+          "CLO 3",
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Rocks & minerals: classification, properties, Weathering of rocks",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on rock/mineral samples",
+          "Guided lab activity"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Soil formation processes: Weathering types, Formation of silicate clays",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Animation/video demo",
+          "Group work"
+        ],
+        "clos": [
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Soil forming factors (CLORPT), Soil horizon & profile development",
+        "hours": null,
+        "teachingStrategies": [
+          "Case study analysis",
+          "Field observation (virtual/real)"
+        ],
+        "clos": [
+          "CLO 8"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Soil as dispersed system, Mass-volume relationships (bulk & particle density), Soil texture classes, Soil structure types, Importance in soil functioning, Soil density (bulk & particle), Soil temperature & its influence",
+        "hours": null,
+        "teachingStrategies": [
+          "Mathematical demonstration",
+          "Problem-solving session",
+          "Hands-on lab demo (texture by feel & sedimentation)",
+          "Group lab activity",
+          "Field or lab demonstration",
+          "Real-time data recording"
+        ],
+        "clos": [
+          "CLO 9",
+          "CLO 10",
+          "CLO 11"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bridges, E.M., 1997. World soils. 3rd ed. Cambridge: Cambridge University Press.",
+      "Buol, S.W., Southard, R.J., Graham, R.C. and McDaniel, P.A., 2005. Soil genesis and classification. Ames: Iowa State Press.",
+      "Das, D.K., 2019. Introductory soil science. 5th ed. New Delhi: Kalyani Publishers.",
+      "Jenny, H., 1980. The soil resource: origin and behavior. New York: Springer-Verlag.",
+      "Khan, M.K.A.U. (n.d.). প্রফেসর দেলোয়ার হোসেন হাওলাদার ও প্রফেসর মো: হুমায়ূন কবির আধুনিক মৃত্তিকাবিজ্ঞান,",
+      "Sehgal, J., 2005. Pedology: concepts and applications. New Delhi: Kalyani Publishers.",
+      "Weil, R.R. and Brady, N.C., 2015. The nature and properties of soils. 15th ed. Boston: Pearson."
+    ]
+  },
+  {
+    "id": "soil-science-213303",
+    "departmentId": "soil-science",
+    "yearId": "1",
+    "code": "213303",
+    "title": "Introductory soils-II",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "1. Understand the diversity and classification of soil biota: To introduce the types and roles of soil microorganisms (bacteria, actinomycetes, fungi, algae) and soil fauna (oligochaetes, nematodes, arthropods, mollusks, protozoa, slime moulds, and viruses) in the soil ecosystem.",
+      "2. Explain plant-root interactions with soil biota: To analyze how plant roots interact with various soil organisms and contribute to nutrient cycling and soil health.",
+      "3. Describe the structural and functional roles of key microbial groups in the soil: To explore the occurrence, population dynamics, structure, and ecological functions of major microbial groups in the rhizosphere and soil matrix.",
+      "4. Classify soil microflora based on nutritional behavior: To provide an understanding of the nutritional requirements and modes of nutrition (autotrophs, heterotrophs) of soil microorganisms.",
+      "5. Explain how soil serves as a source of energy and nutrients to biota: To understand how soil minerals, organic matter, and biomass serve as nutrient and energy sources, and the role of the soil atmosphere in supporting microbial life.",
+      "6. Understand the concept of soil pH and soil solution: To explain the importance of soil pH in nutrient availability and the nature and composition of soil solutions as a medium for nutrient transport.",
+      "7. Identify essential plant nutrients and recognize their deficiency symptoms: To learn the criteria of essentiality, classification of nutrients, their functions in plant metabolism, and visual symptoms of nutrient deficiencies especially of N, P, K, and S.",
+      "8. Differentiate between soil fertility and productivity: To distinguish these two fundamental concepts and understand their implications in soil and crop management.",
+      "9. Gain an overview of the fertility status of soils in Bangladesh: To familiarize students with region-specific soil fertility constraints and potentials in Bangladesh.",
+      "10. Understand the principles and practices of soil fertility management: To introduce the need for soil fertility improvement and provide basic knowledge about sustainable soil fertility management techniques."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Identify and classify different types of soil biota, including microflora, meso-fauna, and macro-fauna.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Describe the structure, population dynamics, and ecological functions of soil microorganisms such as bacteria, actinomycetes, fungi, and algae.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Explain the interactions between plant roots and soil biota and their importance in nutrient cycling and soil health.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Classify soil microflora based on their nutritional groups and explain their roles in soil ecosystems.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Analyze the role of meso- and macro-fauna (e.g., nematodes, oligochaetes, arthropods, mollusks, protozoa, viruses, slime moulds) in soil processes.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Evaluate the significance of soil as a source of energy and nutrients to soil biota, including contributions from minerals, organic matter, and soil atmosphere.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Explain the concept of pH and soil solutions and their importance in soil chemistry and plant growth.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 8",
+        "text": "Identify essential plant nutrient elements, describe their classification, and list criteria for essentiality",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 9",
+        "text": "Describe the basic functions of essential nutrient elements and recognize deficiency symptoms in plants",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 10",
+        "text": "Explain the roles of Nitrogen (N), Phosphorus (P), Potassium (K), and Sulfur (S) in plant nutrition and growth.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 11",
+        "text": "Define soil fertility and soil productivity, and distinguish between these two concepts",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 12",
+        "text": "Summarize the fertility status of soils in Bangladesh with relevant examples",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 13",
+        "text": "Explain the need for soil fertility management in sustainable agriculture.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 14",
+        "text": "Describe basic soil fertility management techniques and their significance in maintaining soil productivity.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Types of soil biota: microflora, meso-fauna, macro-fauna",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Group Discussions",
+          "Visual Aids"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Structure and function of soil microorganisms",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Visual Aids",
+          "Microscopic Observation"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Root-microbe interactions",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Case Studies",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Microflora classification",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Diagrams",
+          "Interactive Sessions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Meso- and macro-fauna roles",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Visual Aids",
+          "Case Studies"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Soil as a habitat and nutrient source",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Demonstration",
+          "Field Observation"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Soil pH and solution",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "Lab Experiments"
+        ],
+        "clos": [
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Essential nutrients: classification, functions, and deficiency",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Nutrient Deficiency Charts",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO 8",
+          "CLO 9"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Role of Nitrogen (N), Phosphorus (P), Potassium (K), Sulfur (S)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Case Studies",
+          "Diagrams"
+        ],
+        "clos": [
+          "CLO 10"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Soil fertility vs. productivity",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO 11"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Bangladesh soil fertility status",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Field Visits",
+          "Real Data Analysis"
+        ],
+        "clos": [
+          "CLO 12"
+        ]
+      },
+      {
+        "unit": "12",
+        "topic": "Need for soil fertility management",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Sustainability Case Studies"
+        ],
+        "clos": [
+          "CLO 13"
+        ]
+      },
+      {
+        "unit": "13",
+        "topic": "Soil fertility management techniques",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Group Projects"
+        ],
+        "clos": [
+          "CLO 14"
+        ]
+      },
+      {
+        "unit": "14",
+        "topic": "Significance of fertility management in productivity",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "Group Projects",
+          "Field Visits"
+        ],
+        "clos": [
+          "CLO 14"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Green, D. E., Stout, V. M., & Taylor, D. J. (1995). Biological science (2nd ed.). Cambridge University Press",
+      "Khan, M. K. A. U. (n.d.). প্রফেসর দেলোয়ার হোসেন হাওলাদার ও প্রফেসর মো: হুমায়ূন কবির আধুনিক মৃত্তিকাবিজ্ঞান.",
+      "Killham, K. (1994). Soil ecology (1st ed.). Cambridge University Press.",
+      "Pelczar, M. J., Chan, E. C. S., & Krieg, N. R. (1988). Microbiology (5th ed.). McGraw-Hill Book Company",
+      "Weil, R. R., & Brady, N. C. (2015). The nature and properties of soils (15th ed.). Pearson"
+    ]
+  },
+  {
+    "id": "soil-science-213305",
+    "departmentId": "soil-science",
+    "yearId": "1",
+    "code": "213305",
+    "title": "Introduction to Environmental Science",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "1. Explain the Basic Concepts and Scope of Environmental Science: Understand the concept, importance, and scope of environmental science. Describe environmental science as an interdisciplinary field and identify its major components, types, and influencing factors. Analyze the relationship between the environment and living systems.",
+      "2. Identify and Analyze Key Environmental Problems: Recognize global and local environmental problems and their impacts on ecosystems and human life. Understand the functions and components of the environment in maintaining ecological balance.",
+      "3. Assess the Impact of Human Population on the Environment: Explain population change, population pyramids, and the concept of carrying capacity. Discuss the global trends in human population growth and the consequences of overpopulation. Evaluate sustainability challenges and the Gaia hypothesis in relation to population pressure.",
+      "4. Evaluate Lithospheric Resources and Sustainable Land Use: Examine the relationship between agriculture and the environment. Analyze soil fertility, erosion, and pollution, and propose methods for sustainable soil management. Understand the impact of urbanization and the importance of sustainable waste management.",
+      "5. Understand Atmospheric Composition and Pollution Issues: Describe the evolution, composition, and structure of the atmosphere. Explain the sources and effects of air pollution, global warming, and climate change.",
+      "6. Analyze Water Resources and the Hydrosphere: Identify the sources of water pollution and assess their impact on water quality. Understand basic methods of water treatment and principles of sustainable water use.",
+      "7. Explore the Role of Microorganisms in the Biosphere: Describe the types and functions of microbial populations in the environment. Understand microbial contamination and its effects on environmental and public health.",
+      "8. Evaluate the Environmental Impact of Heavy Metals: Identify the sources and properties of heavy metals in the environment. Explain their toxicological effects on ecosystems and human health. Propose methods for reducing and managing heavy metal contamination."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Describe the fundamental concepts, importance, and scope of environmental science.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Explain the interdisciplinary nature and major fields of environmental science.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Identify and analyze key environmental problems and their causes.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Illustrate the relationship between living systems and the environment.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Discuss the functions, components, types, and influencing factors of the environment.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Analyze human population growth, its environmental impact, and suggest sustainable solutions.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Interpret population pyramids and apply the concepts of carrying capacity and Gaia hypothesis.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 8",
+        "text": "Evaluate the impact of agriculture on the environment and suggest sustainable practices.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 9",
+        "text": "Discuss soil-related environmental issues such as erosion, pollution, fertility loss, and solutions.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 10",
+        "text": "Explain the environmental impacts of urbanization and outline effective waste management strategies.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 11",
+        "text": "Describe the evolution, composition, and structure of the atmosphere, and explain the causes and effects of air pollution, global warming, and climate change.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 12",
+        "text": "Identify major sources of water pollution and explain its impact on water quality, and outline basic treatment methods.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 13",
+        "text": "Discuss microbial activities and population in the biosphere, and explain the causes and consequences of microbial contamination.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 14",
+        "text": "Explain the sources and properties of heavy metals and assess their toxicological effects on the environment and living organisms.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Basic concepts of environmental science: Concept, importance and scope",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Discussion",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Environmental science as an interdisciplinary field; major fields",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Environmental problems and their causes",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Relationship between environment and living systems",
+        "hours": null,
+        "teachingStrategies": [
+          "Brainstorming",
+          "Diagram Illustration"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Basic concept, functions, components, types, and factors of environment; Human population as an environmental problem",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with Visual Aids",
+          "Q&A",
+          "Lecture",
+          "Video Analysis",
+          "Debate"
+        ],
+        "clos": [
+          "CLO 5",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Concept of population change, global perspective, sustainability, solutions",
+        "hours": null,
+        "teachingStrategies": [
+          "Data Analysis",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Carrying capacity, Gaia hypothesis, population pyramid",
+        "hours": null,
+        "teachingStrategies": [
+          "Chart Interpretation",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO 7"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Agriculture and environment, sustainable agriculture; Soil fertility, erosion, pollution, sustainable soil management",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study",
+          "Field Visit",
+          "Role Play",
+          "Hands-on Activity",
+          "Infographic"
+        ],
+        "clos": [
+          "CLO 8",
+          "CLO 9"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Urbanization and environmental impact; waste management",
+        "hours": null,
+        "teachingStrategies": [
+          "Group Project",
+          "Simulation"
+        ],
+        "clos": [
+          "CLO 10"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Evolution, composition, and structure of atmosphere",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Animated Video",
+          "Quiz"
+        ],
+        "clos": [
+          "CLO 11"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Air pollution, pollutant types, global warming, climate change; Water pollution and its sources",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Discussion",
+          "Group Task",
+          "Interactive Lecture",
+          "Water Testing Demo"
+        ],
+        "clos": [
+          "CLO 11",
+          "CLO 12"
+        ]
+      },
+      {
+        "unit": "12",
+        "topic": "Water quality and treatment methods",
+        "hours": null,
+        "teachingStrategies": [
+          "Group Work",
+          "Experiment Demo"
+        ],
+        "clos": [
+          "CLO 12"
+        ]
+      },
+      {
+        "unit": "13",
+        "topic": "Microbial population, activities, contamination in biosphere",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical Lab",
+          "Model-Based Learning"
+        ],
+        "clos": [
+          "CLO 13"
+        ]
+      },
+      {
+        "unit": "14",
+        "topic": "Heavy metals: sources, properties, toxic effects on environment and organisms",
+        "hours": null,
+        "teachingStrategies": [
+          "Chart Analysis",
+          "Presentation"
+        ],
+        "clos": [
+          "CLO 14"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Adriano, D. C. (2001). Heavy metals in soils: Trace metals and metalloids in soils and their bioavailability (2nd ed.). Springer.",
+      "Alloway, B. J. (Ed.). (2013). Heavy metals in soils: Trace metals and metalloids in soils and their bioavailability (3rd ed.). Springer Dordrecht. https://doi.org/10.1007/978-94-007-4470-7",
+      "Botkin, D. B., & Keller, E. A. (2012). Environmental science: Earth as a living planet (8th ed.). John Wiley & Sons, Inc.",
+      "Manahan, S. E. (2000). Environmental chemistry (7th ed.). Lewis Publishers.",
+      "চৌধুরী, বদরুল মুনির, ও হক, মোহাম্মদ আবদুল। (২০১৩)। পরিবেশবিদ্যা ও পরিবেশ ব্যবস্থাপনা। ঢাকা: বাংলা একাডেমি। (Transliteration: Choudhury, Badrul Munir, & Haque, Mohammad Abdul. (2013). Poribeshbidya o Poribesh Bebosthaponay. Dhaka: Bangla Academy..)"
+    ]
+  },
+  {
+    "id": "soil-science-213306",
+    "departmentId": "soil-science",
+    "yearId": "1",
+    "code": "213306",
+    "title": "Soil Science Practical",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "1. Understand and apply standard safety protocols and precautions in the soil laboratory to ensure a safe and efficient working environment.",
+      "2. Demonstrate proper techniques for the collection, preparation, labeling, and storage of soil samples for laboratory analysis.",
+      "3. Determine soil moisture content using the gravimetric method and interpret its significance in soil-water management.",
+      "4. Measure and analyze soil bulk density and particle density, and understand their implications on soil porosity and structure.",
+      "5. Prepare accurate standard solutions of commonly used chemicals such as potassium dichromate (K2Cr2O7), oxalic acid, sodium hydroxide (NaOH), and ferrous sulfate (FeSO4) following analytical protocols.",
+      "6. Estimate the organic carbon content in soil using the Walkley and Black wet oxidation method, and understand its importance in soil fertility assessment.",
+      "7. Determine the soil pH and detect free carbonates, and evaluate the chemical characteristics influencing soil reaction and crop suitability."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Demonstrate awareness of laboratory safety procedures and apply proper precautions during soil analysis.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Collect, prepare, label, and store soil samples systematically for laboratory investigations.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Determine soil moisture content accurately using the gravimetric method and interpret its practical significance.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Measure and analyze soil bulk density and particle density using standard procedures.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Prepare standard solutions of K2Cr2O7, oxalic acid, NaOH, and FeSO4 with accurate concentration calculations and techniques.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Estimate the organic carbon content in soil using the Walkley and Black wet oxidation method and explain its relevance in soil fertility.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Determine soil pH and detect the presence of free carbonates to assess the soil's chemical nature.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Lab Safety & Protocol: Laboratory safety rules, handling chemicals and glassware, emergency procedures.; Soil Sample Management: Soil sample collection methods, preparation techniques, labeling, storage, contamination control.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Video Demo",
+          "Safety Manual Review",
+          "Discussion",
+          "Field Demonstration",
+          "Group Activity",
+          "Practice in lab"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Soil Water Analysis: Gravimetric method for soil moisture determination.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab Experiment",
+          "Step-by-step Demonstration",
+          "Problem Solving Session"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Soil Physical Properties: Determination of bulk density and particle density",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory Work",
+          "Visual Aids",
+          "Calculation Practice",
+          "Group Discussion"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Solution Preparation: Preparation of standard solutions: K2Cr2O7, oxalic acid, NaOH, FeSO4",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on Lab Activity",
+          "Calculation Workshops",
+          "Instructor-led Demo"
+        ],
+        "clos": [
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Soil Organic Matter Analysis: Wet oxidation (Walkley & Black method) for organic carbon estimation",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory Experiment",
+          "Explanation of Soil Fertility Impact",
+          "Interpretation Exercises"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Soil Chemical Analysis: Determination of soil pH and detection of free carbonates",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab Work",
+          "Use of Indicators/pH meter",
+          "Observation & Interpretation"
+        ],
+        "clos": [
+          "CLO 7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Laboratory safety rules, handling chemicals and glassware, emergency procedures.",
+        "Soil sample collection methods, preparation techniques, labeling, storage, contamination control.",
+        "Gravimetric method for soil moisture determination.",
+        "Determination of bulk density and particle density",
+        "Preparation of standard solutions: K2Cr2O7, oxalic acid, NaOH, FeSO4",
+        "Wet oxidation (Walkley & Black method) for organic carbon estimation",
+        "Determination of soil pH and detection of free carbonates"
+      ],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": null
+      }
+    },
+    "books": [
+      "Huq, S. M. I., & Alam, M. D. (2005). A handbook on analyses of soil, plant and water. Soil Resource Management, Department of Soil, Water and Environment, University of Dhaka, SWED-Bangladesh.",
+      "কাদের, চ. ও নুরজাহান, ন. (বছর অনুপস্থিত), চাষাবাদ প্রযুক্তি ও চাষাবাদের প্রাকৃতিক নিয়ামক: একটি পরিবেশগত বিশ্লেষণ [Agronomic Technology and Natural Factors of Cultivation: An Environmental Analysis]. পরিবেশ বিষয়ক গ্রন্থ, গ্লোব পাবলিশিং,"
+    ]
+  },
+  {
+    "id": "soil-science-212807",
+    "departmentId": "soil-science",
+    "yearId": "1",
+    "code": "212807",
+    "title": "Chemistry-I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The course is designed for the student to impart and improve fundamental knowledge and aspects related to understand the fundamental physical, Organic and Inorganic chemistry topics.",
+      "To develop and extend student's knowledge on state of matter, structure of atom, radiochemistry, chemical bonding, Liquid and Solution, chemical equilibrium, pH, aliphatic and aromatic hydrocarbons."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "explain the historical background, fundamental concept, and scope and aim of concepts of physical, Organic and inorganic chemistry.",
+        "mappedPlos": [
+          "A1",
+          "B1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "clarify the state of matter, structure of atom, radiochemistry",
+        "mappedPlos": [
+          "A2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "explain about the chemical bonding, Liquid and Solution",
+        "mappedPlos": [
+          "A1",
+          "B1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "explain the chemical equilibrium, pH, aliphatic and aromatic hydrocarbons",
+        "mappedPlos": [
+          "A1",
+          "A3",
+          "B1"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "explain the chemical equilibrium, pH, aliphatic and aromatic hydrocarbons, bonding, synthesis, nomenclature and properties",
+        "mappedPlos": [
+          "A2",
+          "A3"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "State of Matter in Chemistry: Nature and classification of matter. Classical states of solid, liquid, gas and Liqud crystals, state of aggregation of matter. Changes of state of matter. Intramolecular and intermolecular force and their role for the determination of state of matter. Modern state as plasma. Avogadro's number with application, Concept of mole: calculation and importance. Stoichiometry.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Structure of atom: Fundamental particles of atoms, Nucleus and discovery of nucleus, atomic model of Rutherford, Bohr atom model: postulates, limitations and success, Spectrum of atomic hydrogen, Dual nature of electron, Heisenberg uncertainty principle, Quantum numbers, atomic orbitals, Aufbau principle, Pauli exclusion principle, Hund's rule of maximum multiplicity, electronic configuration of atoms.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Radiochemistry: Atomic number and mass number, atomic mass unit, atomic nuleus, Isotopes, Nuclear stability, natural and artificial radioactivity, half-life and average life of radioelements, radioactive decay, nuclear reactions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Periodic table: Periodic law, Periodic table, Periodic properties of the elements such as ionization energies, Electron affinity, Electro negativity, Atomic/ionic radius along a period and down a group, Diagonal relationship.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Chemical bond: Definition and casues chemical bonds, octet rule and duplet rule, types of chemical bonds: ionic, covalent bond, polar and non-polar bond, Ionic character of covalent compound and covalent character of ionic compounds VSEPR theory, Valence bond theory, Hybridization, σ and π-bonding in compounds, Molecular orbital theory, coordination, metallic, hydrogen bonds.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Chemical Reactions: Physical change and Chemical change, Methods of bringing about chemical reaction, Redox reactions, oxidizing and reducing agents, oxidation state and oxidation number, redox half reactions, rules for balancing redox reactions, acid base reactions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Gaseous State: Vapour and gas, measurable properties of gases, determination of gas pressure, the gas laws: derivation, molcular explanation and practical applications, effusion, diffusion, osmosis, ideal and real gases, ideal gas equation with applications, kinetic theory of gas, deviation from ideal behaviour, Van der Walls equation, critical constants. Dalton's law of partial pressure.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "1",
+          "3"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Liquids and Solutions: Liquids and their characteristics, evaporation, measurement vapor pressure, dependence of vapor pressure on temperature variation, boiling, distillation, Types of solution, solubility and solubility curve, units of concentration for solution, Raoult's law, ideal and non-ideal solutions. Henry's law. a brief treatment of colligative properties.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "4",
+          "5"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Chemical Equilibrium: Equilibrium in chemical reactions. Stoichiometry, law of mass action, concentration versus time curves, equilibrium law and equilibrium constant: Kp, Kc, and Kx, effects of temperature, pressure and concentration changes of equilibrium, principle and applications of Le Chatelier and Braun, reaction quotient, extent of reaction, thermodynamic equilibrium constant.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "1",
+          "6"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "pH and Buffer: Ostwald dilution law, solubility product with principle and applications, common ion effect, ionic product of water (KW), pH with applications, buffer solution, buffer mechanism, Henderson-Hasselbach equation. Acid-base titrations, Acid-base indicators. Theories of acids and bases, conjugate acids and bases, neutralization reactions, acid-base strength, Salts: Classification and their applications, neutralization reactions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "1",
+          "2"
+        ]
+      },
+      {
+        "unit": "11",
+        "topic": "Aliphatic hydrocarbons: Organic compounds, homologous series, the causes of diversity of organic compounds, Hydrocarbons: classifications and IUPAC nomenclature. Formation of carbocations, carbanion, free radicals and their stabilities. Sources, properties, general methods of preparation of following hydrocarbons: Alkane, Alkene and Alkynes. Classification of organic compounds based on their functional groups.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "5",
+          "6"
+        ]
+      },
+      {
+        "unit": "12",
+        "topic": "Aromatic hydrocarbons: Definition and classification, nucleus and side chain, Structure, preparation and uses of benzene. Aromaticity, Electrophillic aromatic substitution reactions with reference to nitration, halogenation, sulphonation and alkylation. Orientation of substituents in benzene ring, activating and deactivating group.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Assignment"
+        ],
+        "clos": [
+          "5",
+          "6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Bahl, B. S., & Bahl, A. (2024). Text- Book of Organic Chemistry. S. Chand & Company Ltd Ram Nagar, New Delhi-11005S",
+      "English, J., & H.G Cassidy and Baird, R. I. (1949). Principles of Organic Chemistry: An Introductory Text in Organic Chemistry. MeGraw Hill.",
+      "Finar, I. L. (1973). Organic Chemistry, Vol. I. Pearson Education India.",
+      "Griffin, R. W. (2024). Modern Organic Chemistry. McGraw Hill.",
+      "Morrison, R.T. and Boyd, R. N. (1992). Organic Chemistry. Benjamin-Cummings Pub Co",
+      "Muny, J. Mc. (2010). Organic Chemistr. Thomson Broks-Coole.",
+      "Robert, J. D., & Caserio, M. C. (1977). Basic Principles of Organic Chemistry. W. A. Benjamin, Inc., Menlo Park, CA. ISBN 0-8053-8329-8.",
+      "Solomons, T. W. G. (2008). Fundamental of Organic Chemistry. Wiley, ISBN: 0471146498, 9780471146490"
+    ]
+  },
+  {
+    "id": "soil-science-212808",
+    "departmentId": "soil-science",
+    "yearId": "1",
+    "code": "212808",
+    "title": "Chemistry-I Practical",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "To gain a fundamental knowledge on laboratory safety policy, some inorganic salts and radical analysis, preparation of solution with standardization, titration and precipitation."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "discuss about the general laboratory safety policy, rules and regulations and chemical management process.",
+        "mappedPlos": [
+          "A1",
+          "B1",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "explain the applications of apparatus and reagents in various experiments, different laboratory glassware and chemicals.",
+        "mappedPlos": [
+          "B1",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "prepare stander solution and pH- neutralization curves.",
+        "mappedPlos": [
+          "A4",
+          "B1",
+          "C3",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Qualitative analysis of mixtures of inorganic salts consisting of up to five different radicals.",
+        "mappedPlos": [
+          "A4",
+          "B1",
+          "C3",
+          "D1",
+          "D2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "explain to determination of Fe2+, copper (II), nickel as Ni (HDMG) 2 complex 7 using deference methods.",
+        "mappedPlos": [
+          "A4",
+          "D1",
+          "D2"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Safety: Introduction of chemical, equipment's and safety in the laboratory.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "1-5"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Preparation: Preparation of 7H2O Mohr's salt and potash alum.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "1-5"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Separation and identification: Separation and identification of four radicals from a mixture of anions and cations. The cations are Pb2+, Cu2+, Cd2+, Al3+, Fe2+, Fe3+, Co2+ Ni2+, Zn2+Ca2+, Ba2+, Na+ K+, and NH4+, the anions are NO3- CO32-, S2-, SO42- Cl-, Br- and I-.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "1-5"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Standardization: Standardization of NaOH solution using standard oxalic acid solution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "1-5"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Determination: Determination of Fe2+ using standard permanganate solution.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": [
+          "1-5"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Iodometric method: Iodometric determination of copper (II) using standard Na2SO3 solution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "1-5"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Gravimetric Method: Gravimetric determination of nickel as Ni (HDMG)2 complex.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "1-5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "pH-Neutralization Curves: Determination of the pH-neutralization curves of a strong acid by a strong base.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group Discussion",
+          "Experimental",
+          "Assignment"
+        ],
+        "clos": [
+          "1-5"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Introduction of chemical, equipment's and safety in the laboratory.",
+        "Preparation of 7H2O Mohr's salt and potash alum.",
+        "Separation and identification of four radicals from a mixture of anions and cations. The cations are Pb2+, Cu2+, Cd2+, Al3+, Fe2+, Fe3+, Co2+ Ni2+, Zn2+Ca2+, Ba2+, Na+ K+, and NH4+, the anions are NO3- CO32-, S2-, SO42- Cl-, Br- and I-.",
+        "Standardization of NaOH solution using standard oxalic acid solution.",
+        "Determination of Fe2+ using standard permanganate solution.",
+        "Iodometric determination of copper (II) using standard Na2SO3 solution.",
+        "Gravimetric determination of nickel as Ni (HDMG)2 complex.",
+        "Determination of the pH-neutralization curves of a strong acid by a strong base."
+      ],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": null
+      }
+    },
+    "books": [
+      "Alexeyev, V. (2024). Qualitative Analysis. Mir Publishers.",
+      "Braun, D. R. (2024). Introduction to Chemical Analysis. McGraw Hill International,",
+      "Christian, G. D. (2023). Analytical chemistry. John Wiley & Sons.",
+      "Fifield, F. W., & Kealey, D. (2000). Principles & practice of analytical chemistry. Wiley, ISBN: 0632053844, 9780632053841",
+      "Skoog, D. A., & West, M. D. (2022). Fundamental of analytical chemistry. Publisher, Cengage Learning; ISBN, 1285607198, 9781285607191.",
+      "Vogel, A. I. (2017). A Text-Book of Macro and Semimicro Qualitative Inorganic Analysis. Longmans, Green and Co. Ltd.",
+      "Welcher, F. J. & Hahn, R. B. (2024). Semimicro Qualitative Analysis. D. Van Nostrand Co. Inc.",
+      "Wulfsberg, G. (1987). Principles of Descriptive Inorganic Chemistry. University Science Books, Mill Valley."
+    ]
+  },
+  {
+    "id": "soil-science-213007",
+    "departmentId": "soil-science",
+    "yearId": "1",
+    "code": "213007",
+    "title": "Botany -1",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course aims to introduce non-major students to the fundamentals of plant biology, including the origin and evolution of life, and the key differences between plants and animals. It covers microorganisms, algae, lichens, and major plant groups such as bryophytes, pteridophytes, gymnosperms, and angiosperms, focusing on their classification, structure, reproduction, and economic importance. Students will also learn basic plant pathology and the significance of plants in daily life, including their uses in food, medicine, and industry."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the diversity and evolution of life to describe the origin of life and evolutionary relationships among organisms, compare key differences between plants and animals in structure, function, and classification as well as apply modern taxonomic systems to classify living organisms.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze microbial and fungal systems to classify viruses, bacteria, fungi, and cyanobacteria based on structure, reproduction, and ecological roles; explain the economic importance of microbes and illustrate the life cycles of representative species.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO3",
+        "text": "Evaluate plant diversity and adaptations to compare the morphology, reproduction, and habitats of bryophytes, pteridophytes, gymnosperms, and angiosperms; identify diagnostic features of key plant families and their economic uses and relate plant adaptations to their environments.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO4",
+        "text": "Diagnose plant diseases and their impacts to analyze the causes, symptoms, and control of major plant diseases, apply pathology principles to disease forecasting and management in agriculture and evaluate the economic and ecological consequences of plant diseases.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO5",
+        "text": "Apply economic botany principles to identify locally and globally significant plants for food, medicine, timber, fiber, and oil; explain the cultivation and processing of economically vital crops and advocate for sustainable use of plant resources in conservation and industry.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Introduction: Origin and evolution of life; differences between plants and animals; modern concepts of classification of living organisms.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "PPT",
+          "Discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Microbiology: a. Introduction to Viroids, Prions, Rickettsia and Mycoplasma. b. Virus: Physical and chemical nature of phage, plant and animal viruses, multiplication of HIV virus and economic importance. c. Bacteria: Types, fine structure, reproduction and importance. d. Fungi: Habitat, characteristics, classification up to class (Alexopoulos), reproduction, importance, life history of Saccharomyces. e. Cyanobacteria: Habitat, characteristics, structure, importance of Cyanobacteria. f. Algae: Habitat, characteristics, classification up to class (Fritsch), reproduction, importance; life history of Oeodogonium. g. Phytoplankton: Habitat, characteristics, classification and importance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Group discussion",
+          "Video presentations"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Lichen: Habitat, characteristics, classification and importance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Illustrated lecture",
+          "Model demonstration"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Limnology: Definition, scope, importance and classification of lakes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Chalk-talk",
+          "Diagrams",
+          "Group activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Bryophyta: Habitat, characteristics, classification up to classes and reproduction; life history of Riccia and Anthoceros.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture with images",
+          "Case studies"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Pteridophyta: Habitat, characteristics, classification up to classes, importance; life history of Selaginella and Christella.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on lab",
+          "Lecture"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "Gymnosperms: Habitat, characteristics and importance; life history of Cycas and Gnetum.",
+        "hours": null,
+        "teachingStrategies": [
+          "Illustrated discussion",
+          "Lab demo"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Angiosperms: Habitat, characteristics, ICBN, classification systems of plant kingdom. (Artificial, natural & phylogenetic). Identifying characters and economic importance of the following families: (a) Fabaceae, (b) Solanaceae and (c) Malvaceae and (d) Poaceae.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field visit",
+          "Family specimens"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Plant Pathology: Concept of diseases in plants, causes, diagnosis, classification and importance of plant diseases, symptomatology and control measures; forecasting of plant diseases. Causal organisms, symptoms and control measures of brown spot of rice, blast disease of rice, tungro disease of rice, bacterial blight of rice, stem rot of jute, anthracnose of chilli, citrus canker and soft rot of jackfruit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case studies",
+          "Lecture",
+          "Sample study"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "10",
+        "topic": "Economic Botany: Local and scientific names, parts used and importance of at least 8 prominent plants of each of the following groups: (a) Food, (b) medicine, (c) timber, (d) fiber, (e) oil and (f) vegetables. Cultivation and processing of tea and rubber.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case studies",
+          "Lecture",
+          "Sample study"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Agrios, G. N. (2020). Plant Pathology (6th ed.). Academic Press.",
+      "Lampert, W., & Sommer, U. (2023). Limnoecology: The Ecology of Lakes and Streams (3rd ed.). Oxford University Press.",
+      "Lücking, R., et al. (2021). Lichens of the World: Diversity, Ecology and Conservation. CRC Press.",
+      "Madigan, M. T., et al. (2022). Brock Biology of Microorganisms (16th ed.). Pearson.",
+      "Ranker, T. A., & Haufler, C. H. (Eds.). (2020). Biology and Evolution of Ferns and Lycophytes. Cambridge University Press.",
+      "Simpson, M. G. (2019). Plant Systematics (3rd ed.). Academic Press.",
+      "Singh, G. (2021). Plant Systematics: An Integrated Approach (5th ed.). Science Publishers.",
+      "Shaw, A. J., & Goffinet, B. (Eds.). (2020). Bryophyte Biology (2nd ed.). Cambridge University Press.",
+      "Webster, J., & Weber, R. (2019). Introduction to Fungi (4th ed.). Cambridge University Press.",
+      "Willis, K. J. (2020). State of the World's Plants and Fungi. Royal Botanic Gardens, Kew."
+    ]
+  },
+  {
+    "id": "soil-science-213008",
+    "departmentId": "soil-science",
+    "yearId": "1",
+    "code": "213008",
+    "title": "Botany -I Practical",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 30,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "1. The practical component of this course aims to provide students with foundational skills in identifying and observing major plant groups and microorganisms. Students will learn to examine structural features of algae, fungi, bryophytes, pteridophytes, gymnosperms, and angiosperms. Emphasis is placed on understanding the economic importance of plants and recognizing common plant diseases through specimen observation. Basic techniques such as slide preparation, microscopic analysis, and scientific drawing will also be practiced.",
+      "2. Detail study including dissection (where necessary), mounting, drawing, description and identification with classification of the following genera: Cyanobacteria: Nostoc, anabaena; Algae: Saccharomyces and Accoboius; Bryophyte: Riccia and Marchantia; Pteridophyte: Selaginella, Christella; Gymnosperms: Cycas; Angiosperm: Poaceae and Fabaceae",
+      "3. Identification of the following genera with reasons: Algae: Volvox, Polysiphonea and Fucas; Fungi: Rhizopus, Agaricus, Puccinia and Penicillium; Lichen: Crustose, Foliose and Fructose; Bryophyte: Anthoceros, Semibarbula; Pteridophyte: Selaginella, Marsilea, Azolla and Pteris; Gymnosperms: Male and female cones of Cycas; Angiosperms: Scientific names of common plants around the institution.",
+      "4. Find out algal specimens from local fresh water sample; draw and describe",
+      "5. Study of the symptoms and causal organisms of Brown spot of rice and stem rot of Jute.",
+      "6. Detailed taxonomic study of the families as included in the theory syllabus.",
+      "7. Study of plant and plant parts, and economic uses of angiosperms included in the syllabus.",
+      "8. Preparation of herbarium specimens of local plants and submission during examination.",
+      "9. Laboratory Note book."
+    ],
+    "outcomes": [],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Detail study including dissection (where necessary), mounting, drawing, description and identification with classification of the following genera: Cyanobacteria: Nostoc, anabaena; Algae: Saccharomyces and Accoboius; Bryophyte: Riccia and Marchantia; Pteridophyte: Selaginella, Christella; Gymnosperms: Cycas; Angiosperm: Poaceae and Fabaceae",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "2",
+        "topic": "Identification of the following genera with reasons: Algae: Volvox, Polysiphonea and Fucas; Fungi: Rhizopus, Agaricus, Puccinia and Penicillium; Lichen: Crustose, Foliose and Fructose; Bryophyte: Anthoceros, Semibarbula; Pteridophyte: Selaginella, Marsilea, Azolla and Pteris; Gymnosperms: Male and female cones of Cycas; Angiosperms: Scientific names of common plants around the institution.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "3",
+        "topic": "Find out algal specimens from local fresh water sample; draw and describe",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "4",
+        "topic": "Study of the symptoms and causal organisms of Brown spot of rice and stem rot of Jute.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "5",
+        "topic": "Detailed taxonomic study of the families as included in the theory syllabus.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "6",
+        "topic": "Study of plant and plant parts, and economic uses of angiosperms included in the syllabus.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "7",
+        "topic": "Preparation of herbarium specimens of local plants and submission during examination.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      },
+      {
+        "unit": "8",
+        "topic": "Laboratory Note book.",
+        "hours": null,
+        "teachingStrategies": [],
+        "clos": []
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Detail study including dissection (where necessary), mounting, drawing, description and identification with classification of the following genera: Cyanobacteria (Nostoc, anabaena), Algae (Saccharomyces and Accoboius), Bryophyte (Riccia and Marchantia), Pteridophyte (Selaginella, Christella), Gymnosperms (Cycas), Angiosperm (Poaceae and Fabaceae)",
+        "Identification of genera with reasons: Algae (Volvox, Polysiphonea and Fucas), Fungi (Rhizopus, Agaricus, Puccinia and Penicillium), Lichen (Crustose, Foliose and Fructose), Bryophyte (Anthoceros, Semibarbula), Pteridophyte (Selaginella, Marsilea, Azolla and Pteris), Gymnosperms (Male and female cones of Cycas), Angiosperms (Scientific names of common plants around the institution)",
+        "Find out algal specimens from local fresh water sample; draw and describe",
+        "Study of the symptoms and causal organisms of Brown spot of rice and stem rot of Jute.",
+        "Detailed taxonomic study of the families as included in the theory syllabus.",
+        "Study of plant and plant parts, and economic uses of angiosperms included in the syllabus.",
+        "Preparation of herbarium specimens of local plants and submission during examination.",
+        "Laboratory Note book."
+      ],
+      "exam": {
+        "format": null,
+        "experimentMarks": null,
+        "vivaMarks": null,
+        "total": null
+      }
+    },
+    "books": [
+      "Agrios, G. N. (1997). Plant pathology (4th ed.). Academic Press.",
+      "Pelczar, M. J., Chan, E. C. S., & Krieg, N. R. (1993). Microbiology: Concepts and applications. McGraw-Hill Inc.",
+      "Vashishta, P. C. (1993). Botany for degree students: Pteridophyta. S. Chand & Company Ltd.",
+      "Mukherji, H., & Ganguly, A. K. (2000). Plant groups. Central Book Agency.",
+      "Hill, F. A. (1972). Economic botany. Tata McGraw-Hill Publishing Company.",
+      "Alam, A. R., & Mojumder, Z. (n.d.). Moulika botany (Vols. 1, 2, & 3).",
+      "রায়, শ্যামল কুমার, নিশীথ কুমার, পাল, এবং মোস্তফা কামাল পাশা. (১৯৯৫) অপুষ্পক উদ্ভিদবিজ্ঞান (১ম), বাংলা একাডেমী, ঢাকা",
+      "ইসলাম, এম. রফিকুল, মিহির লাল সাহা এবং এম. এ. বাসার, ২০০৪: অণুজীব বিজ্ঞান, হাসান বুক হাউজ, ঢাকা"
+    ]
+  },
+  {
+    "id": "soil-science-219901",
+    "departmentId": "soil-science",
+    "yearId": "1",
+    "code": "219901",
+    "title": "History of Bangladesh; Language, Culture and Identity",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 60,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course is designed to help undergraduate students from diverse academic backgrounds develop a comprehensive and nuanced understanding of the historical development of Bangladesh, with a particular focus on its language, culture, and identity. By critically examining a variety of historical events, socio-political movements, and cultural shifts from ancient times to the contemporary period, students will have the opportunity to trace the evolution of the Bengali nation. The course aims to foster informed citizenship through an exploration of the Liberation War, identity formation processes, cultural heritage, the lives and contributions of key political figures, and the roles of ethnic minorities. Ultimately, the objective is to equip learners with the intellectual tools necessary to contextualize current national debates and to recognize the role of youth and globalization in shaping the future of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Recall key historical events, dates, movements, personalities, and cultural developments that contributed to the emergence of Bangladesh from the pre-colonial period to the present day.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Demonstrate an understanding of the socio-political, linguistic, and cultural influences that shaped Bengali identity and nationalism, emphasizing the Language Movement, Liberation War, and subsequent democratic uprisings.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply their historical and cultural understanding to interpret contemporary national issues and debates relating to identity, political reform, and cultural transformation in Bangladesh.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Analyze how historical events, political ideologies, and social changes are interconnected in shaping the current socio-political landscape of Bangladesh, with a particular emphasis on the roles of movements, minorities, and the youth.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1",
+        "topic": "Pre-colonial Era: Life and Culture of the People in Ancient Bengal, Bengal Under Muslim Rulers: Society, Culture, and Religion, Role of the Sufis in Preaching Islam and Impacts of Sufism on the Bengali Society, Bengali Society and Culture in the Writings of Foreigners",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "2",
+        "topic": "Colonial Era (18th and 19th Century): The Battle of Plassey (1757) and the Beginning of British Colonialism, Bengal Renaissance, Reforms in Hindu Society, New Forms in Bengali Literature and Culture, The Muslim Response to Western Education",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures, reading, and assignments"
+        ],
+        "clos": [
+          "CLO 1-2"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Colonial Era (First Half of the 20th Century): Partition of Bengal (1905), Hindu-Muslim Disagreements, Formation of the All-India Muslim League (AIML), Muslim Shahitya Samaj, Buddhir Mukti Andolan: The Urge for Rational Thinking in Bengali Muslim Society, Growth of Religion-based Identity, Politics of Hindutva and the Two-Nation Theory, Spread of Communalism in Society, The Partition of India and Bengal",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Post-Partition Era (1947-1971): Language Movement, Political, Economic, and Cultural Aspects, Growth of Vernacular Nationalism, Cultural Activism",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussion"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Changing Bengali Identity: The Evolution of Bengali Identity in the Context of Language, Culture, and Religion, From Ancient Times to the Present, The Role of the Bengali Language in Shaping Identity, The Language Movement of 1952 and Its Long-term Impact on National Consciousness, The Influence of Religion on Bengali Identity, The Impact of Socio-political Movements on Identity Formation, The Liberation War of 1971, Contemporary Debates on Bengali Identity, The Role of Youth in Redefining Identity, The Influence of Globalization",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and thematic assignments"
+        ],
+        "clos": [
+          "CLO 2-3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Liberation Movement of 1971 and Mass Uprising till 2024: The Political and Economic Exploitation of East Pakistan by West Pakistan, Six (6) Points Movement, Uprising of 1969, The 1970 General Elections, The Non-cooperation Movement and the Declaration of Independence, The Role of AK Fazlul Haque, Huseyn Shaheed Suhrawardy, Maulana Bhashani, Sheikh Mujibur Rahman and Ziaur Rahman, The Liberation War of 1971, Genocide and Resistance, The Role of the Mukti Bahini, Post-independence Challenges, Nation-building, Political Instability, Mass Uprisings and Democratic Movements, The Anti-autocracy Movement of the 1980s, The 1990s Movement for Democracy and Afterwards, The 2024 Movements for Political and Social Reforms",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures, group discussions, and thematic assignments"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 3-4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "History of Other Ethnic Groups: The Indigenous Communities of Bangladesh, Historical Presence, Cultural Practices, Land Rights and Cultural Assimilation, Contributions and Sacrifices, Political Representation of Ethnic Minorities",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures and group discussions"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Cultural Heritage and Modern Transformations: The Evolution of Bengali Culture, From Ancient Traditions to Modern Expressions, The Role of Literature, Music, and Art in Shaping Bengali Identity, Contributions of Rabindranath Tagore, Kazi Nazrul Islam, and Other Cultural Icons, The Impact of Globalization on Bengali Culture, The Revival of Traditional Arts, The Role of Youth in Cultural Innovation Urbanization, Environmental Changes, The Commodification of Culture",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures, documentary screening, and thematic assignments"
+        ],
+        "clos": [
+          "CLO 1-4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, M. (1979). Bangladesh: The constitutional quest for autonomy, Dhaka: University Press Limited.",
+      "Ahmed, R. (1981). The Bengal Muslims 1871-1906: A quest for identity. Oxford University Press.",
+      "Alavi, H. (1972). The state in post-colonial societies: Pakistan and Bangladesh. In K. Gough & 11. P. Sharma (Eds.), Imperialism and revolution in South Asia (pp. 145-178). New York, NY: Monthly Review Press.",
+      "Bernier, F. (2023). Travels in the Mogul Empire: A.D. 1656-1668. Chennai: Atlantic Publishers.",
+      "Bleie, T. (2005). Tribal peoples, nationalism, and the human rights challenge. The Adivasis of Bangladesh. University Press Limited.",
+      "Bosc, S. (2011). Dead reckoning Memories of the 1971 Bangladesh war. Hurst & Company.",
+      "Eaton, R. M. (1996). The rise of Islam and the Bengal frontier. 1204-1760. Berkeley: University of California Press.",
+      "Gilmour, D. (2019), The British in India: Three centuries of ambition and experience. London. Penguin.",
+      "Habib, L. (1982). Cambridge economic history of India. Cambridge. Cambridge University Press.",
+      "Halim, S., Amanullah, A. S. M., & Nasir, R. 1. (Eds.). (2024). Society and sociology in Bangladesh: A South Asian perspective. The University Press Limited.",
+      "Hashmi, T. (2021). Fifty Years of Bangladesh, 1971-2021 Crises of Culture, Development, Governance and Identity. Switzerland: Palgrave Macmillan.",
+      "Huq, M. E. (1975). History of Sufism in Bengal. Dhaka. Bangladesh Asiatic Society",
+      "Husain, 1. (2014). Karl Marx on India. New Delhi: Tulika Books.",
+      "Jahan, R. (1972). Pakistan: Failure in national integration. New York, NY: Columbia University Press.",
+      "Maniruzzaman, T. (1988). The Bangladesh revolution and its aftermath (2nd ed.). Dhaka: University Press Limited. (Original work published 19801",
+      "Mascarenhas, A. (1986). Bangladesh: A legacy of blood. London: Hodder and Stoughton.",
+      "Rashid, H. O. (2015). The foreshadowing of Bangladesh: Bengal Muslim League and Muslim politics (3rd ed.). Dhaka: University Press Limited.",
+      "Roy, A. (1984). The Islamic syncretistic tradition in Bengal. Princeton. NJ: Princeton University Press.",
+      "Sen, A. (2006). Identity and violence: The illusion of destiny. W. W. Norton & Company.",
+      "Umar, B. (2022). The Emergency of Bangladesh: A History of East Pakistan. Dhaka: Bangla Gobeshona."
+    ]
+  },
+  {
+    "id": "soil-science-219903",
+    "departmentId": "soil-science",
+    "yearId": "1",
+    "code": "219903",
+    "title": "Information and Communication Technology",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to develop students' understanding and skills in using, managing, and applying technology to solve problems and enhance various aspects of life and work. Key areas of focus include understanding ICT systems, software, hardware, networks, and their applications."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain foundational ICT concepts, including the information processing cycle.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Operate standard computer hardware and software systems effectively.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Use office productivity tools (Word, Excel, PowerPoint) for academic and professional tasks.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Apply safe internet practices and use internet tools for communication and information retrieval.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Understand and explain the concepts of Data Analytics, Artificial Intelligence (AI), and Machine Learning (ML)",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Understand the concept of free-lancing",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1",
+        "topic": "Introduction to Information and Communications Technology (ICT) and Computer System: Definition of ICT, basic concepts and terminologies. Data, Information, Application of ICT, Advantages and Disadvantages of ICT, Impact of ICT Career opportunities in ICT education, Information Processing Cycle. Classification of Computers, The Vital Components of the Systems Unit.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 2",
+        "topic": "Computer Hardware and Software: Categories of Computer Hardware: Input devices, Processing devices, Output devices, Storage devices, Communication devices. Main Processing Devices: The Processor, Control Unit and Arithmetic and Logic Unit. Software Packages, Operating Systems, Types and uses of Operating Systems, Types and uses Application Software: Educational software, Games software, Graphics software. Browsers: Internet explorer, Google chrome, Mozilla Firefox, Opera, Internet explorer, Mozilla Firefox; Proprietary and Open Source Software",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom lectures and Lab"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 3",
+        "topic": "Introduction to Word Processing Application: Word Processing Packages and Their Uses. Introduction of Microsoft Word Software. File creation and saving: New, Save, Open, Save As. Editing: Copy/Cut, Paste, Undo, Redo, Find, Replace, Clipboard, Sub-Headings And Paragraphs, Text Correction, Wrapping Text, Text Orientation. Formatting: Font: Style, Size, Color, Bold, Underline, Italic, Superscript, Subscript, Shadow, Strikeout. Paragraph: Alignment, Bullet & Numbering, Indent, Line Spacing, Table Border. Insert: Table, Picture, Shape, Smart Art, Chart, Header, Footer, Page Number, WordArt, Drop Cap, Symbols, Equations, Hyperlink, Comment. Page Design: watermark, page border. Layout: Page setup, print",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab, and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 4",
+        "topic": "Spreadsheet Application: Spreadsheet Packages, e.g. Excel. Importance of Spreadsheet application in Data Management, Related Concepts and Terminologies (e.g., cell(s), rows, columns, worksheet, workbook). Excel Tool Bars: Formatting Bar, Standard Bar, Formula Bar. Types of Data and Their Uses (e.g., number, date, text, currency), Creating and Saving a Workbook, Formula and Functions, Sorting, filtering, validation, creating pivot table. Formatting Worksheet Using Formatting Tools. Draw Graph/chart, Printing Worksheet.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 5",
+        "topic": "Presentation Application: Presentation Applications Packages, Devices used for Presenting, Importance of Presentation Application, Principles for Designing Presentations, Terminologies in Presentation Application (eg, Slide Layout, Slide transitions, Slide show, etc.), Commonly Used Features of Presentation Application Window: Toolbars, Different presentation view modes. Prepare a Presentation: Slide creating, editing, theme, background, inserting elements (image, audio, video hyperlink, table, smart art, graph, etc.) and formatting slides, Slide Layout, slide Show, slide transition, animation Effects. Selection of Print Option: Entire presentation, Specific slides, Handouts, Notes pages, outline view of slides.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 6",
+        "topic": "Privacy and Security: Introduction to Information Security, cybercrime, DoS and DDOS Attack, Key Management, Digital Signature and Certifications, Data Security, privacy, Vulnerability, Threat and Risk, Malware, Social Engineering, Hacking, Plagiarism, Fishing, Software Piracy, Worms and Viruses, Spam, Adware, Malware, Spyware, Antivirus Software, Ethics in the digital world",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 7",
+        "topic": "Using The Internet to Communicate and Accessing Information: Internet, Intranet, Extranet, IP Address, Masking, MAC Address, Internet Services, OSI Reference Model, TCP/IP protocol stack, IPv4, IPv6, subnet Masking, MAC Address, Internet Services, Network Configuration and Troubleshooting, Wi-Fi, Broadband, Email Usage. Rules and Regulations in the Use of the Internet: Spam-Unsolicited Emails, People's Privacy, Intellectual Property Rights, etc. E-mail: Creating an Email Account, Sending, Accessing Email Messages, Attaching Documents to Email Messages, Using the Internet: Social Networks to Communicate, Uniform Resource Locators (URLs) to Access Information, Using Search Engines, Downloading Information from the Internet. Transferring Information from the Internet to a Different Application. Intellectual Property Rights, ICT Policy, Software Piracy etc. Using Cloud Space: Google Drive, Google Workspace, OneDrive, Dropbox, etc.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 8",
+        "topic": "Emerging Technologies: Data analytics, Artificial intelligence, Machine learning: Introduction to Data Analytics: Define Data, Types of Data, Define Data Analytics, Basic Steps in Data Analytics, Applications of Data Analytics, Common Tools of Data Analytics (Excel, Tableau, Power BI, Python, SQL, etc.). Artificial Intelligence (AI): Define AI, Objectives of AI, AI capabilities, AI applications (NLP, Image Recognition, Predictive Analytics, Recommender Systems, Robotics, etc.); AI Tools: Open AI GPT, TensorFlow, PyTorch, Keras, Scikit-learn, etc.), AI in daily life (Voice assistants, facial recognition, GPS route suggestions, chatbots, etc.). Machine Learning (ML): Define Machine Learning (ML), How It Works, Classification of ML, applications of ML, and common ML platforms (Teachable Machine, TensorFlow, PyTorch, Microsoft Azure Machine Learning, etc.). Relationship Between Data Analytics, AI, and ML. Benefits & Challenges of Data Analytics, AI, and ML. Future Trends & Career Paths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Lab and Hands-on Practice"
+        ],
+        "clos": []
+      },
+      {
+        "unit": "Unit 9",
+        "topic": "Introduction to Freelancing: Introduction and Basic Concepts, Fields of Freelancing, Essential Skills and Preparation, Introduction to Freelancing Marketplaces, Creating Profile and Portfolio, Earning and Transaction Process, Building a Freelancing Career, Challenges and Solutions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Classroom Lectures, Practical Demos, Assignments, Discussions"
+        ],
+        "clos": []
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Norton, P. (2008). Introduction to computers (9th ed.). The McGraw-Hill.",
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft Office 2016 step by step. Microsoft Press.",
+      "Hassan, N. A., & Hijazi, R. (2017). Digital privacy and security using Windows: A practical guide. Apress.",
+      "Maheshwari, A. (2024). Data analytics made accessible. Jay Cobb.",
+      "Russell, S. J., & Norvig, P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+      "Alpaydin, E. (2020). Introduction to machine learning (4th ed.). MIT Press."
+    ]
+  },
+  {
+    "id": "soil-science-219904",
+    "departmentId": "soil-science",
+    "yearId": "1",
+    "code": "219904",
+    "title": "Lab: Information and Communication Technology",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": null,
+    "objectives": [
+      "The main objective of the course is to teach the students' understanding and skills in using, and applying technology to solve problems and enhance various aspects of life and work. It includes assembling hardware, installing software, preparing PPT slides, and producing Word and Excel documents."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Learn assembling hardware",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Prepare, edit and print Word documents and excel",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Prepare Power Point presentation.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Access information from Internet, e-mail",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 5",
+        "text": "Installation of anti-virus software",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 6",
+        "text": "Data collection, Prediction, Pattern recognition, classification",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 7",
+        "text": "Exploring markets, Proposal writing, Simulation strategies",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-4",
+        "topic": "Assemble different hardware, Install different software, Operate the computer - Drive, folder and file management, Maintenance",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3",
+        "topic": "Word: Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document (Alignment, table, border, watermark, etc.), e.g., newspaper article, academic report, or documentation used in daily life, book, poster; Print documents with different paper and printers",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "4",
+        "topic": "Excel: Prepare a grade sheet, Prepare a family expenditure, Prepare a business expenditure report, Prepare payroll management, with a report, Create graphs on the given data, Print Excel files",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "5",
+        "topic": "Power point: Prepare an academic presentation on a specific topic., Formatting the slides & using different tools., Apply animation and transition, Print PPT files in different modes: Hand note, Slides shorter, outline",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "6",
+        "topic": "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "7",
+        "topic": "1. Use of email, 2. Access information from the internet, use a search engine., 3. Use of virtual drive for collaboration, 4. Google Meet",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "8",
+        "topic": "Data Collection and Visualization (Excel), Simple Prediction (Excel), Pattern recognition (Teachable Machine), Classification (Teachable Machine)",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab and Hands-on Practice"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "9",
+        "topic": "Free lancing: 1. Marketplace exploration and portfolio creation, 2. Proposal writing, 3. Payment simulation",
+        "hours": null,
+        "teachingStrategies": [
+          "Lab, Hands-on, Group Work, Discussion"
+        ],
+        "clos": [
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Assemble different hardware, install different software, operate the computer - Drive, folder and file management, maintenance.",
+        "Prepare a Word document on a specific topic (e.g, routine, question paper, CV, reports, applications); Formatting the document; Print documents with different paper and printers.",
+        "Prepare a grade sheet, prepare a family expenditure, prepare a business expenditure report, prepare payroll management with a report, create graphs on the given data, print Excel files.",
+        "Prepare an academic presentation on a specific topic, format slides using different tools, apply animation and transition, print PPT files in different modes.",
+        "Install antivirus software, e.g., Norton Antivirus, McAfee, Kaspersky, Avast.",
+        "Use of email, access information from the internet, use a search engine, use of virtual drive for collaboration, Google Meet.",
+        "Data Collection and Visualization (Excel), Simple Prediction (Excel), Pattern recognition (Teachable Machine), Classification (Teachable Machine).",
+        "Free lancing: Marketplace exploration and portfolio creation, proposal writing, payment simulation.",
+        "Lab sessions should be hands-on, with students engaging in tasks like assembling hardware, installing software, and using office tools.",
+        "Software like Microsoft Word, Excel, PowerPoint, and Teachable Machine will be used for document creation, data analysis, and basic machine learning.",
+        "Labs also include antivirus installation, email use, and online collaboration via Google Meet and Drive, emphasizing teamwork and problem-solving.",
+        "The lab exam is individual. Students must answer two out of seven questions."
+      ],
+      "exam": {
+        "format": "Individual exam: Students must answer two out of seven questions.",
+        "experimentMarks": 20,
+        "vivaMarks": 5,
+        "total": 25
+      }
+    },
+    "books": [
+      "Comer, D. E. (2018). The internet book: Everything you need to know about computer networking and how the internet works (5th ed.). Chapman and Hall/CRC Press.",
+      "Lambert, J., & Frye, C. (2015). Microsoft office 2016 step by step. Microsoft Press"
+    ]
+  }
+]

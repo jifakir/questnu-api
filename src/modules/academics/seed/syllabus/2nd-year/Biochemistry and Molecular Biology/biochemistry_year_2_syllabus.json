@@ -1,0 +1,2160 @@
+[
+  {
+    "id": "biochemistry-8222951",
+    "departmentId": "biochemistry",
+    "yearId": "2",
+    "code": "8222951",
+    "title": "Enzymes & Bioenergetics",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course aims to provide students with a comprehensive understanding of enzyme structure, function, kinetics, regulation, and catalytic mechanisms, as well as the fundamental principles of bioenergetics and biological energy transformation.",
+      "It enables students to analyze enzyme-catalyzed reactions, interpret enzyme behavior under different physiological conditions, and apply enzymological and bioenergetic concepts to metabolism, biotechnology, clinical diagnostics, and biomedical research."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Recall the EC classification and nomenclature of enzymes, enzyme activity units, kinetic parameters (Km, Vmax, kcat) and high-energy phosphate compounds.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the effects of substrate, enzyme, pH, temperature, cofactors and metal ions on enzyme activity, the catalytic mechanisms of chymotrypsin and ribonuclease A, and the MWC and Koshland models of allostery.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Calculate specific activity, Km, Vmax and catalytic efficiency from Michaelis-Menten and Lineweaver-Burk plots, and ΔG°' from equilibrium constants and redox potentials.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Differentiate types of enzyme inhibition and ordered, random and ping-pong bisubstrate mechanisms from kinetic data.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Assess the clinical, pharmaceutical and biotechnological significance of enzyme inhibitors, catalytic antibodies (Isoenzymes), ribozymes and novel enzymes.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Introduction to Enzymology: History of enzymology; enzymes as biological catalysts; International enzyme classification (EC system); nomenclature; enzyme assay; enzyme activity; specific activity; enzyme activity units.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "multimedia presentations",
+          "class discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 3-4",
+        "topic": "Factors Affecting Enzyme Activity: Effect of substrate concentration, enzyme concentration, pH, temperature, cofactors, coenzymes, and metal ions on enzyme activity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "demonstrations",
+          "tutorials"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 5-7",
+        "topic": "Enzyme Kinetics: Michaelis-Menten equation; Lineweaver-Burk plot; determination and significance of Km and Vmax; catalytic efficiency (overview).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "numerical problem-solving"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 8-11",
+        "topic": "Enzyme Inhibition: Competitive, non-competitive, uncompetitive and irreversible inhibition; mechanism-based inhibition; pharmaceutical and clinical applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "case-based learning",
+          "problem-solving"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 12-15",
+        "topic": "Enzyme Structure and Catalytic Mechanisms: Functional groups essential for catalysis; active site; enzyme-substrate complex; enzyme specificity; acid-base, covalent, proximity and orientation, and bond strain catalysis; chymotrypsin and ribonuclease A.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "molecular models",
+          "tutorials"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 16-19",
+        "topic": "Enzyme Regulation: Allosteric enzymes; cooperativity; Monod-Wyman-Changeux (MWC) model; Koshland model; covalent modification; isoenzymes (ATCase, glycogen phosphorylase, lactate dehydrogenase).",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "concept mapping",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 20-22",
+        "topic": "Bisubstrate Reactions and Novel Enzymes: Ordered and random sequential reactions; ping-pong reactions; catalytic antibodies (Isoenzymes); ribozymes; applications of novel enzymes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "seminar presentations",
+          "literature review"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 23-28",
+        "topic": "Bioenergetics: Thermodynamics of biochemical reactions; Gibbs free energy; relationship between free energy and redox potential; ATP cycle; high-energy phosphate compounds; phosphate transfer reactions; ATP as the universal energy currency, Redox reaction, Biochemical couple reaction.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "problem-solving sessions"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Berg, J. M., Tymoczko, J. L., Gatto, G. J., & Stryer, L. (2019). Biochemistry (9th ed.). W. H. Freeman.",
+      "Iwasa, J., & Marshall, W. (2020). Karp's cell and molecular biology (9th ed.). John Wiley & Sons.",
+      "Nelson, D. L., Cox, M. M., & Hoskins, A. A. (2021). Lehninger principles of biochemistry (8th ed.). W. H. Freeman; Macmillan Learning.",
+      "Voet, D., & Voet, J. G. (2016). Biochemistry (5th ed.). John Wiley & Sons."
+    ]
+  },
+  {
+    "id": "biochemistry-8222953",
+    "departmentId": "biochemistry",
+    "yearId": "2",
+    "code": "8222953",
+    "title": "Carbohydrate Metabolism",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course provides a comprehensive understanding of carbohydrate metabolism, emphasizing the biochemical pathways involved in energy production, storage, and regulation.",
+      "Students will explore glycolysis, gluconeogenesis, glycogen metabolism, the pentose phosphate pathway, the citric acid cycle, and their hormonal regulation and electron-transport chain.",
+      "The course also introduces metabolic integration and disorders associated with carbohydrate metabolism, enabling students to understand the biochemical basis of normal physiology and disease."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "List the reactions, enzymes, irreversible (regulatory) steps and products of glycolysis, gluconeogenesis, glycogen metabolism, the pentose phosphate pathway and the TCA cycle, ETC.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the fundamental concepts of metabolism, including metabolic pathways, energy transfer, and the integration of carbohydrate metabolism; explain allosteric and hormonal (insulin, glucagon, epinephrine) regulation of carbohydrate metabolism, the reciprocal regulation of glycolysis and gluconeogenesis, and the Cori and glucose-alanine cycles, ETC, Thermogenesis, Mitochondrial protein.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Calculate the net yield of ATP and reduced coenzymes from aerobic and anaerobic glycolysis and the TCA cycle.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze the integration of carbohydrate pathways, including the amphibolic and anaplerotic roles of the TCA cycle, in fed, fasting, starvation and exercise states, and chemiosmosis properties.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate clinical case data to justify the biochemical basis of diabetes mellitus, hypoglycemia, lactic acidosis, G6PD deficiency, galactosemia, hereditary fructose intolerance and glycogen storage diseases.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Week 1",
+        "topic": "Introduction to Carbohydrate Metabolism: Biological importance of carbohydrates, overview of metabolism: catabolism and anabolism, ATP as energy currency, metabolic pathways, the metabolic regulation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "multimedia presentations",
+          "class discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 2-6",
+        "topic": "Glycolysis: Glycolytic pathway, energetics, irreversible steps, regulation of glycolysis, Fermentation, aerobic and anaerobic glycolysis, physiological significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "pathway analysis",
+          "problem-solving",
+          "case-based learning"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Gluconeogenesis: Precursors, bypass reactions, regulation, Cori cycle, glucose-alanine cycle, reciprocal pathway and regulation with glycolysis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "tutorials",
+          "pathway mapping",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Glycogen Metabolism: Glycogenesis, glycogenolysis, hormonal regulation (insulin, glucagon, epinephrine), physiological significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "case studies",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Pentose Phosphate Pathway: Oxidative and non-oxidative phases, NADPH production, ribose-5-phosphate synthesis, physiological importance, G6PD deficiency, glyoxalate cycle.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "clinical case discussion",
+          "tutorial"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 17-18",
+        "topic": "Integration and Regulation of Carbohydrate Metabolism: Metabolic integration in fed and fasting states, hormonal regulation, metabolic adaptation during starvation and exercise.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "concept mapping",
+          "problem-based learning"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 19-22",
+        "topic": "Citric Acid (TCA) Cycle: Reactions, regulation, energetics, amphibolic role, anaplerotic reactions, metabolic significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "pathway integration",
+          "problem-solving"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 23-26",
+        "topic": "Electron transport Chain and oxidative phosphorylation: the evolution of electron-transport chain, oxidation-reduction enzymes and electron transport, oxidative phosphorylation, uncouplers and inhibitors of oxidative phosphorylation, mitochondrial structure and the compartmentation of respiratory metabolism; disorders due to deficiencies of mitochondrial protein, brown adipose tissue and thermogenesis, mechanism of thermogenesis. Role of adipose tissue.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "concept mapping",
+          "problem-based learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 27-28",
+        "topic": "Clinical Aspects of Carbohydrate Metabolism: Diabetes mellitus, hypoglycemia, lactic acidosis, galactosemia, hereditary fructose intolerance, lactose intolerance (overview), metabolic syndrome (introduction), glycogen storage diseases, mitochondrial protein related diseases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case-based learning",
+          "student presentations",
+          "discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Berg, J. M., Tymoczko, J. L., Gatto, G. J., & Stryer, L. (2019). Biochemistry (9th ed.). W. H. Freeman.",
+      "Iwasa, J., & Marshall, W. (2020). Karp's cell and molecular biology (9th ed.). John Wiley & Sons.",
+      "Nelson, D. L., Cox, M. M., & Hoskins, A. A. (2021). Lehninger principles of biochemistry (8th ed.). W. H. Freeman; Macmillan Learning.",
+      "Voet, D., & Voet, J. G. (2016). Biochemistry (5th ed.). John Wiley & Sons."
+    ]
+  },
+  {
+    "id": "biochemistry-8222955",
+    "departmentId": "biochemistry",
+    "yearId": "2",
+    "code": "8222955",
+    "title": "Molecular Biology-I",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": null,
+    "objectives": [
+      "This course aims to provide students with a comprehensive understanding of the molecular basis of heredity, the structure and properties of nucleic acids, and the molecular mechanisms of DNA replication, transcription, and translation.",
+      "It develops knowledge of genome organization, gene regulation, recombinant DNA technology, DNA sequencing, and bioinformatics while enabling students to analyze molecular processes, interpret experimental data, and apply molecular biology principles to biological research, biotechnology, medicine, and clinical problem-solving."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Recall Mendel's laws, the landmark experiments establishing DNA as the genetic material, and the chemical components and conformations (A-, B-, Z-DNA) of nucleic acids.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the mechanisms of DNA replication, transcription and translation in prokaryotes and eukaryotes, and the organization of chromatin and chromosomes.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Calculate Tm and base composition, deduce DNA sequences from Sanger sequencing data, and retrieve and annotate sequences from genomic databases.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Interpret experimental evidence from landmark experiments, denaturation-renaturation and Cot curves, and autoradiography of DNA replication.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Justify the choice of cloning vectors (plasmid, cosmid, bacteriophage, BAC, YAC), library types and sequencing methods, and assess the biomedical significance of protein synthesis inhibitors.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Introduction to Molecular Biology: Gene concept; relationship between genes, chromosomes, DNA as the genetic material; Application of molecular biology, Central dogma.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "multimedia presentations",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Chemistry and Structure of Nucleic Acids: Classification and composition of nucleic acids; nitrogenous bases, sugars, nucleosides, nucleotides; Watson-Crick model; physicochemical properties of DNA; DNA denaturation and renaturation; Tm value; Cot curve; hybridization kinetics; DNA conformations (A-, B-, and Z-DNA); repetitive DNA; palindromic sequences; cruciform DNA.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "illustrations",
+          "tutorial sessions"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 7-11",
+        "topic": "Genome Organization and DNA Packaging: Genome organization; chromosome structure; nucleosome; chromatin organization; euchromatin and heterochromatin; interrupted genes.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "concept mapping",
+          "discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 12-16",
+        "topic": "DNA Replication: Semiconservative and semidiscontinuous replication; bidirectional, unidirectional, and rolling-circle replication; enzymes involved (DNA polymerases, helicases, ligases, topoisomerases, primases, nucleases, methylases).",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "animations",
+          "problem-solving sessions"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 17-20",
+        "topic": "Transcription: Genetic code; codon-anticodon interaction; transcription in prokaryotes and eukaryotes; RNA polymerases; promoters; enhancers; transcription factors; transcription activators; RNA processing (5' capping, splicing, polyadenylation); mRNA transport.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "tutorials",
+          "case discussion",
+          "concept mapping"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 21-24",
+        "topic": "Protein Biosynthesis: Ribosome structure; initiation, elongation, and termination of translation; polysomes; post-translational modifications (overview); inhibitors of protein synthesis; regulation of translation; biomedical significance (Antibiotic action).",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "animations",
+          "case-based learning",
+          "student presentation"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 25-28",
+        "topic": "DNA Sequencing and Recombinant DNA Technology: Sanger and Maxam-Gilbert DNA sequencing methods; plasmids, cosmids, bacteriophages, BACs, YACs; cDNA and genomic libraries; screening of recombinant clones.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "demonstrations",
+          "literature review",
+          "seminar"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Alberts, B., Heald, R., Johnson, A., Morgan, D., Raff, M., Roberts, K., & Walter, P. (2022). Molecular biology of the cell (7th ed.). W. W. Norton & Company.",
+      "Berg, J. M., Tymoczko, J. L., Gatto, G. J., & Stryer, L. (2019). Biochemistry (9th ed.). W. H. Freeman.",
+      "Glick, B. R., & Patten, C. L. (2017). Molecular biotechnology: Principles and applications of recombinant DNA (5th ed.). ASM Press.",
+      "Iwasa, J., & Marshall, W. (2020). Karp's cell and molecular biology (9th ed.). John Wiley & Sons.",
+      "Krebs, J. E., Goldstein, E. S., & Kilpatrick, S. T. (2017). Lewin's Genes XII. Jones & Bartlett Learning.",
+      "Nelson, D. L., Cox, M. M., & Hoskins, A. A. (2021). Lehninger principles of biochemistry (8th ed.). W. H. Freeman / Macmillan Learning."
+    ]
+  },
+  {
+    "id": "biochemistry-8222958",
+    "departmentId": "biochemistry",
+    "yearId": "2",
+    "code": "8222958",
+    "title": "Biochemistry Lab-II",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 112,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": null,
+    "objectives": [
+      "This laboratory course provides hands-on training in fundamental biochemical and microbiological techniques.",
+      "Students will develop practical skills in biochemical analysis, solution preparation, quantitative estimation of biomolecules, synthesis of biologically important compounds, microbial culture techniques, and interpretation of experimental data.",
+      "The course emphasizes laboratory safety, scientific record keeping, data analysis, and the application of laboratory techniques in biomedical, clinical, food, and environmental sciences."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "State good laboratory practice, biosafety and ethical rules for handling chemicals, laboratory equipment and microorganisms.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the chemical and microbiological principles of the saponification value, iodine value, Biuret, Nelson-Somogyi, Jaffe, Gram staining and Kirby-Bauer methods.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Prepare standard solutions and buffers, perform quantitative biochemical estimations and syntheses, and execute aseptic microbiological culture techniques.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze titration curves (pKa), standard curves, percentage yield and bacterial growth curves, and record the results in a laboratory notebook.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate the validity of experimental results against reference values and antibiotic susceptibility standards, identifying sources of error.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Laboratory safety, biosafety and laboratory ethics; preparation of standard solutions and buffers; determination of pKa of acetic acid.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "hands-on practice"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 3-4",
+        "topic": "Determination of the saponification value of fats and oils.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory experiment",
+          "discussion"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 5-6",
+        "topic": "Determination of the iodine value of fats and oils.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on experiment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 7-8",
+        "topic": "Determination of lactose content in milk.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical experiment"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 9-10",
+        "topic": "Determination of protein concentration by the Biuret method.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and practical laboratory"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 11-12",
+        "topic": "Determination of glucose concentration by the Nelson-Somogyi method.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical experiment"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 13-14",
+        "topic": "Determination of creatinine concentration by the alkaline picrate (Jaffe) method.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical experiment"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Determination of serum urea and uric acid by standard biochemical methods.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical experiment"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 17-18",
+        "topic": "Isolation and estimation of cholesterol from egg using the ferric chloride-acetic acid method.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practical experiment"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 19-20",
+        "topic": "Preparation of slant and streak culture.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "hands-on microbiology laboratory"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 21-24",
+        "topic": "Bacterial culture maintenance, and determination of bacterial growth curve (E. coli).",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "hands-on microbiology laboratory"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 26-28",
+        "topic": "Morphological studies of microorganisms by Gram staining.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory experiment",
+          "data interpretation",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students must follow good laboratory practices, biosafety guidelines, and wear appropriate personal protective equipment.",
+        "Laboratory records must be systematically maintained and updated following each practical session.",
+        "Proper disposal protocols for microbiological cultures and chemicals must be strictly adhered to."
+      ],
+      "exam": {
+        "format": "Final Practical Examination (80%), Viva (10%), and Laboratory Note (10%).",
+        "experimentMarks": 80,
+        "vivaMarks": 10,
+        "total": 100
+      }
+    },
+    "books": [
+      "Cappuccino, J. G., & Welsh, C. T. (2019). Microbiology: A laboratory manual (12th ed.). Pearson.",
+      "Plummer, D. T. (1987). An introduction to practical biochemistry (3rd ed.). Tata McGraw-Hill.",
+      "Varley, H., Gowenlock, A. H., & Bell, M. (1980). Practical clinical biochemistry (Vol. 1, 5th ed.). William Heinemann Medical Books.",
+      "Wilson, K., & Walker, J. (Eds.). (2018). Principles and techniques of biochemistry and molecular biology (8th ed.). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "biochemistry-8223057",
+    "departmentId": "biochemistry",
+    "yearId": "2",
+    "code": "8223057",
+    "title": "Botany-II",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an integrated understanding of fundamental concepts in cell biology, genetics, plant breeding, biotechnology, ecology, conservation biology, plant physiology, and phytochemistry. It examines cellular organization and division, inheritance and genetic variation, plant improvement and evolution, biotechnological applications, ecosystem structure and function, biodiversity conservation, plant physiological processes, and major plant biomolecules. The course emphasizes the application of botanical knowledge to plant growth, crop improvement, environmental management, biodiversity conservation, and sustainable development.",
+    "objectives": [
+      "Develop a comprehensive understanding of cell biology, genetics, plant breeding, and evolutionary principles underlying plant growth, reproduction, inheritance, and variation.",
+      "Explain the fundamental principles and applications of biotechnology in agriculture, industry, environmental management, plant improvement, and sustainable resource utilization.",
+      "Develop an understanding of ecological processes, environmental issues, ecosystem functioning, and biodiversity conservation, with emphasis on sustainable management of plant resources.",
+      "Apply knowledge of plant physiology and phytochemistry to explain plant growth, metabolism, productivity, adaptation, and the importance of major plant biomolecules."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the ultrastructure of plant cells, chromosome organization, and the mechanisms and significance of mitosis and meiosis.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the fundamental principles of inheritance, linkage, crossing over, mutation, and their roles in plant genetics and crop improvement.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Describe the principles and applications of plant breeding, artificial pollination, selection methods, and theories of evolution.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain the basic concepts and applications of biotechnology, including microbial fermentation, dairy biotechnology, and biogas production.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO7"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze ecological principles, ecosystem structure and function, ecological adaptations, biogeochemical cycles, environmental pollution, and greenhouse effects.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Explain the importance of biodiversity conservation and evaluate in-situ and ex-situ conservation strategies for sustainable management of plant resources.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Explain the physiological processes of plants, including water action, photoperiodism, vernalization, and plant hormones.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO8",
+        "text": "Describe the classification, structure, biological functions, and economic importance of major plant carbohydrates and communicate scientific concepts effectively through assignments and examinations.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO5"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Cytology (Weeks 1-4)",
+        "topic": "Ultra-structure of a eukaryotic cell, differences between prokaryotic and eukaryotic cells, physical and chemical composition of cell wall and plasma membrane. Chromosome: Physical and chemical nature, chromosome organization, types of chromosomes and role in heredity. Cell division: Mitosis and meiosis, stages and significance in growth, reproduction, genetic variation and evolution. Cell organelles: Structure and functions of nucleus, mitochondria, chloroplast, endoplasmic reticulum, ribosome, Golgi apparatus, vacuole and other cellular components.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "multimedia presentations",
+          "classroom discussion",
+          "diagrams"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Genetics (Weeks 5-8)",
+        "topic": "Basic concepts of genetics: Gene, DNA and RNA structure, DNA replication, gene expression, Mendel's laws; linkage and crossing over; mutation, point mutation, physical and chemical mutagens and significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "multimedia presentations"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Plant Breeding and Evolution (Weeks 9-11)",
+        "topic": "Plant Breeding and Evolution: Definition and significance of plant breeding. Method of artificial pollination in plants. Selection method. Theories of evolution: Darwin's theory and synthetic theory of evolution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "case studies",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Biotechnology (Weeks 12-15)",
+        "topic": "Definition, concept, history and scope of biotechnology; applications in agriculture, industry, medicine and environmental management. Milk products: Techniques of production of curd and butter; role of microorganisms in dairy fermentation. Biogas technology: Production methods, microbial role, composition of biogas and its uses as renewable energy. Plant tissue culture and its applications: Principles, techniques, micropropagation and importance in crop improvement and conservation. Biofertilizers and biopesticides: Types, production, applications and importance in sustainable agriculture.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lectures",
+          "demonstrations",
+          "case studies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Plant Ecology and Environmental Science (Weeks 16-20)",
+        "topic": "Definition, differences between autecology and synecology. Ecological factors: Climatic, edaphic and biotic. Ecological adaptation: Characteristics of hydrophytes, xerophytes and halophytes. Ecosystem: Definition; pond ecosystem; food chain; food web; ecological pyramids. Biogeochemical cycles: Nitrogen and carbon cycles. Pollution: Air and water pollution. Greenhouse effects: Definition, sources of greenhouse gases; causes and effects of greenhouse gases; CO2, CFC, CH4 and N2O; ozone layer depletion; carbon dioxide and the world climate; control of greenhouse effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "field examples",
+          "case studies",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Conservation Biology",
+        "topic": "Conservation: Importance of conservation of plant species. Methods of ex-situ and in-situ conservation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "case studies"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Unit 7: Plant Physiology and Phytochemistry (Weeks 21-28)",
+        "topic": "Water relation: Mechanisms of absorption of water and minerals. Mineral nutrition. Photosynthesis: General account and modern concept. Respiration: Aerobic and anaerobic. Enzymes: Definition and properties. Photoperiodism. Vernalization: Definition and mechanism. Plant hormones: A general account. Carbohydrates: Classification with examples; structures of important monosaccharides and oligosaccharides and isomerism; storage polysaccharides; starch, inulin, glycogen; structural polysaccharides; cellulose and economic importance of carbohydrates.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures",
+          "tutorials",
+          "problem-solving",
+          "multimedia presentations"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Agrios, G. N. (1997). Plant pathology (4th ed.). Academic Press, London, UK.",
+      "Lewin, B. (2000). Gene 2000. Oxford University Press & Cell Press, Oxford, UK.",
+      "Devlin, M. R., & Witham, H. F. (1986). Plant physiology (4th ed.). CBS Publishers and Distributors, New Delhi, India.",
+      "Esau, K. (1953). Plant anatomy. John Wiley & Sons, Inc., New York, USA.",
+      "Kumar, H. D. (1995). General ecology. Vikas Publishing House, New Delhi, India.",
+      "Pelczar, M. J., Chan, E. C. S., & Krieg, N. R. (1993). Microbiology: Concepts and applications. McGraw-Hill Book Company, New York, USA.",
+      "Vashishta, P. C. (1993). Botany for degree students: Pteridophyta. S. Chand & Company Ltd., New Delhi, India.",
+      "আখতারুজ্জামান, ম. (২০০০) বিবর্তনবাদ, হাসান বুক হাউজ, ঢাকা।",
+      "কর্মকার, যদুলাল (২০০০) উদ্ভিদ শরীর বিজ্ঞান, হাসান বুক হাউজ, ঢাকা।",
+      "খন্দকার এম. (১৯৯৪), ডলমনোলজী, ঢাকা বিশ্ববিদ্যালয় প্রকাশনা, ঢাকা।",
+      "বাসার, এম. এ., এম.এ. হাসান এবং ম. রফিকুল ইসলাম. (২০০৪), উদ্ভিদ বিজ্ঞান, হাসান বুক হাউজ, বাংলা বাজার, ঢাকা।",
+      "হাসান, এম. এ. (১৯৯৬), ডাংলাদেশের ভেষজ উদ্ভিদ, আশরাফিয়া বই ঘর, বাংলা বাজার, ঢাকা।",
+      "হাসান, এম. এ. এবং এম. কে. আলম. (১৯৯৭), উদ্ভিদ শ্রেণী বিন্যাস তত্ত (৩য় সংস্করণ), হাসান বুক হাউস, ঢাকা।"
+    ]
+  },
+  {
+    "id": "biochemistry-8223058",
+    "departmentId": "biochemistry",
+    "yearId": "2",
+    "code": "8223058",
+    "title": "Botany Lab-II",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 42,
+    "examDuration": 6,
+    "orientation": "Practical",
+    "description": null,
+    "objectives": [
+      "Develop practical skills in the identification, classification, and study of representative algae, fungi, bryophytes, pteridophytes, gymnosperms, and angiosperms through dissection, mounting, observation, and illustration.",
+      "Explain the morphological and anatomical characteristics of different plant groups and relate their structural adaptations to their ecological habitats.",
+      "Perform basic physiological experiments to understand fundamental plant processes such as plasmolysis, osmosis, and photosynthetic oxygen evolution.",
+      "Observe and identify different stages of mitotic cell division using plant materials and understand their significance in growth and development.",
+      "Develop skills in scientific observation, laboratory techniques, record keeping, scientific drawing, and interpretation of botanical specimens."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Identify and classify representative genera of algae, fungi, bryophytes, pteridophytes, gymnosperms, and angiosperms through practical study.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Perform dissection, mounting, microscopic observation, scientific drawing, and description of plant specimens.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Conduct basic plant physiology experiments and interpret the results related to water relations and photosynthesis.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Identify different stages of mitosis and explain their importance in plant growth and development.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze ecological adaptations of hydrophytic and xerophytic plants through morphological and anatomical observations.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Maintain laboratory records, prepare scientific reports, and demonstrate botanical knowledge through viva-voce.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Plant Diversity, Identification and Systematics",
+        "topic": "Detailed study including dissection (where necessary), mounting, observation, microscopic study, drawing, description and classification with reasons of representative genera: Algae (Chlamydomonas, Oedogonium, Vaucheria), Fungi (Yeast, Ascobolus), Bryophyte (Riccia, Marchantia), Pteridophyte (Selaginella), Gymnosperms (Cycas), Angiosperm (Poaceae and Fabaceae).",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration of specimens",
+          "temporary slide preparation",
+          "scientific drawing practice",
+          "guided observation"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Identification of Plant Genera with Diagnostic Characters",
+        "topic": "Identification of the following genera with reasons: Algae (Volvox, Polysiphonia, Fucus), Fungi (Agaricus, Puccinia, Penicillium), Lichen (Crustose, Foliose, Fruticose), Bryophyte (Anthoceros), Pteridophyte (Psilotum, Azolla, Pteris), Gymnosperms (Male and female cones of Cycas), Angiosperms (Scientific names of common plants).",
+        "hours": null,
+        "teachingStrategies": [
+          "Specimen display",
+          "field-based observation",
+          "herbarium study",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Plant Physiology Experiments",
+        "topic": "Experimental study of basic physiological processes: (a) Demonstration of plasmolysis: principle, experimental procedure, observation and precautions; (b) Demonstration of osmosis: experimental setup, observation and interpretation; (c) Evolution of oxygen during photosynthesis: experimental demonstration and factors affecting photosynthetic activity.",
+        "hours": null,
+        "teachingStrategies": [
+          "Laboratory demonstration",
+          "hands-on experimentation",
+          "observation recording",
+          "data interpretation"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Unit 4: Cytology and Cell Division",
+        "topic": "Study of different stages of mitosis in onion (Allium cepa) root tip: Preparation of root tip squash. Identification of stages: prophase, metaphase, anaphase and telophase. Significance of mitosis in plant growth and development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Microscopic observation",
+          "slide preparation demonstration",
+          "image-based learning"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Unit 5: Plant Ecology and Adaptation Studies",
+        "topic": "(a) Morphological and anatomical studies of hydrophytic and xerophytic plants. (b) Ecological identification of plants: Identification of plants according to habitat. Scientific naming and ecological significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field observation",
+          "specimen collection",
+          "anatomical study",
+          "group discussion"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Unit 6: Laboratory Documentation and Scientific Communication",
+        "topic": "Preparation and maintenance of laboratory notebook including: Recording observations, Scientific drawings and labeling, Classification and description of specimens, Preparation of practical reports.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided note preparation",
+          "feedback on scientific documentation"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "Unit 7: Viva-Voce and Practical Competency Evaluation",
+        "topic": "Viva-Voce: Assessment of students' understanding of: Plant identification and classification, Laboratory techniques, Experimental principles and observations, Ecological and cytological concepts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive questioning",
+          "specimen-based discussion",
+          "problem-solving assessment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students must submit properly prepared practical notebooks containing classification, descriptions, observations and labelled drawings.",
+        "Slides must be prepared carefully following standard laboratory techniques.",
+        "Identification answers must include appropriate diagnostic characters.",
+        "Scientific names should be written according to accepted botanical nomenclature.",
+        "Herbarium specimens and field collections must include proper labels."
+      ],
+      "exam": {
+        "format": "Detailed study of specimens (12 marks), Spot identification (9 marks), Plant physiology experiment (6 marks), Cytology (6 marks), Ecology and adaptation study (4 marks), Collection (3 marks), Practical Notebook (5 marks), Viva-Voce (5 marks).",
+        "experimentMarks": 42,
+        "vivaMarks": 5,
+        "total": 50
+      }
+    },
+    "books": [
+      "Agrios, G.N. (1997). Plant Pathology (4th ed.). Academic Press, London.",
+      "Benjamin L. (2000). Gene 2000. Oxford University Press and Cell Press.",
+      "Kumar, H.D. (1995). General Ecology, Vikash Pub. House, India.",
+      "Lawrence, G.H.M. (1951). Taxonomy of Vascular Plants. The Macmillan Co. New York.",
+      "Pelczer, M. J., Chan, E. C. S. & Krieg, N. R. (1993). Microbiology: Concepts and Applications. McGraw Hill Book Co. Inc. New York.",
+      "Vashista, P.C. (1993). Botany for Degree Students: Pteridophyta. S.C. Chand & Co. Ltd. Ramnagar, New Delhi.",
+      "আখতারুজ্জামান, ম. (২০০০) বিবর্তন বাদ, হাসান বুক হাউজ, ঢাকা।",
+      "কর্মকার, যদুলাল (২০০০), উদ্ভিদ শরীর বিজ্ঞান, হাসান বুক হাউজ, ঢাকা।",
+      "খন্দকার মনিরুজ্জামান, (১৯৯৪), লিমনোলজী, ঢাকা বিশ্ববিদ্যালয় প্রকাশনা, ঢাকা।",
+      "বাসার, এম. এ., এম.এ. হাসান এবং ম. রফিকুল ইসলাম. (২০০৪), উদ্ভিদ বিজ্ঞান, হাসান বুক হাউজ, বাংলা বাজার, ঢাকা।",
+      "হাসান, এম. এ. (১৯৯৬), বাংলাদেশের ভেষজ উদ্ভিদ, আশরাফিয়া বই ঘর, বাংলা বাজার, ঢাকা।",
+      "হাসান, এম. এ. এবং এম. কে. আলম. (১৯৯৭), উদ্ভিদ শ্রেণী বিন্যাস তত্ত (৩য় সংস্করণ), হাসান বুক হাউস, ঢাকা।"
+    ]
+  },
+  {
+    "id": "biochemistry-8223157",
+    "departmentId": "biochemistry",
+    "yearId": "2",
+    "code": "8223157",
+    "title": "Zoology-II",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides an integrated understanding of chordate diversity, comparative anatomy, evolution, palaeontology, zoogeography, ecology, genetics, animal breeding, and applied zoology. It emphasizes taxonomic classification, structural and functional adaptations, biodiversity and conservation, genetic principles, breeding techniques, and the applications of zoological knowledge in fisheries, poultry, agriculture, and sustainable resource management.",
+    "objectives": [
+      "To develop a comprehensive understanding of chordate diversity, classification, comparative anatomy, evolutionary relationships, and palaeontological evidence.",
+      "To develop knowledge of zoogeography, marine ecology, biodiversity, natural resources, conservation, and animal adaptations to different environments.",
+      "To develop an understanding of genetic principles, inheritance, mutation, population genetics, animal breeding methods, and modern breeding techniques.",
+      "To apply zoological knowledge to agricultural pest management, fisheries, integrated farming, poultry production, and sustainable resource utilization in the socio-economic context of Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Classify chordate taxa (Chondrichthyes to Mammalia) up to the order level by applying diagnostic morphological characteristics, and evaluate the evolutionary significance of transitional groups through palaeontological evidence.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Compare and contrast the organ systems (skeletal, digestive, circulatory, respiratory, excretory, nervous, reproductive, and endocrine) across 9 type study organisms (Ascidia to Cavia) to explain anatomical adaptations to diverse habitats and modes of life.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze zoogeographical regions of the world, marine ecological zonations, and biodiversity concepts to assess conservation challenges and sustainable management of natural resources.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply principles of Mendelian genetics, multiple alleles, mutations, and chromosomal sex determination to solve inheritance problems and explain animal breeding strategies.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate the principles and practices of applied zoology including agricultural pest management, integrated fish farming, and poultry farming and propose solutions for enhancing productivity and socio-economic conditions.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO7"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Group A: Chordates (Part 1)",
+        "topic": "Broad classification of the following up to order with general and diagnostic characteristics of each taxonomic category with examples (preferably local) and affinities: Chondrichthyes, Osteichthyes, Amphibia, Reptilia, Aves and Mammalia.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lectures and Group discussions",
+          "Fossil Timeline Jigsaw",
+          "Virtual Dissection Lab"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Group A: Chordates (Part 2 - Type Studies)",
+        "topic": "Type study of the following with their systematic position, habitats, distribution, external morphology, anatomy including skeletal, digestive, circulatory, respiratory, excretory, nervous, reproductive and endocrine systems; food & feeding habits and mode of life: a. Urochordata: Ascidia, b. Cephalochordata: Branchiostoma, c. Cephalaspidomorphi: Petromyzon, d. Chondrichthyes: Scoliodon, e. Osteichthyes: Labeo rohita, f. Amphibia: Bufo, g. Reptilia: Hemidactylus, h. Aves: Columba livia, i. Mammalia: Cavia porcellus.",
+        "hours": null,
+        "teachingStrategies": [
+          "Organ System Expert Jigsaw",
+          "virtual dissection activity",
+          "group presentation"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Group B: Palaeontology, Zoogeography, Ecology",
+        "topic": "Palaeontology: Geological time table; extinction events of Mesozoic reptiles and dinosaurs; palaeontological history of Horse & Man; microfossil types and their structures. Zoogeography: Zoogeographical regions and sub-regions of the world, their boundaries, physical characteristics, climatic conditions, flora and fauna. Ecology: Marine ecology; Zonation and Animal Adaptation to Different Zonations; Concept of Biodiversity; Concept and Classification of Resources; Conservation of Natural Resources; Renewable and Non-Renewable Resources.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture, Group Discussion",
+          "Zoogeographical Mapping",
+          "Marine Zonation assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Group B: Animal Genetics & Animal Breeding",
+        "topic": "Animal Genetics: Laws of inheritance, gene interactions and genotype frequency, gene frequency, Hardy-Weinberg Law, Mutation, genetic drift, Continuous variation, heritability, and repeatability of traits. Animal Breeding: Pedigree, progeny testing; Inbreeding, outbreeding, crossbreeding, and grading up; Selection response, selection index, and breeding value estimation (EBV); Marker-assisted selection and genomic selection in livestock.",
+        "hours": null,
+        "teachingStrategies": [
+          "Punnett Square Problem-Solving",
+          "Mutation Case Studies"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Group B: Applied Zoology",
+        "topic": "Applied Zoology: Major Branches: Entomology, Fisheries, Wildlife Biology, Parasitology and others. 1. Agricultural Pests: Major Pests of Rice, Jute, Sugarcane & stored grain. 2. Integrated Fish Farming: Types; Poultry, Livestock and Paddy-cum-Fish Culture. 3. Poultry farming: System management, diseases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Integrated Farming System Design",
+          "Pest Identification & Management Plans"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Jordan, E. L., & Verma, P. S. (2022). Chordate zoology (14th ed.). S. Chand and Company.",
+      "Kardong, K. V. (2019). Vertebrates: Comparative anatomy, function, evolution (8th ed.). McGraw-Hill Education.",
+      "Klug, W. S., Cummings, M. R., Spencer, C. A., Palladino, M. A., & Killian, D. J. (2021). Concepts of genetics (12th ed.). Pearson.",
+      "Pough, F. H., Janis, C. M., & Heiser, J. B. (2013). Vertebrate life (9th ed.). Pearson.",
+      "Begon, M., & Townsend, C. R. (2021). Ecology: From individuals to ecosystems (5th ed.). Wiley-Blackwell.",
+      "Benton, M. J. (2014). Vertebrate palaeontology (4th ed.). Wiley-Blackwell.",
+      "Gupta, S. K. (2019). Applied zoology. Narendra Publishing House.",
+      "Hafez, E. S. E., & Hafez, B. (2013). Reproduction in farm animals (7th ed.). Wiley-Blackwell."
+    ]
+  },
+  {
+    "id": "biochemistry-8223158",
+    "departmentId": "biochemistry",
+    "yearId": "2",
+    "code": "8223158",
+    "title": "Zoology Lab-II",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": 42,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "This practical course develops hands-on skills in the identification, classification, comparative study, dissection, and microscopic examination of chordates. It includes museum specimens, permanent slides, comparative osteology, chordate dissection, temporary mounting, and freshwater microfauna studies, with emphasis on accurate observation, scientific drawing, laboratory techniques, and practical documentation.",
+    "objectives": [
+      "To develop practical skills in the identification, classification, and comparative study of representative chordate specimens, permanent slides, and vertebrate bones.",
+      "To develop competency in chordate dissection, temporary mounting, staining, microscopic observation, scientific drawing, and labeling techniques.",
+      "To develop practical skills in identifying freshwater plankton and benthic microfauna and interpreting their diagnostic characteristics through systematic observation and laboratory records."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Identify, classify, and describe representative museum specimens, permanent slides, and vertebrate skeletal elements.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Perform chordate dissections to display and draw cranial nerves, circulatory pathways, and major organ systems.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Prepare temporary stained mounts of fish scales and freshwater microorganisms and interpret microscopic structures accurately.",
+        "mappedPlos": [
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Identify and record freshwater plankton and benthic microfauna from environmental samples.",
+        "mappedPlos": [
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Maintain complete and accurate laboratory records and demonstrate mastery through oral examination.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1. Study of Museum Specimens",
+        "topic": "Representative of Chordate phyla (at least 35 specimens to be studied): Ascidia mentula, Scoliodon laticaudus, Labeo rohita, Labeo calbasu, Catla catla, Cirrhinus mrigala, Channa striata, Channa punctata, Channa marulius, Clarias batrachus, Heteropneustes fossilis, Anabas testudineus, Wallago attu, Tenualosa ilisha, Puntius sophore, Mystus vittatus, Pangasius pangasius, Ompok pabda, Mystus aor, Mastacembelus armatus, Chanda nama, Monopterus cuchia, Labeo bata, Bufo melanostictus, Microhyla ornata, Rana tigrina, Naja kaouthia, Naja naja, Ophiophagus hannah, Python molurus, Calotes versicolor, Copsychus saularis, Corvus splendens, Acridotheres tristis, Passer domesticus, Halcyon smyrnensis, Columba livia, Macaca mulatta, Axis axis, Felis chaus, Platanista gangetica.",
+        "hours": null,
+        "teachingStrategies": [
+          "Specimen examination",
+          "guided observation"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "2. Study of Permanent Slides",
+        "topic": "Whole mount, body parts, various cells & tissues and different larvae (at least 20 slides to be studied).",
+        "hours": null,
+        "teachingStrategies": [
+          "Microscopic observation"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "3. Study of Bones",
+        "topic": "Comparative study of the skeleton of amphibian, reptile, bird and mammal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Osteological demonstration",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "4. Dissection",
+        "topic": "Dissection of the following Chordate Specimens: a. Bufo/any Carp - Brain and Cranial Nerves; b. Lata fish - Afferent and Efferent Blood Vessels; c. Lizard - Circulatory System.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration",
+          "hands-on dissection"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "5. Temporary Mounting",
+        "topic": "Temporary mounting of scales and freshwater organisms (staining, mounting, drawing and labeling).",
+        "hours": null,
+        "teachingStrategies": [
+          "Staining and mounting practice"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "6. Freshwater Studies",
+        "topic": "Identification of plankton and benthic microfauna in freshwater samples.",
+        "hours": null,
+        "teachingStrategies": [
+          "Sampling and microscopic examination"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Dissection must be performed neatly and displayed accurately with clear labeled drawings.",
+        "Temporary mounts require correct staining and bubble-free coverslip mounting.",
+        "Laboratory class notebooks must be signed regularly and presented at the examination."
+      ],
+      "exam": {
+        "format": "Dissection (10 marks), Temporary mounting (8 marks), Spotting of museum specimens (18 marks: 4 vertebrate items x 2 = 8, 3 permanent slides x 2 = 6, 2 bones x 2 = 4), Freshwater studies (4 marks: 2 species x 2), Practical Class Note Books (5 marks), Oral Test (5 marks).",
+        "experimentMarks": 40,
+        "vivaMarks": 5,
+        "total": 50
+      }
+    },
+    "books": []
+  },
+  {
+    "id": "biochemistry-8222960",
+    "departmentId": "biochemistry",
+    "yearId": "2",
+    "code": "8222960",
+    "title": "Viva-Voce (Biochemistry and Molecular Biology)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-Voce course is designed to comprehensively assess students' conceptual understanding, theoretical integration, laboratory competencies, and communication skills acquired throughout their second year of study. The examination evaluates student mastery across all major second-year departmental courses (Enzymes & Bioenergetics, Carbohydrate Metabolism, Molecular Biology-I, and Biochemistry Lab-II). Furthermore, it assesses the student's ability to interface biological sciences with core allied subjects (Botany-II and Zoology-II), digital literacies (Applied ICT), and professional language skills (Functional English). The course tests critical thinking, analytical reasoning, scientific ethics, biosafety consciousness, and overall professional readiness for advanced life science research or industrial roles.",
+    "objectives": [
+      "Synthesize Core Knowledge: Assess the depth of students' theoretical understanding of second-year core subjects in enzymes, metabolism, molecular biology, and allied natural sciences.",
+      "Evaluate Practical Competency: Measure students' understanding of laboratory instrumentation, safety protocols, experimental logic, and troubleshooting in biochemistry and microbiology.",
+      "Foster Scientific Communication: Evaluate professional presentation, logical delivery, and scientific articulation using proper biochemical and medical terminology.",
+      "Appraise Ethics and Safety: Assess the student's mastery of biosafety, biosecurity, research integrity, and ethical standardizations within life sciences.",
+      "Connect Global and National Contexts: Examine students' ability to link biotechnology and molecular discoveries to healthcare advancements, clinical disease diagnosis, and national agricultural or environmental sustainability goals."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate a precise command of biochemical concepts, thermodynamics, metabolic sequences, and molecular structures using correct professional terminology.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Deduce kinetic parameters, explain regulatory mechanisms (hormonal/allosteric), and analyze experimental standard curves or biological replication mechanisms.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Correlate disruptions in metabolic or genetic processes with clinical case datasets (e.g., inborn errors of metabolism, diabetes, or antibiotic mutations).",
+        "mappedPlos": [
+          "PLO2",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Articulate practical solutions regarding laboratory standard solutions, aseptic techniques, safety barriers, and accurate diagnostic observations.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Integrate data from cross-disciplinary subjects (Botany, Zoology, ICT) to address broader issues in life sciences, biotechnology, and resource management.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Exhibit professional confidence, ethical reasoning, active listening, and concise verbal communication during formal academic evaluations.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO6"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "biochemistry-8221171",
+    "departmentId": "biochemistry",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "biochemistry-8226601",
+    "departmentId": "biochemistry",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "biochemistry-8226602",
+    "departmentId": "biochemistry",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

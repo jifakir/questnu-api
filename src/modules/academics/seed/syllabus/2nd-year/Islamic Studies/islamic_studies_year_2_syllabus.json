@@ -1,0 +1,2050 @@
+[
+  {
+    "id": "islamic-studies-8221851",
+    "departmentId": "islamic-studies",
+    "yearId": "2",
+    "code": "8221851",
+    "title": "Study of al-Tafsir",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the fundamental concepts, sources, principles, and methods of Tafsir (Qur’anic exegesis), with particular emphasis on selected Surahs of the Holy Qur’an, including Surah al-Nur, Surah Luqman, and Surah al-Ḥujurat. It examines the meanings, contexts, and interpretations of selected verses with reference to classical Tafsir literature, particularly Tafsir Ibn Kathir. The course also examines the relationship between the Qur’an, Hadith, and Athar in Qur’anic interpretation and considers the relevance of Qur’anic guidance to contemporary life.",
+    "objectives": [
+      "Introduce students to the fundamental concepts, sources, principles, and methods of Tafsir;",
+      "Familiarise students with the major themes and interpretations of selected verses from Surah al-Nur, Surah Luqman, and Surah al-Ḥujurat;",
+      "Examine the methodology and distinctive features of Tafsir Ibn Kathir;",
+      "Develop students’ ability to interpret selected Qur’anic verses with reference to Hadith, Athar, and Asbab al-Nuzul;",
+      "Introduce classical and modern approaches to Qur’anic interpretation; and",
+      "Examine the relevance of selected Qur’anic guidance to contemporary issues."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain the fundamental concepts, sources, principles, and methods of Tafsir.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO 2",
+        "text": "Describe the life and scholarly contribution of Imam Ibn Kathir to Qur’anic exegesis.",
+        "mappedPlos": [
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO 3",
+        "text": "Analyse the distinctive features and methodology of Tafsir Ibn Kathir.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO 4",
+        "text": "Interpret selected verses from Surah al-Nur, Surah Luqman, and Surah al-Ḥujurat with reference to their meanings and Asbab al-Nuzul.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO 5",
+        "text": "Derive relevant lessons and legal or ethical guidance from selected Qur’anic verses.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO 6",
+        "text": "Evaluate the relevance of selected Qur’anic guidance to contemporary issues.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1-3",
+        "topic": "Introduction to Tafsir and Tafsir of Surah al-Nur: Fundamental concepts, sources, principles and methods of Tafsir; translation and interpretation of selected verses from Surah al-Nur.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided Quranic reading",
+          "tutorial",
+          "assignment"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "4-7",
+        "topic": "Tafsir of Surah Luqman: Translation and interpretation of selected verses; Luqman's advice and its moral and educational significance.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided textual study",
+          "group discussion",
+          "tutorial",
+          "assignment"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5"
+        ]
+      },
+      {
+        "unit": "8-12",
+        "topic": "Tafsir of Surah al-Hujurat: Translation and interpretation of selected verses; social ethics, interpersonal relations and social conduct derived from the Surah.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided textual study",
+          "group discussion",
+          "case analysis",
+          "assignment"
+        ],
+        "clos": [
+          "CLO 4",
+          "CLO 5",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "13-17",
+        "topic": "Asbab al-Nuzul of Selected Verses: Circumstances and contexts of revelation and their significance for understanding the selected verses.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "source-based study",
+          "group discussion",
+          "workshop",
+          "assignment"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "18-22",
+        "topic": "Legal and Ethical Guidance from Selected Verses: Relevant legal and ethical guidance derived from the selected verses and its application to contemporary life.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided textual analysis",
+          "group discussion",
+          "case analysis",
+          "assignment"
+        ],
+        "clos": [
+          "CLO 5",
+          "CLO 6"
+        ]
+      },
+      {
+        "unit": "23-28",
+        "topic": "Contemporary Relevance of Quranic Guidance: Relevance of selected Quranic teachings to contemporary individual and social life.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "group discussion",
+          "workshop",
+          "case analysis",
+          "student presentation",
+          "assignment"
+        ],
+        "clos": [
+          "CLO 6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Al-Baghawi, A. M. H. ibn M. (1986). Ma'alim al-Tanzil. Dar al-Ma'rifah.",
+      "Al-Dihlawi, S. W. A. (1986). Al-Fawz al-kabir fi usul al-tafsir. Dar al-Sahwah.",
+      "Al-Hilali, M. T.-u.-D., & Khan, M. M. (1997). Translation of the meanings of the Noble Qur'an in the English language. King Fahd Complex for the Printing of the Holy Qur'an.",
+      "Al-Isfahani, A. R. (1992). Mufradat alfaz al-Qur'an. Dar al-Qalam.",
+      "Ali, D. A. M. (1984). Ulum al-Qur'an wa-al-Hadith. Dar al-Bashair.",
+      "Ibn Kathir, I. ibn U. (1988). Tafsir al-Qur'an al-Azim. Dar al-Ma'rifah.",
+      "আল-গালিব, মুহাম্মাদ আসাদুল্লাহ। (২০১৩)। তাফসীরুল কুরআন: ৩০তম পারা। হাদীছ ফাউণ্ডেশন বাংলাদেশ।",
+      "আল-হক, মোহাম্মাদ মোজাম্মেল। (২০১৪)। তাফসীর তাইসীরুল কুরআন (৪র্থ সংস্করণ)। তাওহীদ পাবলিকেশন্স।",
+      "জাকারিয়া, আবু বকর মুহাম্মাদ, কাউছার, এরশাদ, ও ইলিয়াছ ইবনে সালেহ, মুহাম্মাদ। (২০১৩–২০১৫)। তাফসীরে জাকারিয়া: কুরআনুল কারীম বাংলা অনুবাদ ও সংক্ষিপ্ত তাফসীর (১–৫ খণ্ড)। বাদশাহ ফাহাদ কুরআন প্রিন্টিং প্রেস; সবুজ উদ্যোগ প্রকাশন।",
+      "দেলাওয়ারী, সামসুল হক। (১৯৯৩)। তাফসীরে আহকামুল কুরআন।",
+      "মওদূদী, সাইয়েদ আবুল আ'লা। (২০১৯)। তাফহীমুল কুরআন (২২তম প্রকাশ)। আধুনিক প্রকাশনী।",
+      "মুজিবুর রহমান, & আব্দুর রাজ্জাক, খ. ম. (২০২১)। বাংলা তাফসীর কুরআনুল কারীম (৫ম সংস্করণ)। দারুস সালাম বাংলাদেশ।",
+      "শাফী, মুহাম্মদ। (২০২০)। তাফসীরে মাআরিফুল কুরআন: বাংলা অনুবাদ ও সংক্ষিপ্ত তাফসীর। বাড কম্প্রিন্ট অ্যান্ড পাবলিকেশন্স।",
+      "শরফুল ইসলাম, মুহাম্মদ। (১৯৮৮)। তাফসীরী ফাতহুল মাজীদ (১–১১ খণ্ড)।"
+    ]
+  },
+  {
+    "id": "islamic-studies-8221853",
+    "departmentId": "islamic-studies",
+    "yearId": "2",
+    "code": "8221853",
+    "title": "Study of al-Hadith",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course introduces students to the study and significance of Hadith and Sunnah as primary sources of Islamic knowledge and guidance. It examines the nature, objectives, importance, and role of Sunnah in Muslim life through selected Hadith from Kitab al-Ilm and Kitab al-Salat. The course focuses on the importance of knowledge, the etiquettes of seeking knowledge, and the Prophetic guidance on Salat. It also develops students’ ability to analyse selected Hadith, use Hadith as evidence in Islamic scholarship, and apply Prophetic guidance to contemporary personal, social, and ethical contexts.",
+    "objectives": [
+      "Explain the nature, objectives, scope, and significance of Sunnah as a source of Islamic knowledge and guidance.",
+      "Explain the significance of knowledge and the etiquettes of seeking knowledge in the light of the Sunnah.",
+      "Examine selected Hadith from Kitab al-Ilm and Kitab al-Salat.",
+      "Analyse the Prophetic guidance on knowledge, learning, and Salat based on selected Hadith.",
+      "Use selected Hadith as evidence in Islamic scholarship and interpretation.",
+      "Apply relevant Prophetic guidance to contemporary personal, social, and ethical contexts."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Analyse selected Hadith from Kitab al-Ilm and Kitab al-Salat.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the importance of knowledge and the etiquettes of seeking knowledge in the light of selected Hadith.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Describe the Prophetic guidance on the performance of Salat based on selected Hadith.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyse the significance of Sunnah as a source of Islamic knowledge and guidance.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Use selected Hadith as evidence in Islamic scholarship.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Evaluate the relevance of selected Prophetic teachings to contemporary personal, social, and ethical contexts.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO9"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1–5",
+        "topic": "Kitab al-Ilm: Part I — Selected Hadith on the nature, significance, and virtues of knowledge",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided Hadith reading",
+          "tutorial",
+          "assignment"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "6–9",
+        "topic": "Kitab al-Ilm: Part II — Selected Hadith on the importance and etiquettes of seeking knowledge",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided textual study",
+          "group discussion",
+          "assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "10–14",
+        "topic": "Kitab al-Ilm: Part III — Selected Hadith on the role and application of knowledge in Muslim life",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided Hadith analysis",
+          "group discussion",
+          "workshop",
+          "assignment"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO2",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "15–19",
+        "topic": "Kitab al-Salat: Part I — Selected Hadith on the importance and significance of Salat",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided Hadith reading",
+          "group discussion",
+          "workshop",
+          "assignment"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "20–24",
+        "topic": "Kitab al-Salat: Part II — Selected Hadith on the Prophetic method of performing Salat",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided textual study",
+          "demonstration",
+          "group discussion",
+          "assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "25–28",
+        "topic": "Kitab al-Salat: Part III — Selected Hadith on the spiritual, ethical, and social significance of Salat",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided Hadith analysis",
+          "group discussion",
+          "case analysis",
+          "workshop",
+          "assignment"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Al-Bukhari, M. ibn I. (n.d.). Sahih al-Bukhari. Dar al-Ma'rifah al-Jami'iyyah.",
+      "Al-Nawawi, Y. ibn S. (1929–1930). Al-Minhaj fi sharh Sahih Muslim ibn al-Hajjaj. Al-Matba'ah al-Misriyyah.",
+      "Ibn Hajar al-Asqalani, A. A. (n.d.). Fath al-Bari bi-sharh Sahih al-Bukhari. Dar al-Ma'rifah.",
+      "Muslim ibn al-Hajjaj al-Qushayri. (1929–1930). Sahih Muslim bi-sharh al-Nawawi. Al-Matba'ah al-Misriyyah.",
+      "আন-নববী, মুহিউদ্দীন ইয়াহইয়া। (২০০৮)। রিয়াদুস সালেহীন (হ. মু. হাবীবুর রহমান, অনু.; ১ম–৪র্থ খণ্ড একত্রে)। মুতাহা আমিনুল হুসাইন।",
+      "আন-নববী, মুহিউদ্দীন ইয়াহইয়া। (২০১২)। রিয়াদুস সালেহীন (আ. মান্নান তালিব, অনু.; ১৬তম সংস্করণ, ৩য় খণ্ড)। বাংলাদেশ ইসলামিক সেন্টার।",
+      "আন-নববী, মুহিউদ্দীন ইয়াহইয়া। (২০১৪)। রিয়াদুস সালেহীন (আ. মান্নান তালিব, অনু.; ১৬তম সংস্করণ, ৪র্থ খণ্ড)। বাংলাদেশ ইসলামিক সেন্টার।",
+      "আন-নববী, মুহিউদ্দীন ইয়াহইয়া। (২০২১)। রিয়াদুস সালেহীন (মা. রহমান নূর, অনু.; ২য় প্রকাশ)। সবুজপত্র পাবলিকেশন্স।",
+      "আত-তিবরিজি, মুহাম্মদ ইবনে আবদুল্লাহ খতীব। (প্র.ব.হীন)। মিশকাতুল মাসাবীহ: আরবি-বাংলা ব্যাখ্যাসহ (১ম–৩য় খণ্ড)। বাড কম্প্রিন্ট অ্যান্ড পাবলিকেশন্স।",
+      "আল-বুখারি, মুহাম্মদ ইবনে ইসমাইল। (২০১৪)। সহীহ আল-বুখারী (৩য় খণ্ড)। আধুনিক প্রকাশনী।"
+    ]
+  },
+  {
+    "id": "islamic-studies-8221855",
+    "departmentId": "islamic-studies",
+    "yearId": "2",
+    "code": "8221855",
+    "title": "Al-Sirah al-Nabawiyyah",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course examines the life, mission, character, and teachings of the Prophet Muhammad (s.). It introduces the geographical, social, cultural, political, economic, and religious conditions of pre-Islamic Arabia and examines the major developments of the Makkan and Madinan periods. The course covers significant events, including the Hijrah, major battles, treaties, the Prophet’s diplomatic activities, and the establishment and development of the Madinan community. It also examines the Prophet’s methods of leadership, conflict resolution, communication, and social reform, with particular attention to the relevance of Sirah to contemporary personal, social, and ethical life.",
+    "objectives": [
+      "Describe the geographical, social, cultural, political, economic, and religious conditions of pre-Islamic Arabia.",
+      "Explain the historical background of the Arabian Peninsula before Islam and the major circumstances surrounding the early life of the Prophet Muhammad (s.).",
+      "Examine the major events and developments of the Makkan and Madinan periods.",
+      "Analyse the Prophet’s methods of leadership, conflict resolution, diplomacy, and social reform.",
+      "Evaluate selected major events, including the Hijrah, major battles, and the Treaty of Hudaybiyyah, in their historical and strategic contexts.",
+      "Apply relevant lessons from the Sirah to contemporary personal, social, ethical, and leadership contexts."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Describe the geographical, social, cultural, political, economic, and religious conditions of pre-Islamic Arabia.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain the major events and developments of the Prophet’s life during the Makkan and Madinan periods, including the Hijrah.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyse the Prophet’s methods of leadership and conflict resolution in selected historical situations.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Evaluate the significance of major battles and the Prophet’s strategies in the context of the development of the Islamic community.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate the significance of the Treaty of Hudaybiyyah and the Prophet’s approach to reconciliation and diplomacy.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Apply relevant lessons from the Sirah to contemporary personal, social, ethical, and leadership contexts.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO9",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1–3",
+        "topic": "Arabian Peninsula and Pre-Islamic Arabia: Geographical features; social, political, economic, moral, and religious conditions; and the childhood, boyhood, and youth of the Prophet Muhammad (s.)",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided reading",
+          "discussion",
+          "assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "4–8",
+        "topic": "Life of the Prophet Muhammad (s.): His life before and after Hijrah; the pre-Nubuwwat and post-Nubuwwat periods; and major developments of the Makkan and Madinan periods",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided biographical study",
+          "discussion",
+          "assignment"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "9–14",
+        "topic": "The Charter of Madinah and Relations with the Quraysh: Major provisions of the Charter of Madinah; relations and conflicts with the Quraysh; and their consequences",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "source-based study",
+          "group discussion",
+          "assignment"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "15–20",
+        "topic": "Major Battles: Badr, Uhud, and al-Ahzab; their historical contexts, major strategies, outcomes, and significance",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "source-based study",
+          "group discussion",
+          "workshop",
+          "assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "21–24",
+        "topic": "Treaty of Hudaybiyah and Conquest of Makkah: Historical background, major terms, diplomatic significance, reconciliation, and consequences",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided textual study",
+          "group discussion",
+          "case analysis",
+          "assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "25–28",
+        "topic": "The Prophet’s Mission Beyond Arabia and the Farewell Sermon: Invitations to Islam addressed to rulers and leaders; the Farewell Pilgrimage and Farewell Sermon; and their contemporary relevance",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "source-based study",
+          "group discussion",
+          "workshop",
+          "student presentation",
+          "assignment"
+        ],
+        "clos": [
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ali, S. A. (1967). The spirit of Islam: A history of the evolution and ideals of Islam with a life of the Prophet. Methuen.",
+      "Ibn Hisham, A. M. A. ibn H. (2001). As-Sirah an-Nabawiyyah. Bangladesh Islamic Centre.",
+      "Ibn Kathir, I. ibn U. (1990). Al-Bidaya wa al-Nihaya. Maktabat al-Ma'arif.",
+      "আমীর আলী, সৈয়দ। (২০২৪)। দ্য স্পিরিট অব ইসলাম (সৈ. মাহমুদুল হাসান, অনু.; ৪র্থ প্রকাশ)। ঝিনুক প্রকাশনী।",
+      "ইবনে হিশাম, আবু মুহাম্মদ আবদুল মালিক। (২০২২)। সীরাতে ইবনে হিশাম। বাংলাদেশ ইসলামিক সেন্টার।",
+      "নদভী, আবুল হাসান আলী। (১৯৯৭)। নবীয়ে রহমত (আ. সা. মু. ওমর আলী, অনু.)। ইসলামিক ফাউন্ডেশন বাংলাদেশ।"
+    ]
+  },
+  {
+    "id": "islamic-studies-8221859",
+    "departmentId": "islamic-studies",
+    "yearId": "2",
+    "code": "8221859",
+    "title": "Social System and Family Welfare in Islam",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course examines the Islamic concept of society, major social institutions, and family welfare in the light of the Holy Qur’an and Sunnah. It explores the structure and functions of the family, marriage and family laws, rights and responsibilities of family members, the status and roles of women, social ethics, and major contemporary social and family issues from Islamic perspectives. The course also considers Islamic principles and approaches for strengthening family relationships, promoting social harmony, and addressing contemporary social challenges.",
+    "objectives": [
+      "Explain the Islamic concept of society and the major social institutions in Islam.",
+      "Examine the structure, objectives, and functions of the Muslim family.",
+      "Explain major Islamic principles relating to marriage, family rights, and responsibilities.",
+      "Analyse the rights and duties of parents, children, spouses, and other family members in the light of the Holy Qur’an and Sunnah.",
+      "Evaluate contemporary social and family issues from relevant Islamic perspectives.",
+      "Formulate appropriate Islamic approaches to strengthening family relationships, promoting social harmony, and addressing contemporary social challenges."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the Islamic concept of society and the major social institutions in Islam.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyse the structure, objectives, and functions of the Muslim family.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Apply Islamic principles of marriage and family law to relevant family contexts.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyse the rights and duties of parents, children, spouses, and other family members in the light of the Holy Qur’an and Sunnah.",
+        "mappedPlos": [
+          "PLO2",
+          "PLO3",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate contemporary social and family issues from relevant Islamic perspectives.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Formulate appropriate Islamic approaches to strengthening family relationships and addressing contemporary social challenges.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO9",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1–4",
+        "topic": "Basic Concepts of Social System and Family Welfare: Definition and characteristics of society and social system; characteristics of Islamic and contemporary societies; Islamic foundations of social order and family welfare; selected verses of the Holy Qur’an and Hadith relating to social life, family welfare, and social responsibilities; Islamic approaches to contemporary social crises.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided Qur’anic and Hadith study",
+          "group discussion",
+          "assignment"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "5–8",
+        "topic": "Social Institutions and Family: Meaning, objectives, structure, types, functions, and features of the family in the light of the Holy Qur’an and Sunnah; marriage, its objectives, types, functions, and Islamic principles.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided textual study",
+          "group discussion",
+          "assignment"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "9–13",
+        "topic": "Rights and Responsibilities within the Family: Husband and wife, their relationship, rights, and responsibilities; parents and children, their relationship, rights, and responsibilities; rights of children in Islam; a comparative study of selected provisions of the UN Convention on the Rights of the Child and Islamic principles.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "group discussion",
+          "source-based study",
+          "case analysis",
+          "assignment"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "14–18",
+        "topic": "Status and Rights of Women in Islam: Islamic concept of human dignity and equality; rights and responsibilities of women; status of women in the family and society; family as an institution for moral, cultural, and religious development of children.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided textual study",
+          "group discussion",
+          "workshop",
+          "assignment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "19–23",
+        "topic": "Population and Family Planning in Islam: Population growth as a contemporary social issue; Islamic perspectives on population and family welfare; the concept of Azl and its relevance to family planning; contemporary reproductive and population-related issues from Islamic perspectives; Islamic perspectives on human cloning.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "guided textual study",
+          "group discussion",
+          "case analysis",
+          "assignment"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "24–28",
+        "topic": "Contemporary Social and Family Challenges and Islamic Approaches: Major contemporary social and family challenges; causes and effects of family breakdown and social instability; Islamic principles for strengthening family relationships; approaches to promoting family welfare, social harmony, and community wellbeing; application of Islamic principles to contemporary social crises.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "group discussion",
+          "workshop",
+          "case analysis",
+          "presentation",
+          "assignment"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Alam, A. Z. M. S. (n.d.). Family values. [Publisher missing].",
+      "Nimkoff, M. F. (1947). Marriage and the family. Houghton Mifflin Company.",
+      "Omran, A.-R. (1992). Family planning in the legacy of Islam. Routledge.",
+      "United Nations General Assembly. (1989). Convention on the rights of the child. United Nations.",
+      "ইলাহী, মোহাম্মদ মানজুর, ও ফয়সাল বিন আলম। (২০২১)। মুমিনের পারিবারিক জীবন। তাইবাহ একাডেমি।",
+      "ইয়াহ্ইয়া, আবুল ফাতাহ মুহা.। (প্র.ব.হীন)। ইসলাম ও সমাজব্যবস্থা (পরিমার্জিত সংস্করণ)। আল-আমীন রিসার্চ পাবলিকেশন।",
+      "খলিল, মোঃ ইব্রাহীম। (২০১৫)। ইসলামে সামাজিক ব্যবস্থা ও পরিবার কল্যাণ (৫ম সংস্করণ)। মেরিট ফেয়ার প্রকাশন।",
+      "রহমান, মুহাম্মদ শফিকুর। ইসলাম ও পারিবারিক জীবন (৩য় সংস্করণ)। আই. ই. এম. ইউনিট।",
+      "রহিম, মুহাম্মদ আবদুর। পরিবার ও পারিবারিক জীবন। খায়রুন প্রকাশনী।"
+    ]
+  },
+  {
+    "id": "islamic-studies-8222059",
+    "departmentId": "islamic-studies",
+    "yearId": "2",
+    "code": "8222059",
+    "title": "Sociology of Bangladesh",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "Sociology of Bangladesh offers a comprehensive exploration of the structural foundations, cultural diversity, and dynamic transformations of Bangladeshi society. Designed to bridge academic theory with everyday reality, the course examines how ecological factors, colonial legacies, and the 1971 Liberation War have shaped the nation’s social institutions. Students will critically analyze rural and urban class structures, changing family dynamics, economic shifts driven by the RMG sector and remittances, and the rich tapestry of ethnic coexistence. Through the lens of foundational sociological theories, the curriculum addresses contemporary challenges—including gender inequality, poverty, and climate change vulnerability—empowering students to collaborate effectively and relate sociological insights to national development and real-world issues.",
+    "objectives": [
+      "Develop an understanding of the major features, concepts, and characteristics of Bangladeshi society, including its social, cultural, economic, and political conditions.",
+      "Explain the historical development of Bangladesh society, including the impacts of ecological factors, colonial experiences, the Language Movement, and the Liberation War.",
+      "Understand the structure and functions of major social institutions, including family, culture, education, economy, politics, and governance systems in Bangladesh.",
+      "Analyze contemporary social issues of Bangladesh, including inequality, poverty, gender issues, migration, urbanization, and climate change vulnerability from a sociological perspective.",
+      "Apply basic sociological concepts and theories to understand social problems and social transformation processes in Bangladeshi society.",
+      "Develop awareness of cultural diversity, ethnic coexistence, and changing patterns of identity within Bangladesh.",
+      "Relate sociological knowledge to everyday life, national development, and real-world social challenges.",
+      "Develop collaborative learning skills through discussion, case studies, presentations, and analysis of social issues in Bangladesh."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Appreciate the importance of cultural diversity and ethnic coexistence in Bangladesh.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Analyze several changing social issues of Bangladesh from sociological perspective.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Explain the basic concepts, institutions and characteristics of society of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Apply fundamental sociological theories to be informed about social problems in Bangladesh.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Illustrate the historical evolution, social background, family system, not only economy but also political system of Bangladesh.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Collaborate with peers sociological ideas effectively for Bangladeshi society.",
+        "mappedPlos": [
+          "PLO8",
+          "PLO9",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1–3",
+        "topic": "Chapter 1: Sociological Background and Historical Context: The physical and environmental factors shaping village society; impact of British Colonialism, the internal colonialism of the Pakistan era, the Language Movement, and the Liberation War.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Timeline Mapping",
+          "Group Discussions"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "4–6",
+        "topic": "Chapter 2: Population Dynamics and Ethnicity: Population composition including age-sex ratios, marital status, literacy rates, and labor force distribution; patterns of fertility, mortality, migration, and national population control policies; cultural profile and societal roles of different ethnic groups in Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demographic Data Analysis",
+          "Case Studies on Migration",
+          "Documentary Screening"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "7–10",
+        "topic": "Chapter 3: Socialization, Family, Culture, and Identity: Evolution and changing structures of marriage, divorce, family configurations, and kinship ties; nature of socialization, religious beliefs, rituals, language groups, and local cultural patterns; dilemmas of cultural identity, modernization, globalization of culture, and cultural dependency.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflective Essays",
+          "Small Group Debates",
+          "Peer-to-Peer Dialogue"
+        ],
+        "clos": [
+          "CLO1",
+          "CLO3",
+          "CLO5",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "11–13",
+        "topic": "Chapter 4: Macroeconomic Structure and Industrialization: Overview of farm and non-farm economic activities and the complexities of agrarian transformation; industrial growth patterns, the expansion of the working class/underclass, and the role of the informal economy; global workforce migration and its role in fostering a remittance-reliant economy.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture-Discussion",
+          "Economic Report Reviews",
+          "Concept Mapping"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "14–17",
+        "topic": "Chapter 5: Rural Society and Urbanization: Land tenure mechanisms and rural class stratifications; Power Dynamics: traditional rural community systems, conflict resolution bodies, and social hierarchies (Samaj, Salish, and Patron-Client networks); dynamics and challenges surrounding rural-to-urban domestic migration.",
+        "hours": null,
+        "teachingStrategies": [
+          "Role-Playing (Salish system)",
+          "Guest Speaker Lectures",
+          "Problem-Based Learning"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO6"
+        ]
+      },
+      {
+        "unit": "18–20",
+        "topic": "Chapter 6: Social Inequality, Class Structure, and Poverty: Dimensions of systemic social, income, gender, ethnic, and status inequalities; Middle Class & Poverty: the growth, socio-economic nature, and traits of the emerging middle class alongside historical and current poverty trends.",
+        "hours": null,
+        "teachingStrategies": [
+          "Critical Literature Review",
+          "Comparative Analysis",
+          "Student Presentations"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "21–23",
+        "topic": "Chapter 7: Politics, State, and Governance: Structural nature of the state, civil bureaucracy, and political parties; prevailing political culture, institutional governance issues, and the structural setup of local government bodies.",
+        "hours": null,
+        "teachingStrategies": [
+          "Seminar Presentations",
+          "Case Studies on Governance",
+          "Group Brainstorming"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO3",
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "24–28",
+        "topic": "Chapter 8: Crime, Education, and Social Control: Prevailing patterns of crime, penal frameworks, correctional philosophies, policing styles, and civil society's role in crime prevention; primary, secondary, and higher education systems; institutional expansion, enrollment/dropout patterns, and curriculum updates; class variations in education access, social mobility channels, educational policies, systemic barriers, and comprehensive course synthesis.",
+        "hours": null,
+        "teachingStrategies": [
+          "Panel Discussions",
+          "Policy Critique Workshops",
+          "Collaborative Projects"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO4",
+          "CLO6"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Chowdhury, A. (1982). Agrarian social relations and rural development in Bangladesh. Oxford & IBH Publishing.",
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2002). Bangladesh at the threshold of the twenty-first century. Asiatic Society of Bangladesh.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Khan, A. A. (1996). Discovery of Bangladesh. University Press Limited.",
+      "Rahman, A. (1986). Bangladesher krishi kathamo [Agricultural structure of Bangladesh]. University Press Limited.",
+      "Siddiqui, K. (2000). Jagatpur. University Press Limited."
+    ]
+  },
+  {
+    "id": "islamic-studies-8222165",
+    "departmentId": "islamic-studies",
+    "yearId": "2",
+    "code": "8222165",
+    "title": "Bangladesh Society and Culture",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "This course provides a comprehensive sociological and anthropological analysis of Bangladesh society and culture. Students will explore the historical evolution, social structures, cultural patterns, and contemporary transformations of the country.",
+    "objectives": [
+      "To provide students with a comprehensive understanding of the historical, social, and cultural evolution of Bangladesh from ancient Bengal to the post-independence era.",
+      "To analyze the core social structures, institutions, and forms of stratification, including class, gender, caste, and power relations in rural and urban settings.",
+      "To explore the pluralistic nature of Bangladeshi culture, covering religious traditions, secular celebrations, folk philosophies, and diverse artistic expressions.",
+      "To examine the socio-economic challenges and cultural dynamics of ethnic minorities and marginalized communities within Bangladesh.",
+      "To critical evaluate the impacts of globalization, urbanization, climate change, and economic transformations on contemporary Bangladeshi society."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Trace and explain the historical trajectories, turning points, and cultural shifts that shaped the national identity of Bangladesh.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Critically analyze structural inequalities, power dynamics, and institutional transitions within rural and urban families and communities.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Demonstrate a nuanced understanding of cultural syncretism, literary heritages, and folk traditions unique to the Bengal delta.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Assess the distinct socio-legal and economic vulnerabilities faced by indigenous peoples and marginalized groups in the country.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Evaluate how global vectors like the Readymade Garment (RMG) industry, international migration, and climate vulnerability drive social change in Bangladesh.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO6",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1–3",
+        "topic": "Chapter 1: Historical Foundations and Emerging Identity: Ancient roots: Bengal's early history and archaeological heritage. Religious shifts: Expansion of Buddhism, Hinduism, Islam, and Christianity. Colonial impact: British rule, permanent settlement, and social stratification. Language movement: The 1952 struggle as a cultural turning point. Independence: The 1971 Liberation War and birth of Bangladesh.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lectures",
+          "Historical Video Screenings",
+          "Guided Group Discussions"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "4–7",
+        "topic": "Chapter 2: Social Structure and Stratification: Class dynamics: Agrarian structures, elite groups, and urban working class. Caste system: Historical remnants and manifestation among Hindu communities. Power relations: Patron-client politics in rural and urban settings. Inequality: Income distribution, resource access, and social mobility gaps.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-Based Learning (PBL)",
+          "Case Studies on Power Dynamics",
+          "Sociological Concept Mapping"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "8–11",
+        "topic": "Chapter 3: Rural and Urban Society: Village life: The traditional Gram structure, Samaj, and local leadership. Agrarian economy: Changing faces of farming, sharecropping, and land reforms. Urbanization: Rapid growth of Dhaka, Chittagong, and secondary cities. Slum dynamics: Migration, informal economies, and urban poverty challenges.",
+        "hours": null,
+        "teachingStrategies": [
+          "Comparative Group Analysis",
+          "Documentary Analysis",
+          "Guest Speaker (Urban Planner/NGO)"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "12–14",
+        "topic": "Chapter 4: Family, Kinship, and Marriage: Family types: Transition from joint families to nuclear households. Kinship networks: Ghoti and Bangal identities, lineage, and social capital. Marriage practices: Dowry systems, arranged vs. romantic marriages, and divorce trends. Gender roles: Patriarchy, decision-making power, and changing family expectations.",
+        "hours": null,
+        "teachingStrategies": [
+          "Reflexive Dialogue Workshops",
+          "Genogram (Family Tree) Exercises",
+          "Think-Pair-Share Activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "15–17",
+        "topic": "Chapter 5: Religion, Festivals, and Rituals: Religious pluralism: Syncretism, Sufism, and secularist principles in Bengal. Major celebrations: Eid, Durga Puja, Christmas, and Buddha Purnima. Secular festivals: Pohela Boishakh, Nabanna, and national memorial days. Folk religion: Baul philosophy, local shrines (Mazars), and popular myths.",
+        "hours": null,
+        "teachingStrategies": [
+          "Field-Observation Presentation",
+          "Textual Analysis of Baul Songs",
+          "Group-led Cultural Panels"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "18–20",
+        "topic": "Chapter 6: Cultural Expressions: Art, Literature, and Media: Literary giants: Legacies of Rabindranath Tagore, Kazi Nazrul Islam, and Zainul Abedin. Folk culture: Lalon Geeti, Bhatiali, Jatra, and traditional embroidery (Nakshi Kantha). Food culture: Rice, fish, Pitha festivals, and regional culinary variations. Media landscape: Cinema, television dramas, and the rise of digital social media.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia Presentations",
+          "Visual & Textual Artifact Analysis",
+          "Class Debate on Digital Media Impacts"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "21–23",
+        "topic": "Chapter 7: Ethnicity and Marginalized Communities: Chittagong Hill Tracts: Chakma, Marma, Tripura, and other indigenous groups. Plains tribes: Santal, Garo, Khasi, and Oraon communities. Minority challenges: Land rights, cultural preservation, and state integration. Other margins: The Bihari camp community and Hijra third-gender rights.",
+        "hours": null,
+        "teachingStrategies": [
+          "Case Study Reviews",
+          "Human Rights Framework Analysis",
+          "Guided Empathy Mapping"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "24–26",
+        "topic": "Chapter 8: Globalization and Contemporary Social Change: RMG sector: Women’s empowerment, labor rights, and economic transformation. Remittance economy: Impact of Middle East and Western migration on rural life. Climate vulnerability: Social displacement, river erosion, and adaptation strategies. Youth culture: Tech adoption, consumerism, and shifting traditional values.",
+        "hours": null,
+        "teachingStrategies": [
+          "Research Paper Workshops",
+          "Policy Brief Drafting Simulation",
+          "Socratic Seminars"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "27-28",
+        "topic": "Revision, Doubt-clearing Session, and Preparation for the Final Examination",
+        "hours": null,
+        "teachingStrategies": [
+          "Comprehensive review lecture",
+          "open discussion"
+        ],
+        "clos": [
+          "All CLOs"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Ahmed, I. (Ed.). (2013). Cultural characteristics and culture: Essays in honour of Professor Emeritus Anisuzzaman. University Press Limited.",
+      "Chowdhury, A. M., & Alam, F. (Eds.). (2016). Bangladesh: History, politics, economy, society. University Press Limited.",
+      "Jansen, E. G. (1987). Rural Bangladesh: Competition for scarce resources. University Press Limited.",
+      "Kabeer, N. (2000). The power to choose: Bangladeshi women and labour market decisions in London and Dhaka. Verso.",
+      "Karim, A. K. N. (1980). The dynamics of Bangladesh society. Vikas Publishing House.",
+      "Lewis, D. (2011). Bangladesh: Politics, economy and civil society. Cambridge University Press.",
+      "Siddiqui, K., Ahmed, J., Siddiqui, K. F., Shafi, S. A., Islam, M. S., & Asaduzzaman, M. (2010). Social formation in Dhaka City: A study in third world urban sociology. University Press Limited.",
+      "Van Schendel, W. (2020). A history of Bangladesh (2nd ed.). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "islamic-studies-8221959",
+    "departmentId": "islamic-studies",
+    "yearId": "2",
+    "code": "8221959",
+    "title": "Political Organization and the Political System of UK and USA",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": 56,
+    "examDuration": 4,
+    "orientation": "Theoretical",
+    "description": "The course provides a concise understanding of political organization, constitutional principles, forms of government, and major organs of government. It examines democracy, dictatorship, parliamentary, presidential, unitary, and federal systems, along with the separation of powers, political parties, pressure groups, and public opinion. Special emphasis is placed on the political systems of the United Kingdom and the United States, including their constitutions, legislatures, executives, judiciaries, electoral systems, and party structures, enabling students to develop a comparative understanding of their institutional frameworks and functioning.",
+    "objectives": [
+      "Develop a fundamental understanding of the concepts, significance, classification, and principles of constitutions and constitutional systems.",
+      "Explain and analyze different forms of government, including democracy, dictatorship, parliamentary, presidential, unitary, and federal systems.",
+      "Understand the theory of separation of powers and analyze the roles and functions of major organs of government, including the legislature, executive, judiciary, and electorate.",
+      "Develop knowledge of political behavior by examining the roles of political parties, pressure groups, and public opinion in political systems.",
+      "Analyze the constitutional structures, institutions, and operational mechanisms of the British political system, including the monarchy, Parliament, Prime Minister, Cabinet, and party system.",
+      "Analyze the constitutional framework and institutional features of the American political system, including checks and balances, the President, Congress, judiciary, and political parties.",
+      "Develop comparative analysis, critical thinking, communication, and teamwork skills through discussions, debates, presentations, and comparative studies of political systems."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Explain the meaning, significance, classification, methods of establishing constitutions, and the requisites of a good constitution.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and analyze the major forms of government, including democracy, dictatorship, parliamentary, presidential, unitary, and federal systems.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO4",
+          "PLO5"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Analyze the meaning, significance, and working of the theory of separation of powers and the roles of the major organs of government.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Explain and analyze political behavior with reference to political parties, pressure groups, and public opinion.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Analyze the nature, features, sources, and functioning of the British political system, including conventions, monarchy, Parliament, the Prime Minister, Cabinet, and party system.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Analyze the nature and features of the American political system, including the Constitution, checks and balances, President, Congress, Judiciary, and political parties.",
+        "mappedPlos": [
+          "PLO4",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO7",
+        "text": "Demonstrate critical thinking, comparative analysis, effective communication, and teamwork through discussion, debate, presentations, and comparative study of the political systems of the UK and USA.",
+        "mappedPlos": [
+          "PLO5",
+          "PLO7",
+          "PLO8",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "1–4",
+        "topic": "Constitution: Meaning and significance, Classification, Methods of Establishing Constitution, Requisites of a good Constitution.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "concept mapping",
+          "group discussion",
+          "comparative analysis"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      },
+      {
+        "unit": "5–8",
+        "topic": "Forms of Government: The Concept of Traditional and Modern Forms, Democracy, Dictatorship, Parliamentary, Presidential, Unitary and Federal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "comparative discussion",
+          "group work",
+          "case study"
+        ],
+        "clos": [
+          "CLO2",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "9–11",
+        "topic": "Theory of Separation of Power: Meaning, Significance and Working.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "conceptual discussion",
+          "diagrammatic presentation",
+          "case analysis"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "12–15",
+        "topic": "Organs of Government: Legislature, Executive, Judiciary and Electorate.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "institutional analysis",
+          "group discussion",
+          "case study"
+        ],
+        "clos": [
+          "CLO3",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "16–18",
+        "topic": "Political Behavior: Political Parties, Pressure Groups and Public Opinion.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "group discussion",
+          "debate",
+          "role play",
+          "case study"
+        ],
+        "clos": [
+          "CLO4",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "19–23",
+        "topic": "British Political System: Nature, Features and Sources of the Constitution, Conventions, Monarchy, Parliament, The Prime Minister and the Cabinet, Party System.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "institutional analysis",
+          "case study",
+          "group discussion",
+          "debate"
+        ],
+        "clos": [
+          "CLO5",
+          "CLO7"
+        ]
+      },
+      {
+        "unit": "24–28",
+        "topic": "American Political System: Nature and Features of the Constitution, The System of Checks and Balances, The President and Congress, Judiciary and Political Parties.",
+        "hours": null,
+        "teachingStrategies": [
+          "Multimedia lecture",
+          "constitutional analysis",
+          "case study",
+          "group discussion",
+          "comparative learning"
+        ],
+        "clos": [
+          "CLO6",
+          "CLO7"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "MacIver, R. M. (1960). The web of government (7th ed.). Macmillan.",
+      "Strong, C. F. (1952). Modern political constitutions: An introduction to the comparative study of their history and existing form (4th ed.). Sidgwick & Jackson.",
+      "Wheare, K. C. (1963). Federal government (4th ed.). Oxford University Press.",
+      "Wheare, K. C. (1966). Modern constitutions (2nd ed.). Oxford University Press.",
+      "Willoughby, W. F. (1936). The government of modern states (2nd rev. ed.). D. Appleton-Century Company.",
+      "রহমান, ম. ম. (1991). রাষ্ট্রীয় সংগঠনের রূপরেখা. রাজশাহী বুকস প্যাভিলিয়ন.",
+      "ভূঁইয়া, ও. (n.d.). রাষ্ট্রবিজ্ঞান.",
+      "নাথ, বিপুল রঞ্জন. (n.d.). রাষ্ট্রীয় সংগঠন.",
+      "ঘোষ, নির্মল কান্তি. (n.d.). আধুনিক রাষ্ট্রবিজ্ঞানের ভূমিকা."
+    ]
+  },
+  {
+    "id": "islamic-studies-8221862",
+    "departmentId": "islamic-studies",
+    "yearId": "2",
+    "code": "8221862",
+    "title": "Viva-voce (Islamic Studies)",
+    "titleBn": null,
+    "marks": 50,
+    "credits": 2,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical",
+    "description": "The Viva-voce is a comprehensive oral examination designed to evaluate students’ overall academic achievement, subject knowledge, communication skills, critical thinking ability, and professional competence acquired during the Islamic Studies program. Conducted after the completion of written examinations, this course provides students with an opportunity to demonstrate their understanding of the core areas of Islamic Studies, including the Qur’an, Hadith, Islamic history, Islamic civilization, Islamic law, ethics, society, and contemporary issues. The examination also assesses students’ ability to explain Islamic concepts clearly, apply Islamic teachings in practical contexts, analyze academic questions critically, and demonstrate ethical values, confidence, and readiness for higher studies and professional life.",
+    "objectives": [
+      "Evaluate students’ knowledge of major areas of Islamic Studies through oral examination.",
+      "Assess students’ understanding of the Qur’an, Sunnah, Hadith, Islamic history, civilization, law, ethics, and Islamic thought.",
+      "Develop students’ communication skills, confidence, and ability to present Islamic concepts effectively.",
+      "Evaluate students’ analytical thinking and ability to relate Islamic teachings to contemporary social issues.",
+      "Assess students’ professional attitude, ethical values, and problem-solving ability.",
+      "Prepare students for higher education, research, professional interviews, and career development related to Islamic Studies."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Demonstrate comprehensive knowledge of fundamental concepts, principles, and practices of Islamic Studies.",
+        "mappedPlos": [
+          "PLO1"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Explain and analyze major themes related to the Qur’an, Hadith, Islamic history, civilization, law, and ethics.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Communicate Islamic ideas clearly and confidently through effective oral presentation.",
+        "mappedPlos": [
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Analyze contemporary issues using Islamic principles, ethical values, and academic approaches.",
+        "mappedPlos": [
+          "PLO3",
+          "PLO5",
+          "PLO9"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate critical thinking, professional ethics, leadership qualities, and decision-making skills.",
+        "mappedPlos": [
+          "PLO9",
+          "PLO10"
+        ]
+      },
+      {
+        "id": "CLO6",
+        "text": "Show readiness for higher studies, research, professional development, and lifelong learning.",
+        "mappedPlos": [
+          "PLO6",
+          "PLO7",
+          "PLO10"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "islamic-studies-8221171",
+    "departmentId": "islamic-studies",
+    "yearId": "2",
+    "code": "8221171",
+    "title": "Functional English",
+    "titleBn": null,
+    "marks": 100,
+    "credits": 4,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course is designed to enhance students' academic and professional proficiency in English to meet the demands of higher education, legal practice, and global communication. It develops core competencies in reading, writing, listening, and speaking with emphasis on academic discourse, formal communication, and analytical expression. The course aims to prepare students for participation in international academic environments and competitive examinations such as IELTS, GRE, and other standardized tests by strengthening their language proficiency, vocabulary, comprehension, and presentation skills. It also promotes intercultural communication, critical thinking, and effective written and oral expression required for functioning as responsible global citizens in academic, legal, and professional contexts.",
+    "objectives": [],
+    "outcomes": [
+      {
+        "id": "CLO1",
+        "text": "Communicate effectively in English in academic, professional, and intercultural contexts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO2",
+        "text": "Interpret and critically understand academic and professional texts.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO3",
+        "text": "Produce structured academic and professional writing using appropriate grammar and style.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO5",
+          "PLO6"
+        ]
+      },
+      {
+        "id": "CLO4",
+        "text": "Prepare formal documents such as reports, letters, and essays required in academic and workplace settings.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO2",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO6",
+          "PLO7",
+          "PLO8"
+        ]
+      },
+      {
+        "id": "CLO5",
+        "text": "Demonstrate vocabulary, pronunciation, and presentation skills suitable for global communication and standardized assessments.",
+        "mappedPlos": [
+          "PLO1",
+          "PLO3",
+          "PLO4",
+          "PLO5",
+          "PLO8"
+        ]
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Weeks 1-2",
+        "topic": "Academic reading skills: skimming, scanning, identifying main and supporting ideas.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided reading exercises",
+          "Peer discussion on comprehension strategies"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Weeks 3-6",
+        "topic": "Vocabulary development: academic word list (AWL), contextual vocabulary use like prefix, suffix, synonyms, antonyms, changing word forms and using them in sentences.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group work",
+          "Vocabulary exercises",
+          "Dictionary use",
+          "Contextual sentence formation"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 7-10",
+        "topic": "Grammar for academic writing: tenses, subject–verb agreement, conditionals, participles, gerunds, prepositions and prepositional phrases.",
+        "hours": null,
+        "teachingStrategies": [
+          "Practice-based learning",
+          "Error identification and correction exercises"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 11-14",
+        "topic": "Sentence structure: cohesion, coherence, connectors, and punctuation, transformation, narration, completing and combining sentences, WH Questions.",
+        "hours": null,
+        "teachingStrategies": [
+          "Lecture",
+          "Sentence combining and transformation activities"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 15-16",
+        "topic": "Summarizing and answering comprehension questions for academic texts.",
+        "hours": null,
+        "teachingStrategies": [
+          "Problem-based learning",
+          "Guided summarizing tasks",
+          "Paraphrasing exercises"
+        ],
+        "clos": [
+          "CLO2"
+        ]
+      },
+      {
+        "unit": "Week 17",
+        "topic": "Paragraph writing: topic sentence, supporting ideas, unity and coherence.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing workshop",
+          "Peer review and feedback session"
+        ],
+        "clos": [
+          "CLO3"
+        ]
+      },
+      {
+        "unit": "Weeks 18-19",
+        "topic": "Professional report writing: data collection, structuring, and formatting.",
+        "hours": null,
+        "teachingStrategies": [
+          "Assignment-based learning",
+          "Case-based writing task"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 20",
+        "topic": "Formal correspondence: letters, emails, job applications.",
+        "hours": null,
+        "teachingStrategies": [
+          "Writing practice",
+          "Role-play simulation for workplace communication"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Week 21",
+        "topic": "Academic essay writing: thesis statement, argument development, and its types.",
+        "hours": null,
+        "teachingStrategies": [
+          "Workshop",
+          "Guided writing task",
+          "Formative assessment"
+        ],
+        "clos": [
+          "CLO4"
+        ]
+      },
+      {
+        "unit": "Weeks 22-25",
+        "topic": "Translation skills: Bengali–English and English–Bengali.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided translation exercises",
+          "Contextual interpretation practice"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Weeks 26-27",
+        "topic": "Listening and pronunciation skills (IPA system; IELTS speaking focus).",
+        "hours": null,
+        "teachingStrategies": [
+          "Audio-visual demonstration",
+          "Pronunciation drills",
+          "Listening tasks"
+        ],
+        "clos": [
+          "CLO5"
+        ]
+      },
+      {
+        "unit": "Week 28",
+        "topic": "Oral presentation and public speaking skills.",
+        "hours": null,
+        "teachingStrategies": [
+          "Group presentations",
+          "Peer evaluation",
+          "Classroom discussion"
+        ],
+        "clos": [
+          "CLO1"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": [
+      "Azar, B. S., & Hagen, S. A. (2017). Fundamentals of English grammar (5th ed.). Pearson.",
+      "Bailey, S. (2018). Academic writing: A handbook for international students (5th ed.). Routledge.",
+      "Biber, D., Johansson, S., Leech, G., Conrad, S., & Finegan, E. (2007). Longman grammar of spoken and written English. Pearson.",
+      "Brown, H. D. (2007). Principles of language learning and teaching (5th ed.). Pearson.",
+      "Crystal, D. (2012). English as a global language (2nd ed.). Cambridge University Press.",
+      "Hossain, S. A. & Jafar, M. A. & Nahar, K. (2026). Functional English. Millennium Publishers.",
+      "Nation, I. S. P. (2013). Learning vocabulary in another language (2nd ed.). Cambridge University Press.",
+      "Oshima, A., & Hogue, A. (2014). Writing academic English (5th ed.). Pearson.",
+      "Swales, J. M., & Feak, C. B. (2012). Academic writing for graduate students (3rd ed.). University of Michigan Press.",
+      "Wallwork, A. (2016). English for academic research: Writing exercises. Springer.",
+      "Weigle, S. C. (2002). Assessing writing. Cambridge University Press.",
+      "Hyland, K. (2003). Second language writing. Cambridge Applied Linguistics. Cambridge University Press.",
+      "Matsuda, P. K. (2012). Voice in second language writing: The rhetorical construction of author identity. In K. Hyland & F. Hyland (Eds.), Feedback in second language writing: Contexts and issues (pp. 79–90). Cambridge University Press."
+    ]
+  },
+  {
+    "id": "islamic-studies-8226601",
+    "departmentId": "islamic-studies",
+    "yearId": "2",
+    "code": "8226601",
+    "title": "Applied Information and Communication Technology (Applied ICT)",
+    "titleBn": null,
+    "marks": 75,
+    "credits": 3,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Theoretical",
+    "description": "This course aims to develop students' understanding and practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside knowledge of gig economy for future employability.",
+    "objectives": [
+      "Explain the basic concepts of emerging technologies including Artificial Intelligence (AI), Generative AI, Internet of Things (IoT), Big Data, Cloud Computing, Blockchain, Automation, and Robotics.",
+      "Describe real-world applications and digital transformation of emerging technologies in sectors such as agriculture, healthcare, education, banking, manufacturing, and other professional fields.",
+      "Analyze the impact of emerging technologies on society, industries, workplaces, and future career opportunities.",
+      "Identify digital career pathways, freelancing concepts, remote work environments, and digital entrepreneurship practices.",
+      "Demonstrate awareness of ethical, social, and security issues related to the use of emerging technologies and digital systems.",
+      "Use collaborative digital tools for communication and teamwork, and apply spreadsheet tools to organize and analyze data.",
+      "Create professional infographic and visual content, and develop social media and digital communication materials.",
+      "Explain concepts of data, datasets, table structures, prepare and clean datasets for analysis, and apply basic data analysis and visualization techniques using tools like Power BI.",
+      "Explain basic concepts of Generative AI, Large Language Models (LLMs), prompt engineering, vibe coding, and evaluate AI-generated outputs ethically.",
+      "Apply basic cyber security measures, online privacy practices, network security, and detect deepfakes, scams, and cyber threats.",
+      "Explain concepts of digital marketing, major platforms, campaign workflows, email marketing, and freelancing communication and ethics."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Explain emerging technologies and use digital productivity and collaborative tools for communication, teamwork, presentations, and project management.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Apply spreadsheet, data analytics, and Artificial Intelligence (AI) tools for data processing, content creation, communication, academic support.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for safe internet usage, online privacy protection, and ethical digital behavior.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content and demonstrate introductory knowledge of freelancing, gig economy platforms, and professional online communication.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its Implications",
+        "topic": "Fundamental concepts of emerging technologies, Artificial Intelligence (AI), Generative AI, Agentic AI; Internet of Things (IoT), Big Data, Cloud Computing; Applications of AI and IoT in Agriculture, Healthcare, Education, Banking, and Manufacturing; 3D Printing, Automation and Robotics, Blockchain concepts and real-life applications; Technology transformation in education, business, science, and social sectors, Digital career pathways for multidisciplinary students; Digital entrepreneurship, freelancing concepts, remote work environments, ethical and social impacts of technology.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace",
+        "topic": "Collaborative Workspace and Tools: Introduction to Collaborative Workspace, Google Docs, Sheets, Slides, Forms, Classroom, Calendar; Spreadsheet productivity features, simple data analysis tools- pivot table, pivot chart, macros, advanced formulas & functions; AI-assisted spreadsheet features- Copilot, AI agent mode, OCR, forecasting; Professional infographic creation, and visual storytelling techniques; Designing posters, banners, and social media templates using online design tools; Digital portfolio development, online resume preparation, and professional networking; Introduction to project management concepts and workflow organization; Using digital collaboration and project management tools for teamwork and task tracking.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Hands-on practice",
+          "Demonstration",
+          "Collaborative learning",
+          "Project-based learning",
+          "Portfolio development activities"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics",
+        "topic": "Introduction to Data Analytics, Applications of Data analytics, data and datasets, tables and unique identifiers; Data entry, viewing, retrieval, and spreadsheet-based data manipulation; Data collection methods, user-generated data, primary and secondary data sources, CSV and Excel formats; Data cleaning techniques: removing duplicates, blanks, errors, sorting, and validation; Introduction to Power BI, importing data, basic filters, and simple report creation; Data analysis using Power BI: Real-life examples and case studies; Data visualization concepts, charts and graphs, dashboard basics, selecting appropriate charts; Data privacy, responsible data management, data backup, and data security awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Hands-on practice",
+          "Case study analysis",
+          "Collaborative learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: Applications of Generative AI in Real Life",
+        "topic": "Introduction to Generative AI, AI tools, Large Language Models (LLMs), How LLMs Work, Tokens, Context Window; Prompt Engineering, elements of good prompts, weak vs improved prompts, Bangla and English prompt comparison, prompt writing techniques, iterative prompting, and prompt templates for academic and professional tasks; Using AI for professional writing, email writing, report preparation, summaries, notices, proposals, grammar correction, translation, rewriting, and academic support with human editing and fact-checking; Using AI tools for image generation, posters, logos, thumbnails, banners, social media graphics, video ideas, scripts, storyboards, captions, and basic visual content creation with ethical awareness. AI-assisted video creation for educational and promotional purposes; Introduction to vibe coding, Vibe Coding vs Traditional Coding, AI coding tools and development environments, prompt-driven development, Hands-on Vibe Coding (e.g. Developing a Portfolio Website); Ethical, responsible, and practical AI usage; AI limitations, hallucinations, misinformation, plagiarism, citation, academic honesty, privacy, bias, copyright, ownership concerns.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive Lecture",
+          "Guided practice",
+          "Case study analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice",
+        "topic": "Introduction to Access Control, Authentication and Authorization, Strong passwords, two-factor authentication, biometric authentication, antivirus tools, and device security; Safe internet browsing, browser privacy settings, VPN concepts, firewall and network security; Software updates and patch management, social media privacy settings and fake profile identification; Safe online transactions, secure websites, online banking safety, and financial scam awareness; Deepfake concept, types, common signs, risks & impacts, tools for detecting deepfakes; Cyberbullying, online harassment, digital consent, online safety, and cybercrime awareness.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Awareness-based discussion",
+          "Practical activities"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing and Gig Economy",
+        "topic": "Introduction to digital marketing, Gig economy, online business ecosystems, and career opportunities; Search Engine Optimization (SEO) concepts, keywords, hashtags, and social media marketing strategies; Overview of Facebook, YouTube, Instagram, LinkedIn and content publishing platforms; Digital marketing tools, analytics basics, and content management platforms; Content marketing, branding, affiliate marketing, influencer marketing, and audience engagement; Digital marketing campaign workflow, audience analysis, campaign planning; Professional communication, proposal writing, client interaction; Freelancing ethics, and career development.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration",
+          "Case study analysis",
+          "Problem-solving activities",
+          "Individual and group work"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": null,
+    "books": []
+  },
+  {
+    "id": "islamic-studies-8226602",
+    "departmentId": "islamic-studies",
+    "yearId": "2",
+    "code": "8226602",
+    "title": "Lab: Applied Information and Communication Technology (Lab: Applied ICT)",
+    "titleBn": null,
+    "marks": 25,
+    "credits": 1,
+    "classHours": null,
+    "examDuration": null,
+    "orientation": "Practical Lab",
+    "description": "This course aims to develop students' practical skills in applying ICT tools and emerging digital technologies for solving real-world problems and enhancing academic and professional productivity. It focuses on emerging technologies, digital productivity tools, data analytics applications, Artificial Intelligence tools for content creation and communication, cyber security practices for safe and ethical internet use, and digital marketing skills alongside gig economy participation for future employability.",
+    "objectives": [
+      "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+      "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+      "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+      "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills."
+    ],
+    "outcomes": [
+      {
+        "id": "CLO 1",
+        "text": "Use emerging technology, AI, cloud, and digital productivity tools for problem-solving, communication, teamwork, and professional development.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 2",
+        "text": "Use data analytics and AI tools for data processing, visualization, communication, content creation, academic support, and multimedia production.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 3",
+        "text": "Apply cyber security practices for secure browsing, online privacy protection, account security, and safe social media usage.",
+        "mappedPlos": []
+      },
+      {
+        "id": "CLO 4",
+        "text": "Create digital marketing content, manage basic online campaigns, and develop introductory freelancing and professional communication skills.",
+        "mappedPlos": []
+      }
+    ],
+    "prescribedTexts": [],
+    "outline": [
+      {
+        "unit": "Unit 1: Emerging Technologies and Its implications - Lab 1",
+        "topic": "Emerging Technologies, AI and Digital Career Development: Generate a simple AI-based explanation of Cloud Computing using AI tools; Create a basic smart system diagram (smart home/smart agriculture); Upload, organize, and share files using cloud storage platforms; Prepare a personal digital career development plan.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Multimedia presentation",
+          "Demonstration and guided practice",
+          "Group discussion",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 1",
+        "topic": "Collaborative Productivity, Communication and Data Visualization: Create and share documents using Google Docs and collaborate with team members; Create and manage Google forms, and online meetings using Google Calendar, and Google Meet; Apply basic spreadsheet formulas and functions for data processing; Sort, filter, and visualize data using charts and graphs in spreadsheet tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Collaborative learning"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 2: Digital Productivity and Collaborative Workspace - Lab 2",
+        "topic": "Digital Content Creation and Portfolio Development: Design presentation slides with infographic elements; Create posters, banners, and social media post templates using Canva; Apply storytelling techniques to develop professional and engaging presentations; Create a digital portfolio or online resume using digital tools.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on practice",
+          "Peer learning",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 1"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 1",
+        "topic": "Data Collection, Organization and Data Cleaning: Collect primary and secondary data and organize; Structure data using rows, columns, and tables in spreadsheet tools; Remove blanks, duplicates, and correct inconsistent data entries; Apply sorting, filtering, and basic data validation techniques.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Problem-solving activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 3: Data Analytics - Lab 2",
+        "topic": "Data Analysis and Visualization using Excel and Power BI: Import sample datasets into Excel or Power BI for basic analysis; Use basic filtering, sorting, and simple data exploration techniques; Create charts and graphs to represent data visually; Develop a simple dashboard to present key insights from data.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Hands-on data analysis",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 1",
+        "topic": "AI Prompt Writing and Professional Content Creation: Write prompts for different AI tools; Generate professional emails and letters; Create reports and summaries; Edit and improve AI-generated content.",
+        "hours": null,
+        "teachingStrategies": [
+          "Guided practice",
+          "Hands-on AI tool practice",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 2",
+        "topic": "AI-Based Visual Design and Multimedia Content Creation: Generate AI-based images from text prompts for educational and creative purposes; Design posters, logos, and educational graphics using AI-assisted tools; Create short educational or promotional videos using AI tools; Produce social media-friendly video content with basic editing and effects.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on AI tool practice",
+          "Project-based activities"
+        ],
+        "clos": [
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 4: AI for Real-World Applications - Lab 3",
+        "topic": "AI Productivity and Academic Applications: Use AI tools for academic research assistance; Generate presentation outlines; Create study notes and learning materials; Practice responsible AI usage and citation.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Guided practice",
+          "Hands-on AI tool practice"
+        ],
+        "clos": [
+          "CLO 1",
+          "CLO 2"
+        ]
+      },
+      {
+        "unit": "Unit 5: Cyber Security and Ethical Practice - Lab 1",
+        "topic": "Cyber Security, Online Privacy and Account Protection: Check website security (HTTPS) and apply safe browsing practices; Configure browser and social media privacy settings to protect personal data; Create strong passwords and enable Two-Factor Authentication (2FA) for accounts; Identify phishing emails/messages and use authenticator apps for secure login.",
+        "hours": null,
+        "teachingStrategies": [
+          "Interactive lecture",
+          "Demonstration and guided practice",
+          "Simulation-based learning",
+          "Case study analysis"
+        ],
+        "clos": [
+          "CLO 3"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 1",
+        "topic": "Social Media Content Creation and Analytics: Create promotional social media content; Design posters or captions using AI tools; Publish or simulate social media posting; Analyze engagement metrics.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Hands-on content creation"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 2",
+        "topic": "Digital Marketing Campaign Design: Create a Facebook business page; Design banners and promotional content; Prepare a simple digital marketing campaign plan; Present campaign objectives and target audience.",
+        "hours": null,
+        "teachingStrategies": [
+          "Hands-on content creation",
+          "Case study analysis",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      },
+      {
+        "unit": "Unit 6: Digital Marketing & Gig Economy - Lab 3",
+        "topic": "Freelancing Profile and Proposal Writing: Create an account on a freelancing platform; Select a professional niche; Create a basic freelancing profile; Write a professional cover letter or proposal.",
+        "hours": null,
+        "teachingStrategies": [
+          "Demonstration and guided practice",
+          "Individual and group work",
+          "Project-based learning"
+        ],
+        "clos": [
+          "CLO 4"
+        ]
+      }
+    ],
+    "labDetails": {
+      "instructions": [
+        "Students will engage in practical sessions utilizing tools such as Google Workspace (Docs, Sheets, Slides, Forms, Meet), Microsoft Excel, Power BI, Canva, AI tools (ChatGPT, Gemini, Claude, CapCut), authenticator apps, and freelancing platforms.",
+        "Students must prepare a personal digital career development plan, digital portfolios, dashboards, and marketing campaign proposals."
+      ],
+      "exam": {
+        "format": "Practical Examination: Experiment (2x8) = 16 marks, Report Writing = 05 marks, Viva Voce = 04 marks. Total = 25 marks.",
+        "experimentMarks": 16,
+        "vivaMarks": 4,
+        "total": 25
+      }
+    },
+    "books": []
+  }
+]

@@ -15,6 +15,7 @@ import { STARTER_DEPARTMENTS } from './starter-catalog';
 import { StructureService } from '../structure.service';
 import { CoursesService } from '../courses.service';
 import { SubjectsService } from '../subjects.service';
+import { SeedLedgerService } from './seed-ledger.service';
 
 @Injectable()
 export class CatalogSeedService implements OnModuleInit {
@@ -26,49 +27,99 @@ export class CatalogSeedService implements OnModuleInit {
     private readonly courses: CoursesService,
     @InjectModel(Subject.name)
     private readonly subjectModel: Model<SubjectDocument>,
+    private readonly ledger: SeedLedgerService,
   ) {}
 
+  /**
+   * Runs on every start. The admin's data always wins: seed files only add
+   * records the seed has never added before, and one-time fixes run once.
+   * To change a record that already exists, edit it in the admin panel.
+   */
   async onModuleInit() {
     try {
       const result = await this.syncAppCatalog();
       this.logger.log(
-        `App catalog sync: +${result.subjects.created} subjects, ${result.subjects.skipped} already present, ${result.subjects.aligned?.introductions ?? 0} introductions, ${result.subjects.labFilled ?? 0} lab intros, +${result.structure.colleges?.created ?? 0} colleges`,
+        `App catalog sync: +${result.subjects.created} subjects, ${result.subjects.skipped} already seeded, +${result.structure.colleges?.created ?? 0} colleges`,
       );
     } catch (err) {
-      const message = err instanceof Error ? err.message : String(err);
-      this.logger.error(`App catalog sync failed: ${message}`);
-    }
-    try {
-      await this.subjects.purgeSharedCoursePlaceholders();
-    } catch (err) {
-      const message = err instanceof Error ? err.message : String(err);
-      this.logger.error(`Could not remove compulsory-course departments: ${message}`);
+      this.logError('App catalog sync failed', err);
     }
     try {
       const seeded = await this.seedCalculatorCourseLists();
       this.logger.log(
-        `Calculator course lists: +${seeded.created} courses, ${seeded.skipped} already present`,
+        `Calculator course lists: +${seeded.created} courses, ${seeded.skipped} already seeded`,
       );
     } catch (err) {
-      const message = err instanceof Error ? err.message : String(err);
-      this.logger.error(`Calculator course list seed failed: ${message}`);
+      this.logError('Calculator course list seed failed', err);
     }
-    try {
-      const linked = await this.courses.syncFromSubjects();
-      const stripped = await this.courses.stripSubjectSyllabusCopies();
-      this.logger.log(
-        `Courses: ${linked.courses} unique codes from ${linked.subjects} papers, ${linked.links} department links, ${stripped.stripped} syllabus copies removed from offerings`,
-      );
-    } catch (err) {
-      const message = err instanceof Error ? err.message : String(err);
-      this.logger.error(`Course link sync failed: ${message}`);
+    await this.runOneTimeFixes();
+  }
+
+  /**
+   * Data fixes from earlier versions. Each runs once, the first time a build
+   * that has it starts, and is recorded so it never runs again. Add a new fix
+   * under a new name; never rename or reuse one.
+   */
+  private async runOneTimeFixes() {
+    const fixes: Array<[string, () => Promise<unknown>]> = [
+      ['2026-11-align-department-aliases', () => this.subjects.alignWithApp()],
+      [
+        '2026-11-purge-shared-course-placeholders',
+        () => this.subjects.purgeSharedCoursePlaceholders(),
+      ],
+      [
+        '2026-11-link-courses-to-subjects',
+        () => this.courses.syncFromSubjects(),
+      ],
+      [
+        '2026-11-strip-syllabus-copies',
+        () => this.courses.stripSubjectSyllabusCopies(),
+      ],
+      [
+        '2026-11-tag-courses-without-syllabus',
+        () => this.markCoursesWithoutSyllabus(),
+      ],
+      [
+        '2026-11-repair-object-object-lab-details',
+        async () => this.courses.repairObjectText(await this.syllabusRows()),
+      ],
+    ];
+    for (const [name, fix] of fixes) {
+      try {
+        const ran = await this.ledger.once(
+          name,
+          async () => (await fix()) ?? true,
+        );
+        if (ran !== undefined) this.logger.log(`One-time fix done: ${name}`);
+      } catch (err) {
+        this.logError(
+          `One-time fix ${name} failed; it will retry on the next start`,
+          err,
+        );
+      }
     }
   }
 
-  /** Insert starter structure and syllabus JSON that the mobile app already ships. Never overwrites edits. */
+  private logError(what: string, err: unknown) {
+    const message = err instanceof Error ? err.message : String(err);
+    this.logger.error(`${what}: ${message}`);
+  }
+
+  private async syllabusRows(): Promise<unknown[]> {
+    const root = await this.findSyllabusRoot();
+    if (!root) return [];
+    return (await this.collectJsonFiles(root)).flatMap((file): unknown[] =>
+      Array.isArray(file.raw) ? (file.raw as unknown[]) : [],
+    );
+  }
+
+  /**
+   * Adds subjects, compulsory courses and starter structure from the syllabus
+   * JSON that the seed has never added. Never changes or restores a record an
+   * admin edited or deleted. Also run by the admin's "Sync app catalog".
+   */
   async syncAppCatalog() {
     const structure = await this.structure.ensureStarter();
-    const aligned = await this.subjects.alignWithApp();
     const syllabusRoot = await this.findSyllabusRoot();
     if (!syllabusRoot) {
       this.logger.warn(
@@ -81,115 +132,164 @@ export class CatalogSeedService implements OnModuleInit {
       };
     }
 
-    const existing = new Set(
-      await this.subjectModel.distinct('slug').exec(),
-    );
     const files = await this.collectJsonFiles(syllabusRoot);
-    const labFilled = await this.subjects.fillLabIntroductions(
-      files.flatMap((file) => (Array.isArray(file.raw) ? file.raw : [])),
-    );
-    const missing: unknown[] = [];
+    const subjectRows: Array<{
+      folderName: string;
+      departmentId: string | null;
+      rows: unknown[];
+    }> = [];
     const sharedRows: unknown[] = [];
-    let skipped = 0;
-
     for (const file of files) {
-      const rows = Array.isArray(file.raw) ? file.raw : [];
+      const rows: unknown[] = Array.isArray(file.raw)
+        ? (file.raw as unknown[])
+        : [];
       const departmentId = this.firstString(rows, 'departmentId');
       const sharedFolder =
         isCompulsoryCourseFolder(file.folderName) ||
         (departmentId != null &&
           isSharedCoursePlaceholder(canonicalDepartmentId(departmentId)));
-      if (sharedFolder) {
-        sharedRows.push(...rows);
-        continue;
+      if (sharedFolder) sharedRows.push(...rows);
+      else
+        subjectRows.push({ folderName: file.folderName, departmentId, rows });
+    }
+
+    // Compulsory courses: only codes the seed has never added.
+    const sharedCodes = sharedRows.map((row) => this.rowCode(row));
+    const freshCodes = await this.ledger.unseen(
+      'course',
+      sharedCodes.filter((code): code is string => !!code),
+      () => this.courses.allCodes(),
+    );
+    for (const row of sharedRows) {
+      const code = this.rowCode(row);
+      if (!code || !freshCodes.has(code)) continue;
+      try {
+        await this.subjects.importAsSharedCourse(
+          row,
+          AcademicDraftStatus.Ready,
+        );
+      } catch (err) {
+        this.logError('Shared course skipped', err);
       }
-      if (departmentId) {
-        const canonical = canonicalDepartmentId(departmentId);
-        const known = STARTER_DEPARTMENTS.find((dept) => dept.slug === canonical);
+    }
+    await this.ledger.remember(
+      'course',
+      (await this.courses.allCodes()).filter((code) => freshCodes.has(code)),
+    );
+
+    // Department subjects: only slugs the seed has never added.
+    const allSlugs = subjectRows.flatMap((file) =>
+      file.rows
+        .map((row) => this.rowSlug(row))
+        .filter((slug): slug is string => !!slug),
+    );
+    const freshSlugs = await this.ledger.unseen('subject', allSlugs, () =>
+      this.subjectSlugs(),
+    );
+    const missing: unknown[] = [];
+    for (const file of subjectRows) {
+      const fresh = file.rows.filter((row) => {
+        const slug = this.rowSlug(row);
+        return slug != null && freshSlugs.has(slug);
+      });
+      if (!fresh.length) continue;
+      if (file.departmentId) {
+        const canonical = canonicalDepartmentId(file.departmentId);
+        const known = STARTER_DEPARTMENTS.find(
+          (dept) => dept.slug === canonical,
+        );
         await this.structure.ensureDepartment(
           canonical,
           known?.name ?? file.folderName,
         );
       }
-      for (const row of rows) {
-        const slug = this.rowSlug(row);
-        if (!slug) {
-          missing.push(row);
-          continue;
-        }
-        if (existing.has(slug)) {
-          skipped += 1;
-          continue;
-        }
-        missing.push(row);
-      }
-    }
-
-    for (const row of sharedRows) {
-      try {
-        await this.subjects.importAsSharedCourse(row, AcademicDraftStatus.Ready);
-      } catch (err) {
-        const message = err instanceof Error ? err.message : String(err);
-        this.logger.warn(`Shared course skipped: ${message}`);
-      }
+      missing.push(...fresh);
     }
 
     const imported = missing.length
       ? await this.subjects.importJson(missing, {
           createMissingStructure: true,
           insertStatus: AcademicDraftStatus.Ready,
+          insertOnly: true,
         })
-      : { created: 0, updated: 0, failed: 0, departmentsCreated: [], yearsCreated: [], errors: [] };
+      : {
+          created: 0,
+          updated: 0,
+          failed: 0,
+          departmentsCreated: [],
+          yearsCreated: [],
+          errors: [],
+        };
+    const present = new Set(await this.subjectSlugs());
+    await this.ledger.remember(
+      'subject',
+      [...freshSlugs].filter((slug) => present.has(slug)),
+    );
 
     return {
       structure,
       syllabusRoot,
       subjects: {
         created: imported.created,
-        updated: imported.updated,
-        skipped,
+        updated: 0,
+        skipped: allSlugs.length - freshSlugs.size,
         failed: imported.failed,
         files: files.length,
         errors: imported.errors,
-        labFilled,
-        aligned,
       },
     };
   }
 
+  private async subjectSlugs(): Promise<string[]> {
+    return (await this.subjectModel.distinct('slug').exec()).map((slug) =>
+      String(slug),
+    );
+  }
+
+  private rowCode(row: unknown): string | null {
+    if (!row || typeof row !== 'object') return null;
+    const code = (row as { code?: unknown }).code;
+    if (typeof code !== 'string' && typeof code !== 'number') return null;
+    return String(code).trim() || null;
+  }
+
+  /** Year 3 and 4 papers for the CGPA calculator. Adds only papers the seed has never added. */
   private async seedCalculatorCourseLists() {
-    await this.structure.ensureStarter();
+    const rows = [
+      ...(await this.readCourseList('3')),
+      ...(await this.readCourseList('4')),
+    ];
+    const slugOf = (row: { departmentId: string; code: string }) =>
+      `${row.departmentId}-${row.code}`;
+    const fresh = await this.ledger.unseen('subject', rows.map(slugOf), () =>
+      this.subjectSlugs(),
+    );
     let created = 0;
-    let skipped = 0;
-    for (const yearId of ['3', '4']) {
-      const rows = await this.readCourseList(yearId);
-      for (const row of rows) {
-        const slug = `${row.departmentId}-${row.code}`;
-        const exists = await this.subjectModel.exists({ slug }).exec();
-        if (exists) {
-          skipped += 1;
-          continue;
-        }
-        const offering = {
-          slug,
-          departmentId: row.departmentId,
-          yearId: row.yearId,
-          code: row.code,
-          title: row.title,
-          titleBn: '',
-          marks: row.marks,
-          credits: row.credits,
-          classHours: row.classHours,
-          status: AcademicDraftStatus.Ready,
-          tags: syllabusTags(false),
-        };
-        await this.subjectModel.create(offering);
-        await this.courses.upsertFromSubject(offering);
-        created += 1;
-      }
+    for (const row of rows) {
+      const slug = slugOf(row);
+      if (!fresh.has(slug)) continue;
+      if (await this.subjectModel.exists({ slug }).exec()) continue;
+      await this.structure.ensureDepartment(row.departmentId);
+      await this.structure.ensureYear(row.yearId);
+      const offering = {
+        slug,
+        departmentId: row.departmentId,
+        yearId: row.yearId,
+        code: row.code,
+        title: row.title,
+        titleBn: '',
+        marks: row.marks,
+        credits: row.credits,
+        classHours: row.classHours,
+        status: AcademicDraftStatus.Ready,
+        tags: syllabusTags(false),
+      };
+      await this.subjectModel.create(offering);
+      await this.courses.upsertFromSubject(offering, { insertOnly: true });
+      created += 1;
     }
-    await this.markCoursesWithoutSyllabus();
-    return { created, skipped };
+    await this.ledger.remember('subject', [...fresh]);
+    return { created, skipped: rows.length - fresh.size };
   }
 
   /** Old means the course has no syllabus details, whatever year it belongs to. */
@@ -216,7 +316,9 @@ export class CatalogSeedService implements OnModuleInit {
       const current = [...(row.tags ?? [])].sort().join(',');
       const next = [...tags].sort().join(',');
       if (current !== next) {
-        await this.subjectModel.updateOne({ _id: row._id }, { $set: { tags } }).exec();
+        await this.subjectModel
+          .updateOne({ _id: row._id }, { $set: { tags } })
+          .exec();
       }
     }
   }
@@ -225,8 +327,22 @@ export class CatalogSeedService implements OnModuleInit {
     const name = `year${yearId}.json`;
     const candidates = [
       path.resolve(__dirname, 'course-lists', name),
-      path.resolve(process.cwd(), 'src/modules/academics/seed/course-lists', name),
-      path.resolve(process.cwd(), 'dist/src/modules/academics/seed/course-lists', name),
+      path.resolve(
+        process.cwd(),
+        'src/modules/academics/seed/course-lists',
+        name,
+      ),
+      path.resolve(
+        process.cwd(),
+        'dist/src/modules/academics/seed/course-lists',
+        name,
+      ),
+      // nest build copies assets to dist/modules, next to dist/src.
+      path.resolve(
+        __dirname,
+        '../../../../modules/academics/seed/course-lists',
+        name,
+      ),
     ];
     for (const candidate of candidates) {
       try {
@@ -256,6 +372,12 @@ export class CatalogSeedService implements OnModuleInit {
       path.resolve(process.cwd(), 'syllabus'),
       path.resolve(__dirname, '../../../../../syllabus'),
       path.resolve(__dirname, '../../../../syllabus'),
+      // Copy bundled with the API (scripts/sync-syllabus.mjs), used where
+      // only the api/ folder is deployed.
+      path.resolve(__dirname, 'syllabus'),
+      path.resolve(process.cwd(), 'src/modules/academics/seed/syllabus'),
+      path.resolve(process.cwd(), 'dist/src/modules/academics/seed/syllabus'),
+      path.resolve(__dirname, '../../../../modules/academics/seed/syllabus'),
     ];
     for (const dir of candidates) {
       try {
@@ -280,7 +402,9 @@ export class CatalogSeedService implements OnModuleInit {
         if (!subject.isDirectory()) continue;
         const dir = path.join(root, year.name, subject.name);
         const names = await fs.readdir(dir);
-        for (const jsonName of names.filter((name) => name.endsWith('.json')).sort()) {
+        for (const jsonName of names
+          .filter((name) => name.endsWith('.json'))
+          .sort()) {
           const text = await fs.readFile(path.join(dir, jsonName), 'utf8');
           out.push({
             folderName: subject.name,
@@ -301,7 +425,11 @@ export class CatalogSeedService implements OnModuleInit {
 
   private rowSlug(row: unknown): string | null {
     if (!row || typeof row !== 'object') return null;
-    const value = (row as { id?: unknown; slug?: unknown }).id ?? (row as { slug?: unknown }).slug;
-    return typeof value === 'string' && value.trim() ? value.trim().toLowerCase() : null;
+    const value =
+      (row as { id?: unknown; slug?: unknown }).id ??
+      (row as { slug?: unknown }).slug;
+    return typeof value === 'string' && value.trim()
+      ? value.trim().toLowerCase()
+      : null;
   }
 }
